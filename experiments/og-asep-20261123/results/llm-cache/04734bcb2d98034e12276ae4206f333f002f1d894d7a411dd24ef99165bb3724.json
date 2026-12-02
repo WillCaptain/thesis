@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "04734bcb2d98034e12276ae4206f333f002f1d894d7a411dd24ef99165bb3724",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3308,
+  "input_tokens" : 80,
+  "output_tokens" : 67,
+  "timestamp_utc" : "2026-11-24T07:18:57.084838Z",
+  "text" : "SELECT COUNT(*) FROM gradingendoflinerecord g JOIN batterycell b ON g.cell_id = b.id WHERE b.assembly_route = 'STACKING'"
+}

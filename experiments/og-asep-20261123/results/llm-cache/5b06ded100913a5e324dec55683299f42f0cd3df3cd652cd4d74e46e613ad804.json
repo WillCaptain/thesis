@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5b06ded100913a5e324dec55683299f42f0cd3df3cd652cd4d74e46e613ad804",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8797,
+  "input_tokens" : 2368,
+  "output_tokens" : 246,
+  "timestamp_utc" : "2026-11-24T08:38:21.651548Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:09632\"],\"answer\":\"Casa Loma\"}"
+}

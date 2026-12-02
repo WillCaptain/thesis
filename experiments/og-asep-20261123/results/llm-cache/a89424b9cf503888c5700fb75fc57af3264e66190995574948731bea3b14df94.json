@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "a89424b9cf503888c5700fb75fc57af3264e66190995574948731bea3b14df94",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 7624,
+  "input_tokens" : 116,
+  "output_tokens" : 462,
+  "timestamp_utc" : "2026-11-24T11:19:21.436193Z",
+  "text" : "SELECT COUNT(*) FROM batterycell c JOIN batterypack p ON c.pack_id = p.id WHERE p.pack_sn = 'PACK-2026-00001' AND EXISTS (SELECT 1 FROM materialconsumption m WHERE m.cell_id = c.id AND m.consumption_stage = 'ELECTRODE_ASSEMBLY') AND EXISTS (SELECT 1 FROM identitylink i WHERE i.cell_id = c.id);"
+}

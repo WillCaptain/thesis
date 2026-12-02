@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "1f9f58db95a54b659c85fdb4acc8c42a2a79690be8817dd3b964e985990a9bdf",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 11475,
+  "input_tokens" : 622,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:43:54.937122Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Stor"
+}

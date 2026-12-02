@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "61dced7dd88d83c5b23ef17c005a3b63b95b31229d82b3cc4c265c67ccedcda9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7064,
+  "input_tokens" : 304,
+  "output_tokens" : 286,
+  "timestamp_utc" : "2026-11-24T08:26:29.752213Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Thriller\\\") || d.title.contains(\\\"Cry\\\")).take(12).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Thriller\\\") && c.content.contains(\\\"Fall Out Boy\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

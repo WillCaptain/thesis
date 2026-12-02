@@ -1,0 +1,9 @@
+{
+  "run_utc" : "2026-11-24T11:43:51.953402Z",
+  "artifacts_sha256" : {
+    "e2e-live-battery-nl-queries.jsonl" : "55ff5befbcfa49e41c9bb548180b03948278b36ddc8cdfbb75ff774ee7e0066c",
+    "e4c-live-breaking-repair.jsonl" : "1ae0778369316c72c1e8ee787acdeeb5e7b5294c2cb52a501bc2a200f8dd75c7",
+    "summary.json" : "9d42eda6f24e48fc9e40a430f6f85541bb685ed540616156fb0ba84566876b1e"
+  },
+  "suite" : "S1"
+}

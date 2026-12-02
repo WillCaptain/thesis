@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "478398a4b2c5ffd5c97aaecc3913ab6baf47e8a358c4a74c5c22e0529a3e1a5f",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 3809,
+  "input_tokens" : 52,
+  "output_tokens" : 51,
+  "timestamp_utc" : "2026-11-24T07:42:38.722701Z",
+  "text" : "{\"tool\":\"eval_query\",\"expr\":\"materialLots.filter(m -> m.unsealed_exposure_hours > 5.0).count()\"}"
+}

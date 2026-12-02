@@ -1,0 +1,4 @@
+::1|5432|imac|PostgreSQL 16.13 (Homebrew) on aarch64-apple-darwin24.6.0, compiled by Apple clang version 17.0.0 (clang-1700.6.3.2), 64-bit
+marker=thesis-f07-20261006113827
+host=localhost port=5432
+note=ownership URL uses entitir_domain_fix_verify_ per DomainOwnershipPostgresTest assertion

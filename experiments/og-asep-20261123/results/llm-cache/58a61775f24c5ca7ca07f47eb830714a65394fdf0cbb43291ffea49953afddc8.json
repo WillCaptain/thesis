@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "58a61775f24c5ca7ca07f47eb830714a65394fdf0cbb43291ffea49953afddc8",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9747,
+  "input_tokens" : 1260,
+  "output_tokens" : 398,
+  "timestamp_utc" : "2026-11-24T08:32:39.794190Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Sazerac\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Sazerac\\\") && c.content.contains(\\\"headquarter\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"first Black mayor\\\") || c.content.contains(\\\"first African American mayor\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

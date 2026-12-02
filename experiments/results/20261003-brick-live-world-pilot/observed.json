@@ -1,0 +1,61 @@
+{
+  "run_id": "20261003-brick-live-world-pilot",
+  "status": "pilot",
+  "source": "operator-reported Ones/Entitir VirtualSet eval",
+  "expressions": [
+    {
+      "id": 1,
+      "expression": "equipments.count()",
+      "observed": 24
+    },
+    {
+      "id": 2,
+      "expression": "points.count()",
+      "observed": 63
+    },
+    {
+      "id": 3,
+      "expression": "points.filter(p -> p.kind == \"https://brickschema.org/schema/Brick#Air_Flow_Sensor\").count()",
+      "observed": 1
+    },
+    {
+      "id": 4,
+      "expression": "points.map(p -> p.iri).to_list()",
+      "observed_cardinality": 63
+    },
+    {
+      "id": 5,
+      "expression": "points.map(p -> p.equipment().iri).to_list()",
+      "observed_cardinality": 63
+    },
+    {
+      "id": 6,
+      "expression": "equipments.map(e -> e.points().count()).sum(x -> x)",
+      "observed": 63
+    },
+    {
+      "id": 7,
+      "expression": "points.order_by(p -> p.iri).skip(1).take(3).map(p -> p.iri).to_list()",
+      "observed_cardinality": 3
+    },
+    {
+      "id": 8,
+      "expression": "points.filter(p -> p.id < 0).count()",
+      "observed": 0
+    },
+    {
+      "id": 9,
+      "expression": "points.filter(p -> p.not_a_field == 1).count()",
+      "outcome": "reject",
+      "http_status": 400,
+      "message": "world_runtime: not_a_field field not found"
+    },
+    {
+      "id": 10,
+      "expression": "points.map(p -> p.equipment().not_a_nav).count()",
+      "outcome": "reject",
+      "http_status": 400,
+      "message": "world_runtime: not_a_nav field not found"
+    }
+  ]
+}

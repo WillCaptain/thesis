@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5e4de67e373b3dcf1750d25033d642cce096ef9dfd9bbcbfd8e6ca02956e99fe",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5658,
+  "input_tokens" : 139,
+  "output_tokens" : 253,
+  "timestamp_utc" : "2026-11-24T10:52:33.451545Z",
+  "text" : "workOrders.filter(w -> w.materialConsumptions().any(m -> m.consumption_stage == \"FILLING\") && w.slurryMixingRecords().exists()).avg(w -> w.first_pass_yield_pct)"
+}

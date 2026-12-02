@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "00610ecc95794840f216158e847ab776002d70a6495a4754f50190de9facd418",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4799,
+  "input_tokens" : 398,
+  "output_tokens" : 241,
+  "timestamp_utc" : "2026-11-24T11:24:09.440502Z",
+  "text" : "tabAndCaseWeldRecords.filter(w -> w.mylar_integrity_state == MylarIntegrityState.INTACT).avg(w -> w.oct_weld_depth_mm)"
+}

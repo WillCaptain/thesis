@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg1-point-projection",
+  "mode" : "normal",
+  "result" : [ "http://buildsys.org/ontologies/bldg1#bldg1.AHU.AHU01.CCV", "http://buildsys.org/ontologies/bldg1#bldg1.AHU.AHU02.CCV", "http://buildsys.org/ontologies/bldg1#bldg1.AHU.AHU02.Cooling_Valve_Output", "http://buildsys.org/ontologies/bldg1#bldg1.AHU.AHU02.Supply_Air_Temp", "http://buildsys.org/ontologies/bldg1#bldg1.CHW.Loop_Chilled_Water_Supply_Temp", "http://buildsys.org/ontologies/bldg1#bldg1.CHW.Pump1_Start/Stop", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM107A.Zone_Air_Temp", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM107A.Zone_Air_Temp_Setpoint", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM107B.Zone_Air_Damper_Command", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM107B.Zone_Heating_Mode", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM107B.Zone_Supply_Air_Flow", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM115.Zone_Reheat_Valve_Command", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM115.Zone_Supply_Air_Temp", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM120.Zone_Air_Damper_Command", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM120.Zone_Reheat_Valve_Command", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM100.Zone_Supply_Air_Temp", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM103.Zone_Air_Damper_Command", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM103.Zone_Air_Temp", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM103.Zone_Air_Temp_Setpoint", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM103.Zone_Heating_Mode", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM103.Zone_Supply_Air_Temp", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Air_Control_Temp", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Air_Damper_Command", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Air_Temp", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Heating_Mode", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Reheat_Valve_Command", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Supply_Air_Flow", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Supply_Air_Temp", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM112.Zone_Air_Temp_Setpoint", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM112.Zone_Percent_Air_Flow", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM112.Zone_Supply_Air_Flow", "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM112.Zone_Supply_Air_Temp" ],
+  "state" : "ok",
+  "eval_ns" : 1663770417,
+  "lowering_capture" : [ "SELECT iri FROM point" ],
+  "completed_repository_reads" : [ {
+    "method" : "selectProjectedScalars",
+    "table" : "point",
+    "rows_returned" : 32,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

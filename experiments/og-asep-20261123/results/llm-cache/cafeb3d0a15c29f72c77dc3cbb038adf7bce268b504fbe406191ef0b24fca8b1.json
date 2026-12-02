@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "cafeb3d0a15c29f72c77dc3cbb038adf7bce268b504fbe406191ef0b24fca8b1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2241,
+  "input_tokens" : 79,
+  "output_tokens" : 30,
+  "timestamp_utc" : "2026-11-24T07:20:37.917016Z",
+  "text" : "SELECT MAX(free_fe_ppm) FROM lfpcathodequality"
+}

@@ -1,0 +1,10 @@
+# Generated world databases. GitHub rejects blobs over 100 MB.
+# battery-p50-seed42.db is 256 MB and battery-p25-seed42.db is 128 MB.
+experiments/og-asep-20261123/results/fixtures/*.db
+experiments/og-asep-20261123/results/fixtures/*.db-*
+
+# Upstream Brick, LUBM, and WatDiv downloads. Manifests and checksums stay tracked.
+experiments/datasets/**/raw/
+
+.DS_Store
+**/target/

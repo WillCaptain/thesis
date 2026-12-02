@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg3-forward-navigation",
+  "mode" : "normal",
+  "result" : [ "http://buildsys.org/ontologies/bldg3#AHU01", "http://buildsys.org/ontologies/bldg3#AHU01", "http://buildsys.org/ontologies/bldg3#AHU01", "http://buildsys.org/ontologies/bldg3#AHU01", "http://buildsys.org/ontologies/bldg3#AHU01", "http://buildsys.org/ontologies/bldg3#chiller", "http://buildsys.org/ontologies/bldg3#chiller", "http://buildsys.org/ontologies/bldg3#chiller" ],
+  "state" : "ok",
+  "eval_ns" : 3612080667,
+  "lowering_capture" : [ "SELECT (SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id) FROM point WHERE ((SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id)) IS NOT NULL" ],
+  "completed_repository_reads" : [ {
+    "method" : "selectProjectedScalars",
+    "table" : "point",
+    "rows_returned" : 8,
+    "where" : " WHERE ((SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id)) IS NOT NULL",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

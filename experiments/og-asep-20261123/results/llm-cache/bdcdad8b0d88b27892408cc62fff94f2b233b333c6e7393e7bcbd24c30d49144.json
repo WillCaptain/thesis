@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "bdcdad8b0d88b27892408cc62fff94f2b233b333c6e7393e7bcbd24c30d49144",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7512,
+  "input_tokens" : 1460,
+  "output_tokens" : 460,
+  "timestamp_utc" : "2026-11-24T08:46:51.464414Z",
+  "text" : "<invoke:eval>\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Eric Carmen\\\") && (c.content.contains(\\\"born\\\") || c.content.contains(\\\"Cleveland\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Cuyahoga\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Cuyahoga County\\\") && c.content.contains(\\\"border\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

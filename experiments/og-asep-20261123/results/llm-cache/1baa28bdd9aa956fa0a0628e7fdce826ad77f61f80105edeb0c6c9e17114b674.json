@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "1baa28bdd9aa956fa0a0628e7fdce826ad77f61f80105edeb0c6c9e17114b674",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8392,
+  "input_tokens" : 1225,
+  "output_tokens" : 469,
+  "timestamp_utc" : "2026-11-24T08:34:14.421511Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:05665\"],\"answer\":\"Unknown (unverified). The guitarist is Steve Stevens, but retrieval did not surface his record label or its owner.\"}"
+}

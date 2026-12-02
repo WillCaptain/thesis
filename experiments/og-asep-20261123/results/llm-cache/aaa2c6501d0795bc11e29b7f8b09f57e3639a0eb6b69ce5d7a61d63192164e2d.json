@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "aaa2c6501d0795bc11e29b7f8b09f57e3639a0eb6b69ce5d7a61d63192164e2d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 5661,
+  "input_tokens" : 15455,
+  "output_tokens" : 597,
+  "timestamp_utc" : "2026-11-24T10:59:16.735122Z",
+  "text" : "workOrders.filter(wo -> wo.production_line().workshop().workshop_stage == \"DRY_ROOM\").count()"
+}

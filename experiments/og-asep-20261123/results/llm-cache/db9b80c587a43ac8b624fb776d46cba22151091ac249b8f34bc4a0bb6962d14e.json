@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "db9b80c587a43ac8b624fb776d46cba22151091ac249b8f34bc4a0bb6962d14e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8403,
+  "input_tokens" : 1055,
+  "output_tokens" : 403,
+  "timestamp_utc" : "2026-11-24T08:46:48.367075Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:00133\"],\"answer\":\"South (the Mississippi River flows south past Minneapolis; this is unverified because the retrieved passages never confirmed Ralph Rapson's death location)\"}"
+}

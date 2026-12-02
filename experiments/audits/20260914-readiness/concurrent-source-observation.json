@@ -1,0 +1,12 @@
+{
+  "observed_at_utc": "2026-09-14T03:08:17.409779+00:00",
+  "role": "post-run source observation only; NOT part of the tested runtime",
+  "files": {
+    "ontology/src/main/java/org/twelve/entitir/ontology/action/ResumptionEngine.java": "543785e8e33d6e215aabedcf0a0c3555e96cce7be9544432552369e020ffeec7",
+    "ontology/src/main/java/org/twelve/entitir/ontology/world/OntologyWorld.java": "46d7bad4a62b5839a4b1bf33f1f22e4552b3ee8d6357364a4985e613ba95a5dc",
+    "ontology/src/test/java/RecoveryAuditTest.java": "18933b541eaf37d0b0c1f9bed9fffbdd489ca0b992d9a0c3490c45282f1bbb5b",
+    "world-entitir/src/main/java/org/twelve/entitir/worldapp/RecoveryActionsController.java": "d0422e15bf8bbe698a1f947a79d8c1d3d1e17264a945b0ce2b2a3d28edb9c4ac",
+    "world-entitir/src/test/java/org/twelve/entitir/worldapp/RecoveryApprovalWriteTest.java": "d6bf86b583e6c9aff41efa2ec5d3a17f2782e6747b18f38f839d2715d265dbcb",
+    "world-entitir/spec/recovery-shared-boundary-design.md": "94cd9fa209c9ea247aea812877b1a3a38cd7faf6ca26096a209d8655f080d402"
+  }
+}

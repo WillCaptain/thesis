@@ -1,0 +1,43 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< org.example:outline >-------------------------
+[INFO] Building outline 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ outline ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ outline ---
+[INFO] Copying 9 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ outline ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 136 source files with javac [debug parameters target 21] to target/classes
+[INFO] /private/tmp/thesis-f08-workspace-20261006/outline/outline/src/main/java/org/twelve/outline/common/Tool.java: Some input files use unchecked or unsafe operations.
+[INFO] /private/tmp/thesis-f08-workspace-20261006/outline/outline/src/main/java/org/twelve/outline/common/Tool.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ outline ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ outline ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- dependency:3.6.1:copy (copy-test-plugin-jar) @ outline ---
+[INFO] Configured Artifact: org.twelve:ext-builder-test:1.0-SNAPSHOT:jar
+[INFO] Copying ext-builder-test-1.0-SNAPSHOT.jar to /private/tmp/thesis-f08-workspace-20261006/outline/outline/target/test-plugins/ext_builder_test.jar
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ outline ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ outline ---
+[INFO] Building jar: /private/tmp/thesis-f08-workspace-20261006/outline/outline/target/outline-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ outline ---
+[INFO] Installing /private/tmp/thesis-f08-workspace-20261006/outline/outline/pom.xml to /tmp/thesis-f08-workspace-20261006/m2/org/example/outline/1.0-SNAPSHOT/outline-1.0-SNAPSHOT.pom
+[INFO] Installing /private/tmp/thesis-f08-workspace-20261006/outline/outline/target/outline-1.0-SNAPSHOT.jar to /tmp/thesis-f08-workspace-20261006/m2/org/example/outline/1.0-SNAPSHOT/outline-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.345 s
+[INFO] Finished at: 2026-10-06T11:44:55+08:00
+[INFO] ------------------------------------------------------------------------

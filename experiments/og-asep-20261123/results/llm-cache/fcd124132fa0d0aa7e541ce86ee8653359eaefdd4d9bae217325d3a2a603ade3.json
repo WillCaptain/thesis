@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "fcd124132fa0d0aa7e541ce86ee8653359eaefdd4d9bae217325d3a2a603ade3",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 5659,
+  "input_tokens" : 1218,
+  "output_tokens" : 169,
+  "timestamp_utc" : "2026-11-24T08:30:39.341498Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:08227\"],\"answer\":\"September 2012\"}"
+}

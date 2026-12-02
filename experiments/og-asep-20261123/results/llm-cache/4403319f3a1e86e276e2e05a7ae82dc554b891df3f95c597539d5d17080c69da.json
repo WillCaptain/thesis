@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4403319f3a1e86e276e2e05a7ae82dc554b891df3f95c597539d5d17080c69da",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 11871,
+  "input_tokens" : 487,
+  "output_tokens" : 344,
+  "timestamp_utc" : "2026-11-24T08:30:13.598603Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.doc_key == \\\"doc:07000\\\" || d.title.contains(\\\"Marshall Islands International Airport\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Majuro\\\") && c.content.contains(\\\"mosque\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Majuro\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

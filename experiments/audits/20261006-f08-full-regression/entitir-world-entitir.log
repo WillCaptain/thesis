@@ -1,0 +1,1036 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< org.example:world-entitir >----------------------
+[INFO] Building world.entitir — AI-Native Application (OntologyWorld Designer) 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ world-entitir ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ world-entitir ---
+[INFO] Copying 30 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ world-entitir ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 114 source files with javac [debug target 21] to target/classes
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/CompletionsController.java:[2288,28] deprecated item is not annotated with @Deprecated
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/DecisionDraftSync.java:[58,32] deprecated item is not annotated with @Deprecated
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WidgetsController.java:[231,31] deprecated item is not annotated with @Deprecated
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WorldSessionStore.java: Some input files use or override a deprecated API.
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WorldSessionStore.java: Recompile with -Xlint:deprecation for details.
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/PublishedDecisionActivationBridge.java: Some input files use unchecked or unsafe operations.
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/PublishedDecisionActivationBridge.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ world-entitir ---
+[INFO] Copying 10 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ world-entitir ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 141 source files with javac [debug target 21] to target/test-classes
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/EventGoalPostgresTest.java:[21,13] org.twelve.entitir.worldapp.WorldEventGoalStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/EventGoalPostgresTest.java:[29,9] org.twelve.entitir.worldapp.WorldEventGoalStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/EventGoalPostgresTest.java:[29,45] org.twelve.entitir.worldapp.WorldEventGoalStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/EventGoalPostgresTest.java:[31,21] org.twelve.entitir.worldapp.WorldEventGoalStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/EventGoalPostgresTest.java:[39,24] org.twelve.entitir.worldapp.WorldEventGoalStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/EventGoalPostgresTest.java:[62,21] org.twelve.entitir.worldapp.WorldEventGoalStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[23,48] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[31,52] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[65,13] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[66,51] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[74,44] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[76,30] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[83,25] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[86,87] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[96,51] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[106,25] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[112,47] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[119,54] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[120,55] org.twelve.entitir.worldapp.WorldNeedConfirmedStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[125,84] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[126,51] org.twelve.entitir.worldapp.WorldNeedConfirmedStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[138,54] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[139,25] org.twelve.entitir.worldapp.WorldNeedConfirmedStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[156,60] org.twelve.entitir.worldapp.WorldNeedConfirmedStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[162,54] org.twelve.entitir.worldapp.WorldNeedConfirmedStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[166,52] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[180,51] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[185,51] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[194,56] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[200,51] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[213,51] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[224,55] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[233,60] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[243,49] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[251,49] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[257,46] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java:[262,48] org.twelve.entitir.worldapp.WorldExperienceStore in org.twelve.entitir.worldapp has been deprecated and marked for removal
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/DecisionDraftSyncTest.java: Some input files use or override a deprecated API.
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/DecisionDraftSyncTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperienceMaintenanceServiceTest.java: Some input files use unchecked or unsafe operations.
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperienceMaintenanceServiceTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ world-entitir ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running WorldDesignResponseContractTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.177 s -- in WorldDesignResponseContractTest
+[INFO] Running WorldEntitirAippSpecTest
+[INFO] Tests run: 181, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.227 s -- in WorldEntitirAippSpecTest
+[INFO] Running org.twelve.entitir.worldapp.ConfigurationSignedReadTest
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+11:51:40.243 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:51:40.244 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:51:40.248 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 1 ms
+11:51:40.263 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:51:40.264 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:51:40.264 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:51:40.512 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:51:40.512 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:51:40.512 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:51:40.519 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:51:40.519 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:51:40.519 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:51:40.825 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:51:40.826 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:51:40.826 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:51:40.832 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:51:40.832 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:51:40.832 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:51:41.023 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:51:41.023 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:51:41.023 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:51:41.029 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:51:41.029 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:51:41.029 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.337 s -- in org.twelve.entitir.worldapp.ConfigurationSignedReadTest
+[INFO] Running org.twelve.entitir.worldapp.OntologyDrivenDecisionApiSmokeTest
+[OntologyDrivenDecisionApiSmokeTest] skipped: null
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.175 s -- in org.twelve.entitir.worldapp.OntologyDrivenDecisionApiSmokeTest
+[INFO] Running org.twelve.entitir.worldapp.HrEaiPartialNameResolutionTest
+Oct 06, 2026 11:51:43 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::apply_pc compiled and registered
+Oct 06, 2026 11:51:43 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::pickup_pc compiled and registered
+exact Will => {"result":"0","kind":"scalar","note":"Terminal value — cannot chain further. If you need a ranked list instead of an aggregate, remove the terminal operator (count/exists/first) from your expression, use order_by/take instead, then call to_list() to materialise results. Otherwise output your final answer NOW."}
+contains Will => {"kind":"list","count":1,"items":[{"name":"Will Zhang"}]}
+serial via contains => {"result":"\"SN-WILL-42\"","kind":"scalar","note":"Terminal value — cannot chain further. If you need a ranked list instead of an aggregate, remove the terminal operator (count/exists/first) from your expression, use order_by/take instead, then call to_list() to materialise results. Otherwise output your final answer NOW."}
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.837 s -- in org.twelve.entitir.worldapp.HrEaiPartialNameResolutionTest
+[INFO] Running org.twelve.entitir.worldapp.WidgetsControllerViewScopeTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in org.twelve.entitir.worldapp.WidgetsControllerViewScopeTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePairProposalTest
+LLM-TIMING ok model=scripted-mock attempt=1 ms=38 total_ms=39
+LLM-TIMING ok model=scripted-mock attempt=1 ms=7 total_ms=8
+LLM-TIMING ok model=scripted-mock attempt=1 ms=7 total_ms=8
+LLM-TIMING ok model=scripted-mock attempt=1 ms=5 total_ms=5
+Oct 06, 2026 11:51:44 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=decision-x source=llm:aip_decision_run scope=goal-1 params=[employee_id]
+Oct 06, 2026 11:51:44 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=decision-x source=llm:aip_decision_run scope=goal-1 status=SUCCESS verdict=handled
+Oct 06, 2026 11:51:44 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=goal-1 status=completed confidence=0.85
+LLM-TIMING ok model=scripted-mock attempt=1 ms=2 total_ms=3
+NO-EXPR-RAW: {"not_found":false,"confidence":0.95,"answer":"Executed released decision"}
+LLM-TIMING ok model=scripted-mock attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=scripted-mock attempt=1 ms=2 total_ms=3
+LLM-TIMING ok model=scripted-mock attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=scripted-mock attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=scripted-mock attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=scripted-mock attempt=1 ms=3 total_ms=3
+NO-EXPR-RAW: {"executed_templates":[],"reasoning":["Candidate only"],"confidence":0.9,"answer":"Proposed standing pair for review","not_found":false}
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.250 s -- in org.twelve.entitir.worldapp.ExperiencePairProposalTest
+[INFO] Running org.twelve.entitir.worldapp.EntitirAgentArgumentsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in org.twelve.entitir.worldapp.EntitirAgentArgumentsTest
+[INFO] Running org.twelve.entitir.worldapp.OutlineEditorStatelessWireTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.761 s -- in org.twelve.entitir.worldapp.OutlineEditorStatelessWireTest
+[INFO] Running org.twelve.entitir.worldapp.HrEaiAutonomousExplorationLiveTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.002 s -- in org.twelve.entitir.worldapp.HrEaiAutonomousExplorationLiveTest
+[INFO] Running org.twelve.entitir.worldapp.AllowAllDecisionInvokeAuthorizerTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in org.twelve.entitir.worldapp.AllowAllDecisionInvokeAuthorizerTest
+[INFO] Running org.twelve.entitir.worldapp.RecoveryApprovalWriteTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.050 s -- in org.twelve.entitir.worldapp.RecoveryApprovalWriteTest
+[INFO] Running org.twelve.entitir.worldapp.RemoteDraftPublishGuardTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in org.twelve.entitir.worldapp.RemoteDraftPublishGuardTest
+[INFO] Running org.twelve.entitir.worldapp.PublishedDecisionExecutorOnboardingCompleteTest
+Oct 06, 2026 11:51:48 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::activate compiled and registered
+Oct 06, 2026 11:51:48 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::apply_pc compiled and registered
+Oct 06, 2026 11:51:48 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::issue_badge compiled and registered
+Oct 06, 2026 11:51:48 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::pickup_pc compiled and registered
+Oct 06, 2026 11:51:48 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::activate compiled and registered
+Oct 06, 2026 11:51:48 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::apply_pc compiled and registered
+Oct 06, 2026 11:51:48 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::issue_badge compiled and registered
+Oct 06, 2026 11:51:48 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::pickup_pc compiled and registered
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.113 s -- in org.twelve.entitir.worldapp.PublishedDecisionExecutorOnboardingCompleteTest
+[INFO] Running org.twelve.entitir.worldapp.EntityChangeIngressTest
+Oct 06, 2026 11:51:49 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=b94ed84a-c3bb-42c5-b112-98afed78c2e5, status=completed, confidence=1.0, change_count=1}
+Oct 06, 2026 11:51:49 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=f2c4f831-a19d-4202-867a-988a0f720351, status=completed, confidence=1.0, change_count=1}
+Oct 06, 2026 11:51:49 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=9b0b2456-225a-4b9a-90cb-29034b4ec9dc, status=completed, confidence=1.0, change_count=1}
+Oct 06, 2026 11:51:49 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=44177176-0775-4af6-99d0-f555466c80a7 status=failed confidence=1.0
+Oct 06, 2026 11:51:49 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=bfb626ca-5b54-4410-9a89-1a3da2451e18, status=completed, confidence=1.0, change_count=1}
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.194 s -- in org.twelve.entitir.worldapp.EntityChangeIngressTest
+[INFO] Running org.twelve.entitir.worldapp.RecoveryActionsControllerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in org.twelve.entitir.worldapp.RecoveryActionsControllerTest
+[INFO] Running org.twelve.entitir.worldapp.WorldDesignDomainPayloadTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.053 s -- in org.twelve.entitir.worldapp.WorldDesignDomainPayloadTest
+[INFO] Running org.twelve.entitir.worldapp.WorldDomainPostgresTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in org.twelve.entitir.worldapp.WorldDomainPostgresTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePlanDiscoveryTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.412 s -- in org.twelve.entitir.worldapp.ExperiencePlanDiscoveryTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePromotionServiceTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.244 s -- in org.twelve.entitir.worldapp.ExperiencePromotionServiceTest
+[INFO] Running org.twelve.entitir.worldapp.frontend.WidgetUrlResolvesTest
+[WidgetUrlResolvesTest] skipped: [AIPP not reachable at http://localhost:8093: null]
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in org.twelve.entitir.worldapp.frontend.WidgetUrlResolvesTest
+[INFO] Running org.twelve.entitir.worldapp.frontend.GraphNearestConnectorContractTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in org.twelve.entitir.worldapp.frontend.GraphNearestConnectorContractTest
+[INFO] Running org.twelve.entitir.worldapp.frontend.AnnaOntologyConsumerContractTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 s -- in org.twelve.entitir.worldapp.frontend.AnnaOntologyConsumerContractTest
+[INFO] Running org.twelve.entitir.worldapp.frontend.WorldDomainEditorContractTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in org.twelve.entitir.worldapp.frontend.WorldDomainEditorContractTest
+[INFO] Running org.twelve.entitir.worldapp.frontend.WidgetNoLocalCssTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.081 s -- in org.twelve.entitir.worldapp.frontend.WidgetNoLocalCssTest
+[INFO] Running org.twelve.entitir.worldapp.frontend.LargeWorldPerformanceBaselineTest
+
+Phase-0 single-module compile baseline:
+ontologies,source_bytes,world_build_ms,cold_forest_ms,warm_cache_ms
+100,12150,10,550,0
+
+Phase-0 graph baseline:
+ontologies,domains,edges,payload_bytes,generate_ms,serialize_ms,project_ms
+100,1,200,16371,2,11,1
+1000,10,2000,168471,2,10,0
+10000,100,20000,1743471,12,57,0
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.669 s -- in org.twelve.entitir.worldapp.frontend.LargeWorldPerformanceBaselineTest
+[INFO] Running org.twelve.entitir.worldapp.frontend.LargeGraphCapacityGuardTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 s -- in org.twelve.entitir.worldapp.frontend.LargeGraphCapacityGuardTest
+[INFO] Running org.twelve.entitir.worldapp.frontend.WorldListCreateContractTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.twelve.entitir.worldapp.frontend.WorldListCreateContractTest
+[INFO] Running org.twelve.entitir.worldapp.frontend.WorldNameEditorContractTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in org.twelve.entitir.worldapp.frontend.WorldNameEditorContractTest
+[INFO] Running org.twelve.entitir.worldapp.frontend.WidgetEsmParsesTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.078 s -- in org.twelve.entitir.worldapp.frontend.WidgetEsmParsesTest
+[INFO] Running org.twelve.entitir.worldapp.frontend.AnnaDecisionConsumerContractTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in org.twelve.entitir.worldapp.frontend.AnnaDecisionConsumerContractTest
+[INFO] Running org.twelve.entitir.worldapp.TriggerEditorValidateTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.292 s -- in org.twelve.entitir.worldapp.TriggerEditorValidateTest
+[INFO] Running org.twelve.entitir.worldapp.ExperienceFeedbackServiceTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 s -- in org.twelve.entitir.worldapp.ExperienceFeedbackServiceTest
+[INFO] Running org.twelve.entitir.worldapp.EntitirInvocationIdentityTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.820 s -- in org.twelve.entitir.worldapp.EntitirInvocationIdentityTest
+[INFO] Running org.twelve.entitir.worldapp.RecoveryApprovalIdentityTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in org.twelve.entitir.worldapp.RecoveryApprovalIdentityTest
+[INFO] Running org.twelve.entitir.worldapp.DecisionShorthandInferRegressionTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.313 s -- in org.twelve.entitir.worldapp.DecisionShorthandInferRegressionTest
+[INFO] Running org.twelve.entitir.worldapp.WorldSessionStoreRemoteSsotTest
+11:51:53.647 [main] INFO org.twelve.entitir.worldapp.WorldSessionStore -- [WorldSessionStore] Catalog from entitir-server: 2 world(s)
+11:51:53.649 [main] ERROR org.twelve.entitir.worldapp.WorldSessionStore -- [WorldSessionStore] entitir-server catalog is empty; keeping 1 in-memory session(s). Refusing to drop designer worlds because an empty remote catalog is usually a wiped data dir, not a real empty Host.
+11:51:53.649 [main] INFO org.twelve.entitir.worldapp.WorldSessionStore -- [WorldSessionStore] Catalog from entitir-server: 0 world(s)
+11:51:53.650 [main] WARN org.twelve.entitir.worldapp.WorldSessionStore -- [WorldSessionStore] hydrate '7d9eb1e8-48d5-4dd7-8a96-2aa550eee768' from entitir-server failed: missing 7d9eb1e8-48d5-4dd7-8a96-2aa550eee768
+11:51:53.658 [main] WARN org.twelve.entitir.worldapp.WorldSessionStore -- [WorldSessionStore] hydrate '0006ea05-ad44-4a96-b6d6-f619e00f890d' from entitir-server failed: missing 0006ea05-ad44-4a96-b6d6-f619e00f890d
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in org.twelve.entitir.worldapp.WorldSessionStoreRemoteSsotTest
+[INFO] Running org.twelve.entitir.worldapp.ModuleBoundaryContractTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.102 s -- in org.twelve.entitir.worldapp.ModuleBoundaryContractTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePlanReconciliationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.898 s -- in org.twelve.entitir.worldapp.ExperiencePlanReconciliationTest
+[INFO] Running org.twelve.entitir.worldapp.EventGoalPostgresTest
+[WARNING] Tests run: 5, Failures: 0, Errors: 0, Skipped: 5, Time elapsed: 0 s -- in org.twelve.entitir.worldapp.EventGoalPostgresTest
+[INFO] Running org.twelve.entitir.worldapp.WorldEntitirConfigurationTest
+11:51:54.676 [main] INFO org.twelve.entitir.worldapp.WorldEntitirConfigurationService -- [configuration] applied confidence manual=0.42 llm=0.85
+11:51:54.678 [main] INFO org.twelve.entitir.worldapp.WorldEntitirConfigurationService -- [configuration] applied confidence manual=0.95 llm=0.85
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 s -- in org.twelve.entitir.worldapp.WorldEntitirConfigurationTest
+[INFO] Running org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.496 s -- in org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest
+[INFO] Running org.twelve.entitir.worldapp.ExperienceBindingFlowTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.404 s -- in org.twelve.entitir.worldapp.ExperienceBindingFlowTest
+[INFO] Running org.twelve.entitir.worldapp.ReleaseInferenceTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in org.twelve.entitir.worldapp.ReleaseInferenceTest
+[INFO] Running org.twelve.entitir.worldapp.RecoveryWidgetBehaviorTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.372 s -- in org.twelve.entitir.worldapp.RecoveryWidgetBehaviorTest
+[INFO] Running org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 s -- in org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest
+[INFO] Running org.twelve.entitir.worldapp.OntologyEventResolutionStorePostgresTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in org.twelve.entitir.worldapp.OntologyEventResolutionStorePostgresTest
+[INFO] Running org.twelve.entitir.worldapp.RuntimeExecutionJournalPostgresTest
+[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0 s -- in org.twelve.entitir.worldapp.RuntimeExecutionJournalPostgresTest
+[INFO] Running org.twelve.entitir.worldapp.PublishedDecisionExecutorP4Test
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.087 s -- in org.twelve.entitir.worldapp.PublishedDecisionExecutorP4Test
+[INFO] Running org.twelve.entitir.worldapp.WorldPromoteExpectedStagingVersionTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in org.twelve.entitir.worldapp.WorldPromoteExpectedStagingVersionTest
+[INFO] Running org.twelve.entitir.worldapp.EventGoalProposalTest
+LLM-TIMING ok model=scripted attempt=1 ms=4 total_ms=4
+LLM-TIMING ok model=scripted attempt=1 ms=4 total_ms=5
+LLM-TIMING ok model=scripted attempt=1 ms=4 total_ms=4
+LLM-TIMING ok model=scripted attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=scripted attempt=1 ms=4 total_ms=4
+LLM-TIMING ok model=scripted attempt=1 ms=2 total_ms=3
+LLM-TIMING ok model=scripted attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=scripted attempt=1 ms=2 total_ms=2
+LLM-TIMING fail model=scripted attempt=1 status=500 ms=3 err=LLM API error 500: {"error":"no scripted LLM response remaining"}
+LLM-TIMING fail model=scripted attempt=2 status=500 ms=3 err=LLM API error 500: {"error":"no scripted LLM response remaining"}
+LLM-TIMING fail model=scripted attempt=3 status=500 ms=3 err=LLM API error 500: {"error":"no scripted LLM response remaining"}
+Oct 06, 2026 11:52:07 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=adjust-invoice source=event_goal:automatic_validated_pair scope=goal-1 params=[new_amount]
+Oct 06, 2026 11:52:07 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=adjust-invoice source=event_goal:automatic_validated_pair scope=goal-1 status=FAILED verdict=executor failed: refused
+Oct 06, 2026 11:52:07 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=goal-1 status=failed confidence=0.75
+LLM-TIMING ok model=scripted attempt=1 ms=6 total_ms=6
+LLM-TIMING ok model=scripted attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=scripted attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=scripted attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=scripted attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=scripted attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=scripted attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=scripted attempt=1 ms=1 total_ms=1
+NO-EXPR-RAW: {"not_found":true,"confidence":0.5,"answer":"No usable candidate"}
+LLM-TIMING fail model=scripted attempt=1 status=500 ms=3 err=LLM API error 500: {"error":"no scripted LLM response remaining"}
+LLM-TIMING fail model=scripted attempt=2 status=500 ms=2 err=LLM API error 500: {"error":"no scripted LLM response remaining"}
+LLM-TIMING fail model=scripted attempt=3 status=500 ms=9 err=LLM API error 500: {"error":"no scripted LLM response remaining"}
+ORCH-ERROR [Count invoices] IllegalStateException: exploration_deadline_exceeded @ org.twelve.entitir.aip.ExplorationBudget.check(ExplorationBudget.java:30)
+ORCH-ERROR [Count invoices] IllegalStateException: exploration_scope_changed @ org.twelve.entitir.aip.ExplorationBudget.check(ExplorationBudget.java:31)
+LLM-TIMING fail model=scripted attempt=1 status=500 ms=4 err=LLM API error 500: {"error":"no scripted LLM response remaining"}
+LLM-TIMING fail model=scripted attempt=2 status=500 ms=6 err=LLM API error 500: {"error":"no scripted LLM response remaining"}
+LLM-TIMING ok model=scripted attempt=1 ms=5 total_ms=5
+LLM-TIMING ok model=scripted attempt=1 ms=5 total_ms=5
+LLM-TIMING ok model=scripted attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=scripted attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=scripted attempt=1 ms=2 total_ms=2
+NO-EXPR-RAW: {"not_found":false,"confidence":0.95,"answer":"Handled by released decision"}
+Oct 06, 2026 11:52:20 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=adjust-invoice source=event_goal:automatic_validated_pair scope=goal-1 params=[new_amount]
+Oct 06, 2026 11:52:20 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=adjust-invoice source=event_goal:automatic_validated_pair scope=goal-1 status=SUCCESS verdict=updated
+Oct 06, 2026 11:52:20 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=goal-1, status=completed, confidence=0.735, change_count=1}
+LLM-TIMING ok model=scripted attempt=1 ms=5 total_ms=6
+NO-EXPR-RAW: {"not_found":true,"confidence":0.9,"answer":"No released decision fits"}
+LLM-TIMING ok model=scripted attempt=1 ms=2 total_ms=2
+Oct 06, 2026 11:52:20 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=goal-1:simulation:58d6be60e7eb, status=completed, confidence=1.0, change_count=1}
+Oct 06, 2026 11:52:30 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=goal-1, status=completed, confidence=1.0, change_count=1}
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 34.41 s -- in org.twelve.entitir.worldapp.EventGoalProposalTest
+[INFO] Running org.twelve.entitir.worldapp.PublishedEnvironmentRestoreTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in org.twelve.entitir.worldapp.PublishedEnvironmentRestoreTest
+[INFO] Running org.twelve.entitir.worldapp.OntologySessionEventOutboxDrainerTest
+11:52:30.514 [main] WARN org.twelve.entitir.worldapp.EntityEventOutboxDrainer -- [ontology-session-event-outbox] delivery failed for world-1|production event=group-1 attempt=1: consumer failed
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in org.twelve.entitir.worldapp.OntologySessionEventOutboxDrainerTest
+[INFO] Running org.twelve.entitir.worldapp.ReleasedDecisionDocumentsTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in org.twelve.entitir.worldapp.ReleasedDecisionDocumentsTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePlanTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in org.twelve.entitir.worldapp.ExperiencePlanTest
+[INFO] Running org.twelve.entitir.worldapp.SkillsControllerIndexTest
+[skill-lint] WARN skill 'entitir_canvas' description does not state WHEN to use it.
+[skill-lint] WARN skill 'entitir_canvas' description does not state WHEN to use it.
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in org.twelve.entitir.worldapp.SkillsControllerIndexTest
+[INFO] Running org.twelve.entitir.worldapp.PipelineDraftDirtyTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.PipelineDraftDirtyTest
+[INFO] Running org.twelve.entitir.worldapp.WorldDraftStoreCompatibilityFacadeTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.WorldDraftStoreCompatibilityFacadeTest
+[INFO] Running org.twelve.entitir.worldapp.WorldWriteConflictResponseTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.WorldWriteConflictResponseTest
+[INFO] Running org.twelve.entitir.worldapp.CanvasSkillContractTest
+[skill-lint] WARN skill 'entitir_canvas' description does not state WHEN to use it.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in org.twelve.entitir.worldapp.CanvasSkillContractTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePlanInputExecutionTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.529 s -- in org.twelve.entitir.worldapp.ExperiencePlanInputExecutionTest
+[INFO] Running org.twelve.entitir.worldapp.EntitirModuleBoundaryTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.076 s -- in org.twelve.entitir.worldapp.EntitirModuleBoundaryTest
+[INFO] Running org.twelve.entitir.worldapp.WorldEditorInferMarkerTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in org.twelve.entitir.worldapp.WorldEditorInferMarkerTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePostconditionTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.614 s -- in org.twelve.entitir.worldapp.ExperiencePostconditionTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePostgresTest
+[WARNING] Tests run: 9, Failures: 0, Errors: 0, Skipped: 9, Time elapsed: 0 s -- in org.twelve.entitir.worldapp.ExperiencePostgresTest
+[INFO] Running org.twelve.entitir.worldapp.ExperienceEvolutionTest
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=12 total_ms=12
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=9 total_ms=10
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=4 total_ms=4
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=deterministic-policy attempt=1 ms=3 total_ms=3
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.341 s -- in org.twelve.entitir.worldapp.ExperienceEvolutionTest
+[INFO] Running org.twelve.entitir.worldapp.OntologyEventResolutionProjectionTest
+11:52:35.190 [main] INFO org.twelve.entitir.worldapp.RuntimeEventService -- [ontology-session-change] runtime-events bus wired world_id=resolution env=staging
+11:52:35.191 [main] INFO org.twelve.entitir.worldapp.PublishedDecisionActivationBridge -- [ontology-activation] wired world session=resolution env=staging world@5f5699b1 runtime=true
+Oct 06, 2026 11:52:35 AM org.twelve.entitir.ontology.world.DecisionCenterImpl executeAfterTriggerPassed
+INFO: [Decision] execute-after-trigger-passed template=process source=ontology:Invoice scope=ontology-activation-process-1-55687471185291
+Oct 06, 2026 11:52:35 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=ontology-activation-process-1-55687471185291 status=suspended confidence=1.0
+Oct 06, 2026 11:52:35 AM org.twelve.entitir.ontology.world.DecisionCenterImpl executeAfterTriggerPassed
+INFO: [Decision] need-input template=process source=ontology:Invoice scope=ontology-activation-process-1-55687471185291 missing=[ticket]
+11:52:35.215 [decision-activation] INFO org.twelve.entitir.worldapp.PublishedDecisionActivationBridge -- [ontology-activation] template=process env=staging scope=ontology-activation-process-1-55687471185291 source=ontology:Invoice status=NEED_INPUT reason=missing required params
+11:52:35.232 [main] INFO org.twelve.entitir.worldapp.RuntimeEventService -- [ontology-session-change] runtime-events bus wired world_id=resolution env=staging
+11:52:35.244 [main] INFO org.twelve.entitir.worldapp.RuntimeEventService -- [ontology-session-change] runtime-events bus wired world_id=resolution env=staging
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.078 s -- in org.twelve.entitir.worldapp.OntologyEventResolutionProjectionTest
+[INFO] Running org.twelve.entitir.worldapp.SessionChangeSubscriberMatchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in org.twelve.entitir.worldapp.SessionChangeSubscriberMatchTest
+[INFO] Running org.twelve.entitir.worldapp.InvocationIdentityPostgresConfigTest
+[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0 s -- in org.twelve.entitir.worldapp.InvocationIdentityPostgresConfigTest
+[INFO] Running org.twelve.entitir.worldapp.WorldRecoveryExportTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.twelve.entitir.worldapp.WorldRecoveryExportTest
+[INFO] Running org.twelve.entitir.worldapp.ActionTypePreviewTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.170 s -- in org.twelve.entitir.worldapp.ActionTypePreviewTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePlanAdaptationEvaluationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.246 s -- in org.twelve.entitir.worldapp.ExperiencePlanAdaptationEvaluationTest
+[INFO] Running org.twelve.entitir.worldapp.WorldSessionNearNameMatchTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in org.twelve.entitir.worldapp.WorldSessionNearNameMatchTest
+[INFO] Running org.twelve.entitir.worldapp.PostgresSuspensionStoreTest
+[WARNING] Tests run: 6, Failures: 0, Errors: 0, Skipped: 6, Time elapsed: 0 s -- in org.twelve.entitir.worldapp.PostgresSuspensionStoreTest
+[INFO] Running org.twelve.entitir.worldapp.AippToolRegistryTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in org.twelve.entitir.worldapp.AippToolRegistryTest
+[INFO] Running org.twelve.entitir.worldapp.DomainOwnershipPostgresTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in org.twelve.entitir.worldapp.DomainOwnershipPostgresTest
+[INFO] Running org.twelve.entitir.worldapp.DomainGraphIndexTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in org.twelve.entitir.worldapp.DomainGraphIndexTest
+[INFO] Running org.twelve.entitir.worldapp.PublishedDecisionSkillNamingTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in org.twelve.entitir.worldapp.PublishedDecisionSkillNamingTest
+[INFO] Running org.twelve.entitir.worldapp.HrEaiAutonomousExplorationOrchestratorTest
+Oct 06, 2026 11:52:38 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::apply_pc compiled and registered
+Oct 06, 2026 11:52:38 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::pickup_pc compiled and registered
+Oct 06, 2026 11:52:38 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::apply_pc compiled and registered
+Oct 06, 2026 11:52:38 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::pickup_pc compiled and registered
+LLM-TIMING ok model=scripted-mock attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=scripted-mock attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=2
+NO-EXPR-RAW: {"executed_templates":[],"reasoning":["HR EAI Phase 2B"],"confidence":0.93,"answer":"There are 2 computers in use (assigned to employees).","not_found":false}
+
+=== HR EAI assigned-computers ===
+Query: How many computers are in use?
+Eval expressions: [employees.computer().count()]
+[01] Orchestrator started, user query: How many computers are in use?
+[02] maxRounds=25, confidence threshold=0.4
+[03] Round 1: calling tool decision_search({"query":"How many computers are in use?"})
+[04]   → {"match_tier":"no_match","candidates":[],"skill_hints":[]}
+[05] Round 2: calling tool ontology_get_variables({})
+[06] ⚠ No matching Decision template found. Entering autonomous ontology exploration (Phase 2B) — build the Outline VirtualSet expression via ontology_check.
+[07]   → {
+  "count": 6,
+  "matched_count": 6,
+  "truncated": false,
+  "variables": [
+    {"var": "salaryRecords", "type": "SalaryRecord", "module": "default"},
+    {"var": "badges", "type": "Badge", "module": "default"},
+    {"var": "computers", "type": "Computer", "module": "default"},
+    {"var": "departm…
+[08] Round 3: calling tool ontology_get_members({"entity_type":"Employee"})
+[09]   → {
+  "type": "Employee",
+  "collection_variable": "employees",
+  "outline_example": "employees.filter(p -> p.field == value).count()",
+  "module": "default",
+  "description": "",
+  "fields_access_rule": "Fields listed below are scalar properties of a single Employee entity instance. They CANNOT be ac…
+[10] Round 4: calling tool ontology_get_members({"entity_type":"Computer"})
+[11]   → {
+  "type": "Computer",
+  "collection_variable": "computers",
+  "outline_example": "computers.filter(p -> p.field == value).count()",
+  "module": "default",
+  "description": "",
+  "fields_access_rule": "Fields listed below are scalar properties of a single Computer entity instance. They CANNOT be ac…
+[12] Round 5: calling tool ontology_eval({"expression":"employees.computer().count()"})
+[13]   [ontology_eval] employees.computer().count()
+[14]   → {"result":"2","kind":"scalar","note":"Terminal value — cannot chain further. If you need a ranked list instead of an aggregate, remove the terminal operator (count/exists/first) from your expression, use order_by/take instead, then call to_list() to materialise results. Otherwise output your final a…
+[15] Round 6: LLM converged — verify, then execute ONCE
+[16] HR EAI Phase 2B
+[17] Expression already executed during exploration — reusing eval evidence.
+EVIDENCE expression: employees.computer().count()
+EVIDENCE result    : {"result":"2","kind":"scalar","note":"Terminal value — cannot chain further. If you need a ranked list instead of an aggregate, remove the terminal operator (count/exists/first) from your expression, use order_by/take instead, then call to_…
+Answer: There are 2 computers in use (assigned to employees).
+
+Oct 06, 2026 11:52:39 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::apply_pc compiled and registered
+Oct 06, 2026 11:52:39 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::pickup_pc compiled and registered
+LLM-TIMING ok model=scripted-mock attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=0 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=3 total_ms=3
+NO-EXPR-RAW: {"executed_templates":[],"reasoning":["HR EAI Phase 2B"],"confidence":0.93,"answer":"Matched employee Will Zhang (you said \"Will\"). Computer serial number is SN-WILL-42.","not_found":false}
+
+=== HR EAI will-serial ===
+Query: What is Will's computer serial number?
+Eval expressions: [employees.filter(e -> e.name.contains("Will")).first().computer().serial_num]
+[01] Orchestrator started, user query: What is Will's computer serial number?
+[02] maxRounds=25, confidence threshold=0.4
+[03] Round 1: calling tool decision_search({"query":"What is Will's computer serial number?"})
+[04]   → {"match_tier":"no_match","candidates":[],"skill_hints":[]}
+[05] Round 2: calling tool ontology_get_variables({})
+[06] ⚠ No matching Decision template found. Entering autonomous ontology exploration (Phase 2B) — build the Outline VirtualSet expression via ontology_check.
+[07]   → {
+  "count": 6,
+  "matched_count": 6,
+  "truncated": false,
+  "variables": [
+    {"var": "salaryRecords", "type": "SalaryRecord", "module": "default"},
+    {"var": "badges", "type": "Badge", "module": "default"},
+    {"var": "computers", "type": "Computer", "module": "default"},
+    {"var": "departm…
+[08] Round 3: calling tool ontology_get_members({"entity_type":"Employee"})
+[09]   → {
+  "type": "Employee",
+  "collection_variable": "employees",
+  "outline_example": "employees.filter(p -> p.field == value).count()",
+  "module": "default",
+  "description": "",
+  "fields_access_rule": "Fields listed below are scalar properties of a single Employee entity instance. They CANNOT be ac…
+[10] Round 4: calling tool ontology_get_members({"entity_type":"Computer"})
+[11]   → {
+  "type": "Computer",
+  "collection_variable": "computers",
+  "outline_example": "computers.filter(p -> p.field == value).count()",
+  "module": "default",
+  "description": "",
+  "fields_access_rule": "Fields listed below are scalar properties of a single Computer entity instance. They CANNOT be ac…
+[12] Round 5: calling tool ontology_eval({"expression":"employees.filter(e -> e.name.contains(\"Will\")).first().computer().serial_num"})
+[13]   [ontology_eval] employees.filter(e -> e.name.contains("Will")).first().computer().serial_num
+[14]   → {"needs_confirm":true,"simulated":false,"not_executed":true,"effect_class":"Unknown","message":"Effects cannot be proven; this expression was not simulated."}
+[15] Round 6: LLM converged — verify, then execute ONCE
+[16] HR EAI Phase 2B
+[17] Mutating expression simulated during exploration — awaiting confirm (not actualized).
+EVIDENCE expression: employees.filter(e -> e.name.contains("Will")).first().computer().serial_num
+EVIDENCE result    : {"needs_confirm":true,"simulated":false,"not_executed":true,"effect_class":"Unknown","message":"Effects cannot be proven; this expression was not simulated."}
+Answer: Matched employee Will Zhang (you said "Will"). Computer serial number is SN-WILL-42.
+
+Oct 06, 2026 11:52:39 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::apply_pc compiled and registered
+Oct 06, 2026 11:52:39 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::pickup_pc compiled and registered
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=scripted-mock attempt=1 ms=3 total_ms=3
+LLM-TIMING ok model=scripted-mock attempt=1 ms=3 total_ms=3
+NO-EXPR-RAW: {"confidence":0.88,"data":[{"id":2,"name":"Will Zhang"}],"not_found":false,"reasoning":["probe exact=0","broaden contains","lookup serial"],"answer":"I found one employee matching \"Will\": Will Zhang. Their assigned computer serial is SN-WILL-42.","executed_templates":[]}
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.755 s -- in org.twelve.entitir.worldapp.HrEaiAutonomousExplorationOrchestratorTest
+[INFO] Running org.twelve.entitir.worldapp.OntologyAutonomousExploreServiceTest
+LLM-TIMING ok model=scripted attempt=1 ms=9 total_ms=9
+LLM-TIMING ok model=scripted attempt=1 ms=2 total_ms=2
+NO-EXPR-RAW: {"not_found":false,"confidence":0.8,"answer":"No interactive learning row"}
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in org.twelve.entitir.worldapp.OntologyAutonomousExploreServiceTest
+[INFO] Running org.twelve.entitir.worldapp.ConfigurationSignedWriteTest
+11:52:40.526 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:40.526 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:40.526 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:40.529 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:40.529 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:40.529 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:40.641 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:40.641 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:40.641 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:40.644 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:40.644 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:40.644 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:40.811 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:40.811 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:40.811 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:40.814 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:40.814 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:40.814 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:40.862 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:40.862 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:40.862 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:40.864 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:40.864 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:40.864 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:40.943 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:40.943 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:40.943 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:40.946 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:40.946 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:40.946 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.488 s -- in org.twelve.entitir.worldapp.ConfigurationSignedWriteTest
+[INFO] Running org.twelve.entitir.worldapp.PublishedDecisionSkillPlaybookTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.PublishedDecisionSkillPlaybookTest
+[INFO] Running org.twelve.entitir.worldapp.outline.HrEaiFullChainPublishReproTest
+Oct 06, 2026 11:52:41 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::activate compiled and registered
+Oct 06, 2026 11:52:41 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::apply_pc compiled and registered
+Oct 06, 2026 11:52:41 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::issue_badge compiled and registered
+Oct 06, 2026 11:52:41 AM org.twelve.entitir.aip.world.WorldSession tryRegisterOutlineActionPostBuild
+INFO: [WorldSession] outline action Employee::pickup_pc compiled and registered
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.317 s -- in org.twelve.entitir.worldapp.outline.HrEaiFullChainPublishReproTest
+[INFO] Running org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP2OntologySyncTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP2OntologySyncTest
+[INFO] Running org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.580 s -- in org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test
+[INFO] Running org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP1Test
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.079 s -- in org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP1Test
+[INFO] Running org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP4Test
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.070 s -- in org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP4Test
+[INFO] Running org.twelve.entitir.worldapp.outline.EditorInferPerformanceTest
+Editor infer timings (onboarding_started executor, HR EAI entity snapshot):
+  cachedWorldForest (warm):       20 ms
+  inferEditor cold (no cache):    26 ms
+  inferEditor warm #1:            27 ms
+  inferEditor warm #2 (hit):       0 ms
+  infer+infer (UI pair):           0 ms
+
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.081 s -- in org.twelve.entitir.worldapp.outline.EditorInferPerformanceTest
+[INFO] Running org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP2Test
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 s -- in org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP2Test
+[INFO] Running org.twelve.entitir.worldapp.outline.VirtualSetPerformanceSimulationTest
+virtualset_load_rows=20000 tables=2 load_ms=160
+virtualset_expr_ms=0 expression=employees.count() result_bytes=316
+virtualset_expr_ms=1 expression=employees.filter(e -> e.active == true).count() result_bytes=315
+virtualset_expr_ms=3 expression=employees.order_desc_by(e -> e.salary).take(10).map(e -> ["name": e.name, "salary": e.salary]).to_list() result_bytes=436
+virtualset_expr_ms=1 expression=salaryRecords.employee().count() result_bytes=316
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.219 s -- in org.twelve.entitir.worldapp.outline.VirtualSetPerformanceSimulationTest
+[INFO] Running org.twelve.entitir.worldapp.outline.MultiDomainReleaseLifecycleTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.131 s -- in org.twelve.entitir.worldapp.outline.MultiDomainReleaseLifecycleTest
+[INFO] Running org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationPublishTest
+Oct 06, 2026 11:52:42 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.552 s -- in org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationPublishTest
+[INFO] Running org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP3Test
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.059 s -- in org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP3Test
+[INFO] Running org.twelve.entitir.worldapp.EditorMetadataSignedTest
+11:52:43.365 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:43.365 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:43.365 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:43.371 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:43.371 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:43.371 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:43.421 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:43.422 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:43.422 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:43.423 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:43.423 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:43.423 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:43.526 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:43.526 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:43.527 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 1 ms
+11:52:43.528 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:43.528 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:43.528 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:43.663 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:43.664 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:43.664 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:43.665 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:43.665 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:43.665 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.550 s -- in org.twelve.entitir.worldapp.EditorMetadataSignedTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePlanInputAuthoringTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.259 s -- in org.twelve.entitir.worldapp.ExperiencePlanInputAuthoringTest
+[INFO] Running org.twelve.entitir.worldapp.EntitirToolPresentationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.twelve.entitir.worldapp.EntitirToolPresentationTest
+[INFO] Running org.twelve.entitir.worldapp.InvocationIdentityConfigTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.165 s -- in org.twelve.entitir.worldapp.InvocationIdentityConfigTest
+[INFO] Running org.twelve.entitir.worldapp.WorldDisplayNamingTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.twelve.entitir.worldapp.WorldDisplayNamingTest
+[INFO] Running org.twelve.entitir.worldapp.EntitirRemoteSsotPersistenceTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in org.twelve.entitir.worldapp.EntitirRemoteSsotPersistenceTest
+[INFO] Running org.twelve.entitir.worldapp.FreeCodeAgentTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.076 s -- in org.twelve.entitir.worldapp.FreeCodeAgentTest
+[INFO] Running org.twelve.entitir.worldapp.RecoverySignedMvcTest
+11:52:44.223 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:44.223 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:44.223 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:44.361 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:44.361 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:44.361 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:44.516 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:44.517 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:44.517 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.341 s -- in org.twelve.entitir.worldapp.RecoverySignedMvcTest
+[INFO] Running org.twelve.entitir.worldapp.WorldDomainCrudTest
+[INFO] Tests run: 30, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.600 s -- in org.twelve.entitir.worldapp.WorldDomainCrudTest
+[INFO] Running org.twelve.entitir.worldapp.EventGoalServiceTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in org.twelve.entitir.worldapp.EventGoalServiceTest
+[INFO] Running org.twelve.entitir.worldapp.Phase15ExperienceReuseTest
+LLM-TIMING ok model=scripted-mock attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=0 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=1
+LLM-TIMING ok model=scripted-mock attempt=1 ms=2 total_ms=2
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=2
+LLM-TIMING ok model=scripted-mock attempt=1 ms=1 total_ms=2
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.324 s -- in org.twelve.entitir.worldapp.Phase15ExperienceReuseTest
+[INFO] Running org.twelve.entitir.worldapp.FreeCodeExperienceTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.FreeCodeExperienceTest
+[INFO] Running org.twelve.entitir.worldapp.WidgetAssetDependencyTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.WidgetAssetDependencyTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePlanMutationTest
+[ERROR] Tests run: 9, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 1.898 s <<< FAILURE! -- in org.twelve.entitir.worldapp.ExperiencePlanMutationTest
+[ERROR] org.twelve.entitir.worldapp.ExperiencePlanMutationTest.racingApprovalClaimsOnlyOneMutationExecution -- Time elapsed: 0.145 s <<< ERROR!
+java.util.concurrent.ExecutionException: java.lang.IllegalArgumentException: Expected outcome must return Bool and have proven read-only effects: [Expression did not type-check]
+	at java.base/java.util.concurrent.FutureTask.report(FutureTask.java:122)
+	at java.base/java.util.concurrent.FutureTask.get(FutureTask.java:205)
+	at org.twelve.entitir.worldapp.ExperiencePlanMutationTest.racingApprovalClaimsOnlyOneMutationExecution(ExperiencePlanMutationTest.java:117)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:727)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:217)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:213)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:138)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:68)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:147)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:127)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:90)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:55)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:102)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:54)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:86)
+	at org.junit.platform.launcher.core.DefaultLauncherSession$DelegatingLauncher.execute(DefaultLauncherSession.java:86)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: java.lang.IllegalArgumentException: Expected outcome must return Bool and have proven read-only effects: [Expression did not type-check]
+	at org.twelve.entitir.worldapp.ExperiencePlanValidator.validate(ExperiencePlanValidator.java:32)
+	at org.twelve.entitir.worldapp.ExperiencePlanExecutionService.mutationDraft(ExperiencePlanExecutionService.java:97)
+	at org.twelve.entitir.worldapp.ExperiencePlanExecutionService.reviewMutation(ExperiencePlanExecutionService.java:74)
+	at org.twelve.entitir.worldapp.ExperiencePlanMutationTest.review(ExperiencePlanMutationTest.java:19)
+	at org.twelve.entitir.worldapp.ExperiencePlanMutationTest.lambda$racingApprovalClaimsOnlyOneMutationExecution$17(ExperiencePlanMutationTest.java:112)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePlanValidatorTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.109 s -- in org.twelve.entitir.worldapp.ExperiencePlanValidatorTest
+[INFO] Running org.twelve.entitir.worldapp.PublishedSuspensionLifecycleTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in org.twelve.entitir.worldapp.PublishedSuspensionLifecycleTest
+[INFO] Running org.twelve.entitir.worldapp.EditorContextSignedTest
+11:52:47.572 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:47.572 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:47.573 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:47.575 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:47.575 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:47.575 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:47.674 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:47.674 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:47.674 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:47.676 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:47.676 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:47.676 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:47.864 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:47.864 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:47.865 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 1 ms
+11:52:47.866 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:47.866 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:47.866 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:47.988 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:47.988 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:47.988 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:47.989 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:47.989 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:47.989 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.477 s -- in org.twelve.entitir.worldapp.EditorContextSignedTest
+[INFO] Running org.twelve.entitir.worldapp.WorldEntitirConfigurationRegressionTest
+11:52:47.998 [main] WARN org.twelve.entitir.worldapp.WorldEntitirConfigurationService -- [configuration] failed to load /var/folders/_p/1g0q6jxn7t16hn9cfkb2pf4w0000gn/T/world-aipp-config-test-4572223309741169249.json: null
+11:52:47.998 [main] INFO org.twelve.entitir.worldapp.WorldEntitirConfigurationService -- [configuration] applied confidence manual=0.75 llm=0.85
+11:52:47.998 [main] INFO org.twelve.entitir.worldapp.WorldEntitirConfigurationService -- [configuration] initialized (file=/var/folders/_p/1g0q6jxn7t16hn9cfkb2pf4w0000gn/T/world-aipp-config-test-4572223309741169249.json)
+11:52:48.001 [main] INFO org.twelve.entitir.worldapp.WorldEntitirConfigurationService -- [configuration] applied confidence manual=0.95 llm=0.85
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in org.twelve.entitir.worldapp.WorldEntitirConfigurationRegressionTest
+[INFO] Running org.twelve.entitir.worldapp.RecoverySignedHttpTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.087 s -- in org.twelve.entitir.worldapp.RecoverySignedHttpTest
+[INFO] Running org.twelve.entitir.worldapp.EntitirServerLlmSyncTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.EntitirServerLlmSyncTest
+[INFO] Running org.twelve.entitir.worldapp.EntitirServiceGatewayTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.EntitirServiceGatewayTest
+[INFO] Running org.twelve.entitir.worldapp.RuntimeEventServiceAipProgressTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in org.twelve.entitir.worldapp.RuntimeEventServiceAipProgressTest
+[INFO] Running org.twelve.entitir.worldapp.DecisionCorpusStoreTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in org.twelve.entitir.worldapp.DecisionCorpusStoreTest
+[INFO] Running org.twelve.entitir.worldapp.AutomaticArchitectureBoundaryTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.AutomaticArchitectureBoundaryTest
+[INFO] Running org.twelve.entitir.worldapp.WorldRenameSignedTest
+11:52:48.160 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.160 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.160 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:48.296 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.296 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.296 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:48.330 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.331 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.331 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:48.430 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.430 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.430 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:48.541 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.542 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.542 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:48.637 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.637 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.637 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:48.756 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.756 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.756 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.653 s -- in org.twelve.entitir.worldapp.WorldRenameSignedTest
+[INFO] Running org.twelve.entitir.worldapp.WorldRecipeUiSyncTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.WorldRecipeUiSyncTest
+[INFO] Running org.twelve.entitir.worldapp.DomainReleaseSelectionContractTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.DomainReleaseSelectionContractTest
+[INFO] Running org.twelve.entitir.worldapp.DecisionDraftSyncTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.DecisionDraftSyncTest
+[INFO] Running org.twelve.entitir.worldapp.EntityParameterNormalizationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.twelve.entitir.worldapp.EntityParameterNormalizationTest
+[INFO] Running org.twelve.entitir.worldapp.EditorLanguageSignedTest
+11:52:48.809 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.809 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.809 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:48.812 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.812 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.812 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:48.837 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.837 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.837 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:48.838 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.838 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.838 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:48.983 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.983 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.983 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:48.985 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:48.985 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:48.985 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:49.053 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:49.053 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:49.053 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:49.054 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:49.054 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:49.055 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 1 ms
+11:52:49.141 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:49.141 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:49.141 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+11:52:49.143 [main] INFO org.springframework.mock.web.MockServletContext -- Initializing Spring TestDispatcherServlet ''
+11:52:49.143 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Initializing Servlet ''
+11:52:49.143 [main] INFO org.springframework.test.web.servlet.TestDispatcherServlet -- Completed initialization in 0 ms
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.379 s -- in org.twelve.entitir.worldapp.EditorLanguageSignedTest
+[INFO] Running org.twelve.entitir.worldapp.RecoveryManifestTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.RecoveryManifestTest
+[INFO] Running org.twelve.entitir.worldapp.RuntimeEventServiceBusRewireTest
+11:52:49.149 [main] INFO org.twelve.entitir.worldapp.RuntimeEventService -- [ontology-session-change] runtime-events bus wired world_id=rewire-test env=production
+11:52:49.151 [main] INFO org.twelve.entitir.worldapp.RuntimeEventService -- [ontology-session-change] event=OntologySessionChangeEvent list_url=GET http://127.0.0.1:8093/api/worlds/rewire-test/runtime-events?env=production&event_type=OntologySessionChangeEvent stream_url=GET http://127.0.0.1:8093/api/worlds/rewire-test/runtime-events/stream?env=production&event_type=OntologySessionChangeEvent parameters={world_id=rewire-test, env=production, session_id=scope-a, event_id=0587436c-cc70-46c5-a06c-27931489327d, status=suspended, confidence=0.5, change_count=0, changes=[]}
+11:52:49.151 [main] INFO org.twelve.entitir.worldapp.RuntimeEventService -- [ontology-session-change] runtime-events bus wired world_id=rewire-test env=production
+11:52:49.151 [main] INFO org.twelve.entitir.worldapp.RuntimeEventService -- [ontology-session-change] event=OntologySessionChangeEvent list_url=GET http://127.0.0.1:8093/api/worlds/rewire-test/runtime-events?env=production&event_type=OntologySessionChangeEvent stream_url=GET http://127.0.0.1:8093/api/worlds/rewire-test/runtime-events/stream?env=production&event_type=OntologySessionChangeEvent parameters={world_id=rewire-test, env=production, session_id=scope-b, event_id=dc5d42fe-0da8-4d96-94df-cba0e8b499e7, status=completed, confidence=0.9, change_count=0, changes=[]}
+11:52:49.154 [main] INFO org.twelve.entitir.worldapp.RuntimeEventService -- [ontology-session-change] runtime-events bus wired world_id=terminal-only env=production
+11:52:49.154 [main] INFO org.twelve.entitir.worldapp.RuntimeEventService -- [ontology-session-change] event=OntologySessionChangeEvent list_url=GET http://127.0.0.1:8093/api/worlds/terminal-only/runtime-events?env=production&event_type=OntologySessionChangeEvent stream_url=GET http://127.0.0.1:8093/api/worlds/terminal-only/runtime-events/stream?env=production&event_type=OntologySessionChangeEvent parameters={world_id=terminal-only, env=production, session_id=execution-1, event_id=checkpoint-1, status=suspended, confidence=0.8, change_count=0, changes=[]}
+11:52:49.155 [main] INFO org.twelve.entitir.worldapp.RuntimeEventService -- [ontology-session-change] event=OntologySessionChangeEvent list_url=GET http://127.0.0.1:8093/api/worlds/terminal-only/runtime-events?env=production&event_type=OntologySessionChangeEvent stream_url=GET http://127.0.0.1:8093/api/worlds/terminal-only/runtime-events/stream?env=production&event_type=OntologySessionChangeEvent parameters={world_id=terminal-only, env=production, session_id=execution-1, event_id=terminal-1, status=completed, confidence=0.9, change_count=0, changes=[]}
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in org.twelve.entitir.worldapp.RuntimeEventServiceBusRewireTest
+[INFO] Running org.twelve.entitir.worldapp.RecoveryReviewTokensTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in org.twelve.entitir.worldapp.RecoveryReviewTokensTest
+[INFO] Running org.twelve.entitir.worldapp.CanvasResourceIsolationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in org.twelve.entitir.worldapp.CanvasResourceIsolationTest
+[INFO] Running org.twelve.entitir.worldapp.ManualDecisionInputGateTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.ManualDecisionInputGateTest
+[INFO] Running org.twelve.entitir.worldapp.ManualDecisionReleaseCheckTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.twelve.entitir.worldapp.ManualDecisionReleaseCheckTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePlanReviewTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.299 s -- in org.twelve.entitir.worldapp.ExperiencePlanReviewTest
+[INFO] Running org.twelve.entitir.worldapp.OntologyTransactionHttpDeliveryTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 s -- in org.twelve.entitir.worldapp.OntologyTransactionHttpDeliveryTest
+[INFO] Running org.twelve.entitir.worldapp.ExperiencePlanExecutionTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.428 s -- in org.twelve.entitir.worldapp.ExperiencePlanExecutionTest
+[INFO] Running AippCapabilityInventoryContractTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in AippCapabilityInventoryContractTest
+[INFO] Running RuntimeEventStoreTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in RuntimeEventStoreTest
+[INFO] Running RuntimeEventServiceDecisionResultTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in RuntimeEventServiceDecisionResultTest
+[INFO] Running ToolsControllerEndpointTest
+[skill-lint] WARN skill 'entitir_canvas' description does not state WHEN to use it.
+[skill-lint] WARN skill 'entitir_canvas' description does not state WHEN to use it.
+[skill-lint] WARN skill 'entitir_canvas' description does not state WHEN to use it.
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in ToolsControllerEndpointTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   ExperiencePlanMutationTest.racingApprovalClaimsOnlyOneMutationExecution:117 » Execution java.lang.IllegalArgumentException: Expected outcome must return Bool and have proven read-only effects: [Expression did not type-check]
+[INFO] 
+[ERROR] Tests run: 711, Failures: 0, Errors: 1, Skipped: 28
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:19 min
+[INFO] Finished at: 2026-10-06T11:52:50+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project world-entitir: 
+[ERROR] 
+[ERROR] Please refer to /private/tmp/thesis-f08-workspace-20261006/entitir/world-entitir/target/surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

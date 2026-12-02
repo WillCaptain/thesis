@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "785e1ed0ed857082af87b44a6ac23d071c8c0620b5e13e9b47a6ea69bde72ce7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7256,
+  "input_tokens" : 450,
+  "output_tokens" : 282,
+  "timestamp_utc" : "2026-11-24T08:25:45.644030Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Wecoma\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Wecoma\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

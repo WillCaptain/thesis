@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "203e729645007e23b1d5fcd859507a6ba78fe4ed7e44384deb214a25d7907e2e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7384,
+  "input_tokens" : 662,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:35:59.505077Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Saint Bartholomew\\\") || d.title.contains(\\\"San Bartolomeo\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Bartholomew\\\") && c.content.contains(\\\"knife\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Basilica\\\") && d.title.contains(\\\"Bartholomew\\\")).take(8"
+}

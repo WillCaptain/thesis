@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "87a235d9f6cb9d8e9c2b615b595ac044bae8d6a3ab8e1b940c7e94670995ed62",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 7162,
+  "input_tokens" : 19,
+  "output_tokens" : 28,
+  "timestamp_utc" : "2026-11-24T07:42:34.570121Z",
+  "text" : "{\"tool\":\"eval_query\",\"expr\":\"batteryPacks.count()\"}"
+}

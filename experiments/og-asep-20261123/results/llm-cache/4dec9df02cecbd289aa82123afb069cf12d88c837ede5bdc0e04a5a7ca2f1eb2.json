@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4dec9df02cecbd289aa82123afb069cf12d88c837ede5bdc0e04a5a7ca2f1eb2",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7393,
+  "input_tokens" : 668,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:48:28.066562Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Šurdonja\\\") || c.content.contains(\\\"Surdonja\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Belgrade\\\") || d.title.contains(\\\"Sušak\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Serbo-Croatian\\\") || d.title.contains(\\\"Serbian\\\") ||"
+}

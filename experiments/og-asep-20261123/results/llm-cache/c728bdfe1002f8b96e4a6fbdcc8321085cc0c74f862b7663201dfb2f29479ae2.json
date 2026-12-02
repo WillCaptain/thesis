@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c728bdfe1002f8b96e4a6fbdcc8321085cc0c74f862b7663201dfb2f29479ae2",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 300,
+  "latency_ms" : 2890,
+  "input_tokens" : 14165,
+  "output_tokens" : 63,
+  "timestamp_utc" : "2026-11-24T08:21:09.885943Z",
+  "text" : "electrolyteQualities.filter(eq -> eq.hf_ppm > 12.0).map(eq -> eq.material_lot().internal_lot_no).distinct().to_list()"
+}

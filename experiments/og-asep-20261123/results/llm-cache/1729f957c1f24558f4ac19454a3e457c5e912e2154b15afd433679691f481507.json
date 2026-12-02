@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "1729f957c1f24558f4ac19454a3e457c5e912e2154b15afd433679691f481507",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4380,
+  "input_tokens" : 103,
+  "output_tokens" : 147,
+  "timestamp_utc" : "2026-11-24T11:16:31.003851Z",
+  "text" : "SELECT COUNT(*) FROM batterypack bp WHERE EXISTS (SELECT 1 FROM packmaterialconsumption pmc WHERE pmc.pack_id = bp.id AND pmc.component_role = 'BMS') AND EXISTS (SELECT 1 FROM packchargeevent pce WHERE pce.pack_id = bp.id AND pce.peak_current_a >= 100.0)"
+}

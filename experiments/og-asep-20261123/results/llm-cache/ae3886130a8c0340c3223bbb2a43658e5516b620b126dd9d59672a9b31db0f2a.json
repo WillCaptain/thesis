@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ae3886130a8c0340c3223bbb2a43658e5516b620b126dd9d59672a9b31db0f2a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7028,
+  "input_tokens" : 286,
+  "output_tokens" : 492,
+  "timestamp_utc" : "2026-11-24T08:27:11.401767Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:06459\\\" || c.document().doc_key == \\\"doc:06462\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Dennis Quaid\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Dennis Quaid\\\") && c.content.contains(\\\"spouse\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}\n```"
+}

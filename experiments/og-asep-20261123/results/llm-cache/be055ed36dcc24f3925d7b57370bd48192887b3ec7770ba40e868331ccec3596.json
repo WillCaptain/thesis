@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "be055ed36dcc24f3925d7b57370bd48192887b3ec7770ba40e868331ccec3596",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8971,
+  "input_tokens" : 503,
+  "output_tokens" : 471,
+  "timestamp_utc" : "2026-11-24T08:36:17.385091Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.doc_key == \\\"doc:04097\\\" || d.doc_key == \\\"doc:01520\\\").take(4).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:01520\\\" && c.content.contains(\\\"Venice\\\")).take(10).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Venice\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

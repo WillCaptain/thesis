@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f96e2f4a536b1b0d7b65944fdfbdde372f3958c22a79f65e8bad663d92a22a73",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4838,
+  "input_tokens" : 114,
+  "output_tokens" : 181,
+  "timestamp_utc" : "2026-11-24T11:21:00.442646Z",
+  "text" : "equipments.filter(e -> e.health_status == \"RELEASED\" && e.vendor_name != \"LEGACY_VENDOR\").count()"
+}

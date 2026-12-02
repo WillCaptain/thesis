@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "524a9ffc682f0ed1aa70564a79240b72bdebcfdedc8e1ff8d0465b20080a56b9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5308,
+  "input_tokens" : 131,
+  "output_tokens" : 279,
+  "timestamp_utc" : "2026-11-24T11:20:27.964650Z",
+  "text" : "cellTeardownRecords.filter(t -> t.teardown_anode_fe_ppm > 300.0).map(t -> t.cell().pack().pack_sn).distinct().to_list()"
+}

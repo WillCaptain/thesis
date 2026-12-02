@@ -1,0 +1,38 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< org.example:aipp-protocol >----------------------
+[INFO] Building AIPP Protocol ? AI Plugin Program Contract 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ aipp-protocol ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ aipp-protocol ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] skip non existing resourceDirectory /private/tmp/thesis-readiness-20260914/shared/aipp-protocol/../theme
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ aipp-protocol ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 73 source files with javac [debug target 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ aipp-protocol ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ aipp-protocol ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ aipp-protocol ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ aipp-protocol ---
+[INFO] Building jar: /private/tmp/thesis-readiness-20260914/shared/aipp-protocol/target/aipp-protocol-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ aipp-protocol ---
+[INFO] Installing /private/tmp/thesis-readiness-20260914/shared/aipp-protocol/pom.xml to /tmp/thesis-readiness-20260914/m2/org/example/aipp-protocol/1.0-SNAPSHOT/aipp-protocol-1.0-SNAPSHOT.pom
+[INFO] Installing /private/tmp/thesis-readiness-20260914/shared/aipp-protocol/target/aipp-protocol-1.0-SNAPSHOT.jar to /tmp/thesis-readiness-20260914/m2/org/example/aipp-protocol/1.0-SNAPSHOT/aipp-protocol-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.890 s
+[INFO] Finished at: 2026-09-14T10:32:48+08:00
+[INFO] ------------------------------------------------------------------------

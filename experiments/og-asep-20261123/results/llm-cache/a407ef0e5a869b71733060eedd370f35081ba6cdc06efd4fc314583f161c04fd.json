@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "a407ef0e5a869b71733060eedd370f35081ba6cdc06efd4fc314583f161c04fd",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 13209,
+  "input_tokens" : 1498,
+  "output_tokens" : 548,
+  "timestamp_utc" : "2026-11-24T08:42:47.864594Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:00658\\\" && c.content.contains(\\\"Yankees\\\")).take(10).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:01824\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:01825\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\"]}"
+}

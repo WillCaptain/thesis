@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d0dbe2e45c8c01cc501f5719c2a538ddfa81d1509129defff04dd8f903c82a68",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7833,
+  "input_tokens" : 280,
+  "output_tokens" : 406,
+  "timestamp_utc" : "2026-11-24T08:43:57.508248Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Pithecanthropus Erectus\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Pithecanthropus\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}\n```"
+}

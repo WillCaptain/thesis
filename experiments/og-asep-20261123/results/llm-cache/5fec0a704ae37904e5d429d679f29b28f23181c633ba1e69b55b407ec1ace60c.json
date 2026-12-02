@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5fec0a704ae37904e5d429d679f29b28f23181c633ba1e69b55b407ec1ace60c",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7032,
+  "input_tokens" : 857,
+  "output_tokens" : 299,
+  "timestamp_utc" : "2026-11-24T08:25:41.059017Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Oregon State\\\") && c.content.contains(\\\"mascot\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:00332\\\" || c.document().doc_key == \\\"doc:03942\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}"
+}

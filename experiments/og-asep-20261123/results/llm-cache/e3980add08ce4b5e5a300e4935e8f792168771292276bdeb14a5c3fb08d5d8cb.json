@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e3980add08ce4b5e5a300e4935e8f792168771292276bdeb14a5c3fb08d5d8cb",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9200,
+  "input_tokens" : 1022,
+  "output_tokens" : 359,
+  "timestamp_utc" : "2026-11-24T08:37:39.668352Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Sea, Air and Land (unverified: no supporting chunks were retrieved for doc:00344 or doc:00341)\"}"
+}

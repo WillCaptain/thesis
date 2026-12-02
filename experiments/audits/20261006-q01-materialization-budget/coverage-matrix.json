@@ -1,0 +1,207 @@
+{
+  "captured_at_utc": "2026-10-06T09:09:16.237879+00:00",
+  "issue": "ISSUE-002",
+  "closed": false,
+  "rows": [
+    {
+      "entry": "boundedMaterialize_no_limit",
+      "case": "B_minus_1",
+      "status": "not_run"
+    },
+    {
+      "entry": "boundedMaterialize_no_limit",
+      "case": "B",
+      "status": "implemented_default_cap"
+    },
+    {
+      "entry": "boundedMaterialize_no_limit",
+      "case": "B_plus_1",
+      "status": "not_run"
+    },
+    {
+      "entry": "boundedMaterialize_no_limit",
+      "case": "B_zero",
+      "status": "not_run"
+    },
+    {
+      "entry": "boundedMaterialize_no_limit",
+      "case": "small_out_large_in",
+      "status": "not_run"
+    },
+    {
+      "entry": "boundedMaterialize_explicit_limit",
+      "case": "B_minus_1",
+      "status": "not_run"
+    },
+    {
+      "entry": "boundedMaterialize_explicit_limit",
+      "case": "B",
+      "status": "not_run"
+    },
+    {
+      "entry": "boundedMaterialize_explicit_limit",
+      "case": "B_plus_1",
+      "status": "not_run"
+    },
+    {
+      "entry": "boundedMaterialize_explicit_limit",
+      "case": "B_zero",
+      "status": "not_run"
+    },
+    {
+      "entry": "boundedMaterialize_explicit_limit",
+      "case": "small_out_large_in",
+      "status": "not_run"
+    },
+    {
+      "entry": "map_to_list_forced_stream",
+      "case": "B_minus_1",
+      "status": "pilot_slice"
+    },
+    {
+      "entry": "map_to_list_forced_stream",
+      "case": "B",
+      "status": "pilot_slice"
+    },
+    {
+      "entry": "map_to_list_forced_stream",
+      "case": "B_plus_1",
+      "status": "not_run"
+    },
+    {
+      "entry": "map_to_list_forced_stream",
+      "case": "B_zero",
+      "status": "not_run"
+    },
+    {
+      "entry": "map_to_list_forced_stream",
+      "case": "small_out_large_in",
+      "status": "not_run"
+    },
+    {
+      "entry": "group_by_fallback",
+      "case": "B_minus_1",
+      "status": "known_gap_ISSUE-002"
+    },
+    {
+      "entry": "group_by_fallback",
+      "case": "B",
+      "status": "known_gap_ISSUE-002"
+    },
+    {
+      "entry": "group_by_fallback",
+      "case": "B_plus_1",
+      "status": "known_gap_ISSUE-002"
+    },
+    {
+      "entry": "group_by_fallback",
+      "case": "B_zero",
+      "status": "known_gap_ISSUE-002"
+    },
+    {
+      "entry": "group_by_fallback",
+      "case": "small_out_large_in",
+      "status": "known_gap_ISSUE-002"
+    },
+    {
+      "entry": "nested_fallback",
+      "case": "B_minus_1",
+      "status": "not_run"
+    },
+    {
+      "entry": "nested_fallback",
+      "case": "B",
+      "status": "not_run"
+    },
+    {
+      "entry": "nested_fallback",
+      "case": "B_plus_1",
+      "status": "not_run"
+    },
+    {
+      "entry": "nested_fallback",
+      "case": "B_zero",
+      "status": "not_run"
+    },
+    {
+      "entry": "nested_fallback",
+      "case": "small_out_large_in",
+      "status": "not_run"
+    },
+    {
+      "entry": "sql_only_aggregate",
+      "case": "B_minus_1",
+      "status": "out_of_client_contract"
+    },
+    {
+      "entry": "sql_only_aggregate",
+      "case": "B",
+      "status": "out_of_client_contract"
+    },
+    {
+      "entry": "sql_only_aggregate",
+      "case": "B_plus_1",
+      "status": "out_of_client_contract"
+    },
+    {
+      "entry": "sql_only_aggregate",
+      "case": "B_zero",
+      "status": "out_of_client_contract"
+    },
+    {
+      "entry": "sql_only_aggregate",
+      "case": "small_out_large_in",
+      "status": "out_of_client_contract"
+    },
+    {
+      "entry": "concurrent_insert_after_count",
+      "case": "B_minus_1",
+      "status": "not_run"
+    },
+    {
+      "entry": "concurrent_insert_after_count",
+      "case": "B",
+      "status": "not_run"
+    },
+    {
+      "entry": "concurrent_insert_after_count",
+      "case": "B_plus_1",
+      "status": "not_run"
+    },
+    {
+      "entry": "concurrent_insert_after_count",
+      "case": "B_zero",
+      "status": "not_run"
+    },
+    {
+      "entry": "concurrent_insert_after_count",
+      "case": "small_out_large_in",
+      "status": "not_run"
+    },
+    {
+      "entry": "cancel_timeout",
+      "case": "B_minus_1",
+      "status": "not_run"
+    },
+    {
+      "entry": "cancel_timeout",
+      "case": "B",
+      "status": "not_run"
+    },
+    {
+      "entry": "cancel_timeout",
+      "case": "B_plus_1",
+      "status": "not_run"
+    },
+    {
+      "entry": "cancel_timeout",
+      "case": "B_zero",
+      "status": "not_run"
+    },
+    {
+      "entry": "cancel_timeout",
+      "case": "small_out_large_in",
+      "status": "not_run"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "09b453ed3577bec0b13c954e2daae4713e6e1dbed5770d71ab2b3e27777cddbc",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5088,
+  "input_tokens" : 131,
+  "output_tokens" : 94,
+  "timestamp_utc" : "2026-11-24T11:16:29.962915Z",
+  "text" : "batteryCells.filter(c -> c.pack().pack_sn == \"PACK-2026-00001\" && c.materialConsumptions().any(m -> m.consumption_stage == \"ELECTRODE_ASSEMBLY\") && c.identityLinks().exists()).count()"
+}

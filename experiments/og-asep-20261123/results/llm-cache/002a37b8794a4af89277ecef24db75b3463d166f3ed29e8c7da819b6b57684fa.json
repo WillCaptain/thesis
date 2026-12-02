@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "002a37b8794a4af89277ecef24db75b3463d166f3ed29e8c7da819b6b57684fa",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3100,
+  "input_tokens" : 81,
+  "output_tokens" : 28,
+  "timestamp_utc" : "2026-11-24T07:20:48.827335Z",
+  "text" : "SELECT DISTINCT bms_firmware_version FROM batterypack;"
+}

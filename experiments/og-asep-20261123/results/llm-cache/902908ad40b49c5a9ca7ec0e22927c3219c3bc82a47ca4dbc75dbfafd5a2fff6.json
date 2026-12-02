@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "902908ad40b49c5a9ca7ec0e22927c3219c3bc82a47ca4dbc75dbfafd5a2fff6",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3015,
+  "input_tokens" : 89,
+  "output_tokens" : 50,
+  "timestamp_utc" : "2026-11-24T07:20:28.659240Z",
+  "text" : "SELECT assembly_route AS group_key_string, COUNT(*) AS count_integer FROM batterycell GROUP BY assembly_route"
+}

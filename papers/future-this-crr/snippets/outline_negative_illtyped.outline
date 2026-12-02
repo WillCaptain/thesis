@@ -1,0 +1,12 @@
+// C8 — PENDING: confirm infer reports errors (do not claim until harness passes)
+module paper.crr.negative
+import from_array from outline.flowable;
+
+let my_flow = (xs) -> from_array(xs){
+    tag = (t) -> this.map(x -> "[" + t + "] " + x)
+};
+
+// Expect: type/projection error — no_such is not a member of the family
+my_flow([1])
+  .filter(x -> true)
+  .no_such(1)

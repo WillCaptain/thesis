@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "689379516317619bb18e986a1e5a6a79eb2f468a918156211fd4bfe336f4e5cc",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6623,
+  "input_tokens" : 123,
+  "output_tokens" : 305,
+  "timestamp_utc" : "2026-11-24T10:53:25.464464Z",
+  "text" : "materialConsumptions.filter(m -> m.material_lot().material_spec().material_category == \"LFP_CATHODE\" && m.work_order().production_line().assembly_route == \"STACKING\").count()"
+}

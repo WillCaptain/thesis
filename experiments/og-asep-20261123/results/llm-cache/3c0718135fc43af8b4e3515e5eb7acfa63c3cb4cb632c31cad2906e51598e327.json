@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3c0718135fc43af8b4e3515e5eb7acfa63c3cb4cb632c31cad2906e51598e327",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5578,
+  "input_tokens" : 150,
+  "output_tokens" : 289,
+  "timestamp_utc" : "2026-11-24T11:19:09.079350Z",
+  "text" : "workOrders.filter(w -> w.coatingRecords().any(c -> c.polarity == \"CATHODE\") && w.slurryMixingRecords().any(s -> s.solid_content_pct > 60.0)).sum(w -> w.planned_qty)"
+}

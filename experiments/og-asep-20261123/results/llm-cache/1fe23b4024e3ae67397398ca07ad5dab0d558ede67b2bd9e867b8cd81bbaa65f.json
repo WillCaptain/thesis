@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "1fe23b4024e3ae67397398ca07ad5dab0d558ede67b2bd9e867b8cd81bbaa65f",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6823,
+  "input_tokens" : 1241,
+  "output_tokens" : 443,
+  "timestamp_utc" : "2026-11-24T08:49:04.839810Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:11504\"],\"answer\":\"DeKalb County, Georgia (unverified: only p:11504 was retrieved, confirming Sears was sentenced to death in Georgia; no chunk confirmed that Atlanta is in Fulton County or that DeKalb borders Fulton)\"}"
+}

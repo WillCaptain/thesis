@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e70443642e767580e689990b9b0127707c929f661a0842f56a7afa2a6ad79fc6",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10388,
+  "input_tokens" : 1600,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:47:56.848289Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:08107\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Brantley York\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Springfield\\\") && c.content.contains(\\\"cap"
+}

@@ -1,0 +1,14 @@
+{
+  "track" : "E6-C5",
+  "note" : "Separate last question (C5); strictly excluded from RQ3 pass criteria.",
+  "run_utc" : "2026-11-23T03:05:41.167354Z",
+  "entitir_commit" : "9ee38678",
+  "routines_evaluated" : 5,
+  "total_original_steps" : 26,
+  "total_pruned_steps" : 10,
+  "overall_pruning_compression_ratio" : 0.6154,
+  "batch1_zero_llm_matches" : 5,
+  "batch2_unseen_seed_zero_llm_matches" : 5,
+  "total_llm_calls_across_all_replays" : 0,
+  "empty_table_precondition_fail_closed" : 5
+}

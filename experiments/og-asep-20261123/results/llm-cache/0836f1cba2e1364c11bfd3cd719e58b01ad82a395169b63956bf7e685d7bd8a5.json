@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0836f1cba2e1364c11bfd3cd719e58b01ad82a395169b63956bf7e685d7bd8a5",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 5685,
+  "input_tokens" : 451,
+  "output_tokens" : 251,
+  "timestamp_utc" : "2026-11-24T08:23:21.730083Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Empire Sports Network\\\") && c.content.contains(\\\"owned\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Empire Sports Network\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}\n```"
+}

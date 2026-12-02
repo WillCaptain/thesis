@@ -1,0 +1,29 @@
+{
+  "status": "DRAFT_NOT_FROZEN",
+  "captured_at_utc": "2026-10-09T06:46:11Z",
+  "blocks_freeze": [
+    "A06_complete",
+    "R04_complete",
+    "R02_denominator_frozen",
+    "human_oracles_A05"
+  ],
+  "known_inputs_from_completed_packs": {
+    "Q03": "experiments/audits/20261006-q03-rq2-pilot",
+    "A01": "experiments/audits/20261007-a01-auth-policy",
+    "A02": "experiments/audits/20261007-a02-auth-monitor",
+    "A03": "experiments/audits/20261007-a03-resume-reauth",
+    "A04": "experiments/audits/20261007-a04-cross-host-identity",
+    "R01": "experiments/audits/20261006-r01-release-ownership",
+    "R03": "experiments/audits/20261007-r03-failure-injection",
+    "R02_pack": "experiments/audits/20261007-r02-compat-labels",
+    "T03": "experiments/audits/20261007-t03-proof-review"
+  },
+  "must_record_at_freeze": [
+    "entitir/ones/shared/gcp/outline/msll/thesis commits + dirty diff",
+    "jdk + os",
+    "artifact hashes (no mutable runtime jars)",
+    "policy/oracle/sample exact N",
+    "timeout/retry/stop rules",
+    "postgres identity if used"
+  ]
+}

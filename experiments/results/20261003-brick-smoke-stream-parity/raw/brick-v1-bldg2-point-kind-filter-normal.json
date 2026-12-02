@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg2-point-kind-filter",
+  "mode" : "normal",
+  "result" : 1,
+  "state" : "ok",
+  "eval_ns" : 1870360333,
+  "lowering_capture" : [ "SELECT COUNT(*) FROM (SELECT id FROM point WHERE kind = 'https://brickschema.org/schema/Brick#Chilled_Water_Flow_Sensor')" ],
+  "completed_repository_reads" : [ {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE kind = 'https://brickschema.org/schema/Brick#Chilled_Water_Flow_Sensor'",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

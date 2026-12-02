@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "354eaef528bfc327a36dd50cbd0e014500707962a565299b6eef99bb599cb475",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4856,
+  "input_tokens" : 92,
+  "output_tokens" : 29,
+  "timestamp_utc" : "2026-11-24T11:17:32.588319Z",
+  "text" : "productionLines.filter(l -> l.assembly_route != \"WINDING\").count()"
+}

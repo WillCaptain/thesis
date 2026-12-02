@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b2356a3b8492be715108de5c631c98547f6e273dd01dec41e898d4bc4f2218ec",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 300,
+  "latency_ms" : 2854,
+  "input_tokens" : 13760,
+  "output_tokens" : 41,
+  "timestamp_utc" : "2026-11-24T08:20:34.311369Z",
+  "text" : "packUsageProfiles.filter(p -> p.max_cell_voltage_spread_mv > 50.0).count()"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0ddb9caacd2665ef05382db6a97edd394be80fd2d0cece580456f0a21d0abdc0",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7134,
+  "input_tokens" : 311,
+  "output_tokens" : 528,
+  "timestamp_utc" : "2026-11-24T08:25:46.520833Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:04942\\\" || c.document().doc_key == \\\"doc:04949\\\" || c.document().doc_key == \\\"doc:04946\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Historia Regum Britanniae\\\") && c.content.contains(\\\"volcano\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Mount\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

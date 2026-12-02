@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "939dff99399c623aca36199ca1a07ca71842aab3f4dca636f73d00c3a83bfbaf",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7662,
+  "input_tokens" : 1218,
+  "output_tokens" : 392,
+  "timestamp_utc" : "2026-11-24T08:26:42.630897Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Mel Gibson\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Mel Gibson\\\") && c.content.contains(\\\"National Institute of Dramatic Art\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

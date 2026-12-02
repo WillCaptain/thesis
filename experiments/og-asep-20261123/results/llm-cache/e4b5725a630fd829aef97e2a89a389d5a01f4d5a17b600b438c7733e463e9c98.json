@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e4b5725a630fd829aef97e2a89a389d5a01f4d5a17b600b438c7733e463e9c98",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 5853,
+  "input_tokens" : 454,
+  "output_tokens" : 318,
+  "timestamp_utc" : "2026-11-24T08:23:21.562034Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"São José dos Campos\\\") && c.content.contains(\\\"named\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"São José dos Campos\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:00205\\\" || c.document().title.contains(\\\"São José\\\")).take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}"
+}

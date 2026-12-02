@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "47a8d16f8e6d69234d65ca850747a34e1650d4d7d94a4cb38622b64ab8684631",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6454,
+  "input_tokens" : 3384,
+  "output_tokens" : 407,
+  "timestamp_utc" : "2026-11-24T08:49:11.956030Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"halftime\\\") && c.content.contains(\\\"NFL\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:02577\\\").take(3).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

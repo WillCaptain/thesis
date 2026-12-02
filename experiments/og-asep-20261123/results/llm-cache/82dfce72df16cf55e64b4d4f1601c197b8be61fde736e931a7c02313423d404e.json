@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "82dfce72df16cf55e64b4d4f1601c197b8be61fde736e931a7c02313423d404e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8774,
+  "input_tokens" : 527,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:40:05.342455Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Lefebvre\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Vladimir Lefebv"
+}

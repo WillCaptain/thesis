@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "7e7ce5967b9e114c92a977c9bb614454d280c2f375928b777a0495f3aebf46d7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4062,
+  "input_tokens" : 348,
+  "output_tokens" : 254,
+  "timestamp_utc" : "2026-11-24T11:28:22.739542Z",
+  "text" : "coatingRecords.map(c -> c.mixing_batch().work_order().work_order_no).distinct().to_list()"
+}

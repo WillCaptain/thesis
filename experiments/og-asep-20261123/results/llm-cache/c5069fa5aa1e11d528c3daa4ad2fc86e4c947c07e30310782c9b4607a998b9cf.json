@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c5069fa5aa1e11d528c3daa4ad2fc86e4c947c07e30310782c9b4607a998b9cf",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 7713,
+  "input_tokens" : 97,
+  "output_tokens" : 129,
+  "timestamp_utc" : "2026-11-24T10:49:56.452987Z",
+  "text" : "SELECT COUNT(*) FROM productionline pl WHERE EXISTS (SELECT 1 FROM equipment e WHERE e.production_line_id = pl.id AND e.health_status = 'RELEASED') AND EXISTS (SELECT 1 FROM workorder w WHERE w.production_line_id = pl.id AND w.planned_qty >= 100)"
+}

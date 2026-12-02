@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3a01376fd471d698998e7e2fd23e8dd092dfdeaf3201f17097779fd892648262",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4344,
+  "input_tokens" : 95,
+  "output_tokens" : 32,
+  "timestamp_utc" : "2026-11-24T11:21:38.427553Z",
+  "text" : "equipments.filter(e -> e.cumulative_run_hours > 10000.0).count()"
+}

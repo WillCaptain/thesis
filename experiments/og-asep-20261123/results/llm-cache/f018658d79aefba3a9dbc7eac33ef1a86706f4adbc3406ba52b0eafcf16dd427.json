@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f018658d79aefba3a9dbc7eac33ef1a86706f4adbc3406ba52b0eafcf16dd427",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 2980,
+  "input_tokens" : 14971,
+  "output_tokens" : 196,
+  "timestamp_utc" : "2026-11-24T11:31:37.448751Z",
+  "text" : "bakingFillingRecords.map(b -> b.electrolyte_injector_unit().production_line().line_code).distinct().to_list()"
+}

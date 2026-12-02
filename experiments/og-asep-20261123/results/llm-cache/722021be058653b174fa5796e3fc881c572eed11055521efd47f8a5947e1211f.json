@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "722021be058653b174fa5796e3fc881c572eed11055521efd47f8a5947e1211f",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 4496,
+  "input_tokens" : 82,
+  "output_tokens" : 57,
+  "timestamp_utc" : "2026-11-24T10:54:13.450011Z",
+  "text" : "SELECT COUNT(*) FROM materiallot WHERE warehouse_zone IS NULL OR warehouse_zone <> 'QUARANTINE'"
+}

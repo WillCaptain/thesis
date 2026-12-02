@@ -1,0 +1,354 @@
+{
+  "captured_at_utc": "2026-10-06T23:40:31Z",
+  "issue": "ISSUE-001",
+  "closed": false,
+  "entitir_commit_observed": "41c8f47",
+  "q03_dependency": "experiments/audits/20261006-q03-rq2-pilot/",
+  "entity_auth_pilot": "experiments/results/20261003-rq3a-entity-auth-pilot/",
+  "entries": [
+    {
+      "entry_id": "queryIds",
+      "layer": "ontology",
+      "call_chain": "OntologyWorld.queryIds → requirePermission(READ) → evalFilter → repo",
+      "principal_binding": "explicit Principal argument",
+      "obligations_required": [
+        "ontology",
+        "field",
+        "edge",
+        "operator",
+        "sink",
+        "scope"
+      ],
+      "today": {
+        "enforced": [
+          "ontology",
+          "scope"
+        ],
+        "missing": [
+          "field",
+          "edge",
+          "operator",
+          "sink"
+        ],
+        "notes": "entity/module/world READ only; expression fields not extracted"
+      },
+      "sql_stream_same_plan": "partial_evalFilter_only",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "callers using world.eval / evalFilter skip this entry"
+    },
+    {
+      "entry_id": "direct_eval",
+      "layer": "ontology",
+      "call_chain": "OntologyWorld.eval / evalFilter → interpreter → repo",
+      "principal_binding": "none",
+      "obligations_required": [
+        "ontology",
+        "field",
+        "edge",
+        "operator",
+        "sink",
+        "scope",
+        "effect"
+      ],
+      "today": {
+        "enforced": [],
+        "missing": [
+          "ontology",
+          "field",
+          "edge",
+          "operator",
+          "sink",
+          "scope",
+          "effect"
+        ],
+        "notes": "documented trusted internal path; permission-guide warns apps must wrap"
+      },
+      "sql_stream_same_plan": "n/a_no_auth",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "primary bypass for any Host/tool that calls eval without queryIds"
+    },
+    {
+      "entry_id": "forced_stream_query",
+      "layer": "ontology",
+      "call_chain": "LazySetValue.runInMemory(eval…) → materialize",
+      "principal_binding": "inherits caller entry",
+      "obligations_required": [
+        "ontology",
+        "field",
+        "edge",
+        "operator",
+        "sink",
+        "scope"
+      ],
+      "today": {
+        "enforced": [],
+        "missing": [
+          "ontology",
+          "field",
+          "edge",
+          "operator",
+          "sink",
+          "scope"
+        ],
+        "notes": "path switch only; no auth; Q03 proved denotation parity without auth"
+      },
+      "sql_stream_same_plan": "must_match_normal_once_auth_exists",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "same as direct_eval"
+    },
+    {
+      "entry_id": "aip_ontology_eval",
+      "layer": "aip",
+      "call_chain": "EvalExpressionTool.execute → Sdk.entitir.eval → world.eval",
+      "principal_binding": "tool session / none on PermissionRegistry",
+      "obligations_required": [
+        "ontology",
+        "field",
+        "edge",
+        "operator",
+        "sink",
+        "scope",
+        "effect"
+      ],
+      "today": {
+        "enforced": [
+          "materialization_bound"
+        ],
+        "missing": [
+          "ontology",
+          "field",
+          "edge",
+          "operator",
+          "sink",
+          "scope",
+          "effect"
+        ],
+        "notes": "MAX_RESULT_ITEMS / take guard is capacity not auth; no ExpressionEffect gate in execute()"
+      },
+      "sql_stream_same_plan": "n/a_no_auth",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "LLM tool path over live world without READ"
+    },
+    {
+      "entry_id": "host_world_runtime",
+      "layer": "world-entitir",
+      "call_chain": "ToolsController.world_runtime → RuntimeEvaluate → assertReadOnly → world.eval",
+      "principal_binding": "Host session user not passed to PermissionRegistry for Outline eval",
+      "obligations_required": [
+        "ontology",
+        "field",
+        "edge",
+        "operator",
+        "sink",
+        "scope",
+        "effect"
+      ],
+      "today": {
+        "enforced": [
+          "effect_read_only_gate"
+        ],
+        "missing": [
+          "ontology",
+          "field",
+          "edge",
+          "operator",
+          "sink",
+          "scope"
+        ],
+        "notes": "RuntimeEvaluate rejects Mutate/Unknown-as-write shapes; still no field/edge READ plan"
+      },
+      "sql_stream_same_plan": "n/a_no_read_auth",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "read-only Host UI/API can export any field if schema is known"
+    },
+    {
+      "entry_id": "executeAction",
+      "layer": "ontology",
+      "call_chain": "executeAction → requirePermission(WRITE) → actionExecutionChecker? → findById → action",
+      "principal_binding": "explicit Principal",
+      "obligations_required": [
+        "ontology",
+        "scope",
+        "effect",
+        "operator"
+      ],
+      "today": {
+        "enforced": [
+          "ontology",
+          "scope"
+        ],
+        "missing": [
+          "per_action_ref_default_deny",
+          "field_args"
+        ],
+        "notes": "actionExecutionChecker null ⇒ allow; hook documented TODO"
+      },
+      "sql_stream_same_plan": "n/a",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "WRITE on type allows all actions on that type"
+    },
+    {
+      "entry_id": "global_action_eval",
+      "layer": "ontology/aip",
+      "call_chain": "eval(global_*) or tool → action body",
+      "principal_binding": "often absent",
+      "obligations_required": [
+        "ontology",
+        "scope",
+        "effect",
+        "operator"
+      ],
+      "today": {
+        "enforced": [],
+        "missing": [
+          "ontology",
+          "scope",
+          "effect",
+          "operator"
+        ],
+        "notes": "global_* skipped by EvalExpressionTool leading-var preflight"
+      },
+      "sql_stream_same_plan": "n/a",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "indirect mutation without WRITE if eval path used"
+    },
+    {
+      "entry_id": "decision_run_confirm_reject",
+      "layer": "ontology",
+      "call_chain": "runDecision/confirm/reject → requirePermission(DECIDE) → decisionExecutionChecker? → executor",
+      "principal_binding": "explicit Principal on run/confirm",
+      "obligations_required": [
+        "ontology",
+        "scope",
+        "effect",
+        "field",
+        "edge",
+        "operator",
+        "sink"
+      ],
+      "today": {
+        "enforced": [
+          "ontology_via_intent_target",
+          "scope"
+        ],
+        "missing": [
+          "filter_body_field_edge_plan",
+          "executor_sink"
+        ],
+        "notes": "filter expressions inside templates are not obligation-extracted; checker null ⇒ allow"
+      },
+      "sql_stream_same_plan": "required_for_filter_selection",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "DECIDE without READ still runs filters that load rows via evalFilter"
+    },
+    {
+      "entry_id": "resume_in_memory",
+      "layer": "ontology",
+      "call_chain": "resumeAction(suspensionId, params, suppliedBy) → ParameterInputEvent → ResumptionEngine.resume",
+      "principal_binding": "suppliedBy is a label string, not Principal re-check",
+      "obligations_required": [
+        "scope",
+        "effect",
+        "operator"
+      ],
+      "today": {
+        "enforced": [
+          "suspension_claim",
+          "param_contract",
+          "beforeResume_hook",
+          "expiry"
+        ],
+        "missing": [
+          "current_principal",
+          "recheck_WRITE",
+          "release_bind"
+        ],
+        "notes": "ISSUE-003; A01 records obligation, A03 owns closure"
+      },
+      "sql_stream_same_plan": "n/a",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "caller label spoof; stale grants"
+    },
+    {
+      "entry_id": "resume_recovered_approval",
+      "layer": "ontology/host",
+      "call_chain": "approveRecovered → ADMIN check (Host) → resume",
+      "principal_binding": "Host Authorization header → Principal; engine re-reads definition",
+      "obligations_required": [
+        "scope",
+        "effect",
+        "operator"
+      ],
+      "today": {
+        "enforced": [
+          "ADMIN_on_star_at_approve",
+          "definition_rebuild",
+          "audit_partial"
+        ],
+        "missing": [
+          "cross_host_binding",
+          "nonce_replay_A04"
+        ],
+        "notes": "RecoveryApprovalWriteTest / RecoveryAuditTest exist; A03/A04 continue"
+      },
+      "sql_stream_same_plan": "n/a",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "unsigned Host userId (A04)"
+    },
+    {
+      "entry_id": "host_cross_tool",
+      "layer": "world-entitir/ones",
+      "call_chain": "Host tool dispatch → world-entitir / entitir-server",
+      "principal_binding": "Host session / bearer; not unified with PermissionRegistry plan",
+      "obligations_required": [
+        "ontology",
+        "field",
+        "edge",
+        "operator",
+        "sink",
+        "scope",
+        "effect"
+      ],
+      "today": {
+        "enforced": [
+          "host_session_gates_partial"
+        ],
+        "missing": [
+          "shared_auth_plan"
+        ],
+        "notes": "A04 identity; A01 requires tools eventually call the same plan consumer as queryIds"
+      },
+      "sql_stream_same_plan": "required",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "tool inventory can reach eval without READ"
+    }
+  ],
+  "pairing_scenarios": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9",
+    "P10"
+  ],
+  "summary": {
+    "entries": 11,
+    "consumes_plan_before_io_true": 0,
+    "primary_enforced_today": [
+      "ontology READ/WRITE/DECIDE via queryIds/executeAction/decision APIs",
+      "effect Read-only on Host RuntimeEvaluate"
+    ],
+    "primary_gaps": [
+      "field",
+      "edge",
+      "operator",
+      "sink",
+      "direct_eval bypass",
+      "null optional checkers"
+    ]
+  }
+}

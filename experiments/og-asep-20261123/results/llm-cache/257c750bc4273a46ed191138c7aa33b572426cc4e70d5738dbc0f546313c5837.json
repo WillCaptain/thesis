@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "257c750bc4273a46ed191138c7aa33b572426cc4e70d5738dbc0f546313c5837",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 4149,
+  "input_tokens" : 84,
+  "output_tokens" : 58,
+  "timestamp_utc" : "2026-11-24T10:54:15.536958Z",
+  "text" : "SELECT COUNT(*) FROM packrecallcase WHERE recall_batch_code IS NULL OR recall_batch_code <> 'BATCH-X'"
+}

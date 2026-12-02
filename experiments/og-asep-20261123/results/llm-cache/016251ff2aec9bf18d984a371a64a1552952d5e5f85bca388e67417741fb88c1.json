@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "016251ff2aec9bf18d984a371a64a1552952d5e5f85bca388e67417741fb88c1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8530,
+  "input_tokens" : 511,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:44:59.392600Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Air Defense Artillery\\\") || c.content.contains(\\\"Air Defence Artillery\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Artillery\\\") || d.title.contains(\\\"Anti-aircraft\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:09245\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc()."
+}

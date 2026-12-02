@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "93d5c8b6b4332a053574355965f0379609ded54f90c3c73c6c925d565791749a",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 2965,
+  "input_tokens" : 13345,
+  "output_tokens" : 65,
+  "timestamp_utc" : "2026-11-24T08:17:57.673948Z",
+  "text" : "cellTeardownRecords.filter(t -> t.is_teardown_overhang_violation == 1).map(t -> t.target_cell().pack().pack_sn).distinct().to_list()"
+}

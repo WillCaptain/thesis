@@ -1,0 +1,50 @@
+% Fig.1 — Compose vs rewrite vs future-this
+% Included from main.tex via \input{figures/fig1-tradeoff}
+\begin{tikzpicture}[
+  font=\footnotesize,
+  box/.style={
+    draw=black!70, rounded corners=2pt, align=center,
+    inner sep=5pt, minimum width=3.55cm, minimum height=1.05cm
+  },
+  patha/.style={box, fill=black!4},
+  pathb/.style={box, fill=black!7},
+  ours/.style={box, fill=black!10, thick},
+  arr/.style={-{Stealth[length=2.2mm]}, thick, black!60},
+  lab/.style={font=\scriptsize\bfseries},
+  note/.style={font=\scriptsize, align=center, text=black!55}
+]
+
+% --- Column headers ---
+\node[lab] (ha) at (0,3.55) {Path A: compose / gather};
+\node[lab] (hb) at (4.2,3.55) {Path B: custom base};
+\node[lab] (hc) at (8.4,3.55) {Future-this (this paper)};
+
+% --- Path A column ---
+\node[patha] (a1) at (0,2.55) {Add stage via\\{\ttfamily compose}/{\ttfamily gather}};
+\node[patha] (a2) at (0,1.25) {Result type stays\\{\ttfamily Flux}/{\ttfamily Stream}};
+\node[patha] (a3) at (0,-0.05) {{\ttfamily .tag} after {\ttfamily filter}\\unavailable as family method};
+\draw[arr] (a1) -- (a2);
+\draw[arr] (a2) -- (a3);
+\node[note] at (0,-1.05) {behavior extends;\\family methods lost};
+
+% --- Path B column ---
+\node[pathb] (b1) at (4.2,2.55) {Subclass / wrap\\{\ttfamily MyFlow}};
+\node[pathb] (b2) at (4.2,1.25) {Re-implement\\{\ttfamily map}/{\ttfamily filter}/{\ttfamily take}/\ldots};
+\node[pathb] (b3) at (4.2,-0.05) {Family retained\\only after rewrite};
+\draw[arr] (b1) -- (b2);
+\draw[arr] (b2) -- (b3);
+\node[note] at (4.2,-1.05) {typed family;\\operator surface rewritten};
+
+% --- Ours column ---
+\node[ours] (c1) at (8.4,2.55) {{\ttfamily this\{\ldots\}} constructs\\new family value};
+\node[ours] (c2) at (8.4,1.25) {CRR: user ops survive\\inherited operators};
+\node[ours] (c3) at (8.4,-0.05) {{\ttfamily .tag} before \& after\\{\ttfamily filter} --- typed chain};
+\draw[arr] (c1) -- (c2);
+\draw[arr] (c2) -- (c3);
+\node[note] at (8.4,-1.05) {family + behavior;\\no wrap-all façade};
+
+% Desired chain under figure
+\node[font=\scriptsize\ttfamily, align=center] at (4.2,-1.85)
+  {desired:  source.tag("a").filter(p).tag("b").take(3)};
+
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c3024a08ba129a746f6d30ed36a0cbd8a5ac61a566be42d1bdb431ca357a2f13",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 6850,
+  "input_tokens" : 65,
+  "output_tokens" : 24,
+  "timestamp_utc" : "2026-11-24T11:18:31.570155Z",
+  "text" : "SELECT COUNT(*) FROM chargeeventrecord"
+}

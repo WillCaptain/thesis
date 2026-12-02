@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "09baacea5d1ef950df00c172aadf2214784dd0122aa4a8f6ddee6021fc70a9f1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8220,
+  "input_tokens" : 2180,
+  "output_tokens" : 502,
+  "timestamp_utc" : "2026-11-24T08:38:40.799387Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"CBS\\\") && c.content.contains(\\\"New York\\\") && c.content.contains(\\\"headquarter\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"CBS\\\") && d.title.contains(\\\"Broadcasting\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

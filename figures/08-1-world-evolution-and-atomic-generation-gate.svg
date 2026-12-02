@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" font-family="'Source Han Serif SC','Noto Serif CJK SC','SimSun',serif">
+  <defs>
+    <marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#245b8a"/></marker>
+    <marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2d7253"/></marker>
+    <marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b81e1e"/></marker>
+    <style>
+      .title{font-size:18px;font-weight:700;fill:#1f2937}
+      .sub{font-size:12px;fill:#4b5563}
+      .lane-t{font-size:14px;font-weight:700}
+      .nh{font-size:12.5px;font-weight:700;fill:#1f2937}
+      .np{font-size:10.5px;fill:#4b5563}
+      .ok{font-size:11px;font-weight:700;fill:#1e8a2e}
+      .err{font-size:11px;font-weight:700;fill:#b81e1e}
+    </style>
+  </defs>
+
+  <rect width="980" height="540" fill="#ffffff"/>
+  <text x="490" y="28" text-anchor="middle" class="title">图 8-1　使用点感知的世界演化发布门与知识库向量代次原子切换机制</text>
+  <text x="490" y="48" text-anchor="middle" class="sub">任一静态兼容性或向量指纹门禁失败均阻断晋升（GateFailure(R1) ⇒ ActiveAfter = R0，跨模型脏向量混存 = 0）</text>
+
+  <!-- Lane 1 -->
+  <rect x="30" y="70" width="920" height="196" rx="10" fill="#f4f8fc" stroke="#8aa9c2" stroke-width="1.5"/>
+  <text x="48" y="94" class="lane-t" fill="#245b8a">轨道 A：结构化 T-Box 演化与下游使用点门禁（Track E4-A：40 项模式变更 F1 = 1.00，6/6 故障不激活）</text>
+
+  <rect x="48" y="112" width="166" height="82" rx="7" fill="#ffffff" stroke="#245b8a" stroke-width="1.6"/>
+  <text x="131" y="135" text-anchor="middle" class="nh">1. 候选世界草稿 R1</text>
+  <text x="131" y="155" text-anchor="middle" class="np">字段/边/枚举/基数变更</text>
+  <text x="131" y="173" text-anchor="middle" class="np">递增 revision 隔离缓存</text>
+
+  <rect x="248" y="112" width="184" height="82" rx="7" fill="#ffffff" stroke="#245b8a" stroke-width="1.6"/>
+  <text x="340" y="135" text-anchor="middle" class="nh">2. 三模块分段推导门</text>
+  <text x="340" y="155" text-anchor="middle" class="np">System Ms + World Mw</text>
+  <text x="340" y="173" text-anchor="middle" class="np">+ Runtime Mr 不动点收敛</text>
+
+  <rect x="466" y="112" width="214" height="82" rx="7" fill="#eef7ff" stroke="#245b8a" stroke-width="1.8"/>
+  <text x="573" y="135" text-anchor="middle" class="nh">3. 下游使用点静态重检</text>
+  <text x="573" y="155" text-anchor="middle" class="np">跨域查询 + Crystallize 固化流程 ρ</text>
+  <text x="573" y="173" text-anchor="middle" class="ok">TP=25, FP=0, TN=15, FN=0</text>
+
+  <rect x="714" y="112" width="216" height="82" rx="7" fill="#f2faf5" stroke="#2d7253" stroke-width="1.8"/>
+  <text x="822" y="135" text-anchor="middle" class="nh">4. 策略门与生产指针切换</text>
+  <text x="822" y="155" text-anchor="middle" class="np">校验无意外权限扩张后切换 R1</text>
+  <text x="822" y="173" text-anchor="middle" class="np">在途请求保持原快照 AST</text>
+
+  <line x1="214" y1="153" x2="248" y2="153" stroke="#245b8a" stroke-width="1.8" marker-end="url(#mb)"/>
+  <line x1="432" y1="153" x2="466" y2="153" stroke="#245b8a" stroke-width="1.8" marker-end="url(#mb)"/>
+  <line x1="680" y1="153" x2="714" y2="153" stroke="#2d7253" stroke-width="1.8" marker-end="url(#mg)"/>
+
+  <rect x="248" y="212" width="682" height="38" rx="6" fill="#fff5f5" stroke="#b81e1e" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <text x="589" y="235" text-anchor="middle" class="err">语法/类型阻断、固化流程签名失配或策略扩张 ⇒ 拒绝晋升，ActiveWorld 严格保持 R0（注：物理 DDL 共享库边界见 ISSUE-005）</text>
+  <line x1="340" y1="194" x2="340" y2="212" stroke="#b81e1e" stroke-width="1.5" marker-end="url(#mr)"/>
+  <line x1="573" y1="194" x2="573" y2="212" stroke="#b81e1e" stroke-width="1.5" marker-end="url(#mr)"/>
+
+  <!-- Lane 2 -->
+  <rect x="30" y="292" width="920" height="218" rx="10" fill="#fff9f0" stroke="#c69a6b" stroke-width="1.5"/>
+  <text x="48" y="316" class="lane-t" fill="#a65d20">轨道 B：非结构化知识库向量代次原子发布（Track E4-B：6 类同步故障注入 100% 保持 g1，0 脏向量可见）</text>
+
+  <rect x="48" y="336" width="180" height="86" rx="7" fill="#ffffff" stroke="#a65d20" stroke-width="1.6"/>
+  <text x="138" y="359" text-anchor="middle" class="nh">1. 在线活跃代次 g1</text>
+  <text x="138" y="379" text-anchor="middle" class="np">所有检索强制过滤 gen = g1</text>
+  <text x="138" y="397" text-anchor="middle" class="np">后台构建候选代次 g2 不可见</text>
+
+  <rect x="262" y="336" width="206" height="86" rx="7" fill="#ffffff" stroke="#a65d20" stroke-width="1.6"/>
+  <text x="365" y="359" text-anchor="middle" class="nh">2. 影子代次 g2 写入与嵌入</text>
+  <text x="365" y="379" text-anchor="middle" class="np">按短期票据批量生成原生 Vector</text>
+  <text x="365" y="397" text-anchor="middle" class="np">记录源文档快照版本哈希</text>
+
+  <rect x="502" y="336" width="216" height="86" rx="7" fill="#eef7ff" stroke="#245b8a" stroke-width="1.8"/>
+  <text x="610" y="359" text-anchor="middle" class="nh">3. 四重完整性校验门</text>
+  <text x="610" y="378" text-anchor="middle" class="np">· 分块无缺失 · 维度一致</text>
+  <text x="610" y="395" text-anchor="middle" class="np">· 模型 SHA-256 指纹匹配</text>
+  <text x="610" y="412" text-anchor="middle" class="np">· 同步窗口源文档无并发篡改</text>
+
+  <rect x="752" y="336" width="178" height="86" rx="7" fill="#f2faf5" stroke="#2d7253" stroke-width="1.8"/>
+  <text x="841" y="359" text-anchor="middle" class="nh">4. 原子代次指针翻转</text>
+  <text x="841" y="381" text-anchor="middle" class="ok">active_generation ← g2</text>
+  <text x="841" y="401" text-anchor="middle" class="np">单事务切换 · 旧代次择机回收</text>
+
+  <line x1="228" y1="379" x2="262" y2="379" stroke="#a65d20" stroke-width="1.8" marker-end="url(#mb)"/>
+  <line x1="468" y1="379" x2="502" y2="379" stroke="#245b8a" stroke-width="1.8" marker-end="url(#mb)"/>
+  <line x1="718" y1="379" x2="752" y2="379" stroke="#2d7253" stroke-width="1.8" marker-end="url(#mg)"/>
+
+  <rect x="262" y="444" width="668" height="44" rx="6" fill="#fff5f5" stroke="#b81e1e" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <text x="596" y="463" text-anchor="middle" class="err">注入缺失分块 / 指纹失配 / 维度错误 / 并发改稿 / I/O 中断 / 旧 [Float] 冲突（6/6 故障）</text>
+  <text x="596" y="480" text-anchor="middle" class="np" fill="#b81e1e">⇒ 中止切换并隔离废弃 g2，在线查询持续锁定 active_generation = g1（混存跨模型向量数 = 0）</text>
+  <line x1="365" y1="422" x2="365" y2="444" stroke="#b81e1e" stroke-width="1.5" marker-end="url(#mr)"/>
+  <line x1="610" y1="422" x2="610" y2="444" stroke="#b81e1e" stroke-width="1.5" marker-end="url(#mr)"/>
+</svg>

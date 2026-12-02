@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0d850a01d676ab289e7f1d8401419297e0493eefd1a220ab625a7b0c132d2019",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 3745,
+  "input_tokens" : 1730,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:49:20.873965Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Atlanta\\\") && c.content.contains(\\\"Fulton County\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Fulton County\\\") && (c.content.contains(\\\"DeKalb\\\") || c.content.contains(\\\"Cobb\\\") || c.content.contains(\\\"Clayton\\\") || c.content.contains(\\\"Gwinnett\\\"))).take(10"
+}

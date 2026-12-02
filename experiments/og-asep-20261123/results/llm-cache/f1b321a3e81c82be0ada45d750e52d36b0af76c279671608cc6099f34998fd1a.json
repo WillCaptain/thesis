@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f1b321a3e81c82be0ada45d750e52d36b0af76c279671608cc6099f34998fd1a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10777,
+  "input_tokens" : 474,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:33:08.428299Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().title.contains(\\\"Barton Premium Blend\\\") || c.content.contains(\\\"Barton Premium Blend\\\")).take(10).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Barton\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Barton Brands\\\") && c.content.contains(\\\"headquarter\\\")).take(10).map(c -> [c.chunk_"
+}

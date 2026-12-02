@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "dc1a7a8cc1176bd9557973c40d7582ea6d6c8ce22d0e2c2581b778e760d1cdd2",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6744,
+  "input_tokens" : 1053,
+  "output_tokens" : 521,
+  "timestamp_utc" : "2026-11-24T08:24:25.812054Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Pyrrhic War\\\") && c.content.contains(\\\"275\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Pyrrhus\\\") && (c.content.contains(\\\"280 BC\\\") || c.content.contains(\\\"275 BC\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

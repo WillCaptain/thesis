@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "314d387a26c10d3223f21f3f3c386f5b28aece2232754119cd0745c058e18627",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5431,
+  "input_tokens" : 118,
+  "output_tokens" : 207,
+  "timestamp_utc" : "2026-11-24T10:52:10.565646Z",
+  "text" : "batteryPacks.filter(p -> p.packMaterialConsumptions().any(m -> m.component_role == \"BMS\") && p.packChargeEvents().any(e -> e.peak_current_a >= 100.0)).count()"
+}

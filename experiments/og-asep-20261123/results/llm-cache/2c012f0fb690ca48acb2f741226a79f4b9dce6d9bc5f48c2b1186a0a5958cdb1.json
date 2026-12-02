@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2c012f0fb690ca48acb2f741226a79f4b9dce6d9bc5f48c2b1186a0a5958cdb1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9625,
+  "input_tokens" : 438,
+  "output_tokens" : 360,
+  "timestamp_utc" : "2026-11-24T08:47:24.369534Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Tenement\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Tenement\\\") && c.content.contains(\\\"formed\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().title.contains(\\\"Tenement\\\")).take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}\n```"
+}

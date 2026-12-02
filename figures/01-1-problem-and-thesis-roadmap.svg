@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" font-family="'Source Han Serif SC','Noto Serif CJK SC','SimSun',serif">
+  <defs>
+    <marker id="r-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#245b8a"/></marker>
+    <marker id="r-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b91c1c"/></marker>
+    <marker id="r-grn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2d7253"/></marker>
+    <style>
+      .t{font-size:17px;font-weight:700;fill:#1f2937}
+      .s{font-size:11.5px;fill:#4b5563}
+      .col-h{font-size:13.5px;font-weight:700}
+      .box-h{font-size:12px;font-weight:700;fill:#1f2937}
+      .box-p{font-size:10.5px;fill:#4b5563}
+      .tag{font-size:10px;font-weight:700;fill:#ffffff}
+    </style>
+  </defs>
+  <rect width="980" height="470" fill="#ffffff"/>
+  <text x="490" y="26" text-anchor="middle" class="t">图 1-1　异构多表示栈的跨层语义漂移挑战与本论文研究技术路线</text>
+  <text x="490" y="45" text-anchor="middle" class="s">以 GCP 接收者保持四维约束投影为统一内核，构建 OG-ASEP 平面并开展双主世界与双公开多跳基准实证闭环</text>
+
+  <!-- Column 1: Problem Space -->
+  <rect x="24" y="62" width="248" height="386" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="148" y="85" text-anchor="middle" class="col-h" fill="#991b1b">一、异构栈跨层语义漂移挑战（第 1–2 章）</text>
+
+  <rect x="38" y="100" width="220" height="58" rx="6" fill="#ffffff" stroke="#fca5a5"/>
+  <text x="148" y="119" text-anchor="middle" class="box-h">1. 多权威源重复定义（Dup &gt; 0）</text>
+  <text x="148" y="136" text-anchor="middle" class="box-p">DDL · ORM · Vector · Policy · Tool 各自演化</text>
+  <text x="148" y="150" text-anchor="middle" class="box-p">变更引发静默空值与脏向量混存</text>
+
+  <rect x="38" y="168" width="220" height="58" rx="6" fill="#ffffff" stroke="#fca5a5"/>
+  <text x="148" y="187" text-anchor="middle" class="box-h">2. 关系—向量—多跳检索割裂</text>
+  <text x="148" y="204" text-anchor="middle" class="box-p">后置过滤召回坍塌 · 纯树扩展垄断槽位</text>
+  <text x="148" y="218" text-anchor="middle" class="box-p">OpenIE 索引期上万次大模型调用成本</text>
+
+  <rect x="38" y="236" width="220" height="58" rx="6" fill="#ffffff" stroke="#fca5a5"/>
+  <text x="148" y="255" text-anchor="middle" class="box-h">3. 算子授权与原文核验盲区</text>
+  <text x="148" y="272" text-anchor="middle" class="box-p">RLS/SQL AST 难辨聚合与明细出口差异</text>
+  <text x="148" y="286" text-anchor="middle" class="box-p">跨类同名漂移 · 行动挂起恢复撤权漏检</text>
+
+  <rect x="38" y="304" width="220" height="58" rx="6" fill="#ffffff" stroke="#fca5a5"/>
+  <text x="148" y="323" text-anchor="middle" class="box-h">4. 开放探索波动与演化失控</text>
+  <text x="148" y="340" text-anchor="middle" class="box-p">重复诊断消耗在线 LLM · 粒度口径漂移</text>
+  <text x="148" y="354" text-anchor="middle" class="box-p">T-Box 演进与模型升级破坏下游资产</text>
+
+  <rect x="38" y="374" width="220" height="58" rx="6" fill="#fff1f2" stroke="#be123c" stroke-dasharray="4,3"/>
+  <text x="148" y="396" text-anchor="middle" class="box-h" fill="#9f1239">核心科学问题</text>
+  <text x="148" y="414" text-anchor="middle" class="box-p">如何在不替换底层引擎的前提下建立统一</text>
+  <text x="148" y="427" text-anchor="middle" class="box-p">可推导、可授权、可演化的语言控制面？</text>
+
+  <!-- Column 2: OG-ASEP Chapters 3-8 -->
+  <rect x="302" y="62" width="356" height="386" rx="10" fill="#f0f7ff" stroke="#245b8a" stroke-width="1.8"/>
+  <text x="480" y="85" text-anchor="middle" class="col-h" fill="#1e3a8a">二、OG-ASEP 理论与系统主线（第 3–8 章）</text>
+
+  <rect x="318" y="100" width="324" height="52" rx="6" fill="#ffffff" stroke="#245b8a" stroke-width="1.4"/>
+  <rect x="326" y="108" width="58" height="17" rx="8" fill="#245b8a"/><text x="355" y="120" text-anchor="middle" class="tag">第 3–4 章</text>
+  <text x="512" y="120" text-anchor="middle" class="box-h">统一世界签名 Σ_W 与 GCP 约束基础</text>
+  <text x="480" y="140" text-anchor="middle" class="box-p">OEM 预序 · 四维约束投影 · receiver-preserving this · 四项跨层不变式</text>
+
+  <rect x="318" y="164" width="324" height="56" rx="6" fill="#ffffff" stroke="#245b8a" stroke-width="1.4"/>
+  <rect x="326" y="172" width="58" height="17" rx="8" fill="#245b8a"/><text x="355" y="184" text-anchor="middle" class="tag">第 5 章</text>
+  <text x="512" y="184" text-anchor="middle" class="box-h">混合本体持久化与 8 定义精简知识脊柱</text>
+  <text x="480" y="204" text-anchor="middle" class="box-p">EntitySchema · Vector/~embed 指纹 · 横向边破除树垄断 · 容量 ≤ 10</text>
+
+  <rect x="318" y="232" width="324" height="56" rx="6" fill="#ffffff" stroke="#245b8a" stroke-width="1.4"/>
+  <rect x="326" y="240" width="58" height="17" rx="8" fill="#245b8a"/><text x="355" y="252" text-anchor="middle" class="tag">第 6 章</text>
+  <text x="512" y="252" text-anchor="middle" class="box-h">VirtualSet 混合代数与前置算子授权</text>
+  <text x="480" y="272" text-anchor="middle" class="box-p">SQLite / Stream / PG16 pgvector 下推 · filter-before-top-k · Req_S(e)</text>
+
+  <rect x="318" y="300" width="324" height="62" rx="6" fill="#f2faf5" stroke="#2d7253" stroke-width="1.4"/>
+  <rect x="326" y="308" width="58" height="17" rx="8" fill="#2d7253"/><text x="355" y="320" text-anchor="middle" class="tag">第 7 章</text>
+  <text x="512" y="320" text-anchor="middle" class="box-h">双边界受控执行与探索轨迹固化（C5）</text>
+  <text x="480" y="339" text-anchor="middle" class="box-p">Agent 写隔离 · 恢复 Principal 重检 · 原文跨度核验 · Crystallize 算子</text>
+  <text x="480" y="354" text-anchor="middle" class="box-p">同构覆盖行动侧临时决策晋升与分析侧零 LLM 标准流程</text>
+
+  <rect x="318" y="374" width="324" height="58" rx="6" fill="#fffaf3" stroke="#a65d20" stroke-width="1.4"/>
+  <rect x="326" y="382" width="58" height="17" rx="8" fill="#a65d20"/><text x="355" y="394" text-anchor="middle" class="tag">第 8 章</text>
+  <text x="512" y="394" text-anchor="middle" class="box-h">使用点演化门与向量代次原子发布</text>
+  <text x="480" y="414" text-anchor="middle" class="box-p">三模块类型门 · 下游查询/固化流程 AST 重检 · active_generation 原子切换</text>
+
+  <!-- Column 3: Empirical Evaluation -->
+  <rect x="688" y="62" width="268" height="386" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+  <text x="822" y="85" text-anchor="middle" class="col-h" fill="#1e293b">三、冻结实证闭环（第 9–10 章）</text>
+
+  <rect x="702" y="100" width="240" height="72" rx="6" fill="#ffffff" stroke="#64748b"/>
+  <text x="822" y="118" text-anchor="middle" class="box-h">双主世界 + 双公开多跳基准</text>
+  <text x="822" y="135" text-anchor="middle" class="box-p">· battery-forecast（50 实体 / 172.5k 行）</text>
+  <text x="822" y="150" text-anchor="middle" class="box-p">· ontology-rag（原生 Vector / 8 定义脊柱）</text>
+  <text x="822" y="165" text-anchor="middle" class="box-p">· MultiHop-RAG (2,255) + MuSiQue (1,000+120)</text>
+
+  <rect x="702" y="182" width="240" height="190" rx="6" fill="#ffffff" stroke="#2d7253" stroke-width="1.4"/>
+  <text x="822" y="201" text-anchor="middle" class="box-h" fill="#166534">多维冻结与真实 LLM 实证指标</text>
+  <text x="712" y="221" class="box-p">· RQ1：Dup=0，漂移 0%，编译 98.74% / 99.71%</text>
+  <text x="712" y="241" class="box-p">· RQ2：四路等价 100%；50 实体 NL 80/80 (100%)</text>
+  <text x="712" y="261" class="box-p">· RQ2-D：0 索引 LLM 超 HippoRAG 2/SemFlow</text>
+  <text x="712" y="279" class="box-p">  MultiHop QA 85.37% · MuSiQue R@5 82.22%</text>
+  <text x="712" y="299" class="box-p">· RQ3：越权阻断 24/24 &amp; 提示注入拦截 22/22</text>
+  <text x="712" y="319" class="box-p">· RQ4：检出 F1=1.0；门禁编译 100%；零混代</text>
+  <text x="712" y="339" class="box-p">· RQ5：172k SQL 3.37ms；pgvector 4.59ms</text>
+  <text x="712" y="359" class="box-p">· C5：真实探索剪枝 75%，0 LLM 复跑加速 62.7×</text>
+
+  <rect x="702" y="382" width="240" height="50" rx="6" fill="#f1f5f9" stroke="#64748b"/>
+  <text x="822" y="401" text-anchor="middle" class="box-h">形式化证明与完全可复现归档</text>
+  <text x="822" y="419" text-anchor="middle" class="box-p">附录 A–D · 命题 A.15/17/19 诚实边界</text>
+
+  <!-- Connectors -->
+  <line x1="272" y1="255" x2="298" y2="255" stroke="#245b8a" stroke-width="2" marker-end="url(#r-arr)"/>
+  <line x1="658" y1="255" x2="684" y2="255" stroke="#2d7253" stroke-width="2" marker-end="url(#r-grn)"/>
+</svg>

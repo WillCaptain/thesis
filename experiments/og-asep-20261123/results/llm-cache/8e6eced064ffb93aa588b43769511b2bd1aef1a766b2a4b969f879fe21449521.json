@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "8e6eced064ffb93aa588b43769511b2bd1aef1a766b2a4b969f879fe21449521",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 80,
+  "latency_ms" : 4641,
+  "input_tokens" : 892,
+  "output_tokens" : 47,
+  "timestamp_utc" : "2026-11-24T08:28:40.493613Z",
+  "text" : "Real World Records"
+}

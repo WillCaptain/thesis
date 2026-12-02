@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ded6e8b60a637d62dcae7b01367cf43e50dc680bf0f0dff33a5c0504f9471c11",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 14100,
+  "input_tokens" : 1718,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:34:01.920614Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Richmond\\\") && d.summary.contains(\\\"Minnesota\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Richmond\\\") && c.content.contains(\\\"Minnesota\\\")).take(10)."
+}

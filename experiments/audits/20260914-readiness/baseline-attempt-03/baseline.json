@@ -1,0 +1,3339 @@
+[
+  {
+    "module": "entitir/world-entitir",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-readiness-20260914/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-readiness-20260914/m2",
+      "clean",
+      "install"
+    ],
+    "exit_code": 0,
+    "seconds": 39.95162520802114,
+    "suite": "full default Maven selection",
+    "tests": [
+      {
+        "class": "RuntimeEventServiceDecisionResultTest",
+        "name": "rejectedReason_mapsToRejected",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "RuntimeEventServiceDecisionResultTest",
+        "name": "failedPrefix_mapsToFailed",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "RuntimeEventStoreTest",
+        "name": "list_afterCursor_only",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "RuntimeEventStoreTest",
+        "name": "list_filters_byTypeAndNeedUserAction",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "RuntimeEventStoreTest",
+        "name": "subscribe_receives_appended_events",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "ToolsControllerEndpointTest",
+        "name": "skillsEndpoint_returnsBuildDecisionChainPlaybookIndex",
+        "state": "passed",
+        "seconds": "0.006",
+        "message": ""
+      },
+      {
+        "class": "ToolsControllerEndpointTest",
+        "name": "toolsEndpoint_shouldIncludeWidgetScopedEntityGraphTools",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "ToolsControllerEndpointTest",
+        "name": "toolsEndpoint_worldRecipeContextIsHostPreTurn",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "ToolsControllerEndpointTest",
+        "name": "skillsEndpoint_includesOntologyAutonomousExplore",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "ToolsControllerEndpointTest",
+        "name": "toolsEndpoint_shouldExposeDecisionCenterExecutionTools",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "ToolsControllerEndpointTest",
+        "name": "skillsEndpoint_topLevelShapeIsPlaybookIndex",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "ToolsControllerEndpointTest",
+        "name": "toolsEndpoint_shouldSupersetBuildSkillListNames",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "ToolsControllerEndpointTest",
+        "name": "skillPlaybookEndpoint_returnsMarkdownForKnownIdAnd404ForUnknown",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldDesignResponseContractTest",
+        "name": "existingWorld_responseShape",
+        "state": "passed",
+        "seconds": "0.134",
+        "message": ""
+      },
+      {
+        "class": "WorldDesignResponseContractTest",
+        "name": "newWorld_responseShape",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "dark_default_theme_css_vars_are_complete",
+        "state": "passed",
+        "seconds": "0.014",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "entity_graph_widget_ui_tools_exposed_via_tools_api",
+        "state": "passed",
+        "seconds": "0.004",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "all_skill_widget_types_are_registered_in_widgets",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "each_skill_layer1_structure_complies",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "world_design_canvas_action_is_dynamic",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tool_entry_has_no_mini_agent_residue",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "world_widgets_declare_app_owned_renderer",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "world_design_canvas_triggers_true_with_widget_type",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "world_design_has_session_extension",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "entity_graph_nodes_carry_definition_json",
+        "state": "passed",
+        "seconds": "0.012",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "entity_graph_widget_has_entry_tool",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "world_design_response_is_pure_data_no_canvas",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "light_default_theme_css_vars_are_complete",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "tools_api_top_level_structure_complies",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "dark_default_theme_colors_are_valid_hex",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "exposed_tools_include_minimal_known_set",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "widgets_api_structure_complies",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "world_list_view_has_no_session_extension",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "WorldEntitirAippSpecTest",
+        "name": "dark_default_theme_language_is_valid",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ActionTypePreviewTest",
+        "name": "tail_host_identifier_keeps_entity_type",
+        "state": "passed",
+        "seconds": "0.095",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ActionTypePreviewTest",
+        "name": "full_typed_lambda_tail_host_identifier_uses_function_return_type",
+        "state": "passed",
+        "seconds": "0.039",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ActionTypePreviewTest",
+        "name": "discards_raw_with_trailing_semicolon",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ActionTypePreviewTest",
+        "name": "create_with_semicolon_returns_Unit",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ActionTypePreviewTest",
+        "name": "create_without_semicolon_returns_Badge",
+        "state": "passed",
+        "seconds": "0.062",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ActionTypePreviewTest",
+        "name": "discards_lambda_body_with_trailing_semicolon",
+        "state": "passed",
+        "seconds": "0.004",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ActionTypePreviewTest",
+        "name": "return_type_looks_structural",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ActionTypePreviewTest",
+        "name": "curried_lambda_variants",
+        "state": "passed",
+        "seconds": "0.059",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.AllowAllDecisionInvokeAuthorizerTest",
+        "name": "allowAllAuthorizer_alwaysReturnsTrue",
+        "state": "passed",
+        "seconds": "0.007",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.CanvasResourceIsolationTest",
+        "name": "anotherWorldIsRejectedBeforeAnyRepositoryAccess",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.CanvasResourceIsolationTest",
+        "name": "editorPromptAllowsStagingBuildButNotProductionExecution",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.CanvasResourceIsolationTest",
+        "name": "allResourceDeclarationsPassTheSharedProtocolGate",
+        "state": "passed",
+        "seconds": "0.004",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.CanvasResourceIsolationTest",
+        "name": "normalChatCanStillChooseAWorld",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.CanvasResourceIsolationTest",
+        "name": "privateAndDomainToolsBindToCurrentWorld",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DecisionCorpusStoreTest",
+        "name": "provisional_isNotInDecisionGrep",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DecisionCorpusStoreTest",
+        "name": "rebuild_removesDeletedTemplatesAndSetsPublished",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DecisionCorpusStoreTest",
+        "name": "remove_deletesFile",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DecisionCorpusStoreTest",
+        "name": "upsert_writesMarkdownAndGrepFindsIt",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DecisionDraftSyncTest",
+        "name": "dedupeRows_skips_template_id_mismatch_but_keeps_in_db",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DecisionDraftSyncTest",
+        "name": "authoritativeDecisions_prefers_deduped_rows_over_session",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DecisionDraftSyncTest",
+        "name": "dedupeDefinitions_keeps_last_id_and_skips_blank",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DecisionShorthandInferRegressionTest",
+        "name": "cast_form_still_validates",
+        "state": "passed",
+        "seconds": "0.05",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DecisionShorthandInferRegressionTest",
+        "name": "executor_shorthand_payload_binding_infers_decision_return",
+        "state": "passed",
+        "seconds": "0.089",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DecisionShorthandInferRegressionTest",
+        "name": "trigger_shorthand_member_access_on_upstream_is_bool",
+        "state": "passed",
+        "seconds": "0.007",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DecisionShorthandInferRegressionTest",
+        "name": "executor_body_with_inner_lambda_still_gets_upstream_wrap",
+        "state": "passed",
+        "seconds": "0.031",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DecisionShorthandInferRegressionTest",
+        "name": "trigger_shorthand_field_access_on_upstream_is_bool",
+        "state": "passed",
+        "seconds": "0.008",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphIndexTest",
+        "name": "incidentDefinitionsAreOrderedAndDeduplicatedWithoutLosingParallelEdges",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphIndexTest",
+        "name": "isolatedRootAndUnknownTargetDoNotCreateSpuriousAdjacency",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "streamingNeighborhoodHonorsDepthAndIncomingEdges",
+        "state": "passed",
+        "seconds": "0.005",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "cacheSeparatesSessionInstancesAndTracksPhaseWithoutReindexing",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "searchIsDomainScopedAndNeighborhoodIsBoundedWithPortals",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "ontologyGraphContainsOnlyLocalDetailAndExternalPortal",
+        "state": "passed",
+        "seconds": "0.013",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "failedMutationDoesNotInvalidateTheIndex",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "indexInvalidatesForModifyRemoveRestoreRenameAndOwnershipPublication",
+        "state": "passed",
+        "seconds": "0.006",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "explicitOwnershipWinsAndDanglingIdentityIsRejected",
+        "state": "passed",
+        "seconds": "0.005",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "streamingInitialViewPreservesSmallDomainNodesEdgesAndPortals",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "initialViewIsBoundedForLargeSingleDomainWorld",
+        "state": "passed",
+        "seconds": "0.013",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "graphSearchAndNeighborhoodReuseOneIndex",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "projectionsAreCachedByWorldDefinitionAndDomainRevision",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "domainMetadataChangesInvalidateCachedPortals",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "indexRetentionIsLimitedAndEvictedWorldRebuilds",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "domainGraphAggregatesCrossDomainRelations",
+        "state": "passed",
+        "seconds": "0.009",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainGraphProjectionServiceTest",
+        "name": "streamingNeighborhoodRejectsExcessiveFanIn",
+        "state": "passed",
+        "seconds": "0.005",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainOwnershipPostgresTest",
+        "name": "failedDraftUpdateRollsBackCatalogAndSuccessfulCommitSurvivesNewStore",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_OWNERSHIP_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainReleaseSelectionContractTest",
+        "name": "releaseSchemaAndStorePersistCompilerModeAndGeneratedSources",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.DomainReleaseSelectionContractTest",
+        "name": "buildSelectsOnlySuccessfulDomainForestAndRestoreHasLegacyFallback",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EaiOnboardingDecisionExecutorRepairTest",
+        "name": "loadCanonicalExecutors_includes_onboarding_complete",
+        "state": "passed",
+        "seconds": "0.011",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EaiOnboardingDecisionExecutorRepairTest",
+        "name": "mergeExecutorOnly_replaces_broken_activate_call",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EaiOnboardingTriggerRepairTest",
+        "name": "canonical_resource_has_five_hr_eai_triggers",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EaiOnboardingTriggerRepairTest",
+        "name": "mergeTriggersOnly_replaces_triggers_and_preserves_executor",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EntitirAgentArgumentsTest",
+        "name": "ordinaryApiCallsAreNotReinterpreted",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EntitirAgentArgumentsTest",
+        "name": "preservesLiteralWorldNameAndExplicitSession",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EntitirAgentArgumentsTest",
+        "name": "decisionDefaultsComeFromProviderSkill",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EntitirToolPresentationTest",
+        "name": "downstreamFailureAndTerminalPresentationBelongToProvider",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EntitirToolPresentationTest",
+        "name": "pendingChainIsOwnedByProviderAndDoesNotReplaceForm",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EntitirToolPresentationTest",
+        "name": "noSyntheticChainForEmptyHistoryAndPreserveProviderWidget",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EntityChangeIngressTest",
+        "name": "toolUpdatesOnlyExistingIdAndRejectsUnknownOperation",
+        "state": "passed",
+        "seconds": "0.078",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EntityChangeIngressTest",
+        "name": "createAndDeleteKeepOtherRowsAndFailedEvaluationIsNotAccepted",
+        "state": "passed",
+        "seconds": "0.024",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EntityChangeIngressTest",
+        "name": "webhookChecksRuntimeFailuresAndNeverTurnsUpdateIntoCreate",
+        "state": "passed",
+        "seconds": "0.023",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EntityParameterNormalizationTest",
+        "name": "nestsSemanticFlatFieldsUnderTheDeclaredEntityInput",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EntityParameterNormalizationTest",
+        "name": "doesNotMoveASeparatelyDeclaredTopLevelParameter",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalPostgresTest",
+        "name": "reenablingDoesNotAdmitHistoricalEventsAndRejectedGoalsStayRejected",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalPostgresTest",
+        "name": "expiredWorkerCannotOverwriteExplicitlyReviewedRetry",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalPostgresTest",
+        "name": "racingReviewClaimsOnlyOnceAndRetriesNeedFreshAttemptNumber",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalPostgresTest",
+        "name": "disabledPoliciesAndChangedReleasesCannotClaimOrAdmit",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalPostgresTest",
+        "name": "concurrentDeliveryDeduplicatesAndRetainsSnapshotAcrossStoreRestart",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalProposalTest",
+        "name": "attemptedDecisionRunCannotInvokeAnInnerAgent",
+        "state": "passed",
+        "seconds": "0.07",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalProposalTest",
+        "name": "remainingDeadlineBoundsHttpTimeoutAndOutputReservationIsFinite",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalProposalTest",
+        "name": "deadlineAndReleaseRevocationBlockBeforeAnyRequest",
+        "state": "passed",
+        "seconds": "0.037",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalProposalTest",
+        "name": "actualToolLoopCapturesReadThenSimulationAsPlanWithoutLiveMutation",
+        "state": "passed",
+        "seconds": "0.039",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalProposalTest",
+        "name": "budgetIncludesHttpRetriesAndCannotMakeMoreRequests",
+        "state": "passed",
+        "seconds": "1.233",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalProposalTest",
+        "name": "approvedGoalProducesUnconfirmedMutationWithoutChangingLiveData",
+        "state": "passed",
+        "seconds": "0.051",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalServiceTest",
+        "name": "asyncOntologyActivationPreservesCausalityAndIncrementsDepth",
+        "state": "passed",
+        "seconds": "0.068",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalServiceTest",
+        "name": "rootExternalMissPreservesActorPayloadAndSourceIdentity",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalServiceTest",
+        "name": "policyRejectsUnknownSchemaMissingReviewerAndUnboundedInputs",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalServiceTest",
+        "name": "unknownOriginsDynamicConfirmedWritesAndCausalDescendantsAreExcluded",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalServiceTest",
+        "name": "transportRequiresExplicitAttemptAndExactEnvironment",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalServiceTest",
+        "name": "executionFailuresFalseTriggersAndMissingInputNeverBecomeLearningGoals",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalServiceTest",
+        "name": "disabledByDefaultAndOnlyFutureEventsAfterEnableAreEligible",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.EventGoalServiceTest",
+        "name": "oldRuntimeObserverCannotRelabelAnEventAfterRebuild",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceBindingFlowTest",
+        "name": "decisionReferencesRequireCurrentConfirmedAvailableTemplateForSameRequest",
+        "state": "passed",
+        "seconds": "0.004",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceBindingFlowTest",
+        "name": "searchRefinementCannotChangeOriginalRequestValuesOrIntent",
+        "state": "passed",
+        "seconds": "0.105",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceBindingFlowTest",
+        "name": "searchToolAndAutomaticReadAgreeOnTheBoundExpression",
+        "state": "passed",
+        "seconds": "0.122",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceBindingFlowTest",
+        "name": "reboundMutationHasSeparateProposalAndOnlyConfirmedTargetChanges",
+        "state": "passed",
+        "seconds": "0.087",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceEvolutionTest",
+        "name": "unverifiedWritesAndFailuresDoNotTeachSuccessfulReuse",
+        "state": "passed",
+        "seconds": "0.349",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceEvolutionTest",
+        "name": "releaseChangeRequiresFreshLearningAndOldConfirmationCannotVote",
+        "state": "passed",
+        "seconds": "0.235",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceEvolutionTest",
+        "name": "learnedExpressionBuildsAndExecutesAsPublishedDecision",
+        "state": "passed",
+        "seconds": "0.329",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceEvolutionTest",
+        "name": "rejectedBindingCannotReturnThroughItsAcceptedSourceAndCorrectionCanLearn",
+        "state": "passed",
+        "seconds": "1.575",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceEvolutionTest",
+        "name": "feedbackEnablesCorrectReplayWithLessExplorationAndFreshData",
+        "state": "passed",
+        "seconds": "0.351",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceEvolutionTest",
+        "name": "quotedParameterRemainsDataThroughAgentTransportAndEvaluation",
+        "state": "passed",
+        "seconds": "0.288",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceEvolutionTest",
+        "name": "rejectedWrongAnswerCanBeReplacedByCorrectEvidence",
+        "state": "passed",
+        "seconds": "0.25",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceFeedbackServiceTest",
+        "name": "mismatchedReleaseDoesNotVoteAndFailedExecutionCannotPromote",
+        "state": "passed",
+        "seconds": "0.008",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceFeedbackServiceTest",
+        "name": "exceptionIsTerminalWithoutAddingPositiveEvidence",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceFeedbackServiceTest",
+        "name": "confirmedUnknownEffectExecutesOnce",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceFeedbackServiceTest",
+        "name": "malformedAndFailureResponsesCannotBeMarkedExecuted",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceFeedbackServiceTest",
+        "name": "concurrentRetriesExecuteOnceWithoutLearningSuccess",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceFeedbackServiceTest",
+        "name": "humanFeedbackOnReadCountsOnceWithoutExecutingItAgain",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceFeedbackServiceTest",
+        "name": "releaseIdentityIncludesEnvironmentVersionAndRecipe",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceFeedbackServiceTest",
+        "name": "rejectionRemainsNegativeHumanEvidenceAndNeverExecutes",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceFeedbackServiceTest",
+        "name": "executionPermissionNeverCountsAsEvidenceEvenDuringExecution",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest",
+        "name": "checksNeverExecuteAndStaleReleaseMustBecomeSeparateEvidence",
+        "state": "passed",
+        "seconds": "0.049",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest",
+        "name": "restoreRequiresNewEvidenceAndFencesEveryOldAttempt",
+        "state": "passed",
+        "seconds": "0.09",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest",
+        "name": "inspectionIncludesScopedAttemptHistoryWithoutChangingEvidence",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest",
+        "name": "restoreDoesNotReactivateAnExecutingAttemptOrADecisionDraft",
+        "state": "passed",
+        "seconds": "0.024",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest",
+        "name": "readPreviewRunsBeforeFeedbackAndFailedPreviewCannotProduceAnAttempt",
+        "state": "passed",
+        "seconds": "0.042",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest",
+        "name": "controllerDispatchPreservesPoolScopeAndSeparatesLifecycleFromTransportStatus",
+        "state": "passed",
+        "seconds": "0.024",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest",
+        "name": "concurrentReleaseOrLifecycleChangeCannotAttachPreviewToChangedRecord",
+        "state": "passed",
+        "seconds": "0.026",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest",
+        "name": "mutationPreviewIsRolledBackAndOnlyConfirmationWritesOnce",
+        "state": "passed",
+        "seconds": "0.026",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest",
+        "name": "unknownEffectsAreNeitherExecutedNorSimulatedDuringPreview",
+        "state": "passed",
+        "seconds": "0.011",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest",
+        "name": "restoredUnconfirmedTargetCannotReappearThroughAnotherAcceptedPattern",
+        "state": "passed",
+        "seconds": "0.05",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperienceMaintenanceServiceTest",
+        "name": "correctionPreservesOriginalAndNeverTransfersVotesOrClearsExistingRejections",
+        "state": "passed",
+        "seconds": "0.056",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanExecutionTest",
+        "name": "falseOutcomeIsFailedAndDoesNotTeach",
+        "state": "passed",
+        "seconds": "0.403",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanExecutionTest",
+        "name": "expiredDurableClaimIsInterruptedAndBlocksUntilInspected",
+        "state": "passed",
+        "seconds": "0.364",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanExecutionTest",
+        "name": "stringResultsRemainDataAcrossStepBindings",
+        "state": "passed",
+        "seconds": "0.455",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanExecutionTest",
+        "name": "scalarBindingsDoNotReexecuteEarlierReads",
+        "state": "passed",
+        "seconds": "0.482",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanExecutionTest",
+        "name": "mutationsAreRejectedBeforeClaimOrExecution",
+        "state": "passed",
+        "seconds": "0.483",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanExecutionTest",
+        "name": "releaseChangeAfterFirstResultStopsLaterSteps",
+        "state": "passed",
+        "seconds": "0.485",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanExecutionTest",
+        "name": "runtimeFailureKeepsPriorEvidenceAndStopsSequence",
+        "state": "passed",
+        "seconds": "0.5",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanExecutionTest",
+        "name": "readPlanStoresOrderedEvidenceAndVerifiesWithoutVotesOrRetry",
+        "state": "passed",
+        "seconds": "0.42",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanTest",
+        "name": "legacyMultiEvaluationCannotTeachOnlyItsLastExpression",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanTest",
+        "name": "evidenceIsImmutableAndBoundsAreExplicitRatherThanSilentlyDroppingSteps",
+        "state": "passed",
+        "seconds": "0.007",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanTest",
+        "name": "failedPartialSequenceIsRetainedEvenWhenThereIsNoAnswer",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanTest",
+        "name": "preservesInterleavingArgumentsAndResultsWithoutSingleArtifactFeedback",
+        "state": "passed",
+        "seconds": "0.004",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanTest",
+        "name": "simulationsAndUnexecutedStepsAreNotActualExecutions",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanValidatorTest",
+        "name": "savingAppendsHistoryWithoutVotesAndFencesOldEditors",
+        "state": "passed",
+        "seconds": "0.591",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanValidatorTest",
+        "name": "forwardReferencesAndTypeMismatchAreRejected",
+        "state": "passed",
+        "seconds": "0.336",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanValidatorTest",
+        "name": "duplicateNamesAndCodeInTypeOrNameAreRejected",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanValidatorTest",
+        "name": "earlierTypedResultsCanFeedLaterStepsWithoutExecution",
+        "state": "passed",
+        "seconds": "0.191",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanValidatorTest",
+        "name": "staleReleaseRevisionAndArchivedSourceAreRejected",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanValidatorTest",
+        "name": "releaseRevokedDuringValidationInvalidatesResult",
+        "state": "passed",
+        "seconds": "0.131",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanValidatorTest",
+        "name": "finalOutcomeMustBeIndependentReadOnlyBoolean",
+        "state": "passed",
+        "seconds": "0.204",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePlanValidatorTest",
+        "name": "mutatingBodiesAreInferredWithoutChangingData",
+        "state": "passed",
+        "seconds": "0.203",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePostconditionTest",
+        "name": "nonBooleanMutatingOpaqueAndInvalidChecksAreRejectedBeforePreviewOrWrite",
+        "state": "passed",
+        "seconds": "0.179",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePostconditionTest",
+        "name": "falsePostconditionRecordsAppliedWriteWithoutPositiveEvidenceOrAutomaticRetry",
+        "state": "passed",
+        "seconds": "0.123",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePostconditionTest",
+        "name": "checkCannotBeChangedOnAnExistingAttemptAndNewAttemptStartsWithoutEvidence",
+        "state": "passed",
+        "seconds": "0.142",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePostconditionTest",
+        "name": "onlyPostExecutionPassCreatesOneVerifiedVoteAndEnablesMutationPromotion",
+        "state": "passed",
+        "seconds": "0.114",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePostconditionTest",
+        "name": "readPostconditionUsesFreshResultAtConfirmation",
+        "state": "passed",
+        "seconds": "0.098",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePostconditionTest",
+        "name": "releaseChangeDuringVerificationAndVerifierFailureNeverTeachSuccess",
+        "state": "passed",
+        "seconds": "0.072",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePostgresTest",
+        "name": "authoredPlanRevisionsPersistAndStaleSavesCannotOverwriteHistory",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePostgresTest",
+        "name": "concurrentFirstProposalAndVotesSurviveNewRegistry",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePostgresTest",
+        "name": "capturedPlanSurvivesRestartArchiveAndRestoreWithoutEnteringReuse",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePostgresTest",
+        "name": "durableClaimPreventsConcurrentExecutionAndAllowsNewAttempt",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePostgresTest",
+        "name": "verificationAndLearningCommitTogetherAndSurviveRestartWithoutDuplicateEvidence",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePromotionServiceTest",
+        "name": "proposedWithoutAcceptIsNotEligible",
+        "state": "passed",
+        "seconds": "0.015",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePromotionServiceTest",
+        "name": "widenIntentDoesNotRewriteTriggers",
+        "state": "passed",
+        "seconds": "0.008",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePromotionServiceTest",
+        "name": "sessionReceivesNewDraftTemplate",
+        "state": "passed",
+        "seconds": "0.065",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePromotionServiceTest",
+        "name": "promoteHonorsIntentOverrideWithoutChangingTrigger",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePromotionServiceTest",
+        "name": "invalidExpressionDoesNotPersistADraftOrMarkExperienceDrafted",
+        "state": "passed",
+        "seconds": "0.006",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePromotionServiceTest",
+        "name": "typedReadNavigationIsEligibleInBothPoolAndQueue",
+        "state": "passed",
+        "seconds": "0.005",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePromotionServiceTest",
+        "name": "poolCanInspectArchivedHistoryAndPageResults",
+        "state": "passed",
+        "seconds": "0.004",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePromotionServiceTest",
+        "name": "archiveRemovesFromPoolButKeepsRow",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePromotionServiceTest",
+        "name": "staleReleaseIsNotEligibleToPromote",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePromotionServiceTest",
+        "name": "promoteExpressionWritesDraftCorpusAndKeepsExperience",
+        "state": "passed",
+        "seconds": "0.057",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.ExperiencePromotionServiceTest",
+        "name": "promoteDecisionWidensIntentWithoutChangingTrigger",
+        "state": "passed",
+        "seconds": "0.004",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.HrEaiAutonomousExplorationLiveTest",
+        "name": "live_willSerialNumber_usesHrEaiOutline",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [LLM_API_KEY] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.HrEaiAutonomousExplorationOrchestratorTest",
+        "name": "hrEai_eval_rejects_hallucinated_in_use_field",
+        "state": "passed",
+        "seconds": "0.254",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.HrEaiAutonomousExplorationOrchestratorTest",
+        "name": "hrEai_phase2b_outlineBeforeExecution(Scenario, TestReporter)[1]",
+        "state": "passed",
+        "seconds": "0.325",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.HrEaiAutonomousExplorationOrchestratorTest",
+        "name": "hrEai_phase2b_outlineBeforeExecution(Scenario, TestReporter)[2]",
+        "state": "passed",
+        "seconds": "0.628",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.HrEaiAutonomousExplorationOrchestratorTest",
+        "name": "partialName_probeThenBroaden_thenAnswer(TestReporter)",
+        "state": "passed",
+        "seconds": "1.876",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.HrEaiPartialNameResolutionTest",
+        "name": "exactShortName_returnsZero_containsFindsWillZhang",
+        "state": "passed",
+        "seconds": "2.188",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OntologyAutonomousExploreServiceTest",
+        "name": "execute_rejectsBlankQuery",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OntologyAutonomousExploreServiceTest",
+        "name": "recordPhase2bExperience_attachesId",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OntologyAutonomousExploreServiceTest",
+        "name": "recordPhase2b_missingWorldRemainsUnknownAndNeedsConfirmation",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OntologyAutonomousExploreServiceTest",
+        "name": "recordPhase2b_typedMutationNeedsConfirmation",
+        "state": "passed",
+        "seconds": "0.028",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OntologyAutonomousExploreServiceTest",
+        "name": "toResponse_mapsOrchestratorResult",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OntologyAutonomousExploreServiceTest",
+        "name": "toResponse_notFoundStatus",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OntologyDrivenDecisionApiSmokeTest",
+        "name": "invokeByEntity_returnsAcceptedOrNeedInputShape",
+        "state": "passed",
+        "seconds": "0.232",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OntologyEventResolutionProjectionTest",
+        "name": "realPublishedBridgeReturnsNeedInputToRuntimeHistory",
+        "state": "passed",
+        "seconds": "0.087",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OntologyEventResolutionProjectionTest",
+        "name": "identicalTimestampsDoNotDeduplicateDistinctEntityEvents",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OntologyEventResolutionProjectionTest",
+        "name": "lateRegistrationBackfillsAndRepeatedWiringDoesNotDuplicateReports",
+        "state": "passed",
+        "seconds": "0.035",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OntologyEventResolutionProjectionTest",
+        "name": "duplicateDeliveryIsScopedAndFailureOverridesHandledWithoutStartingExploration",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OutlineEditorStatelessWireTest",
+        "name": "shared_enum_tags_resolve_with_repo_bindings_present",
+        "state": "passed",
+        "seconds": "1.232",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OutlineEditorStatelessWireTest",
+        "name": "enum_tag_completion_comes_from_metaextractor",
+        "state": "passed",
+        "seconds": "0.937",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OutlineEditorStatelessWireTest",
+        "name": "decision_manifest_preamble_contains_system_and_entity_outlines",
+        "state": "passed",
+        "seconds": "0.006",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OutlineEditorStatelessWireTest",
+        "name": "trigger_wrap_over_manifest_preamble_validates_clean",
+        "state": "passed",
+        "seconds": "0.043",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OutlineEditorStatelessWireTest",
+        "name": "executor_wrap_over_manifest_preamble_infers_decision_type_statelessly",
+        "state": "passed",
+        "seconds": "0.168",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.OutlineEditorStatelessWireTest",
+        "name": "executor_wrap_over_manifest_preamble_validates_clean",
+        "state": "passed",
+        "seconds": "0.041",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.Phase15ExperienceReuseTest",
+        "name": "builtWorldBindsQuotedNameAndKeepsPublishedForest",
+        "state": "passed",
+        "seconds": "0.092",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.Phase15ExperienceReuseTest",
+        "name": "semanticFallbackMustSearchExperiencesAndBindsTheOriginalRequest",
+        "state": "passed",
+        "seconds": "0.084",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.Phase15ExperienceReuseTest",
+        "name": "inspectedTemplateDoesNotReplaceActualExpressionEvidence",
+        "state": "passed",
+        "seconds": "0.082",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.Phase15ExperienceReuseTest",
+        "name": "acceptedBuiltinReadStillReplaysWithoutConfirmation",
+        "state": "passed",
+        "seconds": "0.075",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.Phase15ExperienceReuseTest",
+        "name": "failedDecisionStopsBeforeFallbackAndDoesNotTeachAnArtifact",
+        "state": "passed",
+        "seconds": "0.085",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.Phase15ExperienceReuseTest",
+        "name": "typedNavigationReplaysWithoutSchemaWalk",
+        "state": "passed",
+        "seconds": "0.077",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.Phase15ExperienceReuseTest",
+        "name": "orchestratorSecondMissReusesExperience",
+        "state": "passed",
+        "seconds": "0.086",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PipelineDraftDirtyTest",
+        "name": "manualEnabledToggleChangesBundleHash",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest",
+        "name": "worldAndEnvironmentAreIsolatedEvenWithSameSuspensionId",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest",
+        "name": "secondOwnerIsRejectedAndClosedOwnerCannotWriteAfterReplacement",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest",
+        "name": "runningClaimCannotBeRepeatedOrResetAndSurvivesRestart",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest",
+        "name": "restartRequiresFreshApprovalAndOldEngineCannotExecute",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest",
+        "name": "handoffKeepsDatabaseOwnerAndRequiresApprovalInReplacement",
+        "state": "skipped",
+        "seconds": "0.0",
+        "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist"
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PublishedDecisionExecutorOnboardingCompleteTest",
+        "name": "onboardingComplete_p4Executor_activatesEmployee",
+        "state": "passed",
+        "seconds": "0.606",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PublishedDecisionExecutorP4Test",
+        "name": "publishedDecisionExecutor_onboards_sun_yifei_via_runtime_symbol",
+        "state": "passed",
+        "seconds": "0.064",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PublishedDecisionExecutorP4Test",
+        "name": "resolvePublishedExecutorArgNames_ontology_activator_uses_employee",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PublishedDecisionSkillNamingTest",
+        "name": "skillName_usesWorldAndTemplate",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PublishedDecisionSkillNamingTest",
+        "name": "parse_roundTrip",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PublishedDecisionSkillNamingTest",
+        "name": "parse_legacyDecisionManualPrefix",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PublishedDecisionSkillPlaybookTest",
+        "name": "generate_includesInvokeDecisionAndWhenClause",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PublishedEnvironmentRestoreTest",
+        "name": "equalVersionsRestoreBothEnvironmentsIndependently",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PublishedEnvironmentRestoreTest",
+        "name": "missingStagingDoesNotPreventProductionRestore",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PublishedSuspensionLifecycleTest",
+        "name": "failedInitialBindingClosesConnectionAndDoesNotPublishRuntime",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PublishedSuspensionLifecycleTest",
+        "name": "replacementReusesOwnedConnectionAndRetiresOldSuspensionEngine",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.PublishedSuspensionLifecycleTest",
+        "name": "legacyPromotionCreatesSeparateRuntimeAndUsesLifecycleHook",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.RecoveryActionsControllerTest",
+        "name": "verifiedIdentityStillNeedsWorldAdminBeforeMetadataIsRead",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.RecoveryActionsControllerTest",
+        "name": "unverifiedCallerCannotEvenResolveAWorld",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.RecoveryActionsControllerTest",
+        "name": "invalidEnvironmentNeverFallsBackToAnotherRuntime",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.RecoveryApprovalIdentityTest",
+        "name": "missingConfigurationAndCredentialsFailClosed",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.RecoveryApprovalIdentityTest",
+        "name": "onlyCanonicalVerifiedProviderIdentityIsAccepted",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.RuntimeEventServiceBusRewireTest",
+        "name": "newWorldBusInstance_ingestsOntologySessionChangeEvent",
+        "state": "passed",
+        "seconds": "0.005",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.SessionChangeSubscriberMatchTest",
+        "name": "match_filtersByWorldAndTemplate",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.SkillsControllerIndexTest",
+        "name": "skillsIndex_excludesPerTemplateDecisionManualEntries",
+        "state": "passed",
+        "seconds": "0.016",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.TriggerEditorValidateTest",
+        "name": "markersForSnippet_integer_literal_in_wrapped_wire",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.TriggerEditorValidateTest",
+        "name": "inferTriggerEditorLive_event_type_external_is_bool",
+        "state": "passed",
+        "seconds": "0.241",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.TriggerEditorValidateTest",
+        "name": "validatePayload_bool_and_nonBool_both_return_status_and_returnType",
+        "state": "passed",
+        "seconds": "0.014",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.TriggerEditorValidateTest",
+        "name": "inferTriggerEditorLive_literal_100_is_not_bool",
+        "state": "passed",
+        "seconds": "0.008",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.TriggerEditorValidateTest",
+        "name": "inferTriggerEditorLive_trailing_semicolon_discards_to_unit_error",
+        "state": "passed",
+        "seconds": "0.007",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.TriggerEditorValidateTest",
+        "name": "issueBadgeTemplate_upstream_trigger_validates_as_bool",
+        "state": "passed",
+        "seconds": "0.008",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDesignDomainPayloadTest",
+        "name": "releasedWorldWithoutRevisionMetadataReportsUnknownNotUnreleased",
+        "state": "passed",
+        "seconds": "0.005",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDesignDomainPayloadTest",
+        "name": "legacySourceRevisionsAreNotComparedToNewContentRevisions",
+        "state": "passed",
+        "seconds": "0.004",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDesignDomainPayloadTest",
+        "name": "singleDomainHrEaiPayloadIdentifiesDefaultDomainAndOntologyCount",
+        "state": "passed",
+        "seconds": "0.006",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDesignDomainPayloadTest",
+        "name": "domainNavigationReturnsBoundedViewInsteadOfRejectingLargeDomain",
+        "state": "passed",
+        "seconds": "0.025",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDesignDomainPayloadTest",
+        "name": "payloadCountsOntologiesByLegacyModuleWithoutChangingDomainIdentity",
+        "state": "passed",
+        "seconds": "0.007",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDesignDomainPayloadTest",
+        "name": "warmSummaryKeepsCountsCachedButReleaseComparisonsFresh",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDesignDomainPayloadTest",
+        "name": "payloadTracksDraftStagingAndProductionRevisionPerDomain",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDesignDomainPayloadTest",
+        "name": "domainToolsAreAdvertisedForLlmAndUiUse",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDesignDomainPayloadTest",
+        "name": "mutationResponseResolvesUnrelatedDefinitionsAgainstFullCatalog",
+        "state": "passed",
+        "seconds": "0.004",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDisplayNamingTest",
+        "name": "resolveSessionSummary_usesNameHintWithoutLongGoalConcat",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDisplayNamingTest",
+        "name": "resolveDecisionDisplayName_prefersTemplateGoal",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDisplayNamingTest",
+        "name": "resolveNeedInputEventLabel_joinsSessionAndDecisionGoal",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDisplayNamingTest",
+        "name": "enrichWidgetWithContextTitle_addsWhenAbsent",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDisplayNamingTest",
+        "name": "resolveSessionSummary_prefersExplicitSessionSummary",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDisplayNamingTest",
+        "name": "enrichWidgetWithContextTitle_doesNotOverwriteExisting",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "disabledActionBlocksBothOwnershipCommits",
+        "state": "passed",
+        "seconds": "0.006",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "concurrentDomainCreationCannotExceedCapacity",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "ontologyMoveAcceptsAValidStronglyConnectedDomainComponent",
+        "state": "passed",
+        "seconds": "0.124",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "moveOntologyChangesOnlyOwnershipAndMovingToDefaultRemovesLegacyModule",
+        "state": "passed",
+        "seconds": "0.061",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "preparingOwnershipDoesNotMaterializeCatalogEvenWhenValidationFails",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "assignmentUsesRenamedDefaultModuleKey",
+        "state": "passed",
+        "seconds": "0.004",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "nonBooleanRulePredicatesBlockBothOwnershipCommits",
+        "state": "passed",
+        "seconds": "0.784",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "advancedModuleKeyRenameMigratesOwnedDefinitionsAndRejectsCollisions",
+        "state": "passed",
+        "seconds": "0.007",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "dedicatedMovePublishesOnlyAfterCommitAndOrdinaryMoveBackIsBlocked",
+        "state": "passed",
+        "seconds": "0.008",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "failedMoveCommitLeavesOriginalDefinitionAndDirtyState",
+        "state": "passed",
+        "seconds": "0.005",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "addMaterializesDefaultAndRenamePreservesStableModuleKey",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "actionBodyAndDecisionTypeErrorsBlockBothOwnershipTransactions",
+        "state": "passed",
+        "seconds": "0.417",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "duplicateDisplayNamesAreRejectedCaseInsensitively",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "danglingOntologyReferencesBlockMoveAndModuleRenameBeforeCommit",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "deletionChecksExplicitOwnershipEvenWithMissingOrStaleModule",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "domainOwningOntologiesCannotBeRemoved",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "twoHundredAndFirstDomainIsRejectedWithSplitWorldGuidance",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "targetCapacityAndCompilationErrorsRejectDedicatedMoveBeforeCommit",
+        "state": "passed",
+        "seconds": "0.009",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "invalidReverseFkBlocksBothOwnershipCommitsEvenWithoutArtifacts",
+        "state": "passed",
+        "seconds": "0.107",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "moduleAliasArtifactOwnersMustBecomeStableIdsBeforeNamespaceRename",
+        "state": "passed",
+        "seconds": "0.012",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "failedRenameCommitLeavesDefinitionsCatalogAndDirtyStateUnchanged",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "newDefinitionsReceiveValidatedCurrentDomainOwnership",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "emptyNonDefaultDomainCanBeRemovedButDefaultCannot",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "invalidActionPreconditionsBlockBothOwnershipCommits",
+        "state": "passed",
+        "seconds": "0.398",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "ruleAndHintDraftsSurviveCrossDomainMovesWithoutEvaluation",
+        "state": "passed",
+        "seconds": "0.528",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "validCrossDomainArtifactsSurviveMoveAndModuleRenameUnchanged",
+        "state": "passed",
+        "seconds": "0.516",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "customReverseRuleSurvivesMoveAndModuleRenameWithoutEvaluation",
+        "state": "passed",
+        "seconds": "0.858",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldDomainCrudTest",
+        "name": "ruleBindingsAndEmbeddedExpressionsAreValidatedBeforeEitherOwnershipCommit",
+        "state": "passed",
+        "seconds": "0.752",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEditorInferMarkerTest",
+        "name": "undefinedName_inWrappedExecutorBody_mapsMarkerToVisibleLine",
+        "state": "passed",
+        "seconds": "0.048",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEditorInferMarkerTest",
+        "name": "editorOffset_accountsForModuleHeaderAndActionStubs",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEntitirConfigurationRegressionTest",
+        "name": "configurationUiJson_loadsFromClasspath",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEntitirConfigurationRegressionTest",
+        "name": "persistedHostEvents_strippedFromApiValues",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEntitirConfigurationRegressionTest",
+        "name": "configurationUiJson_layoutStructure",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEntitirConfigurationRegressionTest",
+        "name": "configurationUiJson_layoutBindsCoverValuePaths",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEntitirConfigurationRegressionTest",
+        "name": "widgetPutShape_roundTripsToSettings",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEntitirConfigurationRegressionTest",
+        "name": "defaults_matchApplicationYmlNotJavaConstants",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEntitirConfigurationRegressionTest",
+        "name": "settingsFromValues_recordOrderMatchesToSettings",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEntitirConfigurationTest",
+        "name": "updateValues_appliesProfileAndPersists",
+        "state": "passed",
+        "seconds": "0.044",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEntitirConfigurationTest",
+        "name": "settingsFromValues_mapsConfidence",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEntitirConfigurationTest",
+        "name": "appManifest_configurationUiFromJsonResource",
+        "state": "passed",
+        "seconds": "0.008",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldEntitirConfigurationTest",
+        "name": "updateValues_rejectsOutOfRange",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldRecipeUiSyncTest",
+        "name": "attachEntityGraphRecipeCanvasPatch_emits_recipe_props",
+        "state": "passed",
+        "seconds": "0.004",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldRecoveryExportTest",
+        "name": "unavailableCatalogStillAllowsDraftExport",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldRecoveryExportTest",
+        "name": "exportCopiesServerDraftWithoutPersistenceOrReload",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldRecoveryExportTest",
+        "name": "catalogIsLabeledAndUnresolvedOwnershipDoesNotDiscardDraft",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldSessionNearNameMatchTest",
+        "name": "findCandidates_hrEasi_doesNotAutoMatch",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldSessionNearNameMatchTest",
+        "name": "levenshtein_hrEriVsHrEai_isOne",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldSessionNearNameMatchTest",
+        "name": "findNearNameMatches_hrEri_suggestsHrEai",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldSessionNearNameMatchTest",
+        "name": "findNearNameMatches_hrEasi_suggestsHrEai",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldSessionNearNameMatchTest",
+        "name": "findNearNameMatches_exactName_notIncluded",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldWriteConflictResponseTest",
+        "name": "unrelatedErrorsAreNotClassifiedAsConflicts",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.WorldWriteConflictResponseTest",
+        "name": "conflictsRequireReloadAndAreNotAutomaticallyRetryable",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.frontend.GraphNearestConnectorContractTest",
+        "name": "bothGraphsUseNearestRectangleConnectors",
+        "state": "passed",
+        "seconds": "0.01",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.frontend.LargeGraphCapacityGuardTest",
+        "name": "generatesDeterministicTenThousandOntologyFixture",
+        "state": "passed",
+        "seconds": "0.026",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.frontend.LargeGraphCapacityGuardTest",
+        "name": "rendererGuardsLayoutAndListDomWithExplicitBudgets",
+        "state": "passed",
+        "seconds": "0.003",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.frontend.LargeWorldPerformanceBaselineTest",
+        "name": "reportBoundedSingleModuleCompileBaseline",
+        "state": "passed",
+        "seconds": "0.474",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.frontend.LargeWorldPerformanceBaselineTest",
+        "name": "reportGraphPayloadAndDomainProjectionBaselines",
+        "state": "passed",
+        "seconds": "0.1",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.frontend.WidgetEsmParsesTest",
+        "name": "widgetEsmSourcesAreLoadable",
+        "state": "passed",
+        "seconds": "0.06",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.frontend.WidgetNoLocalCssTest",
+        "name": "widgetsDoNotShipLocalCss",
+        "state": "passed",
+        "seconds": "0.07",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.frontend.WidgetUrlResolvesTest",
+        "name": "allWidgetUrlsServeDeclaredRenderer",
+        "state": "passed",
+        "seconds": "0.01",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.frontend.WorldDomainEditorContractTest",
+        "name": "editorListsSelectsAddsRenamesAndRemovesDomains",
+        "state": "passed",
+        "seconds": "0.008",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.frontend.WorldListCreateContractTest",
+        "name": "enterOnNewWorldInputExplicitlyCreatesTheWorld",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.frontend.WorldNameEditorContractTest",
+        "name": "editorDisplaysAndRenamesTheCurrentWorldOnEnter",
+        "state": "passed",
+        "seconds": "0.01",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.EditorInferPerformanceTest",
+        "name": "print_onboarding_started_infer_timings",
+        "state": "passed",
+        "seconds": "0.098",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiFullChainPublishReproTest",
+        "name": "fullHrEaiChain_publish_compiles",
+        "state": "passed",
+        "seconds": "0.247",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test",
+        "name": "step01_hrEai_entity_resource_snapshot_unchanged",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test",
+        "name": "step02_module_world_preamble_has_system_and_world_modules",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test",
+        "name": "step03_split_parse_and_infer_hrEai_world_preamble",
+        "state": "passed",
+        "seconds": "0.407",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test",
+        "name": "step04_editor_snapshot_plus_system_has_duplicate_decision_types",
+        "state": "passed",
+        "seconds": "0.057",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test",
+        "name": "step05_normalize_upgrades_legacy_concat_preamble",
+        "state": "passed",
+        "seconds": "0.001",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test",
+        "name": "step06_system_module_cache_warms_without_world_db",
+        "state": "passed",
+        "seconds": "0.087",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test",
+        "name": "step07_build_in_memory_hrEai_world_from_outline_only",
+        "state": "passed",
+        "seconds": "0.002",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test",
+        "name": "step08_parsePreambleInto_populates_asf_from_built_world",
+        "state": "passed",
+        "seconds": "0.018",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test",
+        "name": "step09_inferEditor_issue_badge_executor_from_template",
+        "state": "passed",
+        "seconds": "0.027",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test",
+        "name": "step10_inferEditor_issue_badge_template_executor_code",
+        "state": "passed",
+        "seconds": "0.032",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP0Test",
+        "name": "step11_composeWorldPreamble_matches_built_world_preamble",
+        "state": "passed",
+        "seconds": "0.0",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP1Test",
+        "name": "built_hrEai_world_has_worldId_and_revision",
+        "state": "passed",
+        "seconds": "0.029",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP1Test",
+        "name": "updatePreamble_invalidates_cached_forest",
+        "state": "passed",
+        "seconds": "0.061",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP2OntologySyncTest",
+        "name": "worldSession_ontology_edit_updates_entityOutline_for_inferEditor",
+        "state": "passed",
+        "seconds": "0.015",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP2Test",
+        "name": "ontologyWorld_inferEditor_delegates_to_compile_service",
+        "state": "passed",
+        "seconds": "0.026",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP2Test",
+        "name": "issue_badge_executor_infer_via_runtime_slot",
+        "state": "passed",
+        "seconds": "0.022",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP3Test",
+        "name": "hrEai_entity_publishes_system_world_runtime",
+        "state": "passed",
+        "seconds": "0.06",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP4Test",
+        "name": "hrEai_published_has_exactly_three_asts",
+        "state": "passed",
+        "seconds": "0.028",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP4Test",
+        "name": "hrEai_execution_appends_request_scoped_ast_without_mutating_published",
+        "state": "passed",
+        "seconds": "0.031",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationP4Test",
+        "name": "hrEai_inferExecution_rebuilds_from_meta_when_no_published_handle",
+        "state": "passed",
+        "seconds": "0.033",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationPublishTest",
+        "name": "hrEai_publish_compiles_three_ast_with_full_runtime",
+        "state": "passed",
+        "seconds": "0.07",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationPublishTest",
+        "name": "hrEai_onboarding_started_p4_executor_onboards_sun_yifei",
+        "state": "passed",
+        "seconds": "0.075",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationPublishTest",
+        "name": "hrEai_staging_world_carries_published_forest_and_onboards_sun_yifei",
+        "state": "passed",
+        "seconds": "0.074",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationPublishTest",
+        "name": "publish_then_promote_leaves_production_executor_ready",
+        "state": "passed",
+        "seconds": "0.069",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationPublishTest",
+        "name": "hrEai_domain_forest_executes_published_onboarding_runtime",
+        "state": "passed",
+        "seconds": "0.163",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.HrEaiOutlineCompilationPublishTest",
+        "name": "hrEai_real_snapshot_and_runtime_pass_domain_shadow_compile_with_virtual_sets",
+        "state": "passed",
+        "seconds": "0.12",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.MultiDomainReleaseLifecycleTest",
+        "name": "multiDomainReleaseRestoresPromotesAndFallsBackToLegacy",
+        "state": "passed",
+        "seconds": "0.127",
+        "message": ""
+      },
+      {
+        "class": "org.twelve.entitir.worldapp.outline.VirtualSetPerformanceSimulationTest",
+        "name": "loadAndExecuteLocalAndCrossDomainVirtualSetExpressions",
+        "state": "passed",
+        "seconds": "0.219",
+        "message": ""
+      }
+    ]
+  }
+]

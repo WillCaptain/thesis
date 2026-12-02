@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "9f0a11f746903281a217574357fede5af25f75b4354292bcd731002c4f14b2bb",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4905,
+  "input_tokens" : 65,
+  "output_tokens" : 271,
+  "timestamp_utc" : "2026-11-24T11:21:28.458158Z",
+  "text" : "SELECT COUNT(*) FROM packchargeevent;"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "20370ef13670113ea2379f82c176c3b790617af6424c1d3913b733dbe0572071",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3036,
+  "input_tokens" : 95,
+  "output_tokens" : 45,
+  "timestamp_utc" : "2026-11-24T07:19:32.532496Z",
+  "text" : "SELECT EXISTS(SELECT 1 FROM batterypack WHERE rated_energy_kwh > 200.0)"
+}

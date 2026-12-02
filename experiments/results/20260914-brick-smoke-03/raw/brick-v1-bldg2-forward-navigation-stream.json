@@ -1,0 +1,211 @@
+{
+  "sample_id" : "brick-v1-bldg2-forward-navigation",
+  "mode" : "stream",
+  "result" : [ "http://buildsys.org/ontologies/bldg2#AC02", "http://buildsys.org/ontologies/bldg2#AC02", "http://buildsys.org/ontologies/bldg2#AC03", "http://buildsys.org/ontologies/bldg2#AC04", "http://buildsys.org/ontologies/bldg2#AC2", "http://buildsys.org/ontologies/bldg2#AC2", "http://buildsys.org/ontologies/bldg2#AC2", "http://buildsys.org/ontologies/bldg2#AC2", "http://buildsys.org/ontologies/bldg2#AC3", "http://buildsys.org/ontologies/bldg2#AC3", "http://buildsys.org/ontologies/bldg2#AC3", "http://buildsys.org/ontologies/bldg2#AC3", "http://buildsys.org/ontologies/bldg2#AC4", "http://buildsys.org/ontologies/bldg2#AC4", "http://buildsys.org/ontologies/bldg2#AC4", "http://buildsys.org/ontologies/bldg2#AC4", "http://buildsys.org/ontologies/bldg2#chiller", "http://buildsys.org/ontologies/bldg2#chiller", "http://buildsys.org/ontologies/bldg2#chiller", "http://buildsys.org/ontologies/bldg2#chiller", "http://buildsys.org/ontologies/bldg2#chiller", "http://buildsys.org/ontologies/bldg2#chiller", "http://buildsys.org/ontologies/bldg2#chiller" ],
+  "state" : "ok",
+  "eval_ns" : 2143277708,
+  "lowering_capture" : [ "SELECT * FROM point  /* materialize */", "SELECT * FROM equipment WHERE id = 1  /* findById */", "SELECT * FROM equipment WHERE id = 2  /* findById */", "SELECT * FROM equipment WHERE id = 3  /* findById */", "SELECT * FROM equipment WHERE id = 4  /* findById */", "SELECT * FROM equipment WHERE id = 5  /* findById */", "SELECT * FROM equipment WHERE id = 6  /* findById */", "SELECT * FROM equipment WHERE id = 7  /* findById */" ],
+  "completed_repository_reads" : [ {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findAll",
+    "table" : "point",
+    "rows_returned" : 23,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

@@ -1,0 +1,165 @@
+{
+  "captured_at_utc": "2026-10-06T04:10:34.306977+00:00",
+  "lock": "experiments/datasets/brick-1.4.4/sources.lock.json",
+  "all_match": true,
+  "files": [
+    {
+      "path": "datasets/brick-1.4.4/raw/Brick-1.4.4.ttl",
+      "exists": true,
+      "bytes": 1749633,
+      "sha256": "b65720b7b9b64c646745c689777e6138c0d59ce0088df0aeb78fbd444d04d8e7",
+      "lock_sha256": "b65720b7b9b64c646745c689777e6138c0d59ce0088df0aeb78fbd444d04d8e7",
+      "lock_bytes": 1749633,
+      "match": true,
+      "lock_etag": "\"68177d0f-1ab281\"",
+      "lock_license": "BSD-3-Clause",
+      "url": "https://brickschema.org/schema/1.4.4/Brick.ttl",
+      "role": "ontology"
+    },
+    {
+      "path": "datasets/brick-1.4.4/raw/Brick-1.4.3.ttl",
+      "exists": true,
+      "bytes": 1767990,
+      "sha256": "bff317821868628601d1d0780eab78f58fd66c28d545eb50fd28419fb25ef456",
+      "lock_sha256": "bff317821868628601d1d0780eab78f58fd66c28d545eb50fd28419fb25ef456",
+      "lock_bytes": 1767990,
+      "match": true,
+      "lock_etag": "\"68177d0f-1afa36\"",
+      "lock_license": "BSD-3-Clause",
+      "url": "https://brickschema.org/schema/1.4.3/Brick.ttl",
+      "role": "ontology"
+    },
+    {
+      "path": "datasets/brick-1.4.4/raw/Brick-1.4.2.ttl",
+      "exists": true,
+      "bytes": 1760685,
+      "sha256": "c4a9a35355da6be158123f5dced3a7ad0714d3a2cab51c6a80c4720c3c8d28f0",
+      "lock_sha256": "c4a9a35355da6be158123f5dced3a7ad0714d3a2cab51c6a80c4720c3c8d28f0",
+      "lock_bytes": 1760685,
+      "match": true,
+      "lock_etag": "\"68177d0f-1addad\"",
+      "lock_license": "BSD-3-Clause",
+      "url": "https://brickschema.org/schema/1.4.2/Brick.ttl",
+      "role": "ontology"
+    },
+    {
+      "path": "datasets/brick-1.4.4/raw/bldg1.ttl",
+      "exists": true,
+      "bytes": 29439,
+      "sha256": "7595e8fd5181af6e42ba6a906635b2124c94a0b444e09efa276c2231b393e95e",
+      "lock_sha256": "7595e8fd5181af6e42ba6a906635b2124c94a0b444e09efa276c2231b393e95e",
+      "lock_bytes": 29439,
+      "match": true,
+      "lock_etag": "\"68177d0f-72ff\"",
+      "lock_license": "NOASSERTION: model-specific license not yet verified",
+      "url": "https://brickschema.org/ttl/mortar/bldg1.ttl",
+      "role": "instance"
+    },
+    {
+      "path": "datasets/brick-1.4.4/raw/bldg2.ttl",
+      "exists": true,
+      "bytes": 27012,
+      "sha256": "fa307109d9c69b4dbfd5f9ecbf34fb4562288861d6e93085bd74ef0b9668f0b9",
+      "lock_sha256": "fa307109d9c69b4dbfd5f9ecbf34fb4562288861d6e93085bd74ef0b9668f0b9",
+      "lock_bytes": 27012,
+      "match": true,
+      "lock_etag": "\"68177d0f-6984\"",
+      "lock_license": "NOASSERTION: model-specific license not yet verified",
+      "url": "https://brickschema.org/ttl/mortar/bldg2.ttl",
+      "role": "instance"
+    },
+    {
+      "path": "datasets/brick-1.4.4/raw/bldg3.ttl",
+      "exists": true,
+      "bytes": 3707,
+      "sha256": "0a205fd23c0f51c9051ef6829a9fdfc369cfbfc89a331870c5d4eb2b0c1a7eee",
+      "lock_sha256": "0a205fd23c0f51c9051ef6829a9fdfc369cfbfc89a331870c5d4eb2b0c1a7eee",
+      "lock_bytes": 3707,
+      "match": true,
+      "lock_etag": "\"68177d0f-e7b\"",
+      "lock_license": "NOASSERTION: model-specific license not yet verified",
+      "url": "https://brickschema.org/ttl/mortar/bldg3.ttl",
+      "role": "instance"
+    },
+    {
+      "path": "datasets/brick-1.4.4/raw/Brick-LICENSE",
+      "exists": true,
+      "bytes": 1534,
+      "sha256": "3f4d165cc1c2b234d4bca6462971cb318ef525961cc688b3280a96b2fde932af",
+      "lock_sha256": "3f4d165cc1c2b234d4bca6462971cb318ef525961cc688b3280a96b2fde932af",
+      "lock_bytes": 1534,
+      "match": true,
+      "lock_etag": "\"99766ee557fac5cb04e2f25ce681b1fa450f827e25dfbf4db6d52d71df139228\"",
+      "lock_license": "BSD-3-Clause",
+      "url": "https://raw.githubusercontent.com/BrickSchema/Brick/v1.4.4/LICENSE",
+      "role": "license"
+    }
+  ],
+  "live_etag_vs_lock": [
+    {
+      "url": "https://brickschema.org/schema/1.4.4/Brick.ttl",
+      "lock_etag": "\"68177d0f-1ab281\"",
+      "live_etag": "\"68177d0f-1ab281\"",
+      "live_status": 200,
+      "etag_match": true,
+      "live_last_modified": "Sun, 04 May 2025 14:43:27 GMT",
+      "lock_last_modified": "Sun, 04 May 2025 14:43:27 GMT"
+    },
+    {
+      "url": "https://brickschema.org/schema/1.4.3/Brick.ttl",
+      "lock_etag": "\"68177d0f-1afa36\"",
+      "live_etag": "\"68177d0f-1afa36\"",
+      "live_status": 200,
+      "etag_match": true,
+      "live_last_modified": "Sun, 04 May 2025 14:43:27 GMT",
+      "lock_last_modified": "Sun, 04 May 2025 14:43:27 GMT"
+    },
+    {
+      "url": "https://brickschema.org/schema/1.4.2/Brick.ttl",
+      "lock_etag": "\"68177d0f-1addad\"",
+      "live_etag": "\"68177d0f-1addad\"",
+      "live_status": 200,
+      "etag_match": true,
+      "live_last_modified": "Sun, 04 May 2025 14:43:27 GMT",
+      "lock_last_modified": "Sun, 04 May 2025 14:43:27 GMT"
+    },
+    {
+      "url": "https://brickschema.org/ttl/mortar/bldg1.ttl",
+      "lock_etag": "\"68177d0f-72ff\"",
+      "live_etag": "\"68177d0f-72ff\"",
+      "live_status": 200,
+      "etag_match": true,
+      "live_last_modified": "Sun, 04 May 2025 14:43:27 GMT",
+      "lock_last_modified": "Sun, 04 May 2025 14:43:27 GMT"
+    },
+    {
+      "url": "https://brickschema.org/ttl/mortar/bldg2.ttl",
+      "lock_etag": "\"68177d0f-6984\"",
+      "live_etag": "\"68177d0f-6984\"",
+      "live_status": 200,
+      "etag_match": true,
+      "live_last_modified": "Sun, 04 May 2025 14:43:27 GMT",
+      "lock_last_modified": "Sun, 04 May 2025 14:43:27 GMT"
+    },
+    {
+      "url": "https://brickschema.org/ttl/mortar/bldg3.ttl",
+      "lock_etag": "\"68177d0f-e7b\"",
+      "live_etag": "\"68177d0f-e7b\"",
+      "live_status": 200,
+      "etag_match": true,
+      "live_last_modified": "Sun, 04 May 2025 14:43:27 GMT",
+      "lock_last_modified": "Sun, 04 May 2025 14:43:27 GMT"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BrickSchema/Brick/v1.4.4/LICENSE",
+      "lock_etag": "\"99766ee557fac5cb04e2f25ce681b1fa450f827e25dfbf4db6d52d71df139228\"",
+      "live_etag": "\"99766ee557fac5cb04e2f25ce681b1fa450f827e25dfbf4db6d52d71df139228\"",
+      "live_status": 200,
+      "etag_match": true,
+      "live_last_modified": null,
+      "lock_last_modified": null
+    }
+  ],
+  "bytes_overwritten": false,
+  "live_world_writes": false
+}

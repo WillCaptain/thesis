@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "bb240e3a082ec0b5b59fc632fbe040ebf1b3c1eae14adf70deb8416d4b4c3bc9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 11225,
+  "input_tokens" : 844,
+  "output_tokens" : 416,
+  "timestamp_utc" : "2026-11-24T08:30:45.849493Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Gallipoli campaign (unverified: no supporting chunks were retrieved; the discoverer is likely Henry Moseley, based on background knowledge rather than the VirtualSet)\"}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d4c69ea19e6e1cb8bdd57d22d38ca3c0d176d3cec27f20e3893ad556fba26cc6",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8706,
+  "input_tokens" : 894,
+  "output_tokens" : 501,
+  "timestamp_utc" : "2026-11-24T08:30:54.590746Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Bankim Chandra Chattopadhyay\\\") && c.content.contains(\\\"brother\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Sanjib Chandra Chattopadhyay\\\") || c.content.contains(\\\"Sanjeev Chandra Chattopadhyay\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Bankim Chandra Chattopadhyay\\\") || d.title.contains(\\\"Sanjib Chandra\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

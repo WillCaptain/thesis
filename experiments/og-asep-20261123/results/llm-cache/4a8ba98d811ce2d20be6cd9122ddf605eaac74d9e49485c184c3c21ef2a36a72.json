@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4a8ba98d811ce2d20be6cd9122ddf605eaac74d9e49485c184c3c21ef2a36a72",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 300,
+  "latency_ms" : 7645,
+  "input_tokens" : 13499,
+  "output_tokens" : 28,
+  "timestamp_utc" : "2026-11-24T07:25:44.836989Z",
+  "text" : "materialConsumptions.group_by(c -> c.bind_process_step).count()"
+}

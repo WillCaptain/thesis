@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "95f72c189d1592107395abaec318022a6bb0bc056cbee2e491606448464b7f6e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5560,
+  "input_tokens" : 131,
+  "output_tokens" : 260,
+  "timestamp_utc" : "2026-11-24T11:19:24.641968Z",
+  "text" : "packUsageProfiles.filter(u -> u.pack().packRecallCases().exists() && u.pack().packChargeEvents().exists()).avg(u -> u.mileage_km)"
+}

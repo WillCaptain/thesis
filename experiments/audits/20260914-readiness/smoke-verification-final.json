@@ -1,0 +1,52 @@
+{
+  "runs": [
+    {
+      "run_id": "20260914-brick-smoke-03",
+      "samples": 24,
+      "verified": true
+    },
+    {
+      "run_id": "20260914-brick-smoke-04",
+      "samples": 24,
+      "verified": true
+    }
+  ],
+  "corruption_tests": [
+    {
+      "case": "changed_sample_checksum",
+      "detected": true,
+      "reason": "Checksum mismatch: samples.jsonl"
+    },
+    {
+      "case": "missing_manifest",
+      "detected": true,
+      "reason": "Missing files: {'manifest.yaml'}"
+    },
+    {
+      "case": "missing_sample",
+      "detected": true,
+      "reason": "Missing, duplicate or extra sample"
+    },
+    {
+      "case": "duplicate_sample",
+      "detected": true,
+      "reason": "Missing, duplicate or extra sample"
+    },
+    {
+      "case": "wrong_denominator",
+      "detected": true,
+      "reason": "Summary/denominator mismatch"
+    },
+    {
+      "case": "fabricated_classification",
+      "detected": true,
+      "reason": "Incorrect outcome classification"
+    },
+    {
+      "case": "raw_result_mismatch",
+      "detected": true,
+      "reason": "Raw result/sample mismatch"
+    }
+  ],
+  "same_seed_same_samples_classification_denotation_paths": true
+}

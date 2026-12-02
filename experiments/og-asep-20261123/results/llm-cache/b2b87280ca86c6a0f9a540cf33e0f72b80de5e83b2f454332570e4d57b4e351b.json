@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b2b87280ca86c6a0f9a540cf33e0f72b80de5e83b2f454332570e4d57b4e351b",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9872,
+  "input_tokens" : 2496,
+  "output_tokens" : 497,
+  "timestamp_utc" : "2026-11-24T08:33:27.000973Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:01238\",\"p:01241\"],\"answer\":\"1905 (unverified for the state level: the only wettest-year evidence found is the University of Arizona station record, 24.17 in, and no statewide Arizona record was retrieved)\"}"
+}

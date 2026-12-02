@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "dee1d4e2b0c2703f650df743703de9a18e89adf7d2e082a6302d7efc5604bdac",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10117,
+  "input_tokens" : 956,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:40:00.883792Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Erwin\\\") || d.summary.contains(\\\"Speckler\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Last Glacial\\\") && c.content.contains(\\\"lowered\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:03782\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l"
+}

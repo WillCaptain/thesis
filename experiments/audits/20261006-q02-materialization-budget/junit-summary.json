@@ -1,0 +1,29 @@
+{
+  "captured_at_utc": "2026-10-06T09:17:05Z",
+  "entitir_commit": "41c8f471c92f14f1fc1a5fb11cada1dbeca8358b",
+  "module": "ontology",
+  "suites": [
+    {
+      "name": "MaterializationBudgetContractTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "BrickRq2ResourceBoundPilotTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "EvalFilterSelectionTest",
+      "result": "pass"
+    },
+    {
+      "name": "OntologyWorldTest overflow pair",
+      "result": "pass"
+    }
+  ]
+}

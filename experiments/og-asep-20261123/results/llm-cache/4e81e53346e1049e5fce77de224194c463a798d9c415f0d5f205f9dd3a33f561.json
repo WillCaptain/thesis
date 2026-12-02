@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4e81e53346e1049e5fce77de224194c463a798d9c415f0d5f205f9dd3a33f561",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 1978,
+  "input_tokens" : 75,
+  "output_tokens" : 31,
+  "timestamp_utc" : "2026-11-24T10:55:06.369991Z",
+  "text" : "SELECT AVG(max_temperature_spread_c) FROM packchargeevent;"
+}

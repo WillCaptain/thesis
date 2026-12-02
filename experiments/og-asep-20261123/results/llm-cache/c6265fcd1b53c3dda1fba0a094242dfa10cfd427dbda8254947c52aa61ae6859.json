@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c6265fcd1b53c3dda1fba0a094242dfa10cfd427dbda8254947c52aa61ae6859",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3507,
+  "input_tokens" : 85,
+  "output_tokens" : 49,
+  "timestamp_utc" : "2026-11-24T07:19:08.544882Z",
+  "text" : "SELECT consumption_stage AS key, COUNT(*) AS cnt FROM materialconsumption GROUP BY consumption_stage"
+}

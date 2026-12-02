@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "578535ba330c5dd51e49cac4430c88d34dbc91d5e8923c1b44d021a7efa4d2b6",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5406,
+  "input_tokens" : 115,
+  "output_tokens" : 31,
+  "timestamp_utc" : "2026-11-24T10:54:40.448680Z",
+  "text" : "cellUsageProfiles.avg(x -> x.equivalent_full_cycles)"
+}

@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg2-ordered-window",
+  "mode" : "normal",
+  "result" : [ "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC02.Return_Air_Temp", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC03.Outside_Air_Temp", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC04.Outside_Air_Temp" ],
+  "state" : "ok",
+  "eval_ns" : 2332317959,
+  "lowering_capture" : [ "SELECT iri FROM point ORDER BY (iri IS NULL OR iri = '') ASC, iri ASC LIMIT 3 OFFSET 1" ],
+  "completed_repository_reads" : [ {
+    "method" : "selectProjectedScalars",
+    "table" : "point",
+    "rows_returned" : 3,
+    "where" : "",
+    "order" : " ORDER BY (iri IS NULL OR iri = '') ASC, iri ASC",
+    "limit" : 3,
+    "offset" : 1
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

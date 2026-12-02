@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "cee17ae66c563a3700ba13240bcf8d63904cb9c8574c956c42b8c14a358acd69",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 6075,
+  "input_tokens" : 91,
+  "output_tokens" : 48,
+  "timestamp_utc" : "2026-11-24T11:18:13.015708Z",
+  "text" : "SELECT line_code FROM productionline ORDER BY (assembly_route IS NULL), assembly_route ASC LIMIT 2"
+}

@@ -1,0 +1,5 @@
+{
+  "artifacts" : [ "e4a-tbox-mutations.jsonl", "e4a-gate-failure-injection.jsonl", "e4b-atomic-generation-faults.jsonl", "summary.json" ],
+  "track" : "E4-RQ4",
+  "run_utc" : "2026-11-23T03:05:41.274321Z"
+}

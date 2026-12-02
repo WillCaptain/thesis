@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "22656005c6807f5acf7eca547ea1100033084357992c182ee978fe52e34e59af",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3280,
+  "input_tokens" : 14748,
+  "output_tokens" : 192,
+  "timestamp_utc" : "2026-11-24T11:27:32.450056Z",
+  "text" : "The legacy `material_lot().material_spec().material_category == \"LFP_CATHODE\"` no longer exists. MaterialLot now has `spec_definition()->MaterialSpec`, and MaterialSpec has no `material_category` but does have `chemistry_family`. The nearest equivalent is `chemistry_family`, which most likely holds the \"LFP_CATHODE\" classification, so I mapped the comparison to it.\n\nmaterialConsumptions.filter(mc -> mc.material_lot().spec_definition().chemistry_family == \"LFP_CATHODE\").count()"
+}

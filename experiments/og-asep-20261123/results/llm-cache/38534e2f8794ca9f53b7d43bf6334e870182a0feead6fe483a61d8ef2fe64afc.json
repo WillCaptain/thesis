@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "38534e2f8794ca9f53b7d43bf6334e870182a0feead6fe483a61d8ef2fe64afc",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3387,
+  "input_tokens" : 87,
+  "output_tokens" : 118,
+  "timestamp_utc" : "2026-11-24T07:20:25.454925Z",
+  "text" : "SELECT DISTINCT s.supplier_code FROM materiallot m JOIN supplier s ON m.supplier_id = s.id WHERE m.iqc_status = 'PASS';"
+}

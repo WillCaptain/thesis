@@ -1,0 +1,88 @@
+\begin{tikzpicture}[
+  x=1mm, y=1mm,
+  font=\scriptsize,
+  bar gcp/.style={fill=black!70, draw=black!80},
+  bar base/.style={fill=black!22, draw=black!45},
+  axis/.style={thick, black!70},
+  ticklab/.style={font=\scriptsize\ttfamily, align=right},
+  note/.style={font=\scriptsize, text=black!70},
+  legtxt/.style={font=\scriptsize},
+  pct/.style={font=\tiny}
+]
+\fill[bar gcp] (0,22.2) rectangle (5,23.6);
+\node[legtxt, anchor=west] at (5.8,22.9) {GCP};
+\fill[bar base] (22,22.2) rectangle (27,23.6);
+\node[legtxt, anchor=west] at (27.8,22.9) {Codestral Q\&A};
+
+\draw[axis] (0,21.2) -- (0,-2.2);
+\draw[axis] (0,-2.2) -- (90,-2.2);
+\foreach \p/\x in {0/0,25/22.5,50/45,75/67.5,100/90} {
+  \draw[black!35] (\x,-2.2) -- ++(0,-0.4);
+  \node[note, anchor=north] at (\x,-2.85) {\p\%};
+}
+\node[note, anchor=north] at (45,-5.4)
+  {exact-match rate on all 513 TypeEvalPy micro-benchmark fact IDs};
+
+% Total 100/94.54 → 90 / 85.1
+\node[ticklab, anchor=east] at (-2,19.0) {Total (513)};
+\fill[bar gcp] (0,19.12) rectangle (90,20.05);
+\fill[bar base] (0,17.95) rectangle (85.1,18.88);
+\node[pct,anchor=west,text=black!75] at (90.8,19.58) {100\%};
+\node[pct,anchor=west,text=black!55] at (85.9,18.42) {94.5\%};
+
+% assignments 91.46 → 82.3
+\node[ticklab, anchor=east] at (-2,16.5) {assignments};
+\fill[bar gcp] (0,16.62) rectangle (90,17.55);
+\fill[bar base] (0,15.45) rectangle (82.3,16.38);
+\node[pct,anchor=west,text=black!75] at (90.8,17.08) {100\%};
+\node[pct,anchor=west,text=black!55] at (83.1,15.92) {91\%};
+
+% direct_calls 83.33 → 75.0
+\node[ticklab, anchor=east] at (-2,14.0) {direct\_calls};
+\fill[bar gcp] (0,14.12) rectangle (90,15.05);
+\fill[bar base] (0,12.95) rectangle (75.0,13.88);
+\node[pct,anchor=west,text=black!75] at (90.8,14.58) {100\%};
+\node[pct,anchor=west,text=black!55] at (75.8,13.42) {83\%};
+
+% functions 94.59 → 85.1
+\node[ticklab, anchor=east] at (-2,11.5) {functions};
+\fill[bar gcp] (0,11.62) rectangle (90,12.55);
+\fill[bar base] (0,10.45) rectangle (85.1,11.38);
+\node[pct,anchor=west,text=black!75] at (90.8,12.08) {100\%};
+\node[pct,anchor=west,text=black!55] at (85.9,10.92) {95\%};
+
+% lambdas 100
+\node[ticklab, anchor=east] at (-2,9.0) {lambdas};
+\fill[bar gcp] (0,9.12) rectangle (90,10.05);
+\fill[bar base] (0,7.95) rectangle (90,8.88);
+\node[pct,anchor=west,text=black!75] at (90.8,9.58) {100\%};
+\node[pct,anchor=west,text=black!55] at (90.8,8.42) {100\%};
+
+% lists 96.67 → 87.0
+\node[ticklab, anchor=east] at (-2,6.5) {lists};
+\fill[bar gcp] (0,6.62) rectangle (90,7.55);
+\fill[bar base] (0,5.45) rectangle (87.0,6.38);
+\node[pct,anchor=west,text=black!75] at (90.8,7.08) {100\%};
+\node[pct,anchor=west,text=black!55] at (87.8,5.92) {97\%};
+
+% dicts 98.15 → 88.3
+\node[ticklab, anchor=east] at (-2,4.0) {dicts};
+\fill[bar gcp] (0,4.12) rectangle (90,5.05);
+\fill[bar base] (0,2.95) rectangle (88.3,3.88);
+\node[pct,anchor=west,text=black!75] at (90.8,4.58) {100\%};
+\node[pct,anchor=west,text=black!55] at (89.1,3.42) {98\%};
+
+% returns 88.37 → 79.5
+\node[ticklab, anchor=east] at (-2,1.5) {returns};
+\fill[bar gcp] (0,1.62) rectangle (90,2.55);
+\fill[bar base] (0,0.45) rectangle (79.5,1.38);
+\node[pct,anchor=west,text=black!75] at (90.8,2.08) {100\%};
+\node[pct,anchor=west,text=black!55] at (80.3,0.92) {88\%};
+
+% classes 95.20 → 85.7
+\node[ticklab, anchor=east] at (-2,-1.0) {classes};
+\fill[bar gcp] (0,-0.88) rectangle (90,0.05);
+\fill[bar base] (0,-2.05) rectangle (85.7,-1.12);
+\node[pct,anchor=west,text=black!75] at (90.8,-0.42) {100\%};
+\node[pct,anchor=west,text=black!55] at (86.5,-1.58) {95\%};
+\end{tikzpicture}

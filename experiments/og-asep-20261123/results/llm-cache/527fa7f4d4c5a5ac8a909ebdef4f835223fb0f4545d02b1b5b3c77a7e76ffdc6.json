@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "527fa7f4d4c5a5ac8a909ebdef4f835223fb0f4545d02b1b5b3c77a7e76ffdc6",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6886,
+  "input_tokens" : 449,
+  "output_tokens" : 347,
+  "timestamp_utc" : "2026-11-24T08:46:03.495813Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Southeast Library\\\") && c.content.contains(\\\"designed\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Southeast Library\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:06291\\\" || c.document().doc_key == \\\"doc:02675\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}\n```"
+}

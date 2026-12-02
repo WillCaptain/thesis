@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "722109ad4cfb66db377f777262186b79ffb8982e42b6822d0c83196deca1a0d2",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 6968,
+  "input_tokens" : 105,
+  "output_tokens" : 82,
+  "timestamp_utc" : "2026-11-24T11:21:14.608176Z",
+  "text" : "SELECT bp.pack_sn FROM batterypack bp JOIN packusageprofile pu ON pu.pack_id = bp.id ORDER BY pu.max_cell_voltage_spread_mv DESC LIMIT 1"
+}

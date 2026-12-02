@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "63beb74060f5b41cafb2317c29f29e044b347affef0ea8b663f5e57304e2b2f8",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10822,
+  "input_tokens" : 483,
+  "output_tokens" : 463,
+  "timestamp_utc" : "2026-11-24T08:36:13.653790Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.doc_key == \\\"doc:04634\\\" || d.doc_key == \\\"doc:05921\\\").take(4).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Phú Lương\\\") && c.content.contains(\\\"Lâm Đồng\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Zone 5\\\") && c.content.contains(\\\"Military Museum\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

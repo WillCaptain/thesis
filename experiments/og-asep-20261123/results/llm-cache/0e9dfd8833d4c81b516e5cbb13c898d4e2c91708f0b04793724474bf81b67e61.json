@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0e9dfd8833d4c81b516e5cbb13c898d4e2c91708f0b04793724474bf81b67e61",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 4461,
+  "input_tokens" : 15650,
+  "output_tokens" : 302,
+  "timestamp_utc" : "2026-11-24T10:55:26.944977Z",
+  "text" : "Legacy `packAssemblyRecords` had a `pack()` edge. In the updated schema, `packAssemblyRecords` only has `cell()` and `equipment()` edges, so the pack is reached through the cell: `r.cell().pack().pack_sn`.\n\nThe pack-level record for a pack is now `packAssemblyProcessRecords`, which does have `pack()`. But `packAssemblyRecords` is the cell-level entity and still exists, so the semantics are best preserved by traversing through the cell, keeping the same entity and count.\n\nThe two candidates differ in meaning. Counting cell-level assembly records for the pack matches the legacy entity name, while `packAssemblyProcessRecords` is a different entity with different fields. I keep the original entity and route through the cell.\n\npackAssemblyRecords.filter(r -> r.cell().pack().pack_sn == \"PACK-2026-00001\").count()"
+}

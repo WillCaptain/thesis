@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d54c7a1efeade9e5f919659a3c092b4f1ef1cad02222a577de9ff34f4c9f35bb",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7407,
+  "input_tokens" : 1904,
+  "output_tokens" : 389,
+  "timestamp_utc" : "2026-11-24T08:38:01.372811Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:01627\"],\"answer\":\"About a decade after the 1973 oil crisis (roughly 1983), following the 1981 voluntary export restraints. Only Nissan's assembly-plant timing is supported by the retrieved passage; the HPD ARX-03 and Scion links were not verified.\"}"
+}

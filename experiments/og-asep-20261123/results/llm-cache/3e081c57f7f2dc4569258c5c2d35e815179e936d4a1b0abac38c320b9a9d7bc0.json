@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3e081c57f7f2dc4569258c5c2d35e815179e936d4a1b0abac38c320b9a9d7bc0",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7935,
+  "input_tokens" : 748,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:46:37.388101Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Phommathat\\\") || d.title.contains(\\\"Mekong\\\") || d.title.contains(\\\"Laos\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Mekong\\\") && c.content.contains(\\\"Portuguese\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"expel"
+}

@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="'Source Han Serif SC','Noto Serif CJK SC','SimSun',serif">
+  <style>
+    .title{font-size:17.5px;font-weight:700;fill:#1f2937}
+    .sub{font-size:11.5px;fill:#4b5563}
+    .ph{font-size:13.5px;font-weight:700;fill:#1e3a8a}
+    .lbl{font-size:10.5px;fill:#1f2937}
+    .lbl-b{font-size:10.5px;font-weight:700;fill:#1f2937}
+    .val{font-size:10px;font-weight:700}
+    .axis{font-size:10px;fill:#6b7280}
+    .note{font-size:10.5px;fill:#374151}
+  </style>
+
+  <rect width="1000" height="560" fill="#ffffff"/>
+  <text x="500" y="27" text-anchor="middle" class="title">图 9-1　公开多跳基准（MultiHop-RAG 与 MuSiQue）检索/问答突破及纯层级树垄断陷阱（Track E2-D）</text>
+  <text x="500" y="46" text-anchor="middle" class="sub">索引期 0 次 LLM 调用 · 轻量 109M bge-base-en-v1.5 嵌入 · 统一 deepseek-v4.1-flash-1017 阅读器（共 3,255 题 / 54,643 实体）</text>
+
+  <!-- Legend -->
+  <rect x="210" y="56" width="14" height="10" rx="2" fill="#245b8a"/>
+  <text x="230" y="65" class="lbl">主检索指标（FactHits@10 / Recall@5）</text>
+  <rect x="445" y="56" width="14" height="10" rx="2" fill="#2d7253"/>
+  <text x="465" y="65" class="lbl">端到端问答指标（QA Acc / QA F1）</text>
+  <rect x="655" y="56" width="14" height="10" rx="2" fill="#b81e1e"/>
+  <text x="675" y="65" class="lbl">纯层级树垄断退化（M2 &lt; M1）</text>
+
+  <!-- PANEL A: MultiHop-RAG -->
+  <rect x="22" y="78" width="468" height="418" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="256" y="101" text-anchor="middle" class="ph">(a) MultiHop-RAG 全量评测（n = 2,255 题）</text>
+
+  <line x1="190" y1="118" x2="190" y2="452" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="257.5" y1="118" x2="257.5" y2="452" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="325" y1="118" x2="325" y2="452" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="392.5" y1="118" x2="392.5" y2="452" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="460" y1="118" x2="460" y2="452" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="190" y="468" text-anchor="middle" class="axis">0%</text>
+  <text x="257.5" y="468" text-anchor="middle" class="axis">25%</text>
+  <text x="325" y="468" text-anchor="middle" class="axis">50%</text>
+  <text x="392.5" y="468" text-anchor="middle" class="axis">75%</text>
+  <text x="460" y="468" text-anchor="middle" class="axis">100%</text>
+
+  <rect x="30" y="122" width="450" height="62" rx="5" fill="#fff5f5" stroke="#fca5a5" stroke-dasharray="4,2"/>
+  <text x="184" y="141" text-anchor="end" class="lbl">M1 扁平向量 (AllDocs@10)</text>
+  <rect x="190" y="130" width="100.0" height="13" rx="2" fill="#64748b"/>
+  <text x="295" y="141" class="val" fill="#475569">37.03%</text>
+
+  <text x="184" y="164" text-anchor="end" class="lbl-b" fill="#b81e1e">M2 纯树层级 (AllDocs@10)</text>
+  <rect x="190" y="153" width="61.2" height="13" rx="2" fill="#b81e1e"/>
+  <text x="256" y="164" class="val" fill="#b81e1e">22.66%（树垄断陷阱 -14.37 pp）</text>
+
+  <text x="184" y="209" text-anchor="end" class="lbl">COLM'24 官方最佳</text>
+  <rect x="190" y="198" width="201.6" height="14" rx="2" fill="#94a3b8"/>
+  <text x="396" y="209" class="val" fill="#475569">74.67%</text>
+
+  <text x="184" y="250" text-anchor="end" class="lbl">M1 扁平向量（同模型）</text>
+  <rect x="190" y="236" width="207.6" height="13" rx="2" fill="#64748b"/>
+  <text x="402" y="247" class="val" fill="#334155">76.90%</text>
+  <rect x="190" y="251" width="158.2" height="13" rx="2" fill="#86efac"/>
+  <text x="353" y="262" class="val" fill="#166534">58.58% QA</text>
+
+  <text x="184" y="298" text-anchor="end" class="lbl">ACL'25 QD+RR (18.9s)</text>
+  <rect x="190" y="287" width="235.4" height="14" rx="2" fill="#94a3b8"/>
+  <text x="429" y="298" class="val" fill="#475569">87.20%</text>
+
+  <text x="184" y="340" text-anchor="end" class="lbl-b">OG-ASEP Light (0 LLM, 7ms)</text>
+  <rect x="190" y="326" width="239.4" height="13" rx="2" fill="#3b82f6"/>
+  <text x="433" y="337" class="val" fill="#1d4ed8">88.65%</text>
+  <rect x="190" y="341" width="209.8" height="13" rx="2" fill="#34d399"/>
+  <text x="404" y="352" class="val" fill="#065f46">77.69% QA</text>
+
+  <text x="184" y="388" text-anchor="end" class="lbl-b">OG-ASEP Heavy (动态 v2)</text>
+  <rect x="190" y="374" width="252.2" height="13" rx="2" fill="#245b8a"/>
+  <text x="445" y="385" class="val" fill="#1e3a8a">93.39%</text>
+  <rect x="190" y="389" width="228.0" height="13" rx="2" fill="#2d7253"/>
+  <text x="422" y="400" class="val" fill="#14532d">84.43% QA</text>
+
+  <text x="184" y="434" text-anchor="end" class="lbl-b" fill="#1e3a8a">OG-ASEP Dual（RRF/自适应）</text>
+  <rect x="190" y="420" width="259.3" height="13" rx="2" fill="#1e3a8a"/>
+  <text x="451" y="431" class="val" fill="#1e3a8a">96.05%</text>
+  <rect x="190" y="435" width="230.5" height="13" rx="2" fill="#15803d"/>
+  <text x="424" y="446" class="val" fill="#14532d">85.37% (+26.8)</text>
+
+  <text x="256" y="486" text-anchor="middle" class="note">注：0 LLM Light (7ms) 即超越 18.9s 的 ACL'25 QD+RR；Dual 较同模型 M1 提升 +26.79 pp</text>
+
+  <!-- PANEL B: MuSiQue -->
+  <rect x="510" y="78" width="468" height="418" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="744" y="101" text-anchor="middle" class="ph">(b) HippoRAG Official MuSiQue 全量评测（n = 1,000 题）</text>
+
+  <line x1="685" y1="118" x2="685" y2="452" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="750" y1="118" x2="750" y2="452" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="815" y1="118" x2="815" y2="452" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="880" y1="118" x2="880" y2="452" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="945" y1="118" x2="945" y2="452" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="685" y="468" text-anchor="middle" class="axis">0%</text>
+  <text x="750" y="468" text-anchor="middle" class="axis">25%</text>
+  <text x="815" y="468" text-anchor="middle" class="axis">50%</text>
+  <text x="880" y="468" text-anchor="middle" class="axis">75%</text>
+  <text x="945" y="468" text-anchor="middle" class="axis">100%</text>
+
+  <text x="679" y="139" text-anchor="end" class="lbl-b" fill="#b81e1e">M2 纯树层级本体</text>
+  <rect x="685" y="128" width="138.6" height="13" rx="2" fill="#b81e1e"/>
+  <text x="828" y="139" class="val" fill="#b81e1e">53.32% (-1.75 pp)</text>
+
+  <text x="679" y="172" text-anchor="end" class="lbl">HippoRAG (NeurIPS'24)</text>
+  <rect x="685" y="161" width="141.4" height="13" rx="2" fill="#94a3b8"/>
+  <text x="831" y="172" class="val" fill="#475569">54.40%</text>
+
+  <text x="679" y="210" text-anchor="end" class="lbl">M1 扁平向量（同模型）</text>
+  <rect x="685" y="196" width="143.2" height="12" rx="2" fill="#64748b"/>
+  <text x="833" y="206" class="val" fill="#334155">55.07%</text>
+  <rect x="685" y="210" width="110.0" height="12" rx="2" fill="#86efac"/>
+  <text x="800" y="220" class="val" fill="#166534">42.32% F1</text>
+
+  <text x="679" y="254" text-anchor="end" class="lbl-b">OG-ASEP Light (0 LLM, 8ms)</text>
+  <rect x="685" y="240" width="150.7" height="12" rx="2" fill="#3b82f6"/>
+  <text x="840" y="250" class="val" fill="#1d4ed8">57.95%</text>
+  <rect x="685" y="254" width="118.0" height="12" rx="2" fill="#34d399"/>
+  <text x="808" y="264" class="val" fill="#065f46">45.37% F1</text>
+
+  <text x="679" y="298" text-anchor="end" class="lbl">IRCoT + HippoRAG</text>
+  <rect x="685" y="284" width="155.7" height="12" rx="2" fill="#94a3b8"/>
+  <text x="845" y="294" class="val" fill="#475569">59.90%</text>
+  <rect x="685" y="298" width="117.8" height="12" rx="2" fill="#cbd5e1"/>
+  <text x="808" y="308" class="val" fill="#475569">45.30% F1</text>
+
+  <text x="679" y="342" text-anchor="end" class="lbl">HippoRAG 2 (ICML'25, 7B)</text>
+  <rect x="685" y="328" width="194.2" height="12" rx="2" fill="#94a3b8"/>
+  <text x="884" y="338" class="val" fill="#475569">74.70%</text>
+  <rect x="685" y="342" width="126.4" height="12" rx="2" fill="#cbd5e1"/>
+  <text x="816" y="352" class="val" fill="#475569">48.60% F1</text>
+
+  <text x="679" y="386" text-anchor="end" class="lbl">SemFlowRAG (EMNLP'26, 7B)</text>
+  <rect x="685" y="372" width="195.5" height="12" rx="2" fill="#94a3b8"/>
+  <text x="885" y="382" class="val" fill="#475569">75.20%</text>
+  <rect x="685" y="386" width="133.6" height="12" rx="2" fill="#cbd5e1"/>
+  <text x="823" y="396" class="val" fill="#475569">51.40% F1</text>
+
+  <text x="679" y="432" text-anchor="end" class="lbl-b" fill="#1e3a8a">OG-ASEP Heavy（动态 v2）</text>
+  <rect x="685" y="418" width="213.8" height="13" rx="2" fill="#1e3a8a"/>
+  <text x="903" y="429" class="val" fill="#1e3a8a">82.22%</text>
+  <rect x="685" y="433" width="173.8" height="13" rx="2" fill="#15803d"/>
+  <text x="863" y="444" class="val" fill="#14532d">66.85% F1 (EM 55.8%)</text>
+
+  <text x="744" y="486" text-anchor="middle" class="note">注：Dual R@10 达 86.58%；n=120 去 hop_type 消融仍较 M1 净增 +17.18 pp F1</text>
+
+  <rect x="22" y="508" width="956" height="38" rx="6" fill="#eef7ff" stroke="#93c5fd"/>
+  <text x="500" y="531" text-anchor="middle" class="lbl">动态 VirtualSet 编译成功率：MultiHop 13,857/14,014 (98.88%) · MuSiQue 7,588/7,704 (98.49%) · Haiku 独立复验 1,373/1,377 (99.71%)</text>
+</svg>

@@ -1,0 +1,701 @@
+{
+  "gate": "F08",
+  "workspace": "/tmp/thesis-f08-workspace-20261006",
+  "profile": "default-offline",
+  "gate_verdict": "PASS",
+  "modules": [
+    {
+      "module": "gcp",
+      "exit_code": 0,
+      "seconds": 10.99251175000245,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "msll",
+      "exit_code": 0,
+      "seconds": 3.6037057079956867,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "outline/outline",
+      "exit_code": 0,
+      "seconds": 6.265573042001051,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "outline/outline-runtime",
+      "exit_code": 0,
+      "seconds": 2.6664419590015314,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "shared/llm-shared",
+      "exit_code": 0,
+      "seconds": 2.515686958002334,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "shared/db-ops",
+      "exit_code": 0,
+      "seconds": 1.7830473750000237,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "shared/aipp-protocol",
+      "exit_code": 0,
+      "seconds": 2.8889241669967305,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "shared/aipp-invocation-java",
+      "exit_code": 0,
+      "seconds": 1.8126922500014189,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "shared/aipp-protocol-spring",
+      "exit_code": 0,
+      "seconds": 1.97318045800057,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "shared/outline-editor",
+      "exit_code": 0,
+      "seconds": 2.0901619580035913,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "entitir/ontology",
+      "exit_code": 0,
+      "seconds": 343.36034812500293,
+      "counts": {
+        "passed": 1289
+      },
+      "tests_discovered": 1289
+    },
+    {
+      "module": "entitir/aip",
+      "exit_code": 1,
+      "seconds": 18.382813875003194,
+      "counts": {
+        "passed": 305,
+        "skipped": 28,
+        "error": 13
+      },
+      "tests_discovered": 346
+    },
+    {
+      "module": "entitir/application",
+      "exit_code": 0,
+      "seconds": 4.064606375002768,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "entitir/entitir-persistence",
+      "exit_code": 0,
+      "seconds": 4.245320708003419,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "entitir/entitir-client",
+      "exit_code": 0,
+      "seconds": 2.7374235419993056,
+      "counts": {},
+      "tests_discovered": 0
+    },
+    {
+      "module": "entitir/world-entitir",
+      "exit_code": 0,
+      "seconds": 80.75501087500015,
+      "counts": {
+        "passed": 683,
+        "skipped": 28
+      },
+      "tests_discovered": 711
+    }
+  ],
+  "nonpass_cases": [
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_join_inflated_count_scan",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_lean_flag_effective",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_prompt_size_audit",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_evidence_threaded_into_prompt",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_eval_latency_probe",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_schema_smoke",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_prompt_size_vs_sql",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_slow_case_sql_dump",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_lean_context_is_pure_outline",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_data_fidelity_audit",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_null_predicate_expressible",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_grounding_compare",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_let_expr_probe",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_int_division_probe",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdEvalTest#bird_dev_ex1",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdSqlBaselineTest#bird_sql_baseline_ex1",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderDefectCensusTest#census",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/dev.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#filter_eq_aggregate_argmax_returns_extremal_row",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/tables.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#infer_schema",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/tables.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#can_chain_dump",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/tables.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#groupby_argmax_entry_returns_key_and_value",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#b5_correlated_and_pergroup_multiagg_diagnostic",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/tables.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#illposed_dangling_fk_inner_join_drop",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#wta_multiagg_and_concat_diagnostic",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#selfedge_map_projection_resolves_parents",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#virtualSet_inference_regressions",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#cre_doc_ref_template_type_edge_navigates",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#groupby_unknown_member_rejected_and_eval_fast_fails",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#string_concat_in_projection_is_not_numeric",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/tables.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#museum_having_count_diagnostic",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#dump_outline",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/tables.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#reverse_edge_collection_var_naming_and_unbound_rejection",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#engine_sweep",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/tables.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#filter_belowAvg_then_edgeChain_map_pushes_to_single_sql",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/tables.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#record_dict_serialises_values_only_groupby_keeps_keys",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#take_scopes_reverse_edge_navigation",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/tables.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#data_fidelity_audit",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/tables.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#reverse_edge_smoke",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/tables.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEvalTest#spider_dev_ex1",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderSqlBaselineTest#spider_sql_baseline_ex1",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "disposition": "not-run: published-corpus",
+      "message": ""
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderVsCompiledSqlDumpTest#dump_vs_compiled_sql_and_results",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "disposition": "not-run: published-corpus profile",
+      "message": "/tmp/thesis-f08-workspace-20261006/absent-spider/tables.json (No such file or directory)"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.DomainOwnershipPostgresTest#failedDraftUpdateRollsBackCatalogAndSuccessfulCommitSurvivesNewStore",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_OWNERSHIP_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.EventGoalPostgresTest#reenablingDoesNotAdmitHistoricalEventsAndRejectedGoalsStayRejected",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.EventGoalPostgresTest#expiredWorkerCannotOverwriteExplicitlyReviewedRetry",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.EventGoalPostgresTest#racingReviewClaimsOnlyOnceAndRetriesNeedFreshAttemptNumber",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.EventGoalPostgresTest#disabledPoliciesAndChangedReleasesCannotClaimOrAdmit",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.EventGoalPostgresTest#concurrentDeliveryDeduplicatesAndRetainsSnapshotAcrossStoreRestart",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#authoredPlanRevisionsPersistAndStaleSavesCannotOverwriteHistory",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#concurrentFirstProposalAndVotesSurviveNewRegistry",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#planEvidenceReviewSurvivesRestartWithOneConcurrentWinner",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#automaticOutlineEvidenceSurvivesRestartAndReplay",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#mutationApprovalAndPartialWriteQuarantineSurviveRestart",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#capturedPlanSurvivesRestartArchiveAndRestoreWithoutEnteringReuse",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#durableClaimPreventsConcurrentExecutionAndAllowsNewAttempt",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#parameterizedDraftRetainsTypedInputsAcrossRestartAndExecutes",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#verificationAndLearningCommitTogetherAndSurviveRestartWithoutDuplicateEvidence",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.HrEaiAutonomousExplorationLiveTest#live_willSerialNumber_usesHrEaiOutline",
+      "state": "skipped",
+      "root_cause_id": "external_live_llm_skip",
+      "disposition": "not-run: live-llm profile",
+      "message": "Environment variable [LLM_API_KEY] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.InvocationIdentityPostgresConfigTest#enabledContextUsesDurableClaimsAcrossRestart",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [AIPP_REPLAY_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.InvocationIdentityPostgresConfigTest#enabledContextWithMissingTrustCannotStart",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [AIPP_REPLAY_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.OntologyEventResolutionStorePostgresTest#resolutionIsDurableAndDeduplicatedByStableEventId",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_RUNTIME_JOURNAL_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#worldAndEnvironmentAreIsolatedEvenWithSameSuspensionId",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#secondOwnerIsRejectedAndClosedOwnerCannotWriteAfterReplacement",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#auditIsScopedBoundedAndSurvivesJournalDeletionAndReopen",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#runningClaimCannotBeRepeatedOrResetAndSurvivesRestart",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#restartRequiresFreshApprovalAndOldEngineCannotExecute",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#handoffKeepsDatabaseOwnerAndRequiresApprovalInReplacement",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.RuntimeExecutionJournalPostgresTest#durableHistoryBackfillsAnEmptyLiveProjectionWithoutDuplicates",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_RUNTIME_JOURNAL_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.RuntimeExecutionJournalPostgresTest#executionAndOrderedStepsSurviveStoreRestart",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_RUNTIME_JOURNAL_TEST_URL] does not exist"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.WorldDomainPostgresTest#saveReloadUpsertAndRenameUseJdbcCompatibleTimestamps",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "disposition": "not-run in default-offline; F07 postgres-local covers persistence when opted in",
+      "message": "Environment variable [ENTITIR_DOMAIN_TEST_URL] does not exist"
+    }
+  ],
+  "nonpass_by_root_cause": {
+    "external_opt_in_skip": 28,
+    "external_corpus_absent": 13,
+    "external_postgres_or_llm_skip": 27,
+    "external_live_llm_skip": 1
+  },
+  "unresolved_count": 0,
+  "anchors": {
+    "ontology_passed": true,
+    "decision_executor_validation": "31 passed (aip suite)",
+    "world_default": "682 passed / 28 skipped / 0 fail (after infer-lock fix rerun)"
+  },
+  "external_profiles": {
+    "postgres-local": "experiments/audits/20261006-f07-postgres-local/ (27/27)",
+    "published-corpus": "not-run",
+    "live-llm": "not-run"
+  },
+  "product_fix": "Serialize ExperiencePlan* validation on OntologyWorld.interpreterLock() to close racing approve/run infer races."
+}

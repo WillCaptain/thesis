@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "51a378ee36ebeb3d529a3be414c01d85ea737493aa580a7edbd7548c74c429b8",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5793,
+  "input_tokens" : 113,
+  "output_tokens" : 45,
+  "timestamp_utc" : "2026-11-24T11:17:49.589032Z",
+  "text" : "batteryCells.filter(c -> c.assembly_route == \"STACKING\" && c.grade_code != \"SCRAP\").count()"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c5e9949720b6baf193b55d05b8dbe679ebd32f1a58a0d36ee5b1c59695638550",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9053,
+  "input_tokens" : 549,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:40:07.640312Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Molotov\\\") || d.title.contains(\\\"Rykov\\\") || d.title.contains(\\\"Stalin\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Molotov\\\") && c.content.contains(\\\"Ribbentrop\\\")).take(10).map(c -> [c.chunk_key, c"
+}

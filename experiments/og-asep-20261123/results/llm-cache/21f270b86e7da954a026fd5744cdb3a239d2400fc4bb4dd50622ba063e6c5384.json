@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "21f270b86e7da954a026fd5744cdb3a239d2400fc4bb4dd50622ba063e6c5384",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7268,
+  "input_tokens" : 530,
+  "output_tokens" : 348,
+  "timestamp_utc" : "2026-11-24T08:28:24.694287Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Mark F. Green\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:05032\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Mark F. Green\\\") && c.content.contains(\\\"University\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}\n```"
+}

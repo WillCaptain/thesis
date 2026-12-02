@@ -1,0 +1,11 @@
+{
+  "captured_at_utc": "2026-10-07T00:18:53Z",
+  "queue_items": 4,
+  "verdicts": {
+    "inventory_only": 1,
+    "restricted_ok": 1,
+    "not_identified_with_registry": 1,
+    "ownership_not_storage_isolation": 1
+  },
+  "open_obligations": 5
+}

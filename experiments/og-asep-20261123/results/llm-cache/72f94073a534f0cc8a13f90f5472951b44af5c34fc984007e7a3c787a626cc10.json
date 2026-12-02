@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "72f94073a534f0cc8a13f90f5472951b44af5c34fc984007e7a3c787a626cc10",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 11112,
+  "input_tokens" : 1971,
+  "output_tokens" : 301,
+  "timestamp_utc" : "2026-11-24T08:30:34.473868Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Unable to determine: no supporting chunks were verified. The performer of \\\"III\\\" (Stanton Moore's album) was identified, but his birthplace and the related battle were not confirmed in the retrieved evidence.\"}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ababd746d968224e6e1131ea6e0a97ffc146c79a04fb4c89246573afabc1c4c9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9424,
+  "input_tokens" : 2783,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:45:07.895813Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"California Gold Rush\\\")).take(4).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"gold rush\\\") && c.content.contains(\\\"California\\\") && c."
+}

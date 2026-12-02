@@ -1,0 +1,64 @@
+{
+  "track" : "E1-RQ1",
+  "run_utc" : "2026-11-23T23:05:53.321109Z",
+  "note" : "Programmatic mechanical evaluation across 12 evolution tasks; human completion minutes omitted (no multi-participant user study claimed).",
+  "entitir_commit" : "dd9d3d13",
+  "thesis_commit" : "8dc1645",
+  "tasks_total" : 12,
+  "battery_forecast_tasks" : 6,
+  "ontology_rag_tasks" : 6,
+  "breaking_or_guard_tasks" : 7,
+  "b1_multi_representation" : {
+    "total_dup_definitions" : 44,
+    "total_manual_sync_rules" : 44,
+    "pre_io_catch_rate_pct" : 14.29,
+    "pre_io_caught" : "1/7",
+    "silent_runtime_or_bypass_drift" : "6/7",
+    "drift_rate_pct" : 85.71,
+    "mean_dup" : 3.67
+  },
+  "b2_schema_first" : {
+    "total_dup_definitions" : 31,
+    "total_manual_sync_rules" : 31,
+    "pre_io_catch_rate_pct" : 28.57,
+    "pre_io_caught" : "2/7",
+    "silent_runtime_or_bypass_drift" : "5/7",
+    "drift_rate_pct" : 71.43,
+    "mean_dup" : 2.58
+  },
+  "og_asep_unified_plane" : {
+    "drift_rate_pct" : 0.0,
+    "total_dup_definitions" : 0,
+    "silent_runtime_or_bypass_drift" : "0/7",
+    "total_manual_sync_rules" : 0,
+    "all_12_wilson95" : [ 0.7575, 1.0 ],
+    "mean_dup" : 0.0,
+    "pre_io_wilson95" : [ 0.6457, 1.0 ],
+    "all_12_tasks_verified" : "12/12",
+    "pre_io_caught" : "7/7",
+    "pre_io_catch_rate_pct" : 100.0
+  },
+  "world_scale_coverage" : {
+    "ontology_rag_governance_world" : {
+      "entities" : 8,
+      "native_vector_fields" : 1
+    },
+    "ontology_rag_production_spine_v2" : {
+      "live_entities_populated" : 54643,
+      "definitions" : 8,
+      "entities" : 5,
+      "enums" : 3,
+      "max_scalar_fields_per_entity" : 9,
+      "capacity_policy_limit" : 10,
+      "vector_fields" : 3,
+      "live_virtualset_compile_pass" : "21445/21718 (98.74%)"
+    },
+    "battery_forecast" : {
+      "forward_edges" : 74,
+      "bidirectional_navigations" : 148,
+      "domains" : 6,
+      "entities" : 50,
+      "scalar_attributes" : 755
+    }
+  }
+}

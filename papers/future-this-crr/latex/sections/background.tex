@@ -1,0 +1,63 @@
+\section{Background}
+\label{sec:background}
+
+\subsection{Streams and Reactive Streams}
+\label{sec:bg-streams}
+
+Synchronous stream libraries (Java \texttt{Stream}, LINQ-style sequences) and
+Reactive Streams~\cite{reactivestreams} differ in pull versus push and in backpressure,
+but they share the structural fact that matters here:
+\emph{intermediate operators allocate new pipeline values}.
+The static type of that new value decides whether application methods remain
+available later in the chain.
+
+Reactive Streams standardize \texttt{Publisher}, \texttt{Subscriber}, and \texttt{Subscription}, with \texttt{request}/\texttt{cancel} governing demand.
+Cold sources start work on subscribe; hot sources (e.g.\ subjects) may emit independently.
+None of these protocol details remove the family-construction gap: after \texttt{map} or \texttt{filter}, the result is a new publisher whose type either retains the concrete family or collapses to a base API (\texttt{Flux}, \texttt{Flowable}, \texttt{Stream}).
+The same gap appears for hot sources whenever an operator allocates a new publisher---construction, not cold-vs-hot, is the issue.
+
+\subsection{The failure mode in one line}
+\label{sec:bg-failure}
+
+\begin{verbatim}
+MyFlow.map(f)  ~>  BaseFlow     // family lost
+MyFlow.tag(...)                 // unavailable afterward
+\end{verbatim}
+Path~A accepts this collapse and recovers behavior with transformers.
+Path~B refuses the collapse and pays by making every allocating operator return \texttt{MyFlow} via wrap or re-implementation.
+Figure~\ref{fig:tradeoff} places both responses next to construction of a new family value.
+
+\subsection{Outline in a nutshell}
+\label{sec:bg-outline}
+
+Readers need only a thin carrier model to judge Listing~\ref{lst:outline-tag}.
+Outline is an expression-oriented language embedded on the JVM (\texttt{new Outline().eval(source)}).
+A mental model that works for this paper is: \emph{JavaScript-like structural objects, checked by a zero-annotation inferencer (GCP), with \texttt{this\{\ldots\}} as a typed ``copy-and-override'' constructor for the concrete receiver.}
+
+\paragraph{Modules and values.}
+Programs are modules of bindings and expressions.
+Values are structural entities---records of named members (fields or methods)---not nominal class instances.
+There is no required type ascription in our examples; GCP synthesizes types from use~\cite{gcp2026}.
+
+\paragraph{Entity extension.}
+Writing \texttt{e\{ m = \ldots \}} extends the value of \texttt{e} with member \texttt{m} (or overrides it).
+Factory results are extended in place of subclass declarations:
+\begin{verbatim}
+from_array(xs){ tag = (t) -> this.map(...) }
+\end{verbatim}
+The result is a new concrete family that still has \texttt{map}/\texttt{filter}/\texttt{take} from the core, plus \texttt{tag}.
+No \texttt{B extends Flowable<B>} appears at the use site.
+
+\paragraph{\texttt{this} and \texttt{this\{\ldots\}}.}
+Inside a member, \texttt{this} denotes the concrete receiver family (including extensions).
+\texttt{this\{ m = e \}} constructs a \emph{new} value of that family with selected members replaced---the operational heart of future-this (Section~\ref{sec:mechanism}).
+It is closer to a typed record update that preserves sibling members than to \texttt{return this} on a builder.
+
+\paragraph{What GCP contributes here.}
+GCP~\cite{gcp2026} checks member access along the chain without annotations: each call is a fresh projection against structural constraints (OEM).
+For Listing~\ref{lst:outline-tag}, projection must see \texttt{tag} on the receiver after \texttt{filter}; for \texttt{.no\_such}, it must fail (Section~\ref{sec:eval-func}).
+We do not re-prove GCP; we rely on it as the reason the surface can stay annotation-light while remaining checked.
+
+\paragraph{Stdlib as Outline source.}
+Flowable is engine stdlib written in Outline, not a sealed Java megaclass of operators.
+Core operators such as \texttt{map} use \texttt{this\{\ldots\}} once (Listing~\ref{lst:flowable-map}); applications grow domain operators on factory results (Section~\ref{sec:flowable}).

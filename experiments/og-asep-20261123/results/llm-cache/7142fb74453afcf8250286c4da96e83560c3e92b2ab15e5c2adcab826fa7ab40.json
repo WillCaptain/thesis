@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "7142fb74453afcf8250286c4da96e83560c3e92b2ab15e5c2adcab826fa7ab40",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 2986,
+  "input_tokens" : 14812,
+  "output_tokens" : 244,
+  "timestamp_utc" : "2026-11-24T11:30:48.091728Z",
+  "text" : "tabAndCaseWeldRecords.filter(w -> w.mylar_integrity_state == MylarIntegrityState.INTACT).avg(w -> w.oct_weld_depth_mm)"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "8301f5c822eb1c1fb082f7e11956328a1a1487fc7fc0c02017ed5294ad1fd639",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5298,
+  "input_tokens" : 312,
+  "output_tokens" : 165,
+  "timestamp_utc" : "2026-11-24T10:53:55.728528Z",
+  "text" : "SELECT COUNT(*) FROM materialconsumption mc JOIN materiallot ml ON mc.material_lot_id = ml.id JOIN materialspec ms ON ml.material_spec_id = ms.id JOIN workorder wo ON mc.work_order_id = wo.id JOIN productionline pl ON wo.production_line_id = pl.id WHERE ms.material_category = 'LFP_CATHODE' AND pl.assembly_route = 'STACKING'"
+}

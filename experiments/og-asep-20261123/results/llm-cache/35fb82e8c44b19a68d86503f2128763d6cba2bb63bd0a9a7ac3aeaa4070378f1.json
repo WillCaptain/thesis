@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "35fb82e8c44b19a68d86503f2128763d6cba2bb63bd0a9a7ac3aeaa4070378f1",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 4182,
+  "input_tokens" : 101,
+  "output_tokens" : 53,
+  "timestamp_utc" : "2026-11-24T07:19:32.888370Z",
+  "text" : "SELECT EXISTS(SELECT 1 FROM cellteardownrecord WHERE teardown_anode_fe_ppm > 250.0)"
+}

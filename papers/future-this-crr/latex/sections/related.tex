@@ -1,0 +1,90 @@
+\section{Related Work}
+\label{sec:related}
+
+Prior work already knows how to \emph{add a stage} to a pipeline.
+The recurring pain---documented by library maintainers, JDK designers, and practitioners who try to subclass reactive bases---is retaining a \emph{concrete family} of operators under allocating intermediates such as \texttt{map} and \texttt{filter}.
+We organize related work by that pain, not by technology brand.
+
+\subsection{Path~A: industrial extension points that keep the base type}
+\label{sec:rw-patha}
+
+\paragraph{Reactive \texttt{compose}/\texttt{lift}/\texttt{transform}.}
+Reactor and RxJava recommend transformers and \texttt{lift} when applications need custom stages without waiting for a core release~\cite{reactorref,rxjava5862}.
+Maintainer guidance is blunt: ``You can't add a new operator to \texttt{Flowable} \ldots\ from the outside of RxJava as the Java language lacks the features to do so''~\cite{rxjava5862}; use \texttt{compose}/\texttt{lift} instead.
+That advice is sound engineering---and it crystallizes Path~A's pain: the pipeline remains \texttt{Flowable}/\texttt{Flux}.
+Domain methods never become first-class members of a retained application type after an inherited operator.
+The stage is injectable; the family is not.
+
+\paragraph{Java Stream Gatherers.}
+For years the Stream API had no clean intermediate extension point analogous to \texttt{Collector}.
+JEP~485 states that the designers ``understood that it would be desirable to have an extension point'' but ``did not know what that extension point should look like'' at Stream's birth~\cite{jep485}.
+Gatherers (\texttt{gather}) fill that gap for intermediate behavior.
+The pain that remains for our motivating example is unchanged: \texttt{gather} returns \texttt{Stream}.
+A custom gatherer is still not a method on \texttt{MyStream} that survives a subsequent \texttt{map}.
+JEP~485 itself notes that gatherers are less succinct than built-in methods and that new first-class \texttt{Stream} methods still wait on broad usefulness---reinforcing pressure to wait for official APIs when the desired shape is Listing~\ref{lst:outline-tag}.
+
+\paragraph{Host extension methods (LINQ, Kotlin Flow).}
+C\# and Kotlin make Path~A \emph{syntactically} pleasant: write \texttt{myOp(this Flow)}.
+Standard operators still return \texttt{IEnumerable}/\texttt{Flow}.
+Concrete collection types are routinely lost after LINQ queries---a long-standing community complaint~\cite{linqlose}.
+Extension methods ease declaring a stage; they do not construct a concrete family across allocating operators.
+Pain: nicer Path~A, same erasure of family methods.
+
+\subsection{Path~B: custom bases and wrap hell}
+\label{sec:rw-pathb}
+
+When developers insist on a subtype \texttt{MyObservable}/\texttt{MyFlow}, they enter Path~B.
+Karnok's account of writing a custom reactive base type is the clearest field report~\cite{karnok2016}: wrapping a \texttt{Publisher} requires each operator to re-delegate (\texttt{map} $\rightarrow$ \texttt{create(actual.map(\ldots))}); subclassing to share operators ``suffers from the same problem'' because operators return the wrong static type; F-bounds plus \texttt{wrap} demand ``generic type mangling''; chained calls may fail to find subclass methods, forcing split assignments; further subclassing makes ``the type system start to fight back.''
+RxJava issue threads recount the same failure mode: apply any base operator and the child type is gone; the issue is closed as infeasible under Java's type system, with Kotlin extensions offered as a workaround---i.e., a return to Path~A~\cite{rxjava3572}.
+Pain: the family is achievable only by rewriting (or wrapping) the fluent operator surface---precisely the cost our motivating \texttt{tag} example must not pay.
+
+\subsection{Self types name the receiver; streams must construct it}
+\label{sec:rw-self}
+
+F-bounded polymorphism~\cite{canning1989}, TypeScript's polymorphic \texttt{this}~\cite{typescript-this}, Scala's \texttt{this.type}, and Java's \texttt{BaseStream<T,S>} all help \emph{name} a future receiver.
+Honest uses are often builders that \texttt{return this} (same object).
+Stream and Reactive operators almost always allocate \emph{new} publishers.
+Casting \texttt{new Base()} as \texttt{this} under subclassing is widely treated as unsound; Java's \texttt{Stream.map} is hardcoded to return \texttt{Stream<R>} despite the self-type parameter \texttt{S} on \texttt{BaseStream}.
+Pain: naming devices do not supply a language-level constructor for ``a new value of the unknown concrete family,'' which is why Path~B falls back to manual \texttt{wrap}.
+
+\subsection{Construction in collections (closest prior art)}
+\label{sec:rw-factory}
+
+Scala's \texttt{CanBuildFrom} / 2.13 Factory architecture makes \texttt{List.map} build a new \texttt{List}~\cite{scala-collections}.
+That is real \emph{same-kind construction} after \texttt{map}---the closest prior art, and we treat it as such rather than as a straw man.
+What it solves well: collections keep their concrete kind across transforming operators.
+What remains painful for our motivating example: (i)~implicit/factory machinery is heavyweight for application authors; (ii)~the design targets the collections framework, not Reactive Streams publishers; (iii)~growing a \emph{domain} operator such as \texttt{tag} on a small RS core, without reshaping that framework, is not the Scala collections story.
+Self type constructors~\cite{saito2009} study typing \texttt{map} to the same collection kind under changing element types---important theory on another carrier.
+Future-this aims at a lighter construction surface for Stream/RS family growth in an annotation-light language, not at replacing Scala's collections architecture.
+
+\subsection{Extensible stream algebras}
+\label{sec:rw-algebras}
+
+Streams \`a la carte~\cite{biboudis2015} use object algebras for pluggable stream \emph{semantics} (push/pull, logging, fusion), addressing an expression-problem-style axis.
+That axis is complementary: one could imagine combining algebra-level semantic plugins with receiver-family construction, but algebras alone do not give ``add \texttt{tag} on my RS family without rewriting \texttt{map}/\texttt{filter}.''
+Fluent recovery still depends on host features (C\#/Scala).
+We share the spirit of extensibility; we target a different pain---concrete domain methods on allocating pipelines.
+
+\subsection{Dynamic and gradual stacks}
+\label{sec:rw-dynamic}
+
+JavaScript and Python can attach methods and re-wrap helpers so Listing~\ref{lst:outline-tag}'s call shape runs; illegal members fail only at runtime.
+They are an ergonomic reference point, not the only alternative that fails.
+Static self types fail for a sharper reason: polymorphic \texttt{this} types builders that \texttt{return this}, but stream \texttt{map} \emph{allocates}, so ``return \texttt{this}'' is the wrong model and ``\texttt{new} as \texttt{this}'' is unsound under subclassing~\cite{typescript-this}.
+Gradual stacks often reintroduce annotations or \texttt{any} for real APIs.
+Pain: either fluency without checked CRR, or names for \texttt{This} without a construction form for new publishers.
+
+\subsection{Companion stack}
+\label{sec:rw-companion}
+
+GCP~\cite{gcp2026}---\emph{Generic Constraints Projection}---is the inference companion: four-dimensional templates, OEM structural matching, and a formal treatment of future-this as receiver-preserving projection (including T-ThisExtend and chain-wide preservation).
+We cite the arXiv version (\texttt{2607.19693}; HTML and PDF) and do not re-prove those results.
+VirtualSet~\cite{virtualset2026} is a downstream ontology/LLM target on the same carrier.
+This paper's contribution is the Stream/Reactive Streams \emph{practice} framing---Path~A versus Path~B, Flowable/AiFlow growth, and ceremony---built on that substrate.
+
+\subsection{Summary}
+\label{sec:rw-summary}
+
+Prior work either extends pipelines at the cost of concrete family methods (Path~A), preserves families by re-implementing operator APIs (Path~B), constructs same-kind collections with heavyweight factories, redesigns stream algebras for pluggable semantics, or relies on dynamic languages where fluency is unchecked.
+None of these lines, as used in industrial Stream/RS practice today, deliver Listing~\ref{lst:outline-tag}: grow a domain operator on a small core, keep it after inherited operators, type-check the chain, and avoid a wrap-all fa\c{c}ade.
+That is the pain future-this addresses.

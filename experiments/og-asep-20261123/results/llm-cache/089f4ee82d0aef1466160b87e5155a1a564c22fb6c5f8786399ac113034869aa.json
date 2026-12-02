@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "089f4ee82d0aef1466160b87e5155a1a564c22fb6c5f8786399ac113034869aa",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9919,
+  "input_tokens" : 1173,
+  "output_tokens" : 381,
+  "timestamp_utc" : "2026-11-24T08:46:30.360105Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:00099\\\" || c.document().doc_key == \\\"doc:00103\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Mississippi\\\") && c.content.contains(\\\"flows\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

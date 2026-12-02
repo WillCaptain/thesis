@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "68e02b50bdaf24c481938c367c658a827d93d3a3301a89dfd683cb69b2b18ce1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7040,
+  "input_tokens" : 811,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:46:51.917941Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:00217\"],\"answer\":\"Unverified. The coin-proclamation hop resolves to the Portuguese (p:00217: Ajuran coinage defied the Portuguese monopoly). I found no passage tying the Portuguese to exp"
+}

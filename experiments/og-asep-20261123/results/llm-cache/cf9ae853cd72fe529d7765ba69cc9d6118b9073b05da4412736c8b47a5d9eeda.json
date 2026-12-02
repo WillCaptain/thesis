@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "cf9ae853cd72fe529d7765ba69cc9d6118b9073b05da4412736c8b47a5d9eeda",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9184,
+  "input_tokens" : 300,
+  "output_tokens" : 400,
+  "timestamp_utc" : "2026-11-24T08:43:33.756353Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:03334\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Getting Away with Murder\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

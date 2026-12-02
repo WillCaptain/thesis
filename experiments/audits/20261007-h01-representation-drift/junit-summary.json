@@ -1,0 +1,10 @@
+{
+  "captured_at_utc": "2026-10-07T00:16:11Z",
+  "pack_validation": {
+    "logical_tasks": 20,
+    "execution_slots": 60,
+    "conditions": 3,
+    "classes": 10,
+    "result": "structurally_valid"
+  }
+}

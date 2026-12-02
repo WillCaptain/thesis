@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "44e26dad86070f9ffd8adb19970ae647d517dc9d0af608638e886ed7cea62464",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 3331,
+  "input_tokens" : 15486,
+  "output_tokens" : 148,
+  "timestamp_utc" : "2026-11-24T10:57:41.068643Z",
+  "text" : "Schema changes: cellUsageProfiles now has `dcir_growth_ratio_pct` rather than `estimated_dcir_growth_pct`. The cell's pack edge is now `parent_pack()` rather than `pack()`.\n\ncellUsageProfiles.filter(u -> u.dcir_growth_ratio_pct > 20.0).map(u -> u.cell().parent_pack().pack_sn).distinct().to_list()"
+}

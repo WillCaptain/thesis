@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg3-point-projection",
+  "mode" : "normal",
+  "result" : [ "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Cooling_Valve_Output", "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Heating_Valve_Output", "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Mixed_Air_Temp", "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Outside_Air_Temp", "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Supply_Air_Temp", "http://buildsys.org/ontologies/bldg3#bldg3.CHW.ECONOMIZER", "http://buildsys.org/ontologies/bldg3#bldg3.CHW.Loop_Chilled_Water_Return_Temp", "http://buildsys.org/ontologies/bldg3#bldg3.CHW.Loop_Chilled_Water_Supply_Temp" ],
+  "state" : "ok",
+  "eval_ns" : 1894665625,
+  "lowering_capture" : [ "SELECT iri FROM point" ],
+  "completed_repository_reads" : [ {
+    "method" : "selectProjectedScalars",
+    "table" : "point",
+    "rows_returned" : 8,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

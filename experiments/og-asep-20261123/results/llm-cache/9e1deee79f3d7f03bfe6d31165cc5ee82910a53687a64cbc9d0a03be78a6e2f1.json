@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "9e1deee79f3d7f03bfe6d31165cc5ee82910a53687a64cbc9d0a03be78a6e2f1",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6379,
+  "input_tokens" : 95,
+  "output_tokens" : 78,
+  "timestamp_utc" : "2026-11-24T10:49:13.877098Z",
+  "text" : "SELECT SUM(rated_energy_kwh) FROM batterypack WHERE id IN (SELECT pack_id FROM packalarmrecord) AND id IN (SELECT pack_id FROM packchargeevent)"
+}

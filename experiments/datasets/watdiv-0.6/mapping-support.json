@@ -1,0 +1,16 @@
+{
+  "status": "planned-not-implemented",
+  "layers": {
+    "ontology_source": "WatDiv wsdbm data model (not OWL TBox in the Brick sense)",
+    "instance_source": "generated NT at a recorded scale factor; SHA per run",
+    "entitir_mapping": "not frozen; SPARQL templates are not VirtualSet queries",
+    "auth_action_overlay": "none"
+  },
+  "supported_candidate": "None as Entitir VirtualSet queries in D03. Templates L/S/F/C remain SPARQL reference shapes for later lowering or as RDF-scan pressure.",
+  "unsupported": [
+    "Direct execution of WatDiv SPARQL as Entitir queries",
+    "Claiming scale-1 NT identity from generator version alone",
+    "Incremental/Mixed linear suites (IL/ML) as D03 inputs"
+  ],
+  "basic_templates": ["L1","L2","L3","L4","L5","S1","S2","S3","S4","S5","S6","S7","F1","F2","F3","F4","F5","C1","C2","C3"]
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "6e50dd3972fc4eec00ba8dab854ed181bb3c6c1b049d104ec7d81a5a7c9f5ea5",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 300,
+  "latency_ms" : 5683,
+  "input_tokens" : 13110,
+  "output_tokens" : 126,
+  "timestamp_utc" : "2026-11-24T07:29:33.365674Z",
+  "text" : "batteryPacks.filter(p -> p.platform_arch_code == \"EV-800V\").count()"
+}

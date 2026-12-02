@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "152f1463511136382d4aa3bae4ce95353f235fcf4d6bdd840e2c54b6753d9d06",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8440,
+  "input_tokens" : 1328,
+  "output_tokens" : 466,
+  "timestamp_utc" : "2026-11-24T08:28:23.889927Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Matt Bennett\\\") && c.content.contains(\\\"One Last Time\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"One Last Time\\\") && c.content.contains(\\\"Ariana Grande\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

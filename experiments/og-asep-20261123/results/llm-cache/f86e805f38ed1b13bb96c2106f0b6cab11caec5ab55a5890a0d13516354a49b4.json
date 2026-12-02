@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f86e805f38ed1b13bb96c2106f0b6cab11caec5ab55a5890a0d13516354a49b4",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 6468,
+  "input_tokens" : 115,
+  "output_tokens" : 31,
+  "timestamp_utc" : "2026-11-24T11:18:27.441527Z",
+  "text" : "cellUsageProfiles.avg(u -> u.equivalent_full_cycles)"
+}

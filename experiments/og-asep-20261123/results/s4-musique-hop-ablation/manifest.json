@@ -1,0 +1,5 @@
+{
+  "run_utc" : "2026-11-24T08:49:26.821782Z",
+  "suite" : "S4",
+  "artifacts" : [ "s4-musique-hop-ablation-n120.jsonl", "summary.json" ]
+}

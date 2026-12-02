@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "497c5b7abff14140e553e1f9575d4eac5b649d82083d07a3dd67a1401257b25e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 2608,
+  "input_tokens" : 106,
+  "output_tokens" : 143,
+  "timestamp_utc" : "2026-11-24T07:20:21.476889Z",
+  "text" : "formationAgingRecords.filter(r -> r.equipment().health_status == \"RELEASED\").count()"
+}

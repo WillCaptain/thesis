@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "bab315e0ca1298b74909aa41bfdac551e0b9421a8d69b74d4d8799a684b89837",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 6578,
+  "input_tokens" : 97,
+  "output_tokens" : 356,
+  "timestamp_utc" : "2026-11-24T11:19:57.054707Z",
+  "text" : "SELECT COUNT(*) FROM productionline pl WHERE EXISTS (SELECT 1 FROM equipment e WHERE e.production_line_id = pl.id AND e.health_status = 'RELEASED') AND EXISTS (SELECT 1 FROM workorder w WHERE w.production_line_id = pl.id AND w.planned_qty >= 100);"
+}

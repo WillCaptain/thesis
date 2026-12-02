@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0efc1df573b6a7f38505aecad8ebc7ad2f34b3434966b557410a8aa7f25ac0a9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5282,
+  "input_tokens" : 102,
+  "output_tokens" : 219,
+  "timestamp_utc" : "2026-11-24T11:20:33.444752Z",
+  "text" : "SELECT DISTINCT bp.pack_sn FROM cellteardownrecord ctr JOIN batterycell bc ON ctr.cell_id = bc.id JOIN batterypack bp ON bc.pack_id = bp.id WHERE ctr.teardown_anode_fe_ppm > 300.0;"
+}

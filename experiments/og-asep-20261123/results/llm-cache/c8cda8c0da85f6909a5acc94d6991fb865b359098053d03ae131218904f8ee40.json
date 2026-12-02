@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c8cda8c0da85f6909a5acc94d6991fb865b359098053d03ae131218904f8ee40",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 6890,
+  "input_tokens" : 110,
+  "output_tokens" : 441,
+  "timestamp_utc" : "2026-11-24T11:19:18.002527Z",
+  "text" : "SELECT COUNT(*) FROM batterycell WHERE pack_id IN (SELECT pack_id FROM packrecallcase WHERE pack_id IS NOT NULL) AND pack_id IN (SELECT pack_id FROM packchargeevent WHERE end_soc_pct >= 80.0 AND pack_id IS NOT NULL);"
+}

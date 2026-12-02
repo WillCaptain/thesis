@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "398aaef42083077c4a31bebc65c07ce7a2e55d5aaf047d567ee9628bd2ca747e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10288,
+  "input_tokens" : 2476,
+  "output_tokens" : 507,
+  "timestamp_utc" : "2026-11-24T08:35:39.872182Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:05813\",\"p:01300\",\"p:10286\"],\"answer\":\"Not determinable from the retrieved passages. Anhua Gao was born in Nanjing, which is the capital of Jiangsu province, where Yaxing Coach is headquartered (Yangzhou). The retrieved chunks do not give how long Nanjing has held that status.\"}"
+}

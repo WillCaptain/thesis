@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5c43c14b6748c30522904e682ec586a0a8a0e60e4a6badb01e96f1c50a7476cd",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 20449,
+  "input_tokens" : 1817,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:43:05.059887Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:00147\",\"p:00146\"],\"answer\":\"Not determined. Retrieval verified that Vilaiyaadu"
+}

@@ -1,0 +1,100 @@
+{
+  "captured_at_utc": "2026-10-07T00:03:47Z",
+  "repos": {
+    "shared": "251476a77102b7e4e999016e74a40cf8ae4e0c42",
+    "ones": "be69c968d09b3da36c43960e5a28f9cc6f2f9b19",
+    "entitir": "0edef499792ca29d4833d5c723b808d2bd7fc60d"
+  },
+  "suites": [
+    {
+      "repo": "shared",
+      "name": "InvocationEvidenceTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "repo": "shared",
+      "name": "PostgresInvocationReplayStoreTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "env": "AIPP_REPLAY_TEST_URL"
+    },
+    {
+      "repo": "shared",
+      "name": "InvocationHttpRequestTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "repo": "shared",
+      "name": "InvocationTransportTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "repo": "shared",
+      "name": "BoundedInvocationSenderTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "repo": "ones",
+      "name": "InvocationIdentityDispatchGateTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "repo": "ones",
+      "name": "VerifiedInvocationAdapterTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "repo": "ones",
+      "name": "LifecycleInvocationTransportTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "repo": "entitir",
+      "name": "RecoverySignedMvcTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "repo": "entitir",
+      "name": "RecoveryApprovalIdentityTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "repo": "entitir",
+      "name": "HostRecoveryBoundaryTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "env": "AIPP_REPLAY_TEST_URL"
+    }
+  ]
+}

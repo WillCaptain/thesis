@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "01b85391dc8aa707adc5d1d718928082e0986eab1065c2cd9e6d29be1ff6b72a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8707,
+  "input_tokens" : 471,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:26:47.753650Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Indianapolis News\\\") && c.content.contains(\\\"boomer\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_"
+}

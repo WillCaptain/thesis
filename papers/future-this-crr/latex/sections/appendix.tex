@@ -1,0 +1,109 @@
+\section{Comparison artifacts}
+\label{sec:appendix}
+
+This appendix reproduces the ceremony artifacts counted in Table~\ref{tab:loc}.
+\textbf{LOC protocol:} non-blank lines; strip full-line \texttt{//} and \texttt{\#} comments; count the full artifact (helpers + call site) unless noted.
+Path~A is \emph{not} the same deliverable as Listing~\ref{lst:outline-tag}: it has no retained family method \texttt{.tag} after \texttt{filter}.
+
+\subsection{Outline (11 LOC)}
+\label{sec:app-outline}
+See Listing~\ref{lst:outline-tag} in Section~\ref{sec:intro} (module + import + definition + call).
+
+\subsection{Reactor Path~A sketch (10 LOC)}
+\label{sec:app-patha}
+
+\begin{lstlisting}[
+  caption={Path~A: custom stage via \texttt{transform}; result type stays \texttt{Flux}.},
+  label={lst:patha},
+  language=Java,
+  basicstyle=\footnotesize\ttfamily,
+  frame=single,
+  columns=fullflexible,
+  keepspaces=true
+]
+Flux<Integer> src = Flux.just(1, 2, 3);
+Function<Flux<Integer>, Flux<String>> tagA =
+    f -> f.map(x -> "[a] " + x);
+Flux<String> out = src
+    .transform(tagA)
+    .filter(s -> true)
+    .map(s -> "[b] " + s)   // not MyFlow.tag
+    .take(3);
+\end{lstlisting}
+
+\subsection{Path~B wrap fa\c{c}ade (22 LOC for four operators)}
+\label{sec:app-pathb}
+
+\begin{lstlisting}[
+  caption={Path~B: minimal fa\c{c}ade so \texttt{MyFlow} retains \texttt{tag} after \texttt{map}/\texttt{filter}/\texttt{take}.},
+  label={lst:pathb},
+  language=Java,
+  basicstyle=\footnotesize\ttfamily,
+  frame=single,
+  columns=fullflexible,
+  keepspaces=true
+]
+final class MyFlow<T> {
+    private final Flux<T> inner;
+    MyFlow(Flux<T> inner) { this.inner = inner; }
+    static <T> MyFlow<T> fromArray(T[] xs) {
+        return new MyFlow<>(Flux.fromArray(xs));
+    }
+    MyFlow<String> tag(String t) {
+        return new MyFlow<>(inner.map(x -> "[" + t + "] " + x));
+    }
+    <R> MyFlow<R> map(Function<T, R> f) {
+        return new MyFlow<>(inner.map(f));
+    }
+    MyFlow<T> filter(Predicate<T> p) {
+        return new MyFlow<>(inner.filter(p));
+    }
+    MyFlow<T> take(long n) {
+        return new MyFlow<>(inner.take(n));
+    }
+    List<T> toList() {
+        return inner.collectList().block();
+    }
+}
+\end{lstlisting}
+
+Each additional core operator that must return \texttt{MyFlow} adds another wrap method: ceremony scales as $\Theta(N)$ in the size of the operator surface, not in the number of domain operators.
+
+\subsection{JavaScript unchecked (36 LOC)}
+\label{sec:app-js}
+
+\begin{lstlisting}[
+  caption={JavaScript: fluent \texttt{tag} by re-wrapping helpers; chain unchecked.},
+  label={lst:js},
+  language={},
+  basicstyle=\footnotesize\ttfamily,
+  frame=single,
+  columns=fullflexible,
+  keepspaces=true
+]
+function fromArray(xs) {
+  return {
+    map(f) { return fromArray(xs.map(f)); },
+    filter(p) { return fromArray(xs.filter(p)); },
+    take(n) { return fromArray(xs.slice(0, n)); },
+    toList() { return xs; },
+  };
+}
+function myFlow(xs) {
+  const base = fromArray(xs);
+  return {
+    ...base,
+    tag(t) {
+      return myFlow(base.map((x) => `[${t}] ${x}`).toList());
+    },
+    map(f) { return myFlow(base.map(f).toList()); },
+    filter(p) { return myFlow(base.filter(p).toList()); },
+    take(n) { return myFlow(base.take(n).toList()); },
+  };
+}
+const out = myFlow([1, 2, 3]).tag("a")
+  .filter(() => true).tag("b").take(3).toList();
+\end{lstlisting}
+
+JS LOC is high because the snippet \emph{re-implements} the operator surface in user space to keep \texttt{tag}---Path~B's cost without static checking.
+Python (23 LOC) follows the same pattern (omitted; see companion repository snippets).

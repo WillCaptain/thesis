@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c461972046ad9b7c6f977e74c6106b34e3de52bb1fce1b0f8bb6b3ad1846d361",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6110,
+  "input_tokens" : 1120,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:41:47.040266Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.doc"
+}

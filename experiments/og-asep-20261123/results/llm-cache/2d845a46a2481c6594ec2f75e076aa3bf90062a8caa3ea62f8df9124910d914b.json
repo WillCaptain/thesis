@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2d845a46a2481c6594ec2f75e076aa3bf90062a8caa3ea62f8df9124910d914b",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8324,
+  "input_tokens" : 478,
+  "output_tokens" : 402,
+  "timestamp_utc" : "2026-11-24T08:37:22.791331Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.doc_key == \\\"doc:00131\\\" || d.doc_key == \\\"doc:07341\\\").take(4).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Spirit If\\\") && c.content.contains(\\\"formed\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:00131\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}"
+}

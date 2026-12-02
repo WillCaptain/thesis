@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5b9c37a367ea07e08a4204939891f5c5874019e15b5c889018fac20309b93830",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 5486,
+  "input_tokens" : 495,
+  "output_tokens" : 421,
+  "timestamp_utc" : "2026-11-24T08:25:29.940918Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Steven the Sword Fighter\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Steven the Sword Fighter\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:03732\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\"]}"
+}

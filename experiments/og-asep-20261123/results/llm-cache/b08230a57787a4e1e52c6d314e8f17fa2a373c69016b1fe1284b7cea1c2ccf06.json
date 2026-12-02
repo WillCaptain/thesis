@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b08230a57787a4e1e52c6d314e8f17fa2a373c69016b1fe1284b7cea1c2ccf06",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8835,
+  "input_tokens" : 1384,
+  "output_tokens" : 443,
+  "timestamp_utc" : "2026-11-24T08:25:42.875377Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:02482\\\" && c.content.contains(\\\"Barney\\\")).take(5).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:02490\\\" && c.content.contains(\\\"Nightwing\\\")).take(5).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}"
+}

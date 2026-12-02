@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "93cd3b14214de0df051e7366cfea59613c34520b3437a93235295ebdd795df10",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7639,
+  "input_tokens" : 437,
+  "output_tokens" : 282,
+  "timestamp_utc" : "2026-11-24T08:45:01.582689Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"KRSU\\\") && c.content.contains(\\\"licensed\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Kentucky\\\") || d.title.contains(\\\"Rhode\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:05457\\\").take(1).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0af3a8985be03371aa50c9e11c5b5530d91e847f9d92b9ce2cffffcf0dfd5f6c",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7237,
+  "input_tokens" : 1208,
+  "output_tokens" : 472,
+  "timestamp_utc" : "2026-11-24T08:35:51.737378Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Unverified. The composer is Antonio Vivaldi, and his work location is most likely Venice, but no retrieved passage confirms either link or gives a plague count for Venice. No supporting chunk_keys were verified, so no count can be stated.\"}"
+}

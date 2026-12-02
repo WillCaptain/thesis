@@ -1,0 +1,45 @@
+failure	DecisionExecutorValidationTest#onboarding_complete_full_executor_validation_flags_activate_without_reason	
+Expecting actual not to be null
+failure	DecisionExecutorValidationTest#executor_rejects_registered_action_result_assigned_to_wrong_payload_type	
+Expecting actual not to be null
+skipped	paper.spider.BirdAuditTest#bird_join_inflated_count_scan	
+skipped	paper.spider.BirdAuditTest#bird_lean_flag_effective	
+skipped	paper.spider.BirdAuditTest#bird_prompt_size_audit	
+skipped	paper.spider.BirdAuditTest#bird_evidence_threaded_into_prompt	
+skipped	paper.spider.BirdAuditTest#bird_eval_latency_probe	
+skipped	paper.spider.BirdAuditTest#bird_schema_smoke	
+skipped	paper.spider.BirdAuditTest#bird_prompt_size_vs_sql	
+skipped	paper.spider.BirdAuditTest#bird_slow_case_sql_dump	
+skipped	paper.spider.BirdAuditTest#bird_lean_context_is_pure_outline	
+skipped	paper.spider.BirdAuditTest#bird_data_fidelity_audit	
+skipped	paper.spider.BirdAuditTest#bird_null_predicate_expressible	
+skipped	paper.spider.BirdAuditTest#bird_grounding_compare	
+skipped	paper.spider.BirdAuditTest#bird_let_expr_probe	
+skipped	paper.spider.BirdAuditTest#bird_int_division_probe	
+skipped	paper.spider.BirdEvalTest#bird_dev_ex1	
+skipped	paper.spider.BirdSqlBaselineTest#bird_sql_baseline_ex1	
+error	paper.spider.SpiderDefectCensusTest#census	/tmp/thesis-f01-workspace-20261006/absent-spider/dev.json (No such file or directory)
+error	paper.spider.SpiderEngineTest#filter_eq_aggregate_argmax_returns_extremal_row	/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)
+error	paper.spider.SpiderEngineTest#infer_schema	/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)
+error	paper.spider.SpiderEngineTest#can_chain_dump	/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)
+skipped	paper.spider.SpiderEngineTest#groupby_argmax_entry_returns_key_and_value	
+error	paper.spider.SpiderEngineTest#b5_correlated_and_pergroup_multiagg_diagnostic	/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)
+skipped	paper.spider.SpiderEngineTest#illposed_dangling_fk_inner_join_drop	
+skipped	paper.spider.SpiderEngineTest#wta_multiagg_and_concat_diagnostic	
+skipped	paper.spider.SpiderEngineTest#selfedge_map_projection_resolves_parents	
+skipped	paper.spider.SpiderEngineTest#virtualSet_inference_regressions	
+skipped	paper.spider.SpiderEngineTest#cre_doc_ref_template_type_edge_navigates	
+skipped	paper.spider.SpiderEngineTest#groupby_unknown_member_rejected_and_eval_fast_fails	
+error	paper.spider.SpiderEngineTest#string_concat_in_projection_is_not_numeric	/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)
+skipped	paper.spider.SpiderEngineTest#museum_having_count_diagnostic	
+error	paper.spider.SpiderEngineTest#dump_outline	/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)
+skipped	paper.spider.SpiderEngineTest#reverse_edge_collection_var_naming_and_unbound_rejection	
+error	paper.spider.SpiderEngineTest#engine_sweep	/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)
+error	paper.spider.SpiderEngineTest#filter_belowAvg_then_edgeChain_map_pushes_to_single_sql	/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)
+skipped	paper.spider.SpiderEngineTest#record_dict_serialises_values_only_groupby_keeps_keys	
+error	paper.spider.SpiderEngineTest#take_scopes_reverse_edge_navigation	/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)
+error	paper.spider.SpiderEngineTest#data_fidelity_audit	/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)
+error	paper.spider.SpiderEngineTest#reverse_edge_smoke	/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)
+skipped	paper.spider.SpiderEvalTest#spider_dev_ex1	
+skipped	paper.spider.SpiderSqlBaselineTest#spider_sql_baseline_ex1	
+error	paper.spider.SpiderVsCompiledSqlDumpTest#dump_vs_compiled_sql_and_results	/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "93e54b804f443f0cb4605c72c1076f56b59f4258ab8034109e1f341f9be63bf5",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10209,
+  "input_tokens" : 1023,
+  "output_tokens" : 286,
+  "timestamp_utc" : "2026-11-24T08:38:23.610266Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:09281\"],\"answer\":\"5 games per year\"}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4e2e31001fd1e5b3422f244df2c0a21ab1e56df9d8223c2723c38989abcf6065",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8238,
+  "input_tokens" : 2082,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:27:53.590405Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"New Zealand\\\") && (c.content.contains(\\\"Dominion\\\") || c.content.contains(\\\"1907\\\") || c.content.contains(\\\"self-government\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Lord of the Rings\\\") && c.content.contains(\\\"New Zealand\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Dominion of New Zealand\\\")"
+}

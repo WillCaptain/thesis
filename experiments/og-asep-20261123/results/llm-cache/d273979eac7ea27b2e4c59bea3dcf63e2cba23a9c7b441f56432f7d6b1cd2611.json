@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d273979eac7ea27b2e4c59bea3dcf63e2cba23a9c7b441f56432f7d6b1cd2611",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6509,
+  "input_tokens" : 110,
+  "output_tokens" : 400,
+  "timestamp_utc" : "2026-11-24T10:52:24.915504Z",
+  "text" : "SELECT COUNT(*) FROM batterycell W"
+}

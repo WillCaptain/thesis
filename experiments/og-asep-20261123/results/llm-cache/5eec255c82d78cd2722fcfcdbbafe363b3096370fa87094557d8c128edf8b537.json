@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5eec255c82d78cd2722fcfcdbbafe363b3096370fa87094557d8c128edf8b537",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 3303,
+  "input_tokens" : 15717,
+  "output_tokens" : 237,
+  "timestamp_utc" : "2026-11-24T10:57:44.388402Z",
+  "text" : "cellUsageProfiles.filter(u -> u.dcir_growth_ratio_pct > 20.0).map(u -> u.cell().parent_pack().pack_sn).distinct().to_list()"
+}

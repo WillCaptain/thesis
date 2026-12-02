@@ -1,0 +1,43 @@
+{
+  "sample_id" : "brick-v1-bldg3-reverse-navigation-count",
+  "mode" : "stream",
+  "result" : 8.0,
+  "state" : "ok",
+  "eval_ns" : 1626015833,
+  "lowering_capture" : [ "SELECT * FROM equipment  /* materialize */", "SELECT * FROM point WHERE equipment_id = 1  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 1)", "SELECT * FROM point WHERE equipment_id = 2  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 2)" ],
+  "completed_repository_reads" : [ {
+    "method" : "count",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findAll",
+    "table" : "equipment",
+    "rows_returned" : 2,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 1",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 2",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "23a77dd05e002adf6d97a1ad9a8a80fd6fb083330958415b98a58f040502e196",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5184,
+  "input_tokens" : 77,
+  "output_tokens" : 49,
+  "timestamp_utc" : "2026-11-24T11:20:45.811522Z",
+  "text" : "SELECT COUNT(*) FROM productionline WHERE assembly_route IS NULL OR assembly_route <> 'STACKING'"
+}

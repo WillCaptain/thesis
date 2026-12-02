@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c5521b9c6346e90a1414190557023f17acaa8b43b29057f849564eb01d5c4bfb",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 3707,
+  "input_tokens" : 15478,
+  "output_tokens" : 61,
+  "timestamp_utc" : "2026-11-24T10:58:19.809233Z",
+  "text" : "packUsageProfiles.order_desc_by(u -> u.peak_cell_delta_mv).take(1).map(u -> u.pack().pack_serial_code).to_list()"
+}

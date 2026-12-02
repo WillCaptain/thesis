@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "80fff22fdbf3b0bb7f21932d6e7344d5e2de308198553de9351080ce979088ea",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7955,
+  "input_tokens" : 853,
+  "output_tokens" : 428,
+  "timestamp_utc" : "2026-11-24T08:40:36.389371Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Mercury Nashville\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Mercury Nashville\\\") && (c.content.contains(\\\"owned\\\") || c.content.contains(\\\"subsidiary\\\") || c.content.contains(\\\"owner\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:09739\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\"]}"
+}

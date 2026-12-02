@@ -1,0 +1,168 @@
+{
+  "entitir/aip": {
+    "self": "aip",
+    "direct_artifactIds": [
+      "llm-shared",
+      "ontology",
+      "outline-runtime",
+      "sqlite-jdbc",
+      "jackson-databind",
+      "junit-jupiter",
+      "assertj-core"
+    ]
+  },
+  "entitir/application": {
+    "self": "application",
+    "direct_artifactIds": [
+      "ontology",
+      "aip",
+      "sqlite-jdbc",
+      "junit-jupiter",
+      "assertj-core"
+    ]
+  },
+  "entitir/entitir-client": {
+    "self": "entitir-client",
+    "direct_artifactIds": [
+      "jackson-databind",
+      "junit-jupiter"
+    ]
+  },
+  "entitir/entitir-persistence": {
+    "self": "entitir-persistence",
+    "direct_artifactIds": [
+      "application",
+      "db-ops",
+      "jackson-databind",
+      "junit-jupiter",
+      "spring-jdbc",
+      "spring-tx",
+      "postgresql"
+    ]
+  },
+  "entitir/ontology": {
+    "self": "ontology",
+    "direct_artifactIds": [
+      "jackson-databind",
+      "llm-shared",
+      "gcp",
+      "msll",
+      "junit-jupiter",
+      "lombok",
+      "assertj-core",
+      "outline",
+      "sqlite-jdbc",
+      "postgresql"
+    ]
+  },
+  "entitir/world-entitir": {
+    "self": "world-entitir",
+    "direct_artifactIds": [
+      "slf4j-api"
+    ]
+  },
+  "gcp": {
+    "self": "gcp",
+    "direct_artifactIds": [
+      "commons-configuration2",
+      "commons-logging",
+      "junit-jupiter",
+      "lombok",
+      "assertj-core",
+      "jaxws-rt",
+      "asm"
+    ]
+  },
+  "msll": {
+    "self": "msll",
+    "direct_artifactIds": [
+      "junit-jupiter",
+      "lombok",
+      "assertj-core"
+    ]
+  },
+  "outline/outline": {
+    "self": "outline",
+    "direct_artifactIds": [
+      "gcp",
+      "msll",
+      "junit-jupiter",
+      "lombok",
+      "assertj-core",
+      "ext-builder-test"
+    ]
+  },
+  "outline/outline-ai-plugin": {
+    "self": "outline-ai-plugin",
+    "direct_artifactIds": [
+      "outline",
+      "junit-jupiter"
+    ]
+  },
+  "outline/outline-runtime": {
+    "self": "outline-runtime",
+    "direct_artifactIds": [
+      "outline",
+      "outline-ai-plugin",
+      "spring-boot-starter-web",
+      "jackson-databind",
+      "junit-jupiter",
+      "assertj-core",
+      "spring-boot-starter-test"
+    ]
+  },
+  "shared/aipp-invocation-java": {
+    "self": "aipp-invocation-java",
+    "direct_artifactIds": [
+      "db-ops",
+      "postgresql",
+      "aipp-protocol",
+      "nimbus-jose-jwt",
+      "junit-jupiter"
+    ]
+  },
+  "shared/aipp-protocol": {
+    "self": "aipp-protocol",
+    "direct_artifactIds": [
+      "jackson-databind",
+      "jackson-datatype-jsr310",
+      "assertj-core",
+      "junit-jupiter"
+    ]
+  },
+  "shared/aipp-protocol-spring": {
+    "self": "aipp-protocol-spring",
+    "direct_artifactIds": [
+      "aipp-protocol",
+      "spring-boot-autoconfigure",
+      "spring-web",
+      "slf4j-api",
+      "spring-boot-starter-test"
+    ]
+  },
+  "shared/db-ops": {
+    "self": "db-ops",
+    "direct_artifactIds": [
+      "spring-jdbc",
+      "spring-tx",
+      "slf4j-api",
+      "junit-jupiter"
+    ]
+  },
+  "shared/llm-shared": {
+    "self": "llm-shared",
+    "direct_artifactIds": [
+      "jackson-databind",
+      "junit-jupiter",
+      "assertj-core"
+    ]
+  },
+  "shared/outline-editor": {
+    "self": "outline-editor",
+    "direct_artifactIds": [
+      "outline",
+      "gcp",
+      "junit-jupiter"
+    ]
+  }
+}

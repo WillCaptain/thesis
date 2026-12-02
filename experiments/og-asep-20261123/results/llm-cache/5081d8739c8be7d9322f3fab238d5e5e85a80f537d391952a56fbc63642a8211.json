@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5081d8739c8be7d9322f3fab238d5e5e85a80f537d391952a56fbc63642a8211",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 5967,
+  "input_tokens" : 725,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:45:32.467142Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Air Defense Artillery\\\") && c.content.contains(\\\"army\\\")).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"only communist country\\\") && c.content.contains(\\\"embassy\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.cont"
+}

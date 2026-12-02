@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "041710b8a2b69939532f86a9ff2125be19366e9f501e9ff05e612ef6bdba663e",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 2350,
+  "input_tokens" : 13300,
+  "output_tokens" : 28,
+  "timestamp_utc" : "2026-11-24T08:13:39.045681Z",
+  "text" : "batteryPacks.avg(p -> p.nominal_energy_kwh)"
+}

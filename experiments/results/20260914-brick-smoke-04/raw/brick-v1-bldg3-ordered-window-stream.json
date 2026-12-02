@@ -1,0 +1,27 @@
+{
+  "sample_id" : "brick-v1-bldg3-ordered-window",
+  "mode" : "stream",
+  "result" : [ "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Heating_Valve_Output", "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Mixed_Air_Temp", "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Outside_Air_Temp" ],
+  "state" : "ok",
+  "eval_ns" : 1289523667,
+  "lowering_capture" : [ "SELECT * FROM point  /* materialize */" ],
+  "completed_repository_reads" : [ {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findAll",
+    "table" : "point",
+    "rows_returned" : 8,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

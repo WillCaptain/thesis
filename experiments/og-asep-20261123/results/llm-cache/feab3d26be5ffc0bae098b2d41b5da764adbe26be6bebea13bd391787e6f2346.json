@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "feab3d26be5ffc0bae098b2d41b5da764adbe26be6bebea13bd391787e6f2346",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7808,
+  "input_tokens" : 1563,
+  "output_tokens" : 357,
+  "timestamp_utc" : "2026-11-24T08:36:36.690189Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Sazerac\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Sazerac\\\") && c.content.contains(\\\"headquarter\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Saints\\\") && c.content.contains(\\\"fleur\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

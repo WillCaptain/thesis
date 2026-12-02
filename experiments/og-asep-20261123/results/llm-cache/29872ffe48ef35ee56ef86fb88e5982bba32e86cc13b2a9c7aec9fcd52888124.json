@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "29872ffe48ef35ee56ef86fb88e5982bba32e86cc13b2a9c7aec9fcd52888124",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6638,
+  "input_tokens" : 72,
+  "output_tokens" : 27,
+  "timestamp_utc" : "2026-11-24T07:19:10.160148Z",
+  "text" : "SELECT AVG(rated_energy_kwh) FROM batterypack"
+}

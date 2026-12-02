@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "31c96c653693ba48a3c376e8983741f5c10a3e4af4e05c9783e93db130e9bfb9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4846,
+  "input_tokens" : 131,
+  "output_tokens" : 111,
+  "timestamp_utc" : "2026-11-24T11:19:04.760130Z",
+  "text" : "batteryPacks.filter(p -> p.pack_sn == \"PACK-2026-00001\").map(p -> p.batteryCells()).filter(c -> c.materialConsumptions().any(m -> m.consumption_stage == \"ELECTRODE_ASSEMBLY\") && c.identityLinks().exists()).count()"
+}

@@ -1,0 +1,40 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------------< org.example:aip >---------------------------
+[INFO] Building Entitir AIP — LLM-Driven Decision Engine 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ aip ---
+[INFO] Deleting /private/tmp/thesis-f01-workspace-20261006/entitir/aip/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ aip ---
+[INFO] skip non existing resourceDirectory /private/tmp/thesis-f01-workspace-20261006/entitir/aip/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ aip ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 118 source files with javac [debug target 21] to target/classes
+[INFO] /private/tmp/thesis-f01-workspace-20261006/entitir/aip/src/main/java/org/twelve/entitir/aip/AIPDecisionAgent.java: Some input files use or override a deprecated API.
+[INFO] /private/tmp/thesis-f01-workspace-20261006/entitir/aip/src/main/java/org/twelve/entitir/aip/AIPDecisionAgent.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ aip ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ aip ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ aip ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ aip ---
+[INFO] Building jar: /private/tmp/thesis-f01-workspace-20261006/entitir/aip/target/aip-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ aip ---
+[INFO] Installing /private/tmp/thesis-f01-workspace-20261006/entitir/aip/pom.xml to /tmp/thesis-f01-workspace-20261006/m2/org/example/aip/1.0-SNAPSHOT/aip-1.0-SNAPSHOT.pom
+[INFO] Installing /private/tmp/thesis-f01-workspace-20261006/entitir/aip/target/aip-1.0-SNAPSHOT.jar to /tmp/thesis-f01-workspace-20261006/m2/org/example/aip/1.0-SNAPSHOT/aip-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.069 s
+[INFO] Finished at: 2026-10-06T11:13:00+08:00
+[INFO] ------------------------------------------------------------------------

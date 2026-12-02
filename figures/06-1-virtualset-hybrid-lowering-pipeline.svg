@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" font-family="'Source Han Serif SC','Noto Serif CJK SC','SimSun',serif">
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#245b8a"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2d7253"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b81e1e"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#a65d20"/></marker>
+    <style>
+      .title{font-size:18px;font-weight:700;fill:#1f2937}
+      .sub{font-size:12px;fill:#4b5563}
+      .box-h{font-size:13px;font-weight:700;fill:#1f2937}
+      .box-p{font-size:10.5px;fill:#4b5563}
+      .code{font-family:'JetBrains Mono','Menlo',monospace;font-size:10.5px;fill:#1e3a8a}
+      .lbl{font-size:10.5px;font-weight:700}
+    </style>
+  </defs>
+
+  <rect width="980" height="540" fill="#ffffff"/>
+  <text x="490" y="28" text-anchor="middle" class="title">图 6-1　VirtualSet 关系—图—向量混合查询编译、前置授权与三路下推流水线</text>
+  <text x="490" y="48" text-anchor="middle" class="sub">所有后端共享同一 lowering 前类型门、算子级授权监视器与 filter-before-top-k 不变式（路径绕过率 = 0）</text>
+
+  <!-- Step 1: Source Expression -->
+  <rect x="34" y="82" width="270" height="114" rx="8" fill="#f8fafc" stroke="#245b8a" stroke-width="1.8"/>
+  <text x="169" y="105" text-anchor="middle" class="box-h">1. VirtualSet 混合链式表达式</text>
+  <text x="50" y="128" class="code">docs.filter(d -&gt; d.acl_ok == 1)</text>
+  <text x="50" y="146" class="code">    .document_links().target_doc()</text>
+  <text x="50" y="164" class="code">    .chunks().filter(c -&gt; c.gen == g)</text>
+  <text x="50" y="182" class="code">    .nearest(q_vec, 5).to_list()</text>
+
+  <!-- Step 2: GCP + Embed Gate -->
+  <rect x="352" y="82" width="265" height="114" rx="8" fill="#eef7ff" stroke="#245b8a" stroke-width="1.8"/>
+  <text x="484" y="105" text-anchor="middle" class="box-h">2. GCP 类型与向量指纹门</text>
+  <text x="484" y="128" text-anchor="middle" class="box-p">· Receiver-preserving this 闭包检查</text>
+  <text x="484" y="146" text-anchor="middle" class="box-p">· 正反向边基数与可空投影类型推导</text>
+  <text x="484" y="164" text-anchor="middle" class="box-p">· ~embed SHA-256 模型指纹与维度核验</text>
+  <text x="484" y="182" text-anchor="middle" class="box-p" fill="#1e63b8">通过率：40/40 非法变体 I/O 前拦截</text>
+
+  <!-- Step 3: AuthorizationMonitor -->
+  <rect x="665" y="82" width="280" height="114" rx="8" fill="#f2faf5" stroke="#2d7253" stroke-width="2"/>
+  <text x="805" y="105" text-anchor="middle" class="box-h">3. AuthorizationMonitor 前置授权</text>
+  <text x="805" y="128" text-anchor="middle" class="box-p">· 提取 READ / FILTER / TRAVERSE /</text>
+  <text x="805" y="145" text-anchor="middle" class="box-p">  PROJECT / AGGREGATE / EXPORT 义务</text>
+  <text x="805" y="163" text-anchor="middle" class="box-p">· 强制前置注入空间 ACL 与活跃代次谓词</text>
+  <text x="805" y="182" text-anchor="middle" class="box-p" fill="#1e8a2e">阻断 24/24 越权请求 · 精确定位违规节点</text>
+
+  <line x1="304" y1="139" x2="352" y2="139" stroke="#245b8a" stroke-width="2" marker-end="url(#ab)"/>
+  <line x1="617" y1="139" x2="665" y2="139" stroke="#2d7253" stroke-width="2" marker-end="url(#ag)"/>
+
+  <!-- Reject box -->
+  <rect x="352" y="218" width="593" height="40" rx="6" fill="#fff5f5" stroke="#b81e1e" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="648" y="243" text-anchor="middle" class="lbl" fill="#b81e1e">任一类型、模型指纹或算子权限义务不满足 ⇒ 在数据库/向量引擎 I/O 发生前立即拒绝并返回带名诊断</text>
+  <line x1="484" y1="196" x2="484" y2="218" stroke="#b81e1e" stroke-width="1.6" marker-end="url(#ar)"/>
+  <line x1="805" y1="196" x2="805" y2="218" stroke="#b81e1e" stroke-width="1.6" marker-end="url(#ar)"/>
+
+  <!-- Step 4: Lowering Planner -->
+  <rect x="270" y="284" width="440" height="54" rx="8" fill="#fff7e6" stroke="#b7791f" stroke-width="1.8"/>
+  <text x="490" y="307" text-anchor="middle" class="box-h">4. GCPToSQL 路径规划器（Sound-or-Bail + Filter-Before-Top-K）</text>
+  <text x="490" y="326" text-anchor="middle" class="box-p">最大可证等价前缀下推至后端，不可翻译后缀转交有界流式解释器</text>
+  <path d="M945 139 C966 139,966 311,710 311" fill="none" stroke="#2d7253" stroke-width="1.8" marker-end="url(#ag)"/>
+
+  <!-- Backend A: PG + pgvector -->
+  <rect x="34" y="382" width="292" height="132" rx="8" fill="#eef7ff" stroke="#245b8a" stroke-width="1.8"/>
+  <text x="180" y="405" text-anchor="middle" class="box-h" fill="#245b8a">路径 A：PostgreSQL 16 + pgvector</text>
+  <text x="48" y="427" class="code">SELECT c.* FROM chunk c JOIN ...</text>
+  <text x="48" y="444" class="code">WHERE d.acl_ok=1 AND c.gen=?</text>
+  <text x="48" y="461" class="code">ORDER BY c.vec &lt;=&gt; ?::vector LIMIT 5</text>
+  <text x="180" y="484" text-anchor="middle" class="box-p">· 关系连接、ACL 与向量距离单 SQL 下推</text>
+  <text x="180" y="502" text-anchor="middle" class="lbl" fill="#245b8a">10k 候选仅 4.59 ms（峰值堆增 1.5 MB）</text>
+
+  <!-- Backend B: SQLite Hybrid -->
+  <rect x="344" y="382" width="292" height="132" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+  <text x="490" y="405" text-anchor="middle" class="box-h">路径 B：SQLite 前置过滤 + 内存近邻</text>
+  <text x="490" y="428" text-anchor="middle" class="box-p">1) SQL 下推 WHERE acl_ok=1 AND gen=?</text>
+  <text x="490" y="447" text-anchor="middle" class="box-p">2) 校验候选数 N ≤ STREAM_SAFETY_LIMIT</text>
+  <text x="490" y="466" text-anchor="middle" class="box-p">3) 界内精确余弦/L2 Top-k（Recall@k = 1.0）</text>
+  <text x="490" y="486" text-anchor="middle" class="lbl" fill="#b81e1e">N = 10,001 ⇒ StreamingOverflow 失败关闭</text>
+  <text x="490" y="503" text-anchor="middle" class="box-p">杜绝后置过滤空集坍塌与静默截断</text>
+
+  <!-- Backend C: Bounded Stream -->
+  <rect x="654" y="382" width="292" height="132" rx="8" fill="#fbf7ff" stroke="#6f5a8a" stroke-width="1.8"/>
+  <text x="800" y="405" text-anchor="middle" class="box-h" fill="#6f5a8a">路径 C：有界流式回退（StreamSetValue）</text>
+  <text x="800" y="428" text-anchor="middle" class="box-p">· 处理捕获闭包或自定义 Outline 函数后缀</text>
+  <text x="800" y="447" text-anchor="middle" class="box-p">· 先执行 SQL 前缀并施加物化预算守卫</text>
+  <text x="800" y="466" text-anchor="middle" class="box-p">· 数值可空排序语义与 SQL NULLS LAST 对齐</text>
+  <text x="800" y="486" text-anchor="middle" class="lbl" fill="#6f5a8a">四路等价：battery-forecast 40/40 (100%)</text>
+  <text x="800" y="503" text-anchor="middle" class="box-p">授权判定与 SQL 路径 100% 一致</text>
+
+  <line x1="360" y1="338" x2="180" y2="382" stroke="#245b8a" stroke-width="1.8" marker-end="url(#ab)"/>
+  <line x1="490" y1="338" x2="490" y2="382" stroke="#a65d20" stroke-width="1.8" marker-end="url(#ao)"/>
+  <line x1="620" y1="338" x2="800" y2="382" stroke="#6f5a8a" stroke-width="1.8" marker-end="url(#ao)"/>
+</svg>

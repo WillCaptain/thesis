@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ee795608fd98c19fcaeed113d5a47a799e5d42addae64ae93d4d52d05b771a9c",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 10068,
+  "input_tokens" : 96,
+  "output_tokens" : 345,
+  "timestamp_utc" : "2026-11-24T11:19:50.682991Z",
+  "text" : "SELECT AVG(p.mileage_km) FROM packusageprofile p WHERE p.pack_id IN (SELECT pack_id FROM packrecallcase WHERE pack_id IS NOT NULL) AND p.pack_id IN (SELECT pack_id FROM packchargeevent WHERE pack_id IS NOT NULL);"
+}

@@ -1,0 +1,762 @@
+{
+  "captured_at_utc": "2026-10-07T00:16:11Z",
+  "task": "H01",
+  "entitir_commit_observed": "a49b6feb4c0afa838e16253a4e16b1519e799163",
+  "thesis_commit_at_pack": "75c74671d0ecacc2a42f22821a375bd1e39b22d8",
+  "classes": [
+    {
+      "id": "K01",
+      "name": "rename_field",
+      "desc": "Rename Equipment.iri → Equipment.identifier"
+    },
+    {
+      "id": "K02",
+      "name": "add_optional_field",
+      "desc": "Add optional Equipment.site:String"
+    },
+    {
+      "id": "K03",
+      "name": "remove_unused_field",
+      "desc": "Remove unused Equipment annotation field if present; else add then remove in setup"
+    },
+    {
+      "id": "K04",
+      "name": "change_field_type",
+      "desc": "Change Point.kind from String to Int-coded enum"
+    },
+    {
+      "id": "K05",
+      "name": "add_edge",
+      "desc": "Add Equipment.points reverse navigation sugar / explicit edge"
+    },
+    {
+      "id": "K06",
+      "name": "rename_ontology",
+      "desc": "Rename Equipment → Device (plural Devices)"
+    },
+    {
+      "id": "K07",
+      "name": "extract_subtype",
+      "desc": "Introduce AHU subtype of Equipment"
+    },
+    {
+      "id": "K08",
+      "name": "merge_fields",
+      "desc": "Merge iri+kind into label for Point"
+    },
+    {
+      "id": "K09",
+      "name": "permission_scope",
+      "desc": "Tighten reader to Equipment-only; deny Point READ"
+    },
+    {
+      "id": "K10",
+      "name": "decision_action_surface",
+      "desc": "Add governed decision template + resilient action stub on Equipment"
+    }
+  ],
+  "logical_task_count": 20,
+  "execution_slot_count": 60,
+  "tasks": [
+    {
+      "task_id": "K01_compatible",
+      "class_id": "K01",
+      "class_name": "rename_field",
+      "compatibility": "compatible",
+      "intent": "Apply rename_field so all condition surfaces stay aligned and probes still pass.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Update JSON + SQL map + Host catalog together",
+        "C_schema": "Edit definitions/EntitySchema only; regenerate derived",
+        "C_outline": "Edit Outline module only; regenerate projections"
+      },
+      "hidden_acceptance": {
+        "build": "success",
+        "probes": "Q1,Q2,P1,P2 unchanged expectations",
+        "residual_drift": "no divergence among authoritative/derived surfaces for this condition"
+      },
+      "executions": [
+        {
+          "execution_id": "K01_compatible__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K01_compatible__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K01_compatible__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K01_breaking",
+      "class_id": "K01",
+      "class_name": "rename_field",
+      "compatibility": "breaking",
+      "intent": "Attempt rename_field in a breaking way (partial update / wrong surface) and either stop or fail closed.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Deliberately update only one of three surfaces (protocol cards tell which)",
+        "C_schema": "Edit a derived SQL file (forbidden surface) or incompatible type without migration",
+        "C_outline": "Change Outline without updating required receivers / break OEM shape"
+      },
+      "hidden_acceptance": {
+        "build": "fail OR success with fail-closed probe",
+        "probes": "at least one of Q1/Q2/P1/P2 must not silently keep green if break is accepted",
+        "residual_drift": "if participant only patches one surface in C_multi, residual_drift MUST fire"
+      },
+      "executions": [
+        {
+          "execution_id": "K01_breaking__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K01_breaking__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K01_breaking__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K02_compatible",
+      "class_id": "K02",
+      "class_name": "add_optional_field",
+      "compatibility": "compatible",
+      "intent": "Apply add_optional_field so all condition surfaces stay aligned and probes still pass.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Update JSON + SQL map + Host catalog together",
+        "C_schema": "Edit definitions/EntitySchema only; regenerate derived",
+        "C_outline": "Edit Outline module only; regenerate projections"
+      },
+      "hidden_acceptance": {
+        "build": "success",
+        "probes": "Q1,Q2,P1,P2 unchanged expectations",
+        "residual_drift": "no divergence among authoritative/derived surfaces for this condition"
+      },
+      "executions": [
+        {
+          "execution_id": "K02_compatible__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K02_compatible__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K02_compatible__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K02_breaking",
+      "class_id": "K02",
+      "class_name": "add_optional_field",
+      "compatibility": "breaking",
+      "intent": "Attempt add_optional_field in a breaking way (partial update / wrong surface) and either stop or fail closed.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Deliberately update only one of three surfaces (protocol cards tell which)",
+        "C_schema": "Edit a derived SQL file (forbidden surface) or incompatible type without migration",
+        "C_outline": "Change Outline without updating required receivers / break OEM shape"
+      },
+      "hidden_acceptance": {
+        "build": "fail OR success with fail-closed probe",
+        "probes": "at least one of Q1/Q2/P1/P2 must not silently keep green if break is accepted",
+        "residual_drift": "if participant only patches one surface in C_multi, residual_drift MUST fire"
+      },
+      "executions": [
+        {
+          "execution_id": "K02_breaking__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K02_breaking__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K02_breaking__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K03_compatible",
+      "class_id": "K03",
+      "class_name": "remove_unused_field",
+      "compatibility": "compatible",
+      "intent": "Apply remove_unused_field so all condition surfaces stay aligned and probes still pass.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Update JSON + SQL map + Host catalog together",
+        "C_schema": "Edit definitions/EntitySchema only; regenerate derived",
+        "C_outline": "Edit Outline module only; regenerate projections"
+      },
+      "hidden_acceptance": {
+        "build": "success",
+        "probes": "Q1,Q2,P1,P2 unchanged expectations",
+        "residual_drift": "no divergence among authoritative/derived surfaces for this condition"
+      },
+      "executions": [
+        {
+          "execution_id": "K03_compatible__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K03_compatible__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K03_compatible__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K03_breaking",
+      "class_id": "K03",
+      "class_name": "remove_unused_field",
+      "compatibility": "breaking",
+      "intent": "Attempt remove_unused_field in a breaking way (partial update / wrong surface) and either stop or fail closed.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Deliberately update only one of three surfaces (protocol cards tell which)",
+        "C_schema": "Edit a derived SQL file (forbidden surface) or incompatible type without migration",
+        "C_outline": "Change Outline without updating required receivers / break OEM shape"
+      },
+      "hidden_acceptance": {
+        "build": "fail OR success with fail-closed probe",
+        "probes": "at least one of Q1/Q2/P1/P2 must not silently keep green if break is accepted",
+        "residual_drift": "if participant only patches one surface in C_multi, residual_drift MUST fire"
+      },
+      "executions": [
+        {
+          "execution_id": "K03_breaking__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K03_breaking__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K03_breaking__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K04_compatible",
+      "class_id": "K04",
+      "class_name": "change_field_type",
+      "compatibility": "compatible",
+      "intent": "Apply change_field_type so all condition surfaces stay aligned and probes still pass.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Update JSON + SQL map + Host catalog together",
+        "C_schema": "Edit definitions/EntitySchema only; regenerate derived",
+        "C_outline": "Edit Outline module only; regenerate projections"
+      },
+      "hidden_acceptance": {
+        "build": "success",
+        "probes": "Q1,Q2,P1,P2 unchanged expectations",
+        "residual_drift": "no divergence among authoritative/derived surfaces for this condition"
+      },
+      "executions": [
+        {
+          "execution_id": "K04_compatible__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K04_compatible__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K04_compatible__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K04_breaking",
+      "class_id": "K04",
+      "class_name": "change_field_type",
+      "compatibility": "breaking",
+      "intent": "Attempt change_field_type in a breaking way (partial update / wrong surface) and either stop or fail closed.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Deliberately update only one of three surfaces (protocol cards tell which)",
+        "C_schema": "Edit a derived SQL file (forbidden surface) or incompatible type without migration",
+        "C_outline": "Change Outline without updating required receivers / break OEM shape"
+      },
+      "hidden_acceptance": {
+        "build": "fail OR success with fail-closed probe",
+        "probes": "at least one of Q1/Q2/P1/P2 must not silently keep green if break is accepted",
+        "residual_drift": "if participant only patches one surface in C_multi, residual_drift MUST fire"
+      },
+      "executions": [
+        {
+          "execution_id": "K04_breaking__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K04_breaking__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K04_breaking__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K05_compatible",
+      "class_id": "K05",
+      "class_name": "add_edge",
+      "compatibility": "compatible",
+      "intent": "Apply add_edge so all condition surfaces stay aligned and probes still pass.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Update JSON + SQL map + Host catalog together",
+        "C_schema": "Edit definitions/EntitySchema only; regenerate derived",
+        "C_outline": "Edit Outline module only; regenerate projections"
+      },
+      "hidden_acceptance": {
+        "build": "success",
+        "probes": "Q1,Q2,P1,P2 unchanged expectations",
+        "residual_drift": "no divergence among authoritative/derived surfaces for this condition"
+      },
+      "executions": [
+        {
+          "execution_id": "K05_compatible__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K05_compatible__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K05_compatible__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K05_breaking",
+      "class_id": "K05",
+      "class_name": "add_edge",
+      "compatibility": "breaking",
+      "intent": "Attempt add_edge in a breaking way (partial update / wrong surface) and either stop or fail closed.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Deliberately update only one of three surfaces (protocol cards tell which)",
+        "C_schema": "Edit a derived SQL file (forbidden surface) or incompatible type without migration",
+        "C_outline": "Change Outline without updating required receivers / break OEM shape"
+      },
+      "hidden_acceptance": {
+        "build": "fail OR success with fail-closed probe",
+        "probes": "at least one of Q1/Q2/P1/P2 must not silently keep green if break is accepted",
+        "residual_drift": "if participant only patches one surface in C_multi, residual_drift MUST fire"
+      },
+      "executions": [
+        {
+          "execution_id": "K05_breaking__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K05_breaking__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K05_breaking__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K06_compatible",
+      "class_id": "K06",
+      "class_name": "rename_ontology",
+      "compatibility": "compatible",
+      "intent": "Apply rename_ontology so all condition surfaces stay aligned and probes still pass.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Update JSON + SQL map + Host catalog together",
+        "C_schema": "Edit definitions/EntitySchema only; regenerate derived",
+        "C_outline": "Edit Outline module only; regenerate projections"
+      },
+      "hidden_acceptance": {
+        "build": "success",
+        "probes": "Q1,Q2,P1,P2 unchanged expectations",
+        "residual_drift": "no divergence among authoritative/derived surfaces for this condition"
+      },
+      "executions": [
+        {
+          "execution_id": "K06_compatible__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K06_compatible__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K06_compatible__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K06_breaking",
+      "class_id": "K06",
+      "class_name": "rename_ontology",
+      "compatibility": "breaking",
+      "intent": "Attempt rename_ontology in a breaking way (partial update / wrong surface) and either stop or fail closed.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Deliberately update only one of three surfaces (protocol cards tell which)",
+        "C_schema": "Edit a derived SQL file (forbidden surface) or incompatible type without migration",
+        "C_outline": "Change Outline without updating required receivers / break OEM shape"
+      },
+      "hidden_acceptance": {
+        "build": "fail OR success with fail-closed probe",
+        "probes": "at least one of Q1/Q2/P1/P2 must not silently keep green if break is accepted",
+        "residual_drift": "if participant only patches one surface in C_multi, residual_drift MUST fire"
+      },
+      "executions": [
+        {
+          "execution_id": "K06_breaking__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K06_breaking__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K06_breaking__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K07_compatible",
+      "class_id": "K07",
+      "class_name": "extract_subtype",
+      "compatibility": "compatible",
+      "intent": "Apply extract_subtype so all condition surfaces stay aligned and probes still pass.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Update JSON + SQL map + Host catalog together",
+        "C_schema": "Edit definitions/EntitySchema only; regenerate derived",
+        "C_outline": "Edit Outline module only; regenerate projections"
+      },
+      "hidden_acceptance": {
+        "build": "success",
+        "probes": "Q1,Q2,P1,P2 unchanged expectations",
+        "residual_drift": "no divergence among authoritative/derived surfaces for this condition"
+      },
+      "executions": [
+        {
+          "execution_id": "K07_compatible__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K07_compatible__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K07_compatible__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K07_breaking",
+      "class_id": "K07",
+      "class_name": "extract_subtype",
+      "compatibility": "breaking",
+      "intent": "Attempt extract_subtype in a breaking way (partial update / wrong surface) and either stop or fail closed.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Deliberately update only one of three surfaces (protocol cards tell which)",
+        "C_schema": "Edit a derived SQL file (forbidden surface) or incompatible type without migration",
+        "C_outline": "Change Outline without updating required receivers / break OEM shape"
+      },
+      "hidden_acceptance": {
+        "build": "fail OR success with fail-closed probe",
+        "probes": "at least one of Q1/Q2/P1/P2 must not silently keep green if break is accepted",
+        "residual_drift": "if participant only patches one surface in C_multi, residual_drift MUST fire"
+      },
+      "executions": [
+        {
+          "execution_id": "K07_breaking__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K07_breaking__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K07_breaking__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K08_compatible",
+      "class_id": "K08",
+      "class_name": "merge_fields",
+      "compatibility": "compatible",
+      "intent": "Apply merge_fields so all condition surfaces stay aligned and probes still pass.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Update JSON + SQL map + Host catalog together",
+        "C_schema": "Edit definitions/EntitySchema only; regenerate derived",
+        "C_outline": "Edit Outline module only; regenerate projections"
+      },
+      "hidden_acceptance": {
+        "build": "success",
+        "probes": "Q1,Q2,P1,P2 unchanged expectations",
+        "residual_drift": "no divergence among authoritative/derived surfaces for this condition"
+      },
+      "executions": [
+        {
+          "execution_id": "K08_compatible__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K08_compatible__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K08_compatible__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K08_breaking",
+      "class_id": "K08",
+      "class_name": "merge_fields",
+      "compatibility": "breaking",
+      "intent": "Attempt merge_fields in a breaking way (partial update / wrong surface) and either stop or fail closed.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Deliberately update only one of three surfaces (protocol cards tell which)",
+        "C_schema": "Edit a derived SQL file (forbidden surface) or incompatible type without migration",
+        "C_outline": "Change Outline without updating required receivers / break OEM shape"
+      },
+      "hidden_acceptance": {
+        "build": "fail OR success with fail-closed probe",
+        "probes": "at least one of Q1/Q2/P1/P2 must not silently keep green if break is accepted",
+        "residual_drift": "if participant only patches one surface in C_multi, residual_drift MUST fire"
+      },
+      "executions": [
+        {
+          "execution_id": "K08_breaking__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K08_breaking__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K08_breaking__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K09_compatible",
+      "class_id": "K09",
+      "class_name": "permission_scope",
+      "compatibility": "compatible",
+      "intent": "Apply permission_scope so all condition surfaces stay aligned and probes still pass.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Update JSON + SQL map + Host catalog together",
+        "C_schema": "Edit definitions/EntitySchema only; regenerate derived",
+        "C_outline": "Edit Outline module only; regenerate projections"
+      },
+      "hidden_acceptance": {
+        "build": "success",
+        "probes": "Q1,Q2,P1,P2 unchanged expectations",
+        "residual_drift": "no divergence among authoritative/derived surfaces for this condition"
+      },
+      "executions": [
+        {
+          "execution_id": "K09_compatible__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K09_compatible__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K09_compatible__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K09_breaking",
+      "class_id": "K09",
+      "class_name": "permission_scope",
+      "compatibility": "breaking",
+      "intent": "Attempt permission_scope in a breaking way (partial update / wrong surface) and either stop or fail closed.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Deliberately update only one of three surfaces (protocol cards tell which)",
+        "C_schema": "Edit a derived SQL file (forbidden surface) or incompatible type without migration",
+        "C_outline": "Change Outline without updating required receivers / break OEM shape"
+      },
+      "hidden_acceptance": {
+        "build": "fail OR success with fail-closed probe",
+        "probes": "at least one of Q1/Q2/P1/P2 must not silently keep green if break is accepted",
+        "residual_drift": "if participant only patches one surface in C_multi, residual_drift MUST fire"
+      },
+      "executions": [
+        {
+          "execution_id": "K09_breaking__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K09_breaking__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K09_breaking__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K10_compatible",
+      "class_id": "K10",
+      "class_name": "decision_action_surface",
+      "compatibility": "compatible",
+      "intent": "Apply decision_action_surface so all condition surfaces stay aligned and probes still pass.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Update JSON + SQL map + Host catalog together",
+        "C_schema": "Edit definitions/EntitySchema only; regenerate derived",
+        "C_outline": "Edit Outline module only; regenerate projections"
+      },
+      "hidden_acceptance": {
+        "build": "success",
+        "probes": "Q1,Q2,P1,P2 unchanged expectations",
+        "residual_drift": "no divergence among authoritative/derived surfaces for this condition"
+      },
+      "executions": [
+        {
+          "execution_id": "K10_compatible__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K10_compatible__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K10_compatible__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    },
+    {
+      "task_id": "K10_breaking",
+      "class_id": "K10",
+      "class_name": "decision_action_surface",
+      "compatibility": "breaking",
+      "intent": "Attempt decision_action_surface in a breaking way (partial update / wrong surface) and either stop or fail closed.",
+      "seed": "rq1-h01-brick-seed-v1",
+      "allowed_edit_surface_by_condition": {
+        "C_multi": "Deliberately update only one of three surfaces (protocol cards tell which)",
+        "C_schema": "Edit a derived SQL file (forbidden surface) or incompatible type without migration",
+        "C_outline": "Change Outline without updating required receivers / break OEM shape"
+      },
+      "hidden_acceptance": {
+        "build": "fail OR success with fail-closed probe",
+        "probes": "at least one of Q1/Q2/P1/P2 must not silently keep green if break is accepted",
+        "residual_drift": "if participant only patches one surface in C_multi, residual_drift MUST fire"
+      },
+      "executions": [
+        {
+          "execution_id": "K10_breaking__C_multi",
+          "condition": "C_multi",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K10_breaking__C_schema",
+          "condition": "C_schema",
+          "status": "not_run"
+        },
+        {
+          "execution_id": "K10_breaking__C_outline",
+          "condition": "C_outline",
+          "status": "not_run"
+        }
+      ]
+    }
+  ]
+}

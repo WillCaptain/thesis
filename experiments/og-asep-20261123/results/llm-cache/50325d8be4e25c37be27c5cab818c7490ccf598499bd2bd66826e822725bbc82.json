@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "50325d8be4e25c37be27c5cab818c7490ccf598499bd2bd66826e822725bbc82",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 2570,
+  "input_tokens" : 13299,
+  "output_tokens" : 121,
+  "timestamp_utc" : "2026-11-24T08:18:24.612713Z",
+  "text" : "batteryPacks.map(p -> p.bms_fw_tag).distinct().to_list()"
+}

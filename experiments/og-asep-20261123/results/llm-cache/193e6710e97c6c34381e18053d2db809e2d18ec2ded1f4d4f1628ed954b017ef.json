@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "193e6710e97c6c34381e18053d2db809e2d18ec2ded1f4d4f1628ed954b017ef",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 6570,
+  "input_tokens" : 119,
+  "output_tokens" : 335,
+  "timestamp_utc" : "2026-11-24T11:20:26.632843Z",
+  "text" : "SELECT COUNT(*) AS cnt FROM bakingfillingrecord b JOIN equipment eb ON b.bake_equipment_id = eb.id JOIN productionline pb ON eb.production_line_id = pb.id AND pb.line_stage = 'OVEN' JOIN equipment ef ON b.fill_equipment_id = ef.id JOIN productionline pf ON ef.production_line_id = pf.id AND pf.line_stage = 'FILLER'"
+}

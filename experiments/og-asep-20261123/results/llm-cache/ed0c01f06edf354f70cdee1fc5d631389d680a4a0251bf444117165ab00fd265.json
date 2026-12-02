@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ed0c01f06edf354f70cdee1fc5d631389d680a4a0251bf444117165ab00fd265",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2460,
+  "input_tokens" : 80,
+  "output_tokens" : 38,
+  "timestamp_utc" : "2026-11-24T07:20:00.256179Z",
+  "text" : "SELECT COUNT(*) FROM equipment WHERE cumulative_run_hours > 10000.0"
+}

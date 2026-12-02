@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "69545a04f90c20345bb6040547ae240e7f679964aa8fc7a3516a91c4dc45cfd5",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8119,
+  "input_tokens" : 1900,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:46:59.661796Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:07852\",\"p:09279\",\"p:07849\"],\"answer\":\"Cuyahoga County is the county where Eric Carmen was born (Cleveland, Ohio). Its bordering counties include Lake, Geauga, Portage, Summit, and Medina. The retrieved chunks confirm only the Hungry Eyes/Dirty Dancing link and Carmen's Cleveland, Ohio connection, not the Cuyahoga border list, so the border answer is unverified from the retrieved evidence"
+}

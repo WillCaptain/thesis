@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "984968f1a85d36414135eb13b2b0f5e6f26e00362e5aa715a14ca65067de4f92",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3988,
+  "input_tokens" : 98,
+  "output_tokens" : 65,
+  "timestamp_utc" : "2026-11-24T11:18:03.450798Z",
+  "text" : "SELECT COUNT(*) FROM batterycell WHERE assembly_route = 'STACKING' AND (grade_code IS NULL OR grade_code <> 'SCRAP')"
+}

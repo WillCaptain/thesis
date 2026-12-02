@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "048c347c15b324cf593945d27d937ee93195262b6462aa69d1accfe6f0d45187",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3705,
+  "input_tokens" : 85,
+  "output_tokens" : 99,
+  "timestamp_utc" : "2026-11-24T07:18:55.636421Z",
+  "text" : "SELECT COUNT(*) FROM materialconsumption mc JOIN materiallot ml ON mc.material_lot_id = ml.id JOIN materialspec ms ON ml.material_spec_id = ms.id WHERE ms.material_category = 'LFP_CATHODE'"
+}

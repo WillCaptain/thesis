@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "02c54053ea8795f6c91bae824d9b2ddd7f3b307fc255c82a2527e51a28a19267",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7675,
+  "input_tokens" : 730,
+  "output_tokens" : 463,
+  "timestamp_utc" : "2026-11-24T08:28:33.354899Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Forest Warrior\\\") || d.title.contains(\\\"Walker, Texas Ranger\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Forest Warrior\\\") && c.content.contains(\\\"Walker\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Forest Warrior\\\") && c.content.contains(\\\"producer\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "a1552fec869c58dab743c44dffd2f8ace93aff2cfe357b6df163c8808d585229",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3461,
+  "input_tokens" : 348,
+  "output_tokens" : 136,
+  "timestamp_utc" : "2026-11-24T11:22:27.994849Z",
+  "text" : "I don't have the ontology schema, so this is inferred from the PR note: `PackCellBinding` no longer has `pack()`, and the pack is reached through its bound cell entity. I'm assuming the cell edge is `cell()` and that the cell exposes its pack as `pack()`.\n\npackCellBindings.filter(b -> b.cell().pack().pack_sn == \"PACK-2026-00001\").count()"
+}

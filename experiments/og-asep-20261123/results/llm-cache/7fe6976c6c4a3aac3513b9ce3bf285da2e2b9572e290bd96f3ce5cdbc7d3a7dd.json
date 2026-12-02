@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "7fe6976c6c4a3aac3513b9ce3bf285da2e2b9572e290bd96f3ce5cdbc7d3a7dd",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 12095,
+  "input_tokens" : 2291,
+  "output_tokens" : 493,
+  "timestamp_utc" : "2026-11-24T08:33:17.088434Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:00926\\\" && c.content.contains(\\\"wettest\\\")).take(10).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"wettest year\\\") && c.content.contains(\\\"Arizona\\\") && c.content.contains(\\\"statewide\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

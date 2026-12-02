@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b9ac32b92739b4e88ad3c9b168c6d8b9a2c9a0cdff65fd8477e4e91afc1efde4",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8027,
+  "input_tokens" : 600,
+  "output_tokens" : 476,
+  "timestamp_utc" : "2026-11-24T08:38:32.484821Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Celebrity Big Brother\\\") && c.content.contains(\\\"CBS\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Highway to Heaven\\\") && c.content.contains(\\\"NBC\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"CBS\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

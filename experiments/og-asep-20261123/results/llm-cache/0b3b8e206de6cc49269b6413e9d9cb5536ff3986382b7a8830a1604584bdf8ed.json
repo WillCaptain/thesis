@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0b3b8e206de6cc49269b6413e9d9cb5536ff3986382b7a8830a1604584bdf8ed",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8069,
+  "input_tokens" : 297,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:48:13.471581Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"That Dam\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Russia\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c."
+}

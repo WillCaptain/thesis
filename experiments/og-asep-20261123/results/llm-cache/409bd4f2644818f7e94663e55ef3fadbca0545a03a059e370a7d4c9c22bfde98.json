@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "409bd4f2644818f7e94663e55ef3fadbca0545a03a059e370a7d4c9c22bfde98",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4458,
+  "input_tokens" : 348,
+  "output_tokens" : 500,
+  "timestamp_utc" : "2026-11-24T11:32:59.805057Z",
+  "text" : "```\nmaterialConsumptions.filter(mc -> mc.material_lot().material_spec().material_category == ChemistryClass.LFP_CATHODE).count()\n```"
+}

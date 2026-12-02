@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg2-forward-navigation",
+  "mode" : "normal",
+  "result" : [ "http://buildsys.org/ontologies/bldg2#AC02", "http://buildsys.org/ontologies/bldg2#AC02", "http://buildsys.org/ontologies/bldg2#AC03", "http://buildsys.org/ontologies/bldg2#AC04", "http://buildsys.org/ontologies/bldg2#AC2", "http://buildsys.org/ontologies/bldg2#AC2", "http://buildsys.org/ontologies/bldg2#AC2", "http://buildsys.org/ontologies/bldg2#AC2", "http://buildsys.org/ontologies/bldg2#AC3", "http://buildsys.org/ontologies/bldg2#AC3", "http://buildsys.org/ontologies/bldg2#AC3", "http://buildsys.org/ontologies/bldg2#AC3", "http://buildsys.org/ontologies/bldg2#AC4", "http://buildsys.org/ontologies/bldg2#AC4", "http://buildsys.org/ontologies/bldg2#AC4", "http://buildsys.org/ontologies/bldg2#AC4", "http://buildsys.org/ontologies/bldg2#chiller", "http://buildsys.org/ontologies/bldg2#chiller", "http://buildsys.org/ontologies/bldg2#chiller", "http://buildsys.org/ontologies/bldg2#chiller", "http://buildsys.org/ontologies/bldg2#chiller", "http://buildsys.org/ontologies/bldg2#chiller", "http://buildsys.org/ontologies/bldg2#chiller" ],
+  "state" : "ok",
+  "eval_ns" : 1427764000,
+  "lowering_capture" : [ "SELECT (SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id) FROM point WHERE ((SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id)) IS NOT NULL" ],
+  "completed_repository_reads" : [ {
+    "method" : "selectProjectedScalars",
+    "table" : "point",
+    "rows_returned" : 23,
+    "where" : " WHERE ((SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id)) IS NOT NULL",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

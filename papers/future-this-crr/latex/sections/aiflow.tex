@@ -1,0 +1,39 @@
+\section{AiFlow: a Second Family}
+\label{sec:aiflow}
+
+Flowable shows CRR on a cold Reactive Streams family.
+AiFlow is a second showcase: an AI \emph{session} pipeline where application operators must remain available before product stages, between them, and on the chunk stream after \texttt{generate}.
+
+Listing~\ref{lst:aiflow-tag} wraps \texttt{session(cfg).prompt(text)} with \texttt{tag}, again defined via \texttt{this.map}.
+The same construction rule applies: intermediates that allocate return the concrete family, so \texttt{tag} is not erased by \texttt{rephrase} or \texttt{generate}.
+
+\begin{lstlisting}[
+  float=t,
+  caption={AiFlow: user \texttt{tag} before and after \texttt{generate} on the chunk stream.},
+  label={lst:aiflow-tag},
+  language={},
+  basicstyle=\footnotesize\ttfamily,
+  frame=single,
+  columns=fullflexible,
+  keepspaces=true
+]
+import session from outline.aiflow;
+
+let my_session = (cfg) -> {
+    prompt = (text) -> session(cfg).prompt(text){
+        tag = (t) -> this.map(x -> "[" + t + "] " + x)
+    }
+};
+
+my_session({ model = "mock" })
+  .prompt("one two three")
+  .tag("pre")
+  .generate()
+  .tag("post")
+  .to_list()
+// => [[post] [pre], [post] one, [post] two, [post] three]
+\end{lstlisting}
+
+\texttt{AiFlowExtendTest} further checks \texttt{tag} across \texttt{rephrase} mid-chain and repeated \texttt{tag} before \texttt{generate}.
+The second family matters for the paper's claim: CRR is not a Flowable special case; it is the construction discipline used whenever Outline stdlib operators allocate a new family value.
+For COLA-class readers, AiFlow is also a recognizable application domain---LLM session adornment---where the motivating ``my method, then a standard stage, then my method again'' pattern appears outside classical stream demos.

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2828a6bbbdcc9a7bcd0d5896c34d05613561fa6ede0ca611d0826f3746e4821b",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8043,
+  "input_tokens" : 357,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:38:28.544021Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:03674\\\" || c.document().doc_key =="
+}

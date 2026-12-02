@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "976fa5b8538b7e6c198af71514b80f74158a61537cddc43ca11a71dd8f51eed2",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7455,
+  "input_tokens" : 489,
+  "output_tokens" : 431,
+  "timestamp_utc" : "2026-11-24T08:29:14.936919Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Mac Miller\\\") || d.title.contains(\\\"Blue Slide Park\\\") || d.title.contains(\\\"Best Day Ever\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Blue Slide Park\\\") && c.content.contains(\\\"Best Day Ever\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:01543\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}"
+}

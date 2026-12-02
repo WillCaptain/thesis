@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "748bc2355be6a5a9008cdb49bf425cd2020fceaafcd7d82860865b34d3a0def8",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 12851,
+  "input_tokens" : 3292,
+  "output_tokens" : 441,
+  "timestamp_utc" : "2026-11-24T08:33:20.571065Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:01627\"],\"answer\":\"A decade after the 1973 oil crisis (around 1983), after the 1981 voluntary export restraints\"}"
+}

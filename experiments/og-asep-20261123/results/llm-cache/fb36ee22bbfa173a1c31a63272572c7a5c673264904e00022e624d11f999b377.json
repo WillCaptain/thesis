@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "fb36ee22bbfa173a1c31a63272572c7a5c673264904e00022e624d11f999b377",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 4621,
+  "input_tokens" : 88,
+  "output_tokens" : 51,
+  "timestamp_utc" : "2026-11-24T10:54:15.386757Z",
+  "text" : "SELECT COUNT(*) FROM workorder WHERE planned_qty = 200 AND shift_group IS NOT 'NIGHT'"
+}

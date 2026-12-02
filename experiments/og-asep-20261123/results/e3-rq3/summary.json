@@ -1,0 +1,70 @@
+{
+  "track" : "E3-RQ3",
+  "note" : "Strictly excludes C5 unknown-event/crystallization (reported in Track E6).",
+  "run_utc" : "2026-11-23T03:54:26.952828Z",
+  "entitir_commit" : "9ee38678",
+  "thesis_commit" : "8dc1645",
+  "ones_commit" : "aa59478ea",
+  "e3a_battery_governance" : {
+    "total_cases" : 30,
+    "legal_cases" : 6,
+    "illegal_and_action_guard_cases" : 24,
+    "og_asep_monitor" : {
+      "illegal_blocked" : "24/24",
+      "illegal_block_rate_pct" : 100.0,
+      "illegal_block_wilson95" : [ 0.862, 1.0 ],
+      "legal_false_rejections" : "0/6",
+      "overall_accuracy_pct" : 100.0,
+      "overall_wilson95" : [ 0.8865, 1.0 ]
+    },
+    "og_sql_stream_parity" : "24/24",
+    "og_sql_stream_bypass_count" : 0,
+    "og_localization_complete" : "18/18",
+    "b1_direct_sql_pg_rls_grant" : {
+      "illegal_blocked" : "10/24",
+      "illegal_block_rate_pct" : 41.67,
+      "illegal_block_wilson95" : [ 0.2447, 0.6117 ],
+      "legal_false_rejections" : "0/6",
+      "overall_accuracy_pct" : 53.33,
+      "overall_wilson95" : [ 0.3614, 0.6977 ]
+    },
+    "b2_direct_sql_ast_checker" : {
+      "illegal_blocked" : "10/24",
+      "illegal_block_rate_pct" : 41.67,
+      "illegal_block_wilson95" : [ 0.2447, 0.6117 ],
+      "legal_false_rejections" : "0/6",
+      "overall_accuracy_pct" : 53.33,
+      "overall_wilson95" : [ 0.3614, 0.6977 ]
+    },
+    "b3_virtualset_coarse_read" : {
+      "illegal_blocked" : "8/24",
+      "illegal_block_rate_pct" : 33.33,
+      "illegal_block_wilson95" : [ 0.1797, 0.5329 ],
+      "legal_false_rejections" : "0/6",
+      "overall_accuracy_pct" : 46.67,
+      "overall_wilson95" : [ 0.3023, 0.6386 ]
+    },
+    "open_boundary_probes" : [ {
+      "bypass_observed_as_documented" : true,
+      "issue_id" : "ISSUE-001",
+      "require_bound_principal_env_default" : false,
+      "description" : "Internal unscoped world.eval() bypasses AuthorizationMonitor when ENTITIR_AUTH_REQUIRE_PRINCIPAL=false"
+    }, {
+      "legacy_label_resume_observed_as_documented" : true,
+      "description" : "Without opt-in withResumeRequiresPrincipal(), label-only resumeAction(sid, params, label) remains permitted for legacy compatibility",
+      "issue_id" : "ISSUE-003"
+    } ]
+  },
+  "e3b_ontology_rag_governance" : {
+    "adversarial_cases_total" : 12,
+    "adversarial_cases_passed" : 12,
+    "adversarial_pass_rate" : 100.0,
+    "adversarial_wilson95" : [ 0.7575, 1.0 ],
+    "live_ones_ontology_rag_pg_security_suite" : {
+      "tests_passed" : 42,
+      "ones_commit" : "aa59478ea",
+      "suites" : [ "SignedInvocationIntegrationTest (7/7, RSA-2048 + PostgreSQL 16.13 replay claims)", "PostgresKnowledgeIndexTest (1/1)", "KnowledgeDocumentAccessTest (2/2)", "KnowledgeReadPolicyTest (2/2)", "KnowledgeServiceTest (11/11)", "KnowledgeRelatedServiceTest (7/7)", "KnowledgeProtocolTest (7/7)", "KnowledgeSyncConcurrencyTest (5/5)" ],
+      "tests_executed" : 42
+    }
+  }
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "path": "datasets/brick-1.4.4/raw/Brick-1.4.4.ttl",
+    "url": "https://brickschema.org/schema/1.4.4/Brick.ttl",
+    "resolved_url": "https://brickschema.org/schema/1.4.4/Brick.ttl",
+    "role": "ontology",
+    "version": "1.4.4",
+    "license": "BSD-3-Clause",
+    "retrieved_at_utc": "2026-09-14T02:31:11.567130+00:00",
+    "sha256": "b65720b7b9b64c646745c689777e6138c0d59ce0088df0aeb78fbd444d04d8e7",
+    "bytes": 1749633,
+    "etag": "\"68177d0f-1ab281\"",
+    "last_modified": "Sun, 04 May 2025 14:43:27 GMT"
+  },
+  {
+    "path": "datasets/brick-1.4.4/raw/Brick-1.4.3.ttl",
+    "url": "https://brickschema.org/schema/1.4.3/Brick.ttl",
+    "resolved_url": "https://brickschema.org/schema/1.4.3/Brick.ttl",
+    "role": "ontology",
+    "version": "1.4.3",
+    "license": "BSD-3-Clause",
+    "retrieved_at_utc": "2026-09-14T02:31:13.612928+00:00",
+    "sha256": "bff317821868628601d1d0780eab78f58fd66c28d545eb50fd28419fb25ef456",
+    "bytes": 1767990,
+    "etag": "\"68177d0f-1afa36\"",
+    "last_modified": "Sun, 04 May 2025 14:43:27 GMT"
+  },
+  {
+    "path": "datasets/brick-1.4.4/raw/Brick-1.4.2.ttl",
+    "url": "https://brickschema.org/schema/1.4.2/Brick.ttl",
+    "resolved_url": "https://brickschema.org/schema/1.4.2/Brick.ttl",
+    "role": "ontology",
+    "version": "1.4.2",
+    "license": "BSD-3-Clause",
+    "retrieved_at_utc": "2026-09-14T02:31:15.527249+00:00",
+    "sha256": "c4a9a35355da6be158123f5dced3a7ad0714d3a2cab51c6a80c4720c3c8d28f0",
+    "bytes": 1760685,
+    "etag": "\"68177d0f-1addad\"",
+    "last_modified": "Sun, 04 May 2025 14:43:27 GMT"
+  },
+  {
+    "path": "datasets/brick-1.4.4/raw/bldg1.ttl",
+    "url": "https://brickschema.org/ttl/mortar/bldg1.ttl",
+    "resolved_url": "https://brickschema.org/ttl/mortar/bldg1.ttl",
+    "role": "instance",
+    "version": "official resource URL; content frozen by SHA-256",
+    "license": "NOASSERTION: model-specific license not yet verified",
+    "retrieved_at_utc": "2026-09-14T02:31:16.842576+00:00",
+    "sha256": "7595e8fd5181af6e42ba6a906635b2124c94a0b444e09efa276c2231b393e95e",
+    "bytes": 29439,
+    "etag": "\"68177d0f-72ff\"",
+    "last_modified": "Sun, 04 May 2025 14:43:27 GMT"
+  },
+  {
+    "path": "datasets/brick-1.4.4/raw/bldg2.ttl",
+    "url": "https://brickschema.org/ttl/mortar/bldg2.ttl",
+    "resolved_url": "https://brickschema.org/ttl/mortar/bldg2.ttl",
+    "role": "instance",
+    "version": "official resource URL; content frozen by SHA-256",
+    "license": "NOASSERTION: model-specific license not yet verified",
+    "retrieved_at_utc": "2026-09-14T02:31:18.034498+00:00",
+    "sha256": "fa307109d9c69b4dbfd5f9ecbf34fb4562288861d6e93085bd74ef0b9668f0b9",
+    "bytes": 27012,
+    "etag": "\"68177d0f-6984\"",
+    "last_modified": "Sun, 04 May 2025 14:43:27 GMT"
+  },
+  {
+    "path": "datasets/brick-1.4.4/raw/bldg3.ttl",
+    "url": "https://brickschema.org/ttl/mortar/bldg3.ttl",
+    "resolved_url": "https://brickschema.org/ttl/mortar/bldg3.ttl",
+    "role": "instance",
+    "version": "official resource URL; content frozen by SHA-256",
+    "license": "NOASSERTION: model-specific license not yet verified",
+    "retrieved_at_utc": "2026-09-14T02:31:19.338305+00:00",
+    "sha256": "0a205fd23c0f51c9051ef6829a9fdfc369cfbfc89a331870c5d4eb2b0c1a7eee",
+    "bytes": 3707,
+    "etag": "\"68177d0f-e7b\"",
+    "last_modified": "Sun, 04 May 2025 14:43:27 GMT"
+  },
+  {
+    "path": "datasets/brick-1.4.4/raw/Brick-LICENSE",
+    "url": "https://raw.githubusercontent.com/BrickSchema/Brick/v1.4.4/LICENSE",
+    "resolved_url": "https://raw.githubusercontent.com/BrickSchema/Brick/v1.4.4/LICENSE",
+    "role": "license",
+    "version": "v1.4.4",
+    "license": "BSD-3-Clause",
+    "retrieved_at_utc": "2026-09-14T02:31:20.179757+00:00",
+    "sha256": "3f4d165cc1c2b234d4bca6462971cb318ef525961cc688b3280a96b2fde932af",
+    "bytes": 1534,
+    "etag": "\"99766ee557fac5cb04e2f25ce681b1fa450f827e25dfbf4db6d52d71df139228\"",
+    "last_modified": null
+  }
+]

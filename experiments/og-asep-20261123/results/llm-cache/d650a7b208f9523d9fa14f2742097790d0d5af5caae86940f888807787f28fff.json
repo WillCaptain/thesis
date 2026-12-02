@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d650a7b208f9523d9fa14f2742097790d0d5af5caae86940f888807787f28fff",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9402,
+  "input_tokens" : 585,
+  "output_tokens" : 516,
+  "timestamp_utc" : "2026-11-24T08:45:40.853861Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"World Series\\\") || d.title.contains(\\\"Most Valuable Player\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"World Series\\\") && c.content.contains(\\\"games\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"most World Series\\\") || c.content.contains(\\\"most games\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}\n```"
+}

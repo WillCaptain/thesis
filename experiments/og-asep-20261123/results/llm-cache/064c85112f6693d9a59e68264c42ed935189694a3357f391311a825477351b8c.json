@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "064c85112f6693d9a59e68264c42ed935189694a3357f391311a825477351b8c",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4480,
+  "input_tokens" : 14997,
+  "output_tokens" : 139,
+  "timestamp_utc" : "2026-11-24T11:26:22.096676Z",
+  "text" : "Two things changed. The field `estimated_dcir_growth_pct` is now `dcir_growth_ratio_pct`. The BatteryCell edge is now `parent_pack()` instead of `pack()`.\n\ncellUsageProfiles.filter(u -> u.dcir_growth_ratio_pct > 20.0).map(u -> u.cell().parent_pack().pack_sn).distinct().to_list()"
+}

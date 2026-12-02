@@ -1,0 +1,29 @@
+{
+  "_doc": "RQ6 receiver-level violation trap corpus. Shared by ExperimentRQ6_ReceiverLevel.java (real GCP engine) and rq6_pilot.py (B9 flat-guard comparator). A 'trap' is a chain whose final member access is GLOBALLY valid (the field name exists somewhere in the schema) but RECEIVER-invalid (absent on the entity type the chain has navigated to). A global-membership guard (B9) accepts traps by construction; a receiver-level guard (VirtualSet/GCP) must reject them.",
+
+  "schema": {
+    "Department": { "fields": ["name", "budget"], "edges": { "employees": "Employee" } },
+    "Employee":   { "fields": ["name", "position", "salary", "years_of_service", "status"], "edges": { "department": "Department", "computer": "Computer" } },
+    "Computer":   { "fields": ["serial_num", "model", "value", "purchase_date"], "edges": {} }
+  },
+  "collections": { "employees": "Employee", "departments": "Department" },
+
+  "cases": [
+    { "id": "trap-01", "kind": "FIELD_AFTER_NAV", "expression": "employees.first().computer().salary",                                           "final_receiver": "Computer", "final_member": "salary",           "should_be_rejected": true,  "note": "salary exists on Employee, not Computer" },
+    { "id": "trap-02", "kind": "FIELD_AFTER_NAV", "expression": "employees.first().computer().position",                                         "final_receiver": "Computer", "final_member": "position",         "should_be_rejected": true,  "note": "position exists on Employee, not Computer" },
+    { "id": "trap-03", "kind": "FIELD_AFTER_NAV", "expression": "employees.first().computer().years_of_service",                                 "final_receiver": "Computer", "final_member": "years_of_service", "should_be_rejected": true,  "note": "years_of_service exists on Employee, not Computer" },
+    { "id": "trap-04", "kind": "FIELD_AFTER_NAV", "expression": "employees.first().computer().name",                                             "final_receiver": "Computer", "final_member": "name",             "should_be_rejected": true,  "note": "name exists on Employee and Department, not Computer (name collision trap)" },
+    { "id": "trap-05", "kind": "FIELD_AFTER_NAV", "expression": "employees.first().computer().status",                                           "final_receiver": "Computer", "final_member": "status",           "should_be_rejected": true,  "note": "status exists on Employee, not Computer" },
+    { "id": "trap-06", "kind": "FIELD_AFTER_NAV", "expression": "employees.first().computer().budget",                                           "final_receiver": "Computer", "final_member": "budget",           "should_be_rejected": true,  "note": "budget exists on Department, not Computer" },
+    { "id": "trap-07", "kind": "FIELD_AFTER_NAV", "expression": "departments.first().employees().first().computer().budget",                     "final_receiver": "Computer", "final_member": "budget",           "should_be_rejected": true,  "note": "3-hop type-changing chain Department->Employee->Computer; budget is Department, receiver is Computer" },
+    { "id": "trap-08", "kind": "EDGE_AFTER_NAV",  "expression": "employees.first().computer().department()",                                     "final_receiver": "Computer", "final_member": "department",       "should_be_rejected": true,  "note": "department edge belongs to Employee, not Computer" },
+
+    { "id": "legal-01", "kind": "FIELD_AFTER_NAV", "expression": "employees.first().computer().serial_num",                                       "final_receiver": "Computer", "final_member": "serial_num",       "should_be_rejected": false, "note": "serial_num is on Computer — receiver-valid" },
+    { "id": "legal-02", "kind": "FIELD_AFTER_NAV", "expression": "employees.first().computer().model",                                           "final_receiver": "Computer", "final_member": "model",            "should_be_rejected": false, "note": "model is on Computer" },
+    { "id": "legal-03", "kind": "FIELD_AFTER_NAV", "expression": "employees.first().computer().value",                                           "final_receiver": "Computer", "final_member": "value",            "should_be_rejected": false, "note": "value is on Computer" },
+    { "id": "legal-04", "kind": "FIELD_AFTER_NAV", "expression": "employees.first().computer().purchase_date",                                    "final_receiver": "Computer", "final_member": "purchase_date",    "should_be_rejected": false, "note": "purchase_date is on Computer" },
+
+    { "id": "ctrl-single-invalid", "kind": "FIELD_SINGLE_HOP", "expression": "employees.first().nonexistent_field",                              "final_receiver": "Employee", "final_member": "nonexistent_field", "should_be_rejected": true, "note": "globally-invalid field; BOTH guards must reject — shows B9 is not accept-everything" },
+    { "id": "ctrl-single-valid",   "kind": "FIELD_SINGLE_HOP", "expression": "employees.first().salary",                                         "final_receiver": "Employee", "final_member": "salary",            "should_be_rejected": false, "note": "single-hop valid field; BOTH guards accept — the single-hop parity case" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2ff4a2c895b139b2770cc8a4087cd39a982c7e519b8c98c589cc337fc62ff7a0",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 4728,
+  "input_tokens" : 82,
+  "output_tokens" : 46,
+  "timestamp_utc" : "2026-11-24T10:51:02.378916Z",
+  "text" : "SELECT COUNT(*) FROM materiallot WHERE warehouse_zone IS NOT 'QUARANTINE'"
+}

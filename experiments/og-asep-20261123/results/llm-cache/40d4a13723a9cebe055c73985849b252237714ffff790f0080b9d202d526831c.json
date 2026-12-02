@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "40d4a13723a9cebe055c73985849b252237714ffff790f0080b9d202d526831c",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 1994,
+  "input_tokens" : 80,
+  "output_tokens" : 38,
+  "timestamp_utc" : "2026-11-24T11:21:44.609201Z",
+  "text" : "SELECT COUNT(*) FROM equipment WHERE cumulative_run_hours > 10000.0"
+}

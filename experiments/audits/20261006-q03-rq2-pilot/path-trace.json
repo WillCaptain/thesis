@@ -1,0 +1,494 @@
+{
+  "captured_at_utc": "2026-10-06T10:30:00Z",
+  "rows": [
+    {
+      "sample_id": "brick-v1-bldg1-equipment-count",
+      "query_id": "equipment-count",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": false,
+      "normal_lowering": [
+        "SELECT COUNT(*) FROM (SELECT id FROM equipment)"
+      ],
+      "stream_lowering_head": [
+        "SELECT COUNT(*) FROM (SELECT id FROM equipment)"
+      ],
+      "normal_repo_methods": [
+        "count"
+      ],
+      "stream_repo_methods": [
+        "count"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg1-point-count",
+      "query_id": "point-count",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": false,
+      "normal_lowering": [
+        "SELECT COUNT(*) FROM (SELECT id FROM point)"
+      ],
+      "stream_lowering_head": [
+        "SELECT COUNT(*) FROM (SELECT id FROM point)"
+      ],
+      "normal_repo_methods": [
+        "count"
+      ],
+      "stream_repo_methods": [
+        "count"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg1-point-kind-filter",
+      "query_id": "point-kind-filter",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT COUNT(*) FROM (SELECT id FROM point WHERE kind = 'https://brickschema.org/schema/Brick#Air_Flow_Sensor')"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */"
+      ],
+      "normal_repo_methods": [
+        "count"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg1-point-projection",
+      "query_id": "point-projection",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT iri FROM point"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */"
+      ],
+      "normal_repo_methods": [
+        "selectProjectedScalars"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg1-forward-navigation",
+      "query_id": "forward-navigation",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT (SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id) FROM point WHERE ((SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id)) IS NOT NULL"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */",
+        "SELECT * FROM equipment WHERE id = 1  /* findById */",
+        "SELECT * FROM equipment WHERE id = 2  /* findById */"
+      ],
+      "normal_repo_methods": [
+        "selectProjectedScalars"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll",
+        "findById"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg1-reverse-navigation-count",
+      "query_id": "reverse-navigation-count",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT (SELECT COUNT(*) FROM point WHERE equipment_id = equipment.id) FROM equipment WHERE ((SELECT COUNT(*) FROM point WHERE equipment_id = equipment.id)) IS NOT NULL"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM equipment  /* materialize */",
+        "SELECT * FROM point WHERE equipment_id = 1  /* edge: Equipment.points */",
+        "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 1)"
+      ],
+      "normal_repo_methods": [
+        "selectProjectedScalars"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg1-ordered-window",
+      "query_id": "ordered-window",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT iri FROM point ORDER BY (iri IS NULL OR iri = '') ASC, iri ASC LIMIT 3 OFFSET 1"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */"
+      ],
+      "normal_repo_methods": [
+        "selectProjectedScalars"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg1-empty-filter",
+      "query_id": "empty-filter",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT COUNT(*) FROM (SELECT id FROM point WHERE id < 0)"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */"
+      ],
+      "normal_repo_methods": [
+        "count"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg2-equipment-count",
+      "query_id": "equipment-count",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": false,
+      "normal_lowering": [
+        "SELECT COUNT(*) FROM (SELECT id FROM equipment)"
+      ],
+      "stream_lowering_head": [
+        "SELECT COUNT(*) FROM (SELECT id FROM equipment)"
+      ],
+      "normal_repo_methods": [
+        "count"
+      ],
+      "stream_repo_methods": [
+        "count"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg2-point-count",
+      "query_id": "point-count",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": false,
+      "normal_lowering": [
+        "SELECT COUNT(*) FROM (SELECT id FROM point)"
+      ],
+      "stream_lowering_head": [
+        "SELECT COUNT(*) FROM (SELECT id FROM point)"
+      ],
+      "normal_repo_methods": [
+        "count"
+      ],
+      "stream_repo_methods": [
+        "count"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg2-point-kind-filter",
+      "query_id": "point-kind-filter",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT COUNT(*) FROM (SELECT id FROM point WHERE kind = 'https://brickschema.org/schema/Brick#Chilled_Water_Flow_Sensor')"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */"
+      ],
+      "normal_repo_methods": [
+        "count"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg2-point-projection",
+      "query_id": "point-projection",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT iri FROM point"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */"
+      ],
+      "normal_repo_methods": [
+        "selectProjectedScalars"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg2-forward-navigation",
+      "query_id": "forward-navigation",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT (SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id) FROM point WHERE ((SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id)) IS NOT NULL"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */",
+        "SELECT * FROM equipment WHERE id = 1  /* findById */",
+        "SELECT * FROM equipment WHERE id = 2  /* findById */"
+      ],
+      "normal_repo_methods": [
+        "selectProjectedScalars"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll",
+        "findById"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg2-reverse-navigation-count",
+      "query_id": "reverse-navigation-count",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT (SELECT COUNT(*) FROM point WHERE equipment_id = equipment.id) FROM equipment WHERE ((SELECT COUNT(*) FROM point WHERE equipment_id = equipment.id)) IS NOT NULL"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM equipment  /* materialize */",
+        "SELECT * FROM point WHERE equipment_id = 1  /* edge: Equipment.points */",
+        "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 1)"
+      ],
+      "normal_repo_methods": [
+        "selectProjectedScalars"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg2-ordered-window",
+      "query_id": "ordered-window",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT iri FROM point ORDER BY (iri IS NULL OR iri = '') ASC, iri ASC LIMIT 3 OFFSET 1"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */"
+      ],
+      "normal_repo_methods": [
+        "selectProjectedScalars"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg2-empty-filter",
+      "query_id": "empty-filter",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT COUNT(*) FROM (SELECT id FROM point WHERE id < 0)"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */"
+      ],
+      "normal_repo_methods": [
+        "count"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg3-equipment-count",
+      "query_id": "equipment-count",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": false,
+      "normal_lowering": [
+        "SELECT COUNT(*) FROM (SELECT id FROM equipment)"
+      ],
+      "stream_lowering_head": [
+        "SELECT COUNT(*) FROM (SELECT id FROM equipment)"
+      ],
+      "normal_repo_methods": [
+        "count"
+      ],
+      "stream_repo_methods": [
+        "count"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg3-point-count",
+      "query_id": "point-count",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": false,
+      "normal_lowering": [
+        "SELECT COUNT(*) FROM (SELECT id FROM point)"
+      ],
+      "stream_lowering_head": [
+        "SELECT COUNT(*) FROM (SELECT id FROM point)"
+      ],
+      "normal_repo_methods": [
+        "count"
+      ],
+      "stream_repo_methods": [
+        "count"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg3-point-kind-filter",
+      "query_id": "point-kind-filter",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT COUNT(*) FROM (SELECT id FROM point WHERE kind = 'https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor')"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */"
+      ],
+      "normal_repo_methods": [
+        "count"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg3-point-projection",
+      "query_id": "point-projection",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT iri FROM point"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */"
+      ],
+      "normal_repo_methods": [
+        "selectProjectedScalars"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg3-forward-navigation",
+      "query_id": "forward-navigation",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT (SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id) FROM point WHERE ((SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id)) IS NOT NULL"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */",
+        "SELECT * FROM equipment WHERE id = 1  /* findById */",
+        "SELECT * FROM equipment WHERE id = 2  /* findById */"
+      ],
+      "normal_repo_methods": [
+        "selectProjectedScalars"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll",
+        "findById"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg3-reverse-navigation-count",
+      "query_id": "reverse-navigation-count",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT (SELECT COUNT(*) FROM point WHERE equipment_id = equipment.id) FROM equipment WHERE ((SELECT COUNT(*) FROM point WHERE equipment_id = equipment.id)) IS NOT NULL"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM equipment  /* materialize */",
+        "SELECT * FROM point WHERE equipment_id = 1  /* edge: Equipment.points */",
+        "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 1)"
+      ],
+      "normal_repo_methods": [
+        "selectProjectedScalars"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg3-ordered-window",
+      "query_id": "ordered-window",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT iri FROM point ORDER BY (iri IS NULL OR iri = '') ASC, iri ASC LIMIT 3 OFFSET 1"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */"
+      ],
+      "normal_repo_methods": [
+        "selectProjectedScalars"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    },
+    {
+      "sample_id": "brick-v1-bldg3-empty-filter",
+      "query_id": "empty-filter",
+      "outcome": "pass",
+      "normal_fallback": false,
+      "stream_materialize": true,
+      "normal_lowering": [
+        "SELECT COUNT(*) FROM (SELECT id FROM point WHERE id < 0)"
+      ],
+      "stream_lowering_head": [
+        "SELECT * FROM point  /* materialize */"
+      ],
+      "normal_repo_methods": [
+        "count"
+      ],
+      "stream_repo_methods": [
+        "count",
+        "findAll"
+      ]
+    }
+  ]
+}

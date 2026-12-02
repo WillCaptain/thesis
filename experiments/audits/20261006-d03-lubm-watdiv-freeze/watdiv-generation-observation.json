@@ -1,0 +1,14 @@
+{
+  "captured_at_utc": "2026-10-06T06:09:24.529543+00:00",
+  "host": "darwin arm64, Apple clang, Boost 1.92, run from bin/Release",
+  "scale": 1,
+  "run_A_sha256": "c15235c70520cee4b87ca1e6d0fb29d6ff400d1b572b2d024f14f5aa24b7ac95",
+  "run_A_bytes": 15891974,
+  "run_A_lines": 115060,
+  "run_B_same_second_sha256": "c15235c70520cee4b87ca1e6d0fb29d6ff400d1b572b2d024f14f5aa24b7ac95",
+  "run_C_after_2s_sha256": "23a14bc65f04afdd7536a640f2ec89c0413ed1ff1dfc2f9e6fb01e8f83fb4dc1",
+  "run_C_bytes": 14977105,
+  "bit_identical_across_seconds": false,
+  "official_seed_flag": false,
+  "generated_nt_committed": false
+}

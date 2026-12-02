@@ -1,0 +1,1213 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< org.example:ontology >------------------------
+[INFO] Building Archetype - ontology 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ ontology ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ontology ---
+[INFO] Copying 6 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ontology ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 203 source files with javac [debug target 21] to target/classes
+[INFO] Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing.
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/src/main/java/org/twelve/entitir/ontology/world/OntologyWorld.java:[3877,16] deprecated item is not annotated with @Deprecated
+[WARNING] /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/src/main/java/org/twelve/entitir/ontology/runtime/ProjectedSetValue.java:[86,19] deprecated item is not annotated with @Deprecated
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/src/main/java/org/twelve/entitir/ontology/world/OntologyWorld.java: Some input files use or override a deprecated API.
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/src/main/java/org/twelve/entitir/ontology/world/OntologyWorld.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ontology ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ontology ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 131 source files with javac [debug target 21] to target/test-classes
+[INFO] Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing.
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/src/test/java/ActionDispatchTest.java: Some input files use or override a deprecated API.
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/src/test/java/ActionDispatchTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/src/test/java/DecisionMakingTest.java: /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/src/test/java/DecisionMakingTest.java uses unchecked or unsafe operations.
+[INFO] /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/src/test/java/DecisionMakingTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ontology ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running DecisionCenterExecutionChainTest
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Oct 06, 2026 11:45:22 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-blocked template=person_false source=ontology:Person upstream= scope=scope-ontology-1
+Oct 06, 2026 11:45:22 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=person_true source=ontology:Person upstream= scope=scope-ontology-1
+Oct 06, 2026 11:45:22 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=person_true source=ontology:Person upstream= scope=scope-ontology-1 verdict=executed:person_true
+Oct 06, 2026 11:45:22 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=scope-ontology-1 status=completed confidence=0.98
+Oct 06, 2026 11:45:22 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=ontology_auto_only source=ontology:Person upstream= scope=scope-ontology-2
+Oct 06, 2026 11:45:22 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=ontology_auto_only source=ontology:Person upstream= scope=scope-ontology-2 verdict=auto-only
+Oct 06, 2026 11:45:22 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=scope-ontology-2 status=completed confidence=0.98
+[DecisionCenter][cache-write] key=c|default upstream=a
+Oct 06, 2026 11:45:22 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=a downstream=c scope=default
+Oct 06, 2026 11:45:22 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=c declared_upstreams=[a, b] available_upstreams=[a] scope=default
+Oct 06, 2026 11:45:22 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-blocked template=c source=decision:a upstream=a scope=default
+Oct 06, 2026 11:45:22 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=a downstream=c status=REJECTED reason=trigger returned false
+Oct 06, 2026 11:45:22 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[DecisionCenter][cache-write] key=c|default upstream=b
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=b downstream=c scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=c declared_upstreams=[a, b] available_upstreams=[b, a] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=c source=decision:b upstream=b scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=c source=decision:b upstream=b scope=default verdict=ok:c
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=b downstream=c status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=c|default reason=executed
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.7124999999999999
+[DecisionCenter][cache-hit] key=c|default already executed
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[DecisionCenter][cache-hit] key=c|default already executed
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[DecisionCenter][cache-write] key=complete|default upstream=badge
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=badge downstream=complete scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=complete declared_upstreams=[pc_pickup, badge] available_upstreams=[badge] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-blocked template=complete source=decision:badge upstream=badge scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=badge downstream=complete status=REJECTED reason=trigger returned false
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[DecisionCenter][cache-write] key=complete|default upstream=pc_pickup
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=pc_pickup downstream=complete scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=complete declared_upstreams=[pc_pickup, badge] available_upstreams=[badge, pc_pickup] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=complete source=decision:pc_pickup upstream=pc_pickup scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=complete source=decision:pc_pickup upstream=pc_pickup scope=default verdict=ok:complete
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=pc_pickup downstream=complete status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=complete|default reason=executed
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.7124999999999999
+[DecisionCenter][cache-write] key=downstream_payload|default upstream=upstream_payload
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=upstream_payload downstream=downstream_payload scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=downstream_payload declared_upstreams=[upstream_payload] available_upstreams=[upstream_payload] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=downstream_payload source=decision:upstream_payload upstream=upstream_payload scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=downstream_payload source=decision:upstream_payload upstream=upstream_payload scope=default verdict=downstream-done
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=upstream_payload downstream=downstream_payload status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=downstream_payload|default reason=executed
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.7124999999999999
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] need-input template=manual_tpl source=manual missing=[ticket]
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=manual-scope status=suspended confidence=1.0
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=manual_tpl source=manual scope=manual-scope params=[ticket]
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=manual_tpl source=manual scope=manual-scope status=SUCCESS verdict=manual-ok
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=manual-scope status=completed confidence=0.75
+[DecisionCenter][cache-write] key=left|default upstream=root
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=root downstream=left scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=left declared_upstreams=[root] available_upstreams=[root] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=left source=decision:root upstream=root scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=left source=decision:root upstream=root scope=default verdict=ok:left
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=root downstream=left status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=left|default reason=executed
+[DecisionCenter][cache-write] key=merge|default upstream=left
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=left downstream=merge scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=merge declared_upstreams=[left, right] available_upstreams=[left] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-blocked template=merge source=decision:left upstream=left scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=left downstream=merge status=REJECTED reason=trigger returned false
+[DecisionCenter][cache-write] key=right|default upstream=root
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=root downstream=right scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=right declared_upstreams=[root] available_upstreams=[root] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=right source=decision:root upstream=root scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=right source=decision:root upstream=root scope=default verdict=ok:right
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=root downstream=right status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=right|default reason=executed
+[DecisionCenter][cache-write] key=merge|default upstream=right
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=right downstream=merge scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=merge declared_upstreams=[left, right] available_upstreams=[left, right] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=merge source=decision:right upstream=right scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=merge source=decision:right upstream=right scope=default verdict=ok:merge
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=right downstream=merge status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=merge|default reason=executed
+[DecisionCenter][cache-write] key=tail|default upstream=merge
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=merge downstream=tail scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=tail declared_upstreams=[merge] available_upstreams=[merge] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=tail source=decision:merge upstream=merge scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=tail source=decision:merge upstream=merge scope=default verdict=ok:tail
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=merge downstream=tail status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=tail|default reason=executed
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.6108796874999998
+[DecisionCenter][cache-write] key=complete_or|default upstream=badge_or
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=badge_or downstream=complete_or scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=complete_or declared_upstreams=[pc_or, badge_or] available_upstreams=[badge_or] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=complete_or source=decision:badge_or upstream=badge_or scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=complete_or source=decision:badge_or upstream=badge_or scope=default verdict=ok:complete_or
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=badge_or downstream=complete_or status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=complete_or|default reason=executed
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.7124999999999999
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=manual_false_trigger source=manual scope=manual-scope params=[person]
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=manual_false_trigger source=manual scope=manual-scope status=SUCCESS verdict=manual-explicit
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=manual-scope status=completed confidence=0.75
+[DecisionCenter][cache-write] key=pc_pickup_like|default upstream=pc_approved_like
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=pc_approved_like downstream=pc_pickup_like scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=pc_pickup_like declared_upstreams=[pc_approved_like] available_upstreams=[pc_approved_like] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=suspended confidence=0.75
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] need-input template=pc_pickup_like source=decision:pc_approved_like upstream=pc_approved_like scope=default missing=[serial_number]
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=pc_approved_like downstream=pc_pickup_like status=NEED_INPUT reason=missing required params
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl executeAfterTriggerPassed
+INFO: [Decision] execute-after-trigger-passed template=pc_pickup_like source=decision:pc_approved_like scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.7124999999999999
+[DecisionCenter][cache-write] key=needs_ticket|default upstream=entry
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=entry downstream=needs_ticket scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=needs_ticket declared_upstreams=[entry] available_upstreams=[entry] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=suspended confidence=0.75
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] need-input template=needs_ticket source=decision:entry upstream=entry scope=default missing=[ticket]
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=entry downstream=needs_ticket status=NEED_INPUT reason=missing required params
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=needs_ticket source=decision:entry scope=default params=[ticket]
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=needs_ticket source=decision:entry scope=default status=SUCCESS verdict=ticket-consumed
+[DecisionCenter][cache-write] key=after_resume|default upstream=needs_ticket
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=needs_ticket downstream=after_resume scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=after_resume declared_upstreams=[needs_ticket] available_upstreams=[needs_ticket] scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=after_resume source=decision:needs_ticket upstream=needs_ticket scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=after_resume source=decision:needs_ticket upstream=needs_ticket scope=default verdict=ok:after_resume
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=needs_ticket downstream=after_resume status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=after_resume|default reason=executed
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.6768749999999999
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-blocked template=sched_false source=scheduler upstream= scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=sched_true source=scheduler upstream= scope=default
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=sched_true source=scheduler upstream= scope=default verdict=schedule:sched_true
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.96
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.627 s -- in DecisionCenterExecutionChainTest
+[INFO] Running DecisionArgumentContractTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in DecisionArgumentContractTest
+[INFO] Running DecisionExecutorFailureStatusTest
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=start source=manual scope=failure-scope-1 params=[]
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=start source=manual scope=failure-scope-1 status=SUCCESS verdict=executed: start
+[DecisionCenter][cache-write] key=broken|failure-scope-1 upstream=start
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=start downstream=broken scope=failure-scope-1
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=broken declared_upstreams=[start] available_upstreams=[start] scope=failure-scope-1
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=broken source=decision:start upstream=start scope=failure-scope-1
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=broken source=decision:start upstream=start scope=failure-scope-1 verdict=executor failed: broken
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+WARNING: [Decision] executor-failed template=broken source=decision:start upstream=start scope=failure-scope-1 reason=executor failed: broken: simulated executor error
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=start downstream=broken status=FAILED reason=executor failed: broken: simulated executor error
+Oct 06, 2026 11:45:23 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=failure-scope-1, status=failed, confidence=0.6982499999999999, change_count=1}
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.102 s -- in DecisionExecutorFailureStatusTest
+[INFO] Running ManualActivationSourceResolverTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in ManualActivationSourceResolverTest
+[INFO] Running RecoveryAuditTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in RecoveryAuditTest
+[INFO] Running TypedActionRequestTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in TypedActionRequestTest
+[INFO] Running EntitirOutlineModulesTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.245 s -- in EntitirOutlineModulesTest
+[INFO] Running OntologyDiscovererTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in OntologyDiscovererTest
+[INFO] Running OntologyWorldFacadeTest
+[INFO] Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.309 s -- in OntologyWorldFacadeTest
+[INFO] Running EntitirDefinitionTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in EntitirDefinitionTest
+[INFO] Running ResilientActionTest
+Oct 06, 2026 11:45:26 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:45:26 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=session-t1 status=completed confidence=0.75
+Oct 06, 2026 11:45:26 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=session-t2 status=completed confidence=0.75
+Oct 06, 2026 11:45:26 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=session-multi-1 status=completed confidence=0.75
+Oct 06, 2026 11:45:26 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=session-multi-2 status=completed confidence=0.75
+Oct 06, 2026 11:45:27 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=sess-meta-check status=completed confidence=0.75
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.134 s -- in ResilientActionTest
+[INFO] Running EnumTagConversionTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in EnumTagConversionTest
+[INFO] Running EdgeNavigationSQLCaptureTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.501 s -- in EdgeNavigationSQLCaptureTest
+[INFO] Running WorldCompileServiceTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.097 s -- in WorldCompileServiceTest
+[INFO] Running ActionThisReturnTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in ActionThisReturnTest
+[INFO] Running StreamEntitySelectionTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in StreamEntitySelectionTest
+[INFO] Running BoolFieldFilterTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.589 s -- in BoolFieldFilterTest
+[INFO] Running EntitirOutlineModulesRuntimeTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in EntitirOutlineModulesRuntimeTest
+[INFO] Running CapabilityEvidenceRankerTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in CapabilityEvidenceRankerTest
+[INFO] Running WorldImportModulesTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.061 s -- in WorldImportModulesTest
+[INFO] Running ExperienceSearchTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in ExperienceSearchTest
+[INFO] Running DecisionTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in DecisionTest
+[INFO] Running BrickRq2StructuralIllegalPilotTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.080 s -- in BrickRq2StructuralIllegalPilotTest
+[INFO] Running StructMapSQLTest
+[INFO] Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 24.03 s -- in StructMapSQLTest
+[INFO] Running ExperiencePlanInputsTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in ExperiencePlanInputsTest
+[INFO] Running StandardActionsContractTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.073 s -- in StandardActionsContractTest
+[INFO] Running GlobalActionRegistryReplacementTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in GlobalActionRegistryReplacementTest
+[INFO] Running BrickAuthEntityLevelPilotTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 s -- in BrickAuthEntityLevelPilotTest
+[INFO] Running ExperiencePromoteTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in ExperiencePromoteTest
+[INFO] Running ReverseOutlineSchemaTest
+Oct 06, 2026 11:45:58 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.657 s -- in ReverseOutlineSchemaTest
+[INFO] Running OntologySessionConfidenceTest
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=on_employee_change source=ontology:Employee upstream= scope=ontology-api-1
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=on_employee_change source=ontology:Employee upstream= scope=ontology-api-1 verdict=ok
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=ontology-api-1, status=completed, confidence=0.98, change_count=1}
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=start_onboarding source=manual scope=onboarding-resume-confidence-1 params=[]
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=start_onboarding source=manual scope=onboarding-resume-confidence-1 status=SUCCESS verdict=ok:start_onboarding
+[DecisionCenter][cache-write] key=pickup_pc|onboarding-resume-confidence-1 upstream=start_onboarding
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=start_onboarding downstream=pickup_pc scope=onboarding-resume-confidence-1
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=pickup_pc declared_upstreams=[start_onboarding] available_upstreams=[start_onboarding] scope=onboarding-resume-confidence-1
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=onboarding-resume-confidence-1, status=suspended, confidence=0.735, change_count=1}
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] need-input template=pickup_pc source=decision:start_onboarding upstream=start_onboarding scope=onboarding-resume-confidence-1 missing=[serial_number]
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=start_onboarding downstream=pickup_pc status=NEED_INPUT reason=missing required params
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=pickup_pc source=decision:start_onboarding scope=onboarding-resume-confidence-1 params=[serial_number]
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=pickup_pc source=decision:start_onboarding scope=onboarding-resume-confidence-1 status=SUCCESS verdict=ok:pickup_pc
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=onboarding-resume-confidence-1, status=completed, confidence=0.6842849999999999, change_count=2}
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=start_onboarding source=manual scope=onboarding-parallel-1 params=[]
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=start_onboarding source=manual scope=onboarding-parallel-1 status=SUCCESS verdict=ok:start_onboarding
+[DecisionCenter][cache-write] key=issue_badge|onboarding-parallel-1 upstream=start_onboarding
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=start_onboarding downstream=issue_badge scope=onboarding-parallel-1
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=issue_badge declared_upstreams=[start_onboarding] available_upstreams=[start_onboarding] scope=onboarding-parallel-1
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=issue_badge source=decision:start_onboarding upstream=start_onboarding scope=onboarding-parallel-1
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=issue_badge source=decision:start_onboarding upstream=start_onboarding scope=onboarding-parallel-1 verdict=ok:issue_badge
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=start_onboarding downstream=issue_badge status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=issue_badge|onboarding-parallel-1 reason=executed
+[DecisionCenter][cache-write] key=issue_security_badge|onboarding-parallel-1 upstream=start_onboarding
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=start_onboarding downstream=issue_security_badge scope=onboarding-parallel-1
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=issue_security_badge declared_upstreams=[start_onboarding] available_upstreams=[start_onboarding] scope=onboarding-parallel-1
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=issue_security_badge source=decision:start_onboarding upstream=start_onboarding scope=onboarding-parallel-1
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=issue_security_badge source=decision:start_onboarding upstream=start_onboarding scope=onboarding-parallel-1 verdict=ok:issue_security_badge
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=start_onboarding downstream=issue_security_badge status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=issue_security_badge|onboarding-parallel-1 reason=executed
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=onboarding-parallel-1, status=completed, confidence=0.6370693349999998, change_count=3}
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=start_onboarding source=manual scope=decision-task-start_onboarding-1 params=[]
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=start_onboarding source=manual scope=decision-task-start_onboarding-1 status=SUCCESS verdict=ok:start_onboarding
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl executeAfterTriggerPassed
+INFO: [Decision] execute-after-trigger-passed template=on_employee_created source=ontology:Employee scope=decision-task-start_onboarding-1
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=decision-task-start_onboarding-1, status=completed, confidence=0.7058939999999999, change_count=2}
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=onboarding_started source=llm:chatbot scope=onboarding-llm-1 params=[]
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=onboarding_started source=llm:chatbot scope=onboarding-llm-1 status=SUCCESS verdict=ok
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=onboarding-llm-1, status=completed, confidence=0.833, change_count=1}
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=start_onboarding source=manual scope=onboarding-suspended-1 params=[]
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=start_onboarding source=manual scope=onboarding-suspended-1 status=SUCCESS verdict=ok:start_onboarding
+[DecisionCenter][cache-write] key=pickup_pc|onboarding-suspended-1 upstream=start_onboarding
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=start_onboarding downstream=pickup_pc scope=onboarding-suspended-1
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=pickup_pc declared_upstreams=[start_onboarding] available_upstreams=[start_onboarding] scope=onboarding-suspended-1
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=onboarding-suspended-1, status=suspended, confidence=0.735, change_count=1}
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] need-input template=pickup_pc source=decision:start_onboarding upstream=start_onboarding scope=onboarding-suspended-1 missing=[serial_number]
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=start_onboarding downstream=pickup_pc status=NEED_INPUT reason=missing required params
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=pickup_pc source=decision:start_onboarding scope=onboarding-suspended-1 params=[serial_number]
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=pickup_pc source=decision:start_onboarding scope=onboarding-suspended-1 status=SUCCESS verdict=ok:pickup_pc
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=onboarding-suspended-1, status=completed, confidence=0.6842849999999999, change_count=2}
+Oct 06, 2026 11:45:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=start_onboarding source=manual scope=onboarding-confidence-1 params=[]
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=start_onboarding source=manual scope=onboarding-confidence-1 status=SUCCESS verdict=ok:start_onboarding
+[DecisionCenter][cache-write] key=finish_onboarding|onboarding-confidence-1 upstream=start_onboarding
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=start_onboarding downstream=finish_onboarding scope=onboarding-confidence-1
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=finish_onboarding declared_upstreams=[start_onboarding] available_upstreams=[start_onboarding] scope=onboarding-confidence-1
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=finish_onboarding source=decision:start_onboarding upstream=start_onboarding scope=onboarding-confidence-1
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=finish_onboarding source=decision:start_onboarding upstream=start_onboarding scope=onboarding-confidence-1 verdict=ok:finish_onboarding
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=start_onboarding downstream=finish_onboarding status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=finish_onboarding|onboarding-confidence-1 reason=executed
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=onboarding-confidence-1, status=completed, confidence=0.6705993, change_count=3}
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.450 s -- in OntologySessionConfidenceTest
+[INFO] Running DefinitionJsonContractTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in DefinitionJsonContractTest
+[INFO] Running TypeMismatchFilterRejectTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 s -- in TypeMismatchFilterRejectTest
+[INFO] Running PermissionControlTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.107 s -- in PermissionControlTest
+[INFO] Running DecisionMakingTest
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:46:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.081 s -- in DecisionMakingTest
+[INFO] Running EntityChangeRouterTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in EntityChangeRouterTest
+[INFO] Running ProjectionLoweringParityTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.078 s -- in ProjectionLoweringParityTest
+[INFO] Running DotCompletionMembersContractTest
+[INFO] Tests run: 44, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.38 s -- in DotCompletionMembersContractTest
+[INFO] Running OntologyWorldTest
+[INFO] Tests run: 116, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 88.88 s -- in OntologyWorldTest
+[INFO] Running OntologyEventResolutionTest
+Oct 06, 2026 11:47:41 AM org.twelve.entitir.ontology.world.OntologyWorld ontologyActivationLog
+WARNING: [ontology-change] execution failed template=execute: upstream failure $details
+[OntologyWorld] evalBooleanWithEntityContext failed for: missing_function(,,) → Outline parse failed: Found 1 syntax error(s):
+token: COMMA:, doesn't match any grammar definition at line: 0, position from 17 to 18
+missing_function(,,)
+Hint: ',' is a reserved keyword and cannot be used as an identifier or in this position.
+ the possible productions should be matched would be:factor_expression_alpha'->EPSILON 
+zero_one_129409'->COMMA 
+zero_one_123899'->EPSILON 
+zero_one_143349'->factor_143368'(ignored) 
+zero_one_116345'->EPSILON 
+zero_one_125264'->EPSILON 
+zero_more_124713'->factor_124722'(ignored) zero_more_124713'(ignored) 
+zero_one_143071'->EPSILON 
+factor_20679'->COMMA factor_22399'(ignored) zero_one_36606'(ignored) 
+zero_one_159638'->EPSILON 
+zero_more_160271'->factor_109238'(ignored) zero_more_160271'(ignored) 
+zero_more_144871'->factor_144880'(ignored) zero_more_144871'(ignored) 
+factor_109634'->COMMA declared_outline 
+factor_158477'->one_more_158747'(ignored) param 
+factor_128602'->COMMA entity_ids'(ignored) 
+zero_more_160484'->factor_117048'(ignored) zero_more_160484'(ignored) 
+zero_more_157247'->EPSILON 
+zero_one_122185'->EPSILON 
+zero_one_100502'->EPSILON 
+one_more_141528'->COMMA zero_more_161192'(ignored) 
+zero_more_109625'->factor_109634'(ignored) zero_more_109625'(ignored) 
+zero_more_160347'->EPSILON 
+factor_147372'->COMMA literal COLON expression 
+zero_one_132429'->EPSILON 
+factor_144880'->COMMA expression 
+zero_one_114217'->EPSILON 
+zero_one_145101'->factor_145120'(ignored) 
+zero_one_126945'->EPSILON 
+zero_more_136919'->EPSILON 
+one_more_158747'->COMMA zero_more_161770'(ignored) 
+zero_more_134415'->EPSILON 
+zero_one_140156'->EPSILON 
+zero_one_130345'->EPSILON 
+factor_143480'->COMMA expression 
+zero_more_158468'->factor_158477'(ignored) zero_more_158468'(ignored) 
+one_more_117034'->factor_117048'(ignored) zero_more_160484'(ignored) 
+zero_more_129213'->EPSILON 
+zero_more_129213'->factor_129222'(ignored) zero_more_129213'(ignored) 
+zero_more_133043'->EPSILON 
+one_more_154689'->factor_154703'(ignored) zero_more_161544'(ignored) 
+factor_109238'->COMMA ID 
+zero_one_159406'->EPSILON 
+factor_129222'->COMMA match_arm 
+zero_more_141249'->factor_141258'(ignored) zero_more_141249'(ignored) 
+zero_more_135331'->EPSILON 
+zero_one_124990'->EPSILON 
+zero_one_114239'->EPSILON 
+zero_more_118737'->factor_118746'(ignored) zero_more_118737'(ignored) 
+zero_one_36606'->EPSILON 
+zero_more_128593'->factor_128602'(ignored) zero_more_128593'(ignored) 
+factor_145120'->COMMA INT COMMA lambda COMMA lambda 
+factor_101503'->COMMA factor_101633'(ignored) zero_one_102520'(ignored) 
+zero_one_4768'->EPSILON 
+zero_one_102520'->EPSILON 
+zero_more_20670'->factor_20679'(ignored) zero_more_20670'(ignored) 
+zero_more_153097'->factor_153106'(ignored) zero_more_153097'(ignored) 
+zero_more_138171'->EPSILON 
+zero_one_107184'->EPSILON 
+zero_more_147363'->factor_147372'(ignored) zero_more_147363'(ignored) 
+zero_more_101494'->factor_101503'(ignored) zero_more_101494'(ignored) 
+zero_one_107973'->EPSILON 
+zero_one_159212'->EPSILON 
+factor_128866'->COMMA tuple_ids'(ignored) 
+zero_more_107725'->factor_107734'(ignored) zero_more_107725'(ignored) 
+factor_117048'->COMMA factor_117202'(ignored) 
+zero_more_106574'->factor_106583'(ignored) zero_more_106574'(ignored) 
+one_more_109224'->factor_109238'(ignored) zero_more_160271'(ignored) 
+zero_one_107206'->EPSILON 
+factor_118746'->COMMA entity_field 
+factor_124722'->COMMA argument 
+zero_more_161770'->COMMA zero_more_161770'(ignored) 
+zero_more_143471'->factor_143480'(ignored) zero_more_143471'(ignored) 
+factor_107734'->COMMA assignment'(ignored) 
+factor_153106'->COMMA entity_member 
+zero_one_106982'->EPSILON 
+zero_more_161192'->COMMA zero_more_161192'(ignored) 
+zero_one_116323'->EPSILON 
+factor_154703'->COMMA expression 
+zero_one_132657'->EPSILON 
+zero_more_128857'->factor_128866'(ignored) zero_more_128857'(ignored) 
+zero_one_126889'->EPSILON 
+zero_more_161544'->factor_154703'(ignored) zero_more_161544'(ignored) 
+factor_106583'->COMMA Symbol EQUAL extend_outline 
+factor_143368'->zero_more_143471'(ignored) SEMICOLON 
+zero_more_134187'->EPSILON 
+factor_141258'->one_more_141528'(ignored) expression 
+zero_more_133959'->EPSILON 
+
+Oct 06, 2026 11:47:41 AM org.twelve.entitir.ontology.world.OntologyWorld ontologyActivationLog
+WARNING: [ontology-change] trigger_evaluation failed template=broken: Event trigger evaluation failed
+Oct 06, 2026 11:47:41 AM org.twelve.entitir.ontology.world.OntologyWorld ontologyActivationLog
+WARNING: [ontology-change] resolution observer failed: observer unavailable
+Oct 06, 2026 11:47:41 AM org.twelve.entitir.ontology.world.OntologyWorld ontologyActivationLog
+WARNING: [ontology-change] resolution observer failed: observer unavailable
+Oct 06, 2026 11:47:41 AM org.twelve.entitir.ontology.world.DecisionCenterImpl executeAfterTriggerPassed
+INFO: [Decision] execute-after-trigger-passed template=ticket source=ontology:Invoice scope=input-scope
+Oct 06, 2026 11:47:41 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=input-scope status=suspended confidence=1.0
+Oct 06, 2026 11:47:41 AM org.twelve.entitir.ontology.world.DecisionCenterImpl executeAfterTriggerPassed
+INFO: [Decision] need-input template=ticket source=ontology:Invoice scope=input-scope missing=[ticket]
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.993 s -- in OntologyEventResolutionTest
+[INFO] Running RepositorySimulateTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.075 s -- in RepositorySimulateTest
+[INFO] Running OutlineHttpActionTest
+Oct 06, 2026 11:47:41 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:47:41 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.162 s -- in OutlineHttpActionTest
+[INFO] Running OutlineActionTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s -- in OutlineActionTest
+[INFO] Running org.twelve.entitir.ontology.runtime.OutlineSnippetCacheTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.ontology.runtime.OutlineSnippetCacheTest
+[INFO] Running org.twelve.entitir.ontology.world.OutlineCodeExecutionSessionTest
+Oct 06, 2026 11:47:41 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=code-execution-1, status=completed, confidence=1.0, change_count=2}
+Oct 06, 2026 11:47:42 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=concurrent-execution, status=completed, confidence=1.0, change_count=200}
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 s -- in org.twelve.entitir.ontology.world.OutlineCodeExecutionSessionTest
+[INFO] Running org.twelve.entitir.ontology.schema.EntityOutlineDefaultsTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in org.twelve.entitir.ontology.schema.EntityOutlineDefaultsTest
+[INFO] Running org.twelve.entitir.ontology.EntitirProvenanceEventTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.137 s -- in org.twelve.entitir.ontology.EntitirProvenanceEventTest
+[INFO] Running org.twelve.entitir.ontology.compile.IncrementalDomainCompileBenchmarkTest
+
+Incremental domain compile benchmark:
+ontologies,domains,source_bytes,cold_ms,warm_ms,leaf_edit_ms,cold_heap_delta_bytes
+100,5,16583,196,0,79,0
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.279 s -- in org.twelve.entitir.ontology.compile.IncrementalDomainCompileBenchmarkTest
+[INFO] Running org.twelve.entitir.ontology.compile.WorldCapacityQualificationTest
+capacity_shape domains=200 ontologies=200000 fields_per_ontology=10 edges_per_ontology=2 source_bytes=61741790 generation_ms=144 heap_bytes=622781304
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.170 s -- in org.twelve.entitir.ontology.compile.WorldCapacityQualificationTest
+[INFO] Running org.twelve.entitir.ontology.compile.IncrementalDomainCompileCacheTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.399 s -- in org.twelve.entitir.ontology.compile.IncrementalDomainCompileCacheTest
+[INFO] Running org.twelve.entitir.ontology.outline.OutlineRuntimeExportsTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in org.twelve.entitir.ontology.outline.OutlineRuntimeExportsTest
+[INFO] Running org.twelve.entitir.ontology.db.QueryTimeoutTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.071 s -- in org.twelve.entitir.ontology.db.QueryTimeoutTest
+[INFO] Running org.twelve.entitir.ontology.event.EntityChangeFieldsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in org.twelve.entitir.ontology.event.EntityChangeFieldsTest
+[INFO] Running ActionTerminalOperatorTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.064 s -- in ActionTerminalOperatorTest
+[INFO] Running EvalFilterSelectionTest
+[OntologyWorld] evalFilter failed for: employees.filter(e -> e.id > 0).take(1) → STREAMING_OVERFLOW: streaming candidate set for 'employee' has 4 rows, exceeding STREAM_SAFETY_LIMIT=2; refusing to materialise (no partial result is returned). Add a narrowing filter before the non-translatable operator and retry.
+[OntologyWorld] evalFilter failed for: employees.distinct() → STREAMING_OVERFLOW: streaming candidate set for 'employee' has 4 rows, exceeding STREAM_SAFETY_LIMIT=2; refusing to materialise (no partial result is returned). Add a narrowing filter before the non-translatable operator and retry.
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.79 s -- in EvalFilterSelectionTest
+[INFO] Running ResumptionRetirementTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in ResumptionRetirementTest
+[INFO] Running MissingFieldEvalTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.557 s -- in MissingFieldEvalTest
+[INFO] Running InvokeProvenanceResolverTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in InvokeProvenanceResolverTest
+[INFO] Running InteractionHostingTest
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.442 s -- in InteractionHostingTest
+[INFO] Running ExperiencePlanRunIntegrityTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in ExperiencePlanRunIntegrityTest
+[INFO] Running SetOperatorRuntimeTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.151 s -- in SetOperatorRuntimeTest
+[INFO] Running ActionDispatchTest
+Oct 06, 2026 11:47:58 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:47:58 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:47:58 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:47:58 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:47:58 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:47:58 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.325 s -- in ActionDispatchTest
+[INFO] Running RuntimeExecutionTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in RuntimeExecutionTest
+[INFO] Running OntologyChangeActivatorTest
+Oct 06, 2026 11:47:58 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:47:58 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.455 s -- in OntologyChangeActivatorTest
+[INFO] Running TriggerBlockedSessionStatusTest
+Oct 06, 2026 11:47:58 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] triggered template=start source=manual scope=trigger-block-scope params=[]
+Oct 06, 2026 11:47:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl activateManual
+INFO: [Decision] executed  template=start source=manual scope=trigger-block-scope status=SUCCESS verdict=executed: start
+[DecisionCenter][cache-write] key=blocked_gate|trigger-block-scope upstream=start
+Oct 06, 2026 11:47:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=start downstream=blocked_gate scope=trigger-block-scope
+Oct 06, 2026 11:47:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=blocked_gate declared_upstreams=[start] available_upstreams=[start] scope=trigger-block-scope
+Oct 06, 2026 11:47:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-blocked template=blocked_gate source=decision:start upstream=start scope=trigger-block-scope
+Oct 06, 2026 11:47:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=start downstream=blocked_gate status=REJECTED reason=trigger returned false
+[DecisionCenter][cache-write] key=finish|trigger-block-scope upstream=start
+Oct 06, 2026 11:47:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=start downstream=finish scope=trigger-block-scope
+Oct 06, 2026 11:47:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] trigger-context template=finish declared_upstreams=[start] available_upstreams=[start] scope=trigger-block-scope
+Oct 06, 2026 11:47:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=finish source=decision:start upstream=start scope=trigger-block-scope
+Oct 06, 2026 11:47:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=finish source=decision:start upstream=start scope=trigger-block-scope verdict=executed: finish
+Oct 06, 2026 11:47:59 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=start downstream=finish status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=finish|trigger-block-scope reason=executed
+Oct 06, 2026 11:47:59 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=trigger-block-scope, status=completed, confidence=0.6982499999999999, change_count=1}
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.148 s -- in TriggerBlockedSessionStatusTest
+[INFO] Running TriggerDecisionPairAggregateValidationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.559 s -- in TriggerDecisionPairAggregateValidationTest
+[INFO] Running StagedForestInferRuntimeOnlyTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.093 s -- in StagedForestInferRuntimeOnlyTest
+[INFO] Running NeedConfirmedRegistryTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in NeedConfirmedRegistryTest
+[INFO] Running EntitirOperationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.410 s -- in EntitirOperationTest
+[INFO] Running DecisionActionContractTest
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:01 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:01 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:01 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.5625
+Oct 06, 2026 11:48:01 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:01 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:01 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.987 s -- in DecisionActionContractTest
+[INFO] Running PermissionAccessTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.243 s -- in PermissionAccessTest
+[INFO] Running DecisionTemplateTest
+[INFO] Running DecisionTemplateTest$TriggerInTemplateTests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in DecisionTemplateTest$TriggerInTemplateTests
+[INFO] Running DecisionTemplateTest$LLMConfigWorldTests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in DecisionTemplateTest$LLMConfigWorldTests
+[INFO] Running DecisionTemplateTest$LLMConfigTests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in DecisionTemplateTest$LLMConfigTests
+[INFO] Running DecisionTemplateTest$OntologyWorldIntegrationTests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in DecisionTemplateTest$OntologyWorldIntegrationTests
+[INFO] Running DecisionTemplateTest$DecisionTemplateRegistryTests
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in DecisionTemplateTest$DecisionTemplateRegistryTests
+[INFO] Running DecisionTemplateTest$DecisionTemplateTests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in DecisionTemplateTest$DecisionTemplateTests
+[INFO] Running DecisionTemplateTest$DecisionActionDefTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in DecisionTemplateTest$DecisionActionDefTests
+[INFO] Running DecisionTemplateTest$DecisionIntentTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in DecisionTemplateTest$DecisionIntentTests
+[INFO] Running DecisionTemplateTest$DecisionHintTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in DecisionTemplateTest$DecisionHintTests
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 s -- in DecisionTemplateTest
+[INFO] Running ExpressionEffectAnalyzerTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.795 s -- in ExpressionEffectAnalyzerTest
+[INFO] Running EvalDeadlineSafetyTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in EvalDeadlineSafetyTest
+[INFO] Running EntityEventOutboxTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in EntityEventOutboxTest
+[INFO] Running BrickRq2ResourceBoundPilotTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.355 s -- in BrickRq2ResourceBoundPilotTest
+[INFO] Running OutlineWorldExportsTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in OutlineWorldExportsTest
+[INFO] Running ExperienceIntegrityTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in ExperienceIntegrityTest
+[INFO] Running InheritanceEvalTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.662 s -- in InheritanceEvalTest
+[INFO] Running PermissionRegistryTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in PermissionRegistryTest
+[INFO] Running AggregateEntityChangeVerificationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.157 s -- in AggregateEntityChangeVerificationTest
+[INFO] Running BrickRq4UseSiteImpactPilotTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.664 s -- in BrickRq4UseSiteImpactPilotTest
+[INFO] Running NestedDecisionTriggerTest
+[OntologyWorld] evalBoolean failed for: item_detection_executed == true && risk_assessment_executed == true → Undefined variable: item_detection_executed
+Oct 06, 2026 11:48:12 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:12 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:12 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[OntologyWorld] evalBoolean failed for: item_detection_executed == true → Cannot invoke "org.twelve.gcp.interpreter.value.Value.equals(Object)" because "a" is null
+[OntologyWorld] evalBoolean failed for: risk_assessment_executed == true → Cannot invoke "org.twelve.gcp.interpreter.value.Value.equals(Object)" because "a" is null
+Oct 06, 2026 11:48:13 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:13 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:13 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:13 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:13 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:13 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:13 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:13 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:14 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:14 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:14 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:14 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:14 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:14 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:14 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:15 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:15 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:48:15 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.191 s -- in NestedDecisionTriggerTest
+[INFO] Running SchemaDdlSyncTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in SchemaDdlSyncTest
+[INFO] Running DecisionSchedulerTest
+Oct 06, 2026 11:48:15 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=sched_interval source=scheduler upstream= scope=default
+Oct 06, 2026 11:48:15 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=sched_interval source=scheduler upstream= scope=default verdict=ok
+Oct 06, 2026 11:48:15 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.96
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.220 s -- in DecisionSchedulerTest
+[INFO] Running SystemFieldsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.093 s -- in SystemFieldsTest
+[INFO] Running ExecutionGroupLedgerTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.113 s -- in ExecutionGroupLedgerTest
+[INFO] Running OntologyRepoPluginResolveTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in OntologyRepoPluginResolveTest
+[INFO] Running AutoReverseEdgePluginTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in AutoReverseEdgePluginTest
+[INFO] Running OntologyWorldResilientInferTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.281 s -- in OntologyWorldResilientInferTest
+[INFO] Running StandardActionsTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.228 s -- in StandardActionsTest
+[INFO] Running ActivationSourcesTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in ActivationSourcesTest
+[INFO] Running VirtualSetSQLTest
+[INFO] Tests run: 116, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 67.32 s -- in VirtualSetSQLTest
+[INFO] Running ExperienceRegistryTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in ExperienceRegistryTest
+[INFO] Running TierThreeProbeTest
+  [PASS] exists                 expected=[Alice, Bob] got=[Bob, Alice]
+   expr: owners.filter(o -> o.dogs().exists()).to_list()
+  [PASS] not-exists             expected=[Carol, Dave] got=[Carol, Dave]
+   expr: owners.filter(o -> o.dogs().exists() == false).to_list()
+  [PASS] except-antijoin        expected=[Carol, Dave] got=[Carol, Dave]
+   expr: owners.except(owners.filter(o -> o.dogs().exists())).to_list()
+  [PASS] edge-count             expected=[Alice, Bob] got=[Bob, Alice]
+   expr: owners.filter(o -> o.dogs().count() >= 1).to_list()
+  [PASS] than-avg               expected=[Bob, Carol] got=[Bob, Carol]
+   expr: owners.filter(o -> o.age > owners.avg(x -> x.age)).to_list()
+  [PASS] count==0               expected=[Carol, Dave] got=[Carol, Dave]
+   expr: owners.filter(o -> o.dogs().count() == 0).to_list()
+  [PASS] nested-!exists         expected=[Bob, Dave, Carol] got=[Bob, Carol, Dave]
+   expr: owners.filter(o -> o.dogs().filter(d -> d.name == "Rex").exists() == false).to_list()
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.979 s -- in TierThreeProbeTest
+[INFO] Running WorldEventBusTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in WorldEventBusTest
+[INFO] Running OntologyPermissionTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.130 s -- in OntologyPermissionTest
+[INFO] Running TriggerDecisionPairTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.070 s -- in TriggerDecisionPairTest
+[INFO] Running DecisionChainSummaryTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in DecisionChainSummaryTest
+[INFO] Running PreDecisionChainTest
+Oct 06, 2026 11:49:26 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:26 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:26 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:26 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:26 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:27 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:27 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:27 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:27 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[OntologyWorld] evalBoolean failed for: item_detection_executed == true → Cannot invoke "org.twelve.gcp.interpreter.value.Value.equals(Object)" because "a" is null
+Oct 06, 2026 11:49:28 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:28 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:28 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:28 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:29 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.284 s -- in PreDecisionChainTest
+[INFO] Running EntitySchemaFkConventionTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in EntitySchemaFkConventionTest
+[INFO] Running OutlineResilientActionTest
+Oct 06, 2026 11:49:29 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=session-outline-resilient status=completed confidence=0.75
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.654 s -- in OutlineResilientActionTest
+[INFO] Running AggregateEntityChangeActivationTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.699 s -- in AggregateEntityChangeActivationTest
+[INFO] Running RuntimeTriggerPairsTest
+Oct 06, 2026 11:49:30 AM org.twelve.entitir.ontology.world.DecisionCenterImpl executeAfterTriggerPassed
+INFO: [Decision] execute-after-trigger-passed template=target source=decision:upstream scope=sensitive-pair
+Oct 06, 2026 11:49:30 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=sensitive-pair status=failed confidence=0.95
+[DecisionCenter][cache-write] key=target|chain-pair upstream=upstream
+Oct 06, 2026 11:49:31 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-considering upstream=upstream downstream=target scope=chain-pair
+Oct 06, 2026 11:49:31 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] triggered template=target source=decision:upstream upstream=upstream scope=chain-pair
+Oct 06, 2026 11:49:31 AM org.twelve.entitir.ontology.world.DecisionCenterImpl evaluateTriggerAndExecute
+INFO: [Decision] executed  template=target source=decision:upstream upstream=upstream scope=chain-pair verdict=done
+Oct 06, 2026 11:49:31 AM org.twelve.entitir.ontology.world.DecisionCenterImpl propagateDecisionDriven
+INFO: [Decision] downstream-result upstream=upstream downstream=target status=SUCCESS reason=
+[DecisionCenter][cache-evict] key=target|chain-pair reason=executed
+Oct 06, 2026 11:49:31 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=chain-pair status=completed confidence=0.7124999999999999
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.517 s -- in RuntimeTriggerPairsTest
+[INFO] Running ResumptionParameterContractTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in ResumptionParameterContractTest
+[INFO] Running ExperiencePairRegistryTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in ExperiencePairRegistryTest
+[INFO] Running OntologyMetaStoreTest
+[INFO] Running OntologyMetaStoreTest$DecisionRestoreTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in OntologyMetaStoreTest$DecisionRestoreTests
+[INFO] Running OntologyMetaStoreTest$OntologyWorldIntegrationTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in OntologyMetaStoreTest$OntologyWorldIntegrationTests
+[INFO] Running OntologyMetaStoreTest$DecisionTemplateRegistryBindStoreTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in OntologyMetaStoreTest$DecisionTemplateRegistryBindStoreTests
+[INFO] Running OntologyMetaStoreTest$PermissionRegistryBindStoreTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in OntologyMetaStoreTest$PermissionRegistryBindStoreTests
+[INFO] Running OntologyMetaStoreTest$ActionRegistryBindStoreTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in OntologyMetaStoreTest$ActionRegistryBindStoreTests
+[INFO] Running OntologyMetaStoreTest$ActionDescriptorTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in OntologyMetaStoreTest$ActionDescriptorTests
+[INFO] Running OntologyMetaStoreTest$DecisionRegistryLoadTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in OntologyMetaStoreTest$DecisionRegistryLoadTests
+[INFO] Running OntologyMetaStoreTest$DecisionStoreTests
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in OntologyMetaStoreTest$DecisionStoreTests
+[INFO] Running OntologyMetaStoreTest$PermissionStoreTests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in OntologyMetaStoreTest$PermissionStoreTests
+[INFO] Running OntologyMetaStoreTest$DecisionTemplateStoreTests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in OntologyMetaStoreTest$DecisionTemplateStoreTests
+[INFO] Running OntologyMetaStoreTest$ActionStoreTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in OntologyMetaStoreTest$ActionStoreTests
+[INFO] Running OntologyMetaStoreTest$NoOpTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in OntologyMetaStoreTest$NoOpTests
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.064 s -- in OntologyMetaStoreTest
+[INFO] Running EntitirDomainMetadataTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.261 s -- in EntitirDomainMetadataTest
+[INFO] Running SchoolStudentReverseEdgeTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.458 s -- in SchoolStudentReverseEdgeTest
+[INFO] Running RetirementLaptopTraceTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.648 s -- in RetirementLaptopTraceTest
+[INFO] Running InlineEntityCreateInferenceTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.046 s -- in InlineEntityCreateInferenceTest
+[INFO] Running SoundnessParityTest
+[INFO] Tests run: 43, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.546 s -- in SoundnessParityTest
+[INFO] Running e2e.EaiOnboardingActionPersistTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.693 s -- in e2e.EaiOnboardingActionPersistTest
+[INFO] Running e2e.WillOnboardingE2ETest
+
+── Integration Topology (for LLM context) ──────────────
+ON SalaryRecord.CREATE → FMS::createSalaryRecord → pipeline: [status=pending, fms_ref=<FMS reference>]
+ON AssetRequest.CREATE → AMS::submitAssetRequest → pipeline: [status=pending, ams_ref=<AMS reference>]
+ON BadgeRequest.CREATE → BMS::requestBadge → pipeline: [status=pending, bms_ref=<BMS reference>]
+ON InventoryPickup.CREATE → IMS::registerPickup → pipeline: [ims_ref=<IMS reference>]
+────────────────────────────────────────────────────────
+
+Oct 06, 2026 11:49:49 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:49 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:50 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:50 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+
+════════════════════════════════════════════════════════════
+   Will Chen 入职决策链  —  Entitir EAI（Business Listener 架构）
+════════════════════════════════════════════════════════════
+  [Ontology]  Employee(onboarding) → Decision: onboarding_started
+    ├── [Ontology]  SalaryRecord(initiated)
+    │   └── [Listener→FMS] FmsCall[emsId=EMS-2026-042, name=Will Chen, amount=80000]
+    └── [Ontology]  BadgeRequest(initiated)
+        └── [Listener→BMS] BmsCall[emsId=EMS-2026-042, name=Will Chen]
+  [Pipeline]  SalaryRecord(approved) → Decision: salary_approved_trigger_asset
+    └── [Ontology]  AssetRequest(initiated)
+        └── [Listener→AMS] AmsCall[emsId=EMS-2026-042, name=Will Chen]
+  [Pipeline]  AssetRequest(approved) → Decision: asset_approved_trigger_pickup
+    └── [Ontology]  InventoryPickup(initiated)
+        └── [Listener→IMS] ImsCall[amsRef=AMS-EMS-2026-042, assetRequestId=1]
+  [Pipeline]  InventoryPickup(completed) + salary=active + badge=active
+    └── Decision: onboarding_complete → Employee(active)
+        └── 通知: Will Chen: 恭喜入职完成！所有手续已办理完毕。
+════════════════════════════════════════════════════════════
+
+Oct 06, 2026 11:49:51 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=session-charlie-onboarding-001, status=completed, confidence=0.6917761199999999, change_count=4}
+Oct 06, 2026 11:49:51 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=session-charlie-onboarding-001, status=completed, confidence=0.7202999999999999, change_count=2}
+Oct 06, 2026 11:49:51 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=session-charlie-onboarding-001, status=completed, confidence=0.7202999999999999, change_count=2}
+Oct 06, 2026 11:49:52 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=session-charlie-onboarding-001, status=completed, confidence=0.735, change_count=1}
+
+╔══════════════════════════════════════════════════════════════╗
+║  Session Event Audit — session-charlie-onboarding-001
+╠══════════════════════════════════════════════════════════════╣
+║  ONTOLOGY RAW EVENTS (15 total)
+║  [CREATE] Employee           #2  
+║  [CREATE] SalaryRecord       #2  
+║  [UPDATE] SalaryRecord       #2  
+║  [CREATE] BadgeRequest       #2  
+║  [UPDATE] BadgeRequest       #2  
+║  [UPDATE] SalaryRecord       #2  
+║  [CREATE] AssetRequest       #2  
+║  [UPDATE] AssetRequest       #2  
+║  [UPDATE] BadgeRequest       #2  
+║  [UPDATE] AssetRequest       #2  
+║  [CREATE] InventoryPickup    #2  
+║  [UPDATE] InventoryPickup    #2  
+║  [UPDATE] SalaryRecord       #2  
+║  [UPDATE] InventoryPickup    #2  
+║  [UPDATE] Employee           #2  
+╠══════════════════════════════════════════════════════════════╣
+║  DECISION EVENTS (4 total)
+║  [EXECUTED] 9aeadd04...                     ontology=Employee
+║  [EXECUTED] c17e4191...                     ontology=Employee
+║  [EXECUTED] b1cb295e...                     ontology=Employee
+║  [EXECUTED] 899ac25e...                     ontology=Employee
+╚══════════════════════════════════════════════════════════════╝
+
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.993 s -- in e2e.WillOnboardingE2ETest
+[INFO] Running e2e.PowerGridFaultE2ETest
+
+── 电网初始化完成 ──────────────────────────────────────────────
+   8 条高压输电线，每条额定 1000 MW，总容量 8000 MW
+   每条线路 sync_status 未设置（初始基准值，非决策数据）
+───────────────────────────────────────────────────────────────
+
+Oct 06, 2026 11:49:53 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:53 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] fired event=OntologySessionChangeEvent parameters={session_id=session-grid-fault-002, status=completed, confidence=0.6380722669363391, change_count=8}
+
+════════════════════════════════════════════════════════════════
+   电力网络故障应急响应  —  Entitir 决策链
+════════════════════════════════════════════════════════════════
+  [外部输入]  继电器上报 LINE-01 接地 (sync_status=external)
+  [决策触发]  wire_fault_detected
+  [Action]   wire_fault_recover(LINE-01) 自包含补偿逻辑
+  [内部指令]  power_mw 调整 → sync_status=internal (7 条线路)
+  [SCADA]    BusinessListener 过滤 internal → 派发调功率指令：
+  [汇总]     故障后 7 条线路总功率：0 MW（覆盖率 0.0%）
+════════════════════════════════════════════════════════════════
+
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.523 s -- in e2e.PowerGridFaultE2ETest
+[INFO] Running DecisionExamplesTest
+Oct 06, 2026 11:49:54 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=1.0
+Oct 06, 2026 11:49:54 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[OntologyWorld] evalBoolean failed for: retire_lock_executed == true → Cannot invoke "org.twelve.gcp.interpreter.value.Value.equals(Object)" because "a" is null
+Oct 06, 2026 11:49:54 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=1.0
+Oct 06, 2026 11:49:54 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:54 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:54 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:54 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:54 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=1.0
+Oct 06, 2026 11:49:54 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:49:54 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=1.0
+Oct 06, 2026 11:49:54 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.639 s -- in DecisionExamplesTest
+[INFO] Running RuleBasedDecisionExecutorTest
+Oct 06, 2026 11:50:00 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+Oct 06, 2026 11:50:01 AM org.twelve.entitir.ontology.world.OntologyWorld ontologySessionChangeLog
+INFO: [ontology-session-change] skip flush: no ontology changes session_id=default status=completed confidence=0.75
+[INFO] Running RuleBasedDecisionExecutorTest$ExtractIdsTests
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in RuleBasedDecisionExecutorTest$ExtractIdsTests
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.363 s -- in RuleBasedDecisionExecutorTest
+[INFO] Running MultiAggregateSQLTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.600 s -- in MultiAggregateSQLTest
+[INFO] Running OutlineUnitArgumentTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in OutlineUnitArgumentTest
+[INFO] Running ExperienceBindingTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.939 s -- in ExperienceBindingTest
+[INFO] Running ReceiverScopeCompileTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.417 s -- in ReceiverScopeCompileTest
+[INFO] Running OntologyWorldCompletionTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 31.97 s -- in OntologyWorldCompletionTest
+[INFO] Running OntologySessionEventOutboxTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 s -- in OntologySessionEventOutboxTest
+[INFO] Running StagedForestInferTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in StagedForestInferTest
+[INFO] Running WikiSchemaTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in WikiSchemaTest
+[INFO] Running EventFingerprintTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in EventFingerprintTest
+[INFO] Running DistinctOperatorTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.789 s -- in DistinctOperatorTest
+[INFO] Running ExperiencePlanLearningTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in ExperiencePlanLearningTest
+[INFO] Running RecoveredActionApprovalTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 s -- in RecoveredActionApprovalTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1289, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ ontology ---
+[INFO] Building jar: /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/target/ontology-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ ontology ---
+[INFO] Installing /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/pom.xml to /tmp/thesis-f08-workspace-20261006/m2/org/example/ontology/1.0-SNAPSHOT/ontology-1.0-SNAPSHOT.pom
+[INFO] Installing /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/target/ontology-1.0-SNAPSHOT.jar to /tmp/thesis-f08-workspace-20261006/m2/org/example/ontology/1.0-SNAPSHOT/ontology-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  05:42 min
+[INFO] Finished at: 2026-10-06T11:50:54+08:00
+[INFO] ------------------------------------------------------------------------

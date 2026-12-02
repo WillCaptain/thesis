@@ -1,0 +1,6 @@
+{
+  "artifacts" : [ "e6-crystallize-routines.jsonl", "summary.json" ],
+  "track" : "E6-C5",
+  "run_utc" : "2026-11-23T03:05:41.167354Z",
+  "batches" : [ "battery-p12-seed42.db", "battery-p12-seed99.db" ]
+}

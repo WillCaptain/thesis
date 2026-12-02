@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2f7f7d354a5d813bb3f466e99d3b58b6e38bb106088fdd5d4b00f12c39ba3662",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7705,
+  "input_tokens" : 1359,
+  "output_tokens" : 489,
+  "timestamp_utc" : "2026-11-24T08:35:29.502390Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Jiangsu\\\") && c.content.contains(\\\"capital\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:01007\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:01007\\\" && c.content.contains(\\\"capital\\\")).take(10).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}\n```"
+}

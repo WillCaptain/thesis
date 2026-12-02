@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "48ba6db630d6cc11ded86cdbac5933dc7af4f5fff7aded0c15aee28fc1110c74",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8803,
+  "input_tokens" : 788,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:46:07.391978Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Phommathat\\\") || d.title.contains(\\\"Laos\\\") || d.title.contains(\\\"Mekong\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Portuguese\\\") && c.content.contains(\\\""
+}

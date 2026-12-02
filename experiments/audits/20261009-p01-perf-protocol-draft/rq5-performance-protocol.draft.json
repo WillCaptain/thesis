@@ -1,0 +1,44 @@
+{
+  "status": "DRAFT_NOT_FROZEN",
+  "captured_at_utc": "2026-10-09T06:46:11Z",
+  "depends_on": [
+    "G01"
+  ],
+  "proposed_defaults_for_later_freeze": {
+    "forks": 5,
+    "warmup_iterations_per_fork": 5,
+    "measurement_iterations_per_fork": 10,
+    "report": [
+      "median",
+      "p95",
+      "p99",
+      "stdev"
+    ],
+    "modes": [
+      "cold_infer",
+      "hot_infer",
+      "auth_extract",
+      "lowering",
+      "fallback",
+      "action",
+      "compile_promote"
+    ],
+    "scale_axes_one_at_a_time": [
+      "entity_types",
+      "fields",
+      "chain_depth",
+      "row_count",
+      "policy_count",
+      "concurrency"
+    ],
+    "unsaturated_points_min": 3,
+    "llm_latency": "report_separately_never_in_engine_curves"
+  },
+  "environment_to_pin_at_freeze": [
+    "hardware",
+    "jdk",
+    "db",
+    "cache_state",
+    "dataset_hash"
+  ]
+}

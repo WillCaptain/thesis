@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ee0a8cd2c9cdd7d9bd1c4d6a5bd70afa0d438612ca52d63b222a885e978e6c1d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9744,
+  "input_tokens" : 296,
+  "output_tokens" : 431,
+  "timestamp_utc" : "2026-11-24T08:38:19.582391Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"The Golden Palace\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Golden Palace\\\") && c.content.contains(\\\"set\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Battle of the Atlantic\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

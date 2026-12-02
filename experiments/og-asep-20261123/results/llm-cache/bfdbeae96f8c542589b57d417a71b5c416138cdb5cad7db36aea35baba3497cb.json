@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "bfdbeae96f8c542589b57d417a71b5c416138cdb5cad7db36aea35baba3497cb",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 3402,
+  "input_tokens" : 15418,
+  "output_tokens" : 403,
+  "timestamp_utc" : "2026-11-24T10:58:38.794916Z",
+  "text" : "packAssemblyRecords.filter(r -> r.cell().pack().pack_sn == \"PACK-2026-00001\").count()"
+}

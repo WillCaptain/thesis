@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3196b73c84acd8b74022145915442b1b33945136ea780f668b0b1781d2964ee4",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6877,
+  "input_tokens" : 88,
+  "output_tokens" : 113,
+  "timestamp_utc" : "2026-11-24T10:49:47.643093Z",
+  "text" : "SELECT SUM(series_cell_count) FROM batterypack bp WHERE EXISTS (SELECT 1 FROM packrecallcase r WHERE r.pack_id = bp.id) AND EXISTS (SELECT 1 FROM packmaterialconsumption m WHERE m.pack_id = bp.id)"
+}

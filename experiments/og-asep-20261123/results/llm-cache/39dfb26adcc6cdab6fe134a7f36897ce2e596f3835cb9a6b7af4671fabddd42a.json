@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "39dfb26adcc6cdab6fe134a7f36897ce2e596f3835cb9a6b7af4671fabddd42a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6779,
+  "input_tokens" : 290,
+  "output_tokens" : 282,
+  "timestamp_utc" : "2026-11-24T08:39:38.574527Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Erwin Speckler\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Erwin Speckler\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"last cold phase\\\") && c.content.contains(\\\"lowered\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

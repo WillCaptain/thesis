@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2475cdafdd2fc2050be09cbe831818dc7613a2243f326651ec7cf1d193e89572",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5121,
+  "input_tokens" : 77,
+  "output_tokens" : 40,
+  "timestamp_utc" : "2026-11-24T11:17:48.915803Z",
+  "text" : "SELECT COUNT(*) FROM productionline WHERE assembly_route IS NOT 'WINDING'"
+}

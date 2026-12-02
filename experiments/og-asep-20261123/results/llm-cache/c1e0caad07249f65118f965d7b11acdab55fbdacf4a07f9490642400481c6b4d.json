@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c1e0caad07249f65118f965d7b11acdab55fbdacf4a07f9490642400481c6b4d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6179,
+  "input_tokens" : 3038,
+  "output_tokens" : 222,
+  "timestamp_utc" : "2026-11-24T08:28:27.696592Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:07692\",\"p:07697\",\"p:03610\",\"p:05498\",\"p:07693\"],\"answer\":\"after 1900\"}"
+}

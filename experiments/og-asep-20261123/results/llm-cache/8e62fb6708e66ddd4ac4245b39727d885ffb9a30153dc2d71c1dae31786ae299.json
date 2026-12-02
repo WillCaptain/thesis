@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "8e62fb6708e66ddd4ac4245b39727d885ffb9a30153dc2d71c1dae31786ae299",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 3984,
+  "input_tokens" : 112,
+  "output_tokens" : 37,
+  "timestamp_utc" : "2026-11-24T07:18:47.598185Z",
+  "text" : "equipments.map(e -> e.production_line().workshop().factory().factory_code).distinct().to_list()"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "36d38f4179def3bb365d858fd9c70763a2ee4f95b837f57c325acbf40c2abc5d",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 2828,
+  "input_tokens" : 13315,
+  "output_tokens" : 39,
+  "timestamp_utc" : "2026-11-24T08:17:20.723827Z",
+  "text" : "packCellBindings.filter(b -> b.pack_sn_ref == \"PACK-2026-00001\").count()"
+}

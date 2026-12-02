@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "28b44586200cafd1f19ff6c53a2cca1eb01c6665c78310604aad9c68bae99e1f",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 2636,
+  "input_tokens" : 13301,
+  "output_tokens" : 172,
+  "timestamp_utc" : "2026-11-24T08:19:04.376171Z",
+  "text" : "materialLots.filter(m -> m.iqc_verdict == \"PASS\").count()"
+}

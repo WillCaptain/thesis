@@ -1,0 +1,12 @@
+\begin{abstract}
+Extending stream and Reactive Streams libraries forces a familiar tradeoff.
+\textbf{Path~A}---\texttt{compose}~/~\texttt{transform}~/~\texttt{lift}, Stream Gatherers, and host extension methods---adds custom stages without forking the library, but results stay on a \emph{base} type (\texttt{Flux}, \texttt{Stream}, \texttt{IEnumerable}): domain operators are not first-class methods of a concrete family after inherited \texttt{map} or \texttt{filter}.
+\textbf{Path~B}---a custom reactive or stream base---keeps a subtype only by re-wrapping or re-implementing the operator surface.
+Dynamic languages regain fluent family methods by dropping static checks along the chain.
+Self-type parameters and polymorphic \texttt{this} \emph{name} a future receiver; they do not \emph{construct} a new value of that concrete stream family.
+
+We present \emph{future-this} in Outline: \texttt{this\{\ldots\}} constructs a fresh value of the concrete receiver family, and \emph{Concrete Receiver Retention} (CRR) keeps application-added operators available at any position in a typed chain, with a JavaScript-like, annotation-light surface.
+A small Reactive Streams core (\textsc{Flowable}) implements core operators once; applications grow domain operators without rewriting that surface.
+Using Flowable and AiFlow, we compare ceremony against Path~A, Path~B, and unchecked dynamic extension.
+The claim is that language-level construction of receiver-typed stream values exits the compose-versus-rewrite tradeoff without surrendering typed chains or lightweight grammar.
+\end{abstract}

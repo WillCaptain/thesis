@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "51970a126bf0888159ec188d9b2ecbe5b131f137413fae5fd15d35bb04907161",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2052,
+  "input_tokens" : 76,
+  "output_tokens" : 41,
+  "timestamp_utc" : "2026-11-24T07:20:45.943955Z",
+  "text" : "SELECT COUNT(*) FROM packendoflinerecord WHERE channel_mapping_pass = 1;"
+}

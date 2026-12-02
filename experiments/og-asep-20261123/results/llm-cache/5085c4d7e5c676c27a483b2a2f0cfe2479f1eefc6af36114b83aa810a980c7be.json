@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5085c4d7e5c676c27a483b2a2f0cfe2479f1eefc6af36114b83aa810a980c7be",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7694,
+  "input_tokens" : 307,
+  "output_tokens" : 392,
+  "timestamp_utc" : "2026-11-24T08:45:36.393076Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:06040\\\" || c.content.contains(\\\"General Santos\\\") && c.content.contains(\\\"bay\\\")).take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:06040\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Biggest Loser\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

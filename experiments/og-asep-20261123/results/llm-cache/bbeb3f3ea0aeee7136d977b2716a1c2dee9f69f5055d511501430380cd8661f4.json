@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "bbeb3f3ea0aeee7136d977b2716a1c2dee9f69f5055d511501430380cd8661f4",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 11987,
+  "input_tokens" : 501,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:39:56.565769Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Lefebvre\\\") && c.content.contains(\\\"citizen\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Soviet Union\\\") || d.title.contains(\\\"Mao\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"social-imperialist\\\") || (c.content.contains(\\\"imperialist\\\") && c.content.contains(\\\"Korean\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key"
+}

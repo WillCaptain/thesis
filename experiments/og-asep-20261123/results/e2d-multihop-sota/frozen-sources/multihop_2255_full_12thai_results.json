@@ -1,0 +1,1396 @@
+{
+  "benchmark": "MultiHop-RAG Full Benchmark (2,255 Non-Null Multi-Hop Queries)",
+  "live_environment": {
+    "host": "12th.ai",
+    "world_id": "0d834574-1cb6-4682-aca9-2a1e83126a6b",
+    "production_version": 7,
+    "llm_model": "deepseek-v4.1-flash-1017",
+    "embedder": "BAAI/bge-base-en-v1.5 (109M, 768d)",
+    "n_queries": 2255,
+    "total_live_entitir_data_eval_calls": 14014,
+    "valid_entitir_data_eval_calls": 13857,
+    "failed_entitir_data_eval_calls": 157,
+    "outline_virtualset_compile_pass_pct": 98.88,
+    "avg_dynamic_agent_latency_s": 15.2
+  },
+  "methods": {
+    "M1_Flat_BGE_Base": {
+      "overall": {
+        "count": 2255,
+        "Hits@4": 86.3,
+        "Hits@10": 95.88,
+        "MAP@10": 45.45,
+        "MRR@10": 73.0,
+        "DocRecall@10": 67.01,
+        "AllDocs@4": 18.36,
+        "AllDocs@10": 37.03,
+        "FactHits@4": 58.85,
+        "FactHits@10": 76.9,
+        "FactMAP@10": 24.72,
+        "FactMRR@10": 44.41,
+        "FactRecall@10": 45.58,
+        "AllFacts@10": 19.16,
+        "QA_Acc": 58.58
+      },
+      "inference_query": {
+        "count": 816,
+        "Hits@4": 87.01,
+        "Hits@10": 95.96,
+        "MAP@10": 36.69,
+        "MRR@10": 70.78,
+        "DocRecall@10": 56.91,
+        "AllDocs@4": 6.25,
+        "AllDocs@10": 17.03,
+        "FactHits@4": 58.95,
+        "FactHits@10": 75.61,
+        "FactMAP@10": 18.53,
+        "FactMRR@10": 44.02,
+        "FactRecall@10": 34.85,
+        "AllFacts@10": 5.39,
+        "QA_Acc": 94.73
+      },
+      "comparison_query": {
+        "count": 856,
+        "Hits@4": 86.33,
+        "Hits@10": 96.61,
+        "MAP@10": 51.39,
+        "MRR@10": 75.35,
+        "DocRecall@10": 73.38,
+        "AllDocs@4": 26.87,
+        "AllDocs@10": 50.23,
+        "FactHits@4": 64.37,
+        "FactHits@10": 80.26,
+        "FactMAP@10": 31.06,
+        "FactMRR@10": 48.8,
+        "FactRecall@10": 54.38,
+        "AllFacts@10": 29.09,
+        "QA_Acc": 37.03
+      },
+      "temporal_query": {
+        "count": 583,
+        "Hits@4": 85.25,
+        "Hits@10": 94.68,
+        "MAP@10": 49.01,
+        "MRR@10": 72.65,
+        "DocRecall@10": 71.78,
+        "AllDocs@4": 22.81,
+        "AllDocs@10": 45.63,
+        "FactHits@4": 50.6,
+        "FactHits@10": 73.76,
+        "FactMAP@10": 24.09,
+        "FactMRR@10": 38.5,
+        "FactRecall@10": 47.68,
+        "AllFacts@10": 23.84,
+        "QA_Acc": 39.62
+      }
+    },
+    "Static_OntoRAG_v2_Base": {
+      "overall": {
+        "count": 2255,
+        "Hits@4": 97.69,
+        "Hits@10": 99.78,
+        "MAP@10": 68.38,
+        "MRR@10": 88.57,
+        "DocRecall@10": 83.86,
+        "AllDocs@4": 42.08,
+        "AllDocs@10": 59.82,
+        "FactHits@4": 74.5,
+        "FactHits@10": 87.41,
+        "FactMAP@10": 37.61,
+        "FactMRR@10": 60.39,
+        "FactRecall@10": 56.68,
+        "AllFacts@10": 27.85
+      },
+      "inference_query": {
+        "count": 816,
+        "Hits@4": 97.67,
+        "Hits@10": 99.88,
+        "MAP@10": 58.01,
+        "MRR@10": 85.88,
+        "DocRecall@10": 75.93,
+        "AllDocs@4": 18.75,
+        "AllDocs@10": 37.25,
+        "FactHits@4": 76.59,
+        "FactHits@10": 87.99,
+        "FactMAP@10": 31.15,
+        "FactMRR@10": 60.35,
+        "FactRecall@10": 48.98,
+        "AllFacts@10": 14.22
+      },
+      "comparison_query": {
+        "count": 856,
+        "Hits@4": 96.26,
+        "Hits@10": 99.53,
+        "MAP@10": 71.82,
+        "MRR@10": 85.82,
+        "DocRecall@10": 88.01,
+        "AllDocs@4": 56.66,
+        "AllDocs@10": 74.07,
+        "FactHits@4": 76.99,
+        "FactHits@10": 88.79,
+        "FactMAP@10": 43.86,
+        "FactMRR@10": 63.11,
+        "FactRecall@10": 63.47,
+        "AllFacts@10": 38.79
+      },
+      "temporal_query": {
+        "count": 583,
+        "Hits@4": 99.83,
+        "Hits@10": 100.0,
+        "MAP@10": 77.84,
+        "MRR@10": 96.38,
+        "DocRecall@10": 88.88,
+        "AllDocs@4": 53.34,
+        "AllDocs@10": 70.5,
+        "FactHits@4": 67.92,
+        "FactHits@10": 84.56,
+        "FactMAP@10": 37.49,
+        "FactMRR@10": 56.47,
+        "FactRecall@10": 57.49,
+        "AllFacts@10": 30.87
+      }
+    },
+    "Static_OntoRAG_v2_ClauseGraph": {
+      "overall": {
+        "count": 2255,
+        "Hits@4": 98.0,
+        "Hits@10": 99.96,
+        "MAP@10": 70.99,
+        "MRR@10": 88.99,
+        "DocRecall@10": 86.26,
+        "AllDocs@4": 46.65,
+        "AllDocs@10": 65.68,
+        "FactHits@4": 76.94,
+        "FactHits@10": 88.65,
+        "FactMAP@10": 39.46,
+        "FactMRR@10": 61.96,
+        "FactRecall@10": 59.46,
+        "AllFacts@10": 30.07,
+        "QA_Acc": 77.69
+      },
+      "inference_query": {
+        "count": 816,
+        "Hits@4": 97.43,
+        "Hits@10": 99.88,
+        "MAP@10": 59.71,
+        "MRR@10": 85.62,
+        "DocRecall@10": 78.25,
+        "AllDocs@4": 20.96,
+        "AllDocs@10": 44.73,
+        "FactHits@4": 78.06,
+        "FactHits@10": 88.36,
+        "FactMAP@10": 32.46,
+        "FactMRR@10": 61.56,
+        "FactRecall@10": 50.84,
+        "AllFacts@10": 15.81,
+        "QA_Acc": 98.04
+      },
+      "comparison_query": {
+        "count": 856,
+        "Hits@4": 97.31,
+        "Hits@10": 100.0,
+        "MAP@10": 75.63,
+        "MRR@10": 87.29,
+        "DocRecall@10": 91.41,
+        "AllDocs@4": 63.43,
+        "AllDocs@10": 81.19,
+        "FactHits@4": 78.74,
+        "FactHits@10": 90.3,
+        "FactMAP@10": 45.73,
+        "FactMRR@10": 63.82,
+        "FactRecall@10": 66.82,
+        "AllFacts@10": 42.41,
+        "QA_Acc": 62.62
+      },
+      "temporal_query": {
+        "count": 583,
+        "Hits@4": 99.83,
+        "Hits@10": 100.0,
+        "MAP@10": 79.97,
+        "MRR@10": 96.22,
+        "DocRecall@10": 89.91,
+        "AllDocs@4": 57.98,
+        "AllDocs@10": 72.21,
+        "FactHits@4": 72.73,
+        "FactHits@10": 86.62,
+        "FactMAP@10": 40.03,
+        "FactMRR@10": 59.79,
+        "FactRecall@10": 60.72,
+        "AllFacts@10": 31.9,
+        "QA_Acc": 71.36
+      }
+    },
+    "Dynamic_Once_LLM_VirtualSet_v2": {
+      "overall": {
+        "count": 2255,
+        "Hits@4": 98.05,
+        "Hits@10": 98.67,
+        "MAP@10": 74.3,
+        "MRR@10": 93.58,
+        "DocRecall@10": 79.55,
+        "AllDocs@4": 49.67,
+        "AllDocs@10": 53.57,
+        "FactHits@4": 87.1,
+        "FactHits@10": 93.39,
+        "FactMAP@10": 50.52,
+        "FactMRR@10": 73.81,
+        "FactRecall@10": 64.72,
+        "AllFacts@10": 33.75,
+        "QA_Acc": 84.43
+      },
+      "inference_query": {
+        "count": 816,
+        "Hits@4": 98.65,
+        "Hits@10": 99.14,
+        "MAP@10": 67.72,
+        "MRR@10": 93.59,
+        "DocRecall@10": 74.04,
+        "AllDocs@4": 33.09,
+        "AllDocs@10": 38.24,
+        "FactHits@4": 91.91,
+        "FactHits@10": 95.83,
+        "FactMAP@10": 47.88,
+        "FactMRR@10": 79.21,
+        "FactRecall@10": 59.96,
+        "AllFacts@10": 20.47,
+        "QA_Acc": 98.28
+      },
+      "comparison_query": {
+        "count": 856,
+        "Hits@4": 96.85,
+        "Hits@10": 97.66,
+        "MAP@10": 76.74,
+        "MRR@10": 90.98,
+        "DocRecall@10": 82.63,
+        "AllDocs@4": 61.33,
+        "AllDocs@10": 65.19,
+        "FactHits@4": 85.16,
+        "FactHits@10": 91.59,
+        "FactMAP@10": 55.16,
+        "FactMRR@10": 73.18,
+        "FactRecall@10": 68.32,
+        "AllFacts@10": 44.51,
+        "QA_Acc": 76.17
+      },
+      "temporal_query": {
+        "count": 583,
+        "Hits@4": 98.97,
+        "Hits@10": 99.49,
+        "MAP@10": 79.94,
+        "MRR@10": 97.4,
+        "DocRecall@10": 82.73,
+        "AllDocs@4": 55.75,
+        "AllDocs@10": 57.98,
+        "FactHits@4": 83.19,
+        "FactHits@10": 92.62,
+        "FactMAP@10": 47.37,
+        "FactMRR@10": 67.16,
+        "FactRecall@10": 66.09,
+        "AllFacts@10": 36.54,
+        "QA_Acc": 77.19
+      }
+    },
+    "Static_Plus_Dynamic_RRF_Fusion_v2": {
+      "overall": {
+        "count": 2255,
+        "Hits@4": 99.16,
+        "Hits@10": 99.82,
+        "MAP@10": 76.85,
+        "MRR@10": 92.22,
+        "DocRecall@10": 86.23,
+        "AllDocs@4": 57.96,
+        "AllDocs@10": 65.28,
+        "FactHits@4": 81.77,
+        "FactHits@10": 96.05,
+        "FactMAP@10": 49.3,
+        "FactMRR@10": 72.09,
+        "FactRecall@10": 70.81,
+        "AllFacts@10": 41.77,
+        "QA_Acc": 82.17
+      },
+      "inference_query": {
+        "count": 816,
+        "Hits@4": 99.26,
+        "Hits@10": 99.75,
+        "MAP@10": 68.6,
+        "MRR@10": 90.3,
+        "DocRecall@10": 80.28,
+        "AllDocs@4": 37.5,
+        "AllDocs@10": 48.16,
+        "FactHits@4": 88.36,
+        "FactHits@10": 97.18,
+        "FactMAP@10": 46.55,
+        "FactMRR@10": 75.94,
+        "FactRecall@10": 65.11,
+        "AllFacts@10": 25.61,
+        "QA_Acc": 98.16
+      },
+      "comparison_query": {
+        "count": 856,
+        "Hits@4": 98.6,
+        "Hits@10": 99.77,
+        "MAP@10": 80.48,
+        "MRR@10": 90.92,
+        "DocRecall@10": 91.14,
+        "AllDocs@4": 72.78,
+        "AllDocs@10": 80.49,
+        "FactHits@4": 80.84,
+        "FactHits@10": 96.03,
+        "FactMAP@10": 54.06,
+        "FactMRR@10": 71.77,
+        "FactRecall@10": 77.51,
+        "AllFacts@10": 58.53,
+        "QA_Acc": 74.18
+      },
+      "temporal_query": {
+        "count": 583,
+        "Hits@4": 99.83,
+        "Hits@10": 100.0,
+        "MAP@10": 83.09,
+        "MRR@10": 96.82,
+        "DocRecall@10": 87.36,
+        "AllDocs@4": 64.84,
+        "AllDocs@10": 66.9,
+        "FactHits@4": 73.93,
+        "FactHits@10": 94.51,
+        "FactMAP@10": 46.16,
+        "FactMRR@10": 67.16,
+        "FactRecall@10": 68.93,
+        "AllFacts@10": 39.79,
+        "QA_Acc": 71.53
+      }
+    }
+  },
+  "sample_traces": [
+    {
+      "qi": 0,
+      "question_type": "inference_query",
+      "query": "Who is the individual associated with the cryptocurrency industry facing a criminal trial on fraud and conspiracy charges, as reported by both The Verge and TechCrunch, and is accused by prosecutors of committing fraud for personal gain?",
+      "gold_answer": "Sam Bankman-Fried",
+      "m1_ans": "Sam Bankman-Fried",
+      "static_v2_ans": "Sam Bankman-Fried",
+      "dyn_v2_ans": "Sam Bankman-Fried",
+      "fused_v2_ans": "Sam Bankman-Fried",
+      "dyn_expressions": [
+        "documents.filter(d -> d.doc_key == \"doc:0010\" || d.doc_key == \"doc:0175\" || d.doc_key == \"doc:0293\").map(d -> [d.doc_key, d.folder().name, d.folder().parent().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0010\" || c.document().doc_key == \"doc:0175\" || c.document().doc_key == \"doc:0293\").order_by(c -> c.chunk_index).take(30).map(c -> [c.chunk_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"personal gain\")).take(20).map(c -> [c.chunk_key, c.document().folder().name, c.document().updated_date, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> (c.document().doc_key == \"doc:0010\" || c.document().doc_key == \"doc:0175\") && (c.content.contains(\"prosecutor\") || c.content.contains(\"fraud\") || c.content.contains(\"conspiracy\"))).order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"gain\") && (c.document().folder().name.contains(\"Verge\") || c.document().folder().name.contains(\"TechCrunch\"))).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Bankman-Fried\") && c.content.contains(\"personal\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0010#00",
+        "doc:0175#00",
+        "doc:0293#00",
+        "doc:0175#01",
+        "doc:0086#04",
+        "doc:0010#01"
+      ],
+      "fused_chunk_keys": [
+        "doc:0175#00",
+        "doc:0293#01",
+        "doc:0010#00",
+        "doc:0086#04",
+        "doc:0293#00",
+        "doc:0175#01"
+      ]
+    },
+    {
+      "qi": 1,
+      "question_type": "inference_query",
+      "query": "Which individual is implicated in both inflating the value of a Manhattan apartment to a figure not yet achieved in New York City's real estate history, according to 'Fortune', and is also accused of adjusting this apartment's valuation to compensate for a loss in another asset's worth, as reported by 'The Age'?",
+      "gold_answer": "Donald Trump",
+      "m1_ans": "Donald Trump",
+      "static_v2_ans": "Donald Trump",
+      "dyn_v2_ans": "Donald Trump",
+      "fused_v2_ans": "Donald Trump",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:0529\" || c.document().doc_key == \"doc:0530\").order_by(c -> c.chunk_index).take(30).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0529\" || d.doc_key == \"doc:0530\").map(d -> [d.doc_key, d.folder().name, d.folder().parent().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0530\").order_by(c -> c.chunk_index).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"327\") || c.content.contains(\"Manhattan apartment\") || c.content.contains(\"no apartment\")).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0530\").order_by(c -> c.chunk_index).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"penthouse\") && c.document().folder().name.contains(\"Age\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0529#03",
+        "doc:0530#04",
+        "doc:0530#03",
+        "doc:0529#01",
+        "doc:0529#00",
+        "doc:0530#00"
+      ],
+      "fused_chunk_keys": [
+        "doc:0529#03",
+        "doc:0530#04",
+        "doc:0097#05",
+        "doc:0112#02",
+        "doc:0530#00",
+        "doc:0530#03"
+      ]
+    },
+    {
+      "qi": 2,
+      "question_type": "inference_query",
+      "query": "Who is the figure associated with generative AI technology whose departure from OpenAI was considered shocking according to Fortune, and is also the subject of a prevailing theory suggesting a lack of full truthfulness with the board as reported by TechCrunch?",
+      "gold_answer": "Sam Altman",
+      "m1_ans": "Sam Altman",
+      "static_v2_ans": "Sam Altman",
+      "dyn_v2_ans": "Sam Altman",
+      "fused_v2_ans": "Sam Altman",
+      "dyn_expressions": [
+        "documents.filter(d -> d.folder().name.contains(\"Fortune\") && (d.title.contains(\"shock\") || d.summary.contains(\"shock\"))).map(d -> [d.doc_key, d.folder().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0333\").order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.chunk_index, c.section_path, c.content]).to_list()",
+        "chunks.filter(c -> c.document().folder().name.contains(\"Fortune\") && c.content.contains(\"shocking\") && c.content.contains(\"OpenAI\")).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().updated_date, c.document().title, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0332#05",
+        "doc:0333#00",
+        "doc:0333#01",
+        "doc:0333#02",
+        "doc:0333#03",
+        "doc:0333#04"
+      ],
+      "fused_chunk_keys": [
+        "doc:0332#05",
+        "doc:0333#00",
+        "doc:0054#00",
+        "doc:0516#00",
+        "doc:0333#05",
+        "doc:0333#01"
+      ]
+    },
+    {
+      "qi": 3,
+      "question_type": "comparison_query",
+      "query": "Do the TechCrunch article on software companies and the Hacker News article on The Epoch Times both report an increase in revenue related to payment and subscription models, respectively?",
+      "gold_answer": "Yes",
+      "m1_ans": "No",
+      "static_v2_ans": "No",
+      "dyn_v2_ans": "No",
+      "fused_v2_ans": "No",
+      "dyn_expressions": [
+        "documents.filter(d -> d.folder().name.contains(\"TechCrunch\") && d.title.contains(\"software\")).map(d -> [d.doc_key, d.folder().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0076\").map(d -> [d.doc_key, d.folder().name, d.folder().parent().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"TechCrunch\") && d.summary.contains(\"software company\")).map(d -> [d.doc_key, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0075\").order_by(c -> c.chunk_index).take(12).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0076\").order_by(c -> c.chunk_index).take(12).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"TechCrunch\") && (d.summary.contains(\"subscription\") || d.summary.contains(\"payments\")) && d.updated_date < \"2023-11-01\").map(d -> [d.doc_key, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0076\" && c.chunk_index > 3).order_by(c -> c.chunk_index).take(8).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0075\" && c.chunk_index > 3).order_by(c -> c.chunk_index).take(8).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0075#01",
+        "doc:0076#00",
+        "doc:0075#00",
+        "doc:0076#01",
+        "doc:0075#02",
+        "doc:0076#07"
+      ],
+      "fused_chunk_keys": [
+        "doc:0075#01",
+        "doc:0076#00",
+        "doc:0161#00",
+        "doc:0033#03",
+        "doc:0076#09",
+        "doc:0075#00"
+      ]
+    },
+    {
+      "qi": 4,
+      "question_type": "inference_query",
+      "query": "Which online betting platform provides a welcome bonus of up to $1000 in bonus bets for new customers' first losses, runs NBA betting promotions, and is anticipated to extend the same sign-up offer to new users in Vermont, as reported by both CBSSports.com and Sporting News?",
+      "gold_answer": "Caesars Sportsbook",
+      "m1_ans": "Caesars Sportsbook",
+      "static_v2_ans": "Caesars Sportsbook",
+      "dyn_v2_ans": "Insufficient information",
+      "fused_v2_ans": "Caesars Sportsbook",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:0072\").order_by(c -> c.chunk_index).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0072\" || d.doc_key == \"doc:0368\").map(d -> [d.doc_key, d.folder().name, d.folder().parent().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0072\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Vermont\") || d.summary.contains(\"Vermont\")).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Vermont\") && c.content.contains(\"$1,000\")).take(20).map(c -> [c.chunk_key, c.document().folder().name, c.document().updated_date, c.document().title]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0071\").outgoing_doc_links().order_desc_by(l -> l.weight).take(12).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0072\" && (c.chunk_index >= 8 && c.chunk_index <= 17)).order_by(c -> c.chunk_index).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Vermont\")).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0072#00",
+        "doc:0072#01",
+        "doc:0072#02",
+        "doc:0072#03",
+        "doc:0072#04",
+        "doc:0072#05"
+      ],
+      "fused_chunk_keys": [
+        "doc:0072#01",
+        "doc:0071#06",
+        "doc:0368#01",
+        "doc:0202#01",
+        "doc:0072#00",
+        "doc:0072#16"
+      ]
+    },
+    {
+      "qi": 5,
+      "question_type": "inference_query",
+      "query": "Who is the individual alleged to have built a thriving crypto exchange on falsehoods and is accused by the prosecution of committing fraud for personal gain, as reported by both Fortune and TechCrunch?",
+      "gold_answer": "Sam Bankman-Fried",
+      "m1_ans": "Sam Bankman-Fried",
+      "static_v2_ans": "Sam Bankman-Fried",
+      "dyn_v2_ans": "Sam Bankman-Fried",
+      "fused_v2_ans": "Sam Bankman-Fried",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.content.contains(\"falsehoods\") && (c.document().folder().name.contains(\"Fortune\") || c.document().folder().name.contains(\"TechCrunch\"))).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"personal gain\") && (c.document().folder().name.contains(\"Fortune\") || c.document().folder().name.contains(\"TechCrunch\"))).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> (d.folder().name.contains(\"Fortune\") || d.folder().name.contains(\"TechCrunch\")) && (d.title.contains(\"Sam Bankman-Fried\") || d.title.contains(\"SBF\") || d.summary.contains(\"fraud\"))).order_desc_by(d -> d.updated_at).take(30).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"falsehood\") && c.document().folder().name.contains(\"Fortune\")).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().updated_date, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> (c.content.contains(\"thriving\") || c.content.contains(\"built FTX\") || c.content.contains(\"empire\")) && (c.document().folder().name.contains(\"Fortune\") || c.document().folder().name.contains(\"TechCrunch\"))).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"Fortune\") && d.summary.contains(\"FTX\")).order_desc_by(d -> d.updated_at).take(25).map(d -> [d.doc_key, d.updated_date, d.author, d.title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0010\" || c.document().doc_key == \"doc:0009\").order_by(c -> c.chunk_index).take(14).map(c -> [c.chunk_key, c.document().doc_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0031\").order_by(c -> c.chunk_index).take(8).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0031#01",
+        "doc:0009#04",
+        "doc:0010#00",
+        "doc:0031#02",
+        "doc:0031#00",
+        "doc:0009#00"
+      ],
+      "fused_chunk_keys": [
+        "doc:0031#00",
+        "doc:0009#00",
+        "doc:0010#00",
+        "doc:0030#00",
+        "doc:0031#01",
+        "doc:0009#04"
+      ]
+    },
+    {
+      "qi": 6,
+      "question_type": "comparison_query",
+      "query": "Does the TechCrunch article on Twitch's subscription revenue split policy indicate a different monetization strategy compared to the TechCrunch article on Beeper's plans for Beeper Mini subscriptions?",
+      "gold_answer": "Yes",
+      "m1_ans": "Insufficient information",
+      "static_v2_ans": "Yes",
+      "dyn_v2_ans": "Yes",
+      "fused_v2_ans": "Yes",
+      "dyn_expressions": [
+        "documents.filter(d -> d.doc_key == \"doc:0401\").map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0402\" || (d.title.contains(\"Beeper Mini\") && d.title.contains(\"subscription\"))).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Beeper\")).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0401\").outgoing_doc_links().order_desc_by(l -> l.weight).take(12).map(l -> [l.link_kind, l.weight, l.temporal_gap_days, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0401\").order_by(c -> c.chunk_index).take(14).map(c -> [c.chunk_key, c.chunk_index, c.section_path, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0540\" || c.document().doc_key == \"doc:0402\").order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.chunk_index, c.section_path, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0401#00",
+        "doc:0540#00",
+        "doc:0402#00",
+        "doc:0401#02",
+        "doc:0402#01",
+        "doc:0401#01"
+      ],
+      "fused_chunk_keys": [
+        "doc:0401#00",
+        "doc:0540#00",
+        "doc:0402#00",
+        "doc:0405#07",
+        "doc:0401#02",
+        "doc:0401#05"
+      ]
+    },
+    {
+      "qi": 7,
+      "question_type": "comparison_query",
+      "query": "Does 'The New York Times' article attribute the success of the Buffalo Bills' defense to the contributions of Jordan Poyer, while the 'Sporting News' article suggests that the Baltimore Ravens' defense needs to improve before their game against the Cincinnati Bengals?",
+      "gold_answer": "Yes",
+      "m1_ans": "Insufficient information",
+      "static_v2_ans": "Yes",
+      "dyn_v2_ans": "No",
+      "fused_v2_ans": "Insufficient information",
+      "dyn_expressions": [
+        "documents.filter(d -> d.folder().name.contains(\"New York Times\")).map(d -> [d.doc_key, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"Sporting News\")).map(d -> [d.doc_key, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0322\").order_by(c -> c.chunk_index).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"Sporting News\") && d.title.contains(\"Ravens\")).map(d -> [d.doc_key, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Poyer\") || d.summary.contains(\"Poyer\")).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.title]).to_list()",
+        "documents.filter(d -> d.summary.contains(\"Ravens\") && d.summary.contains(\"Bengals\")).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.title, d.author]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0322\" && (c.content.contains(\"defense\") || c.content.contains(\"Poyer\"))).order_by(c -> c.chunk_index).map(c -> [c.chunk_key, c.chunk_index, c.section_path, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0322#00",
+        "doc:0119#00",
+        "doc:0322#01",
+        "doc:0322#02",
+        "doc:0322#03",
+        "doc:0322#04"
+      ],
+      "fused_chunk_keys": [
+        "doc:0322#00",
+        "doc:0119#00",
+        "doc:0316#06",
+        "doc:0294#00",
+        "doc:0322#01",
+        "doc:0322#02"
+      ]
+    },
+    {
+      "qi": 8,
+      "question_type": "inference_query",
+      "query": "What is the name of the organization discussed in TechCrunch articles that, despite its financial instability, is recognized for creating ChatGPT, which is both a priority and a platform for ongoing innovations, and is planning to enhance its capabilities with the release of GPT-4 and associated APIs?",
+      "gold_answer": "OpenAI",
+      "m1_ans": "OpenAI",
+      "static_v2_ans": "OpenAI",
+      "dyn_v2_ans": "OpenAI",
+      "fused_v2_ans": "OpenAI",
+      "dyn_expressions": [
+        "documents.filter(d -> d.doc_key == \"doc:0048\" || d.doc_key == \"doc:0047\" || d.doc_key == \"doc:0516\" || d.doc_key == \"doc:0054\").map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0048\" || c.document().doc_key == \"doc:0047\").order_by(c -> c.chunk_index).take(30).map(c -> [c.chunk_key, c.document().doc_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"financial\") && c.document().folder().name.contains(\"TechCrunch\") && (c.document().title.contains(\"OpenAI\") || c.content.contains(\"OpenAI\"))).take(20).map(c -> [c.chunk_key, c.document().title, c.document().updated_date, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0048\" && (c.content.contains(\"GPT-4\") || c.content.contains(\"API\") || c.content.contains(\"financial\"))).take(12).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().folder().name.contains(\"TechCrunch\") && (c.content.contains(\"bankrupt\") || c.content.contains(\"not profitable\") || c.content.contains(\"losing money\") || c.content.contains(\"burn rate\") || c.content.contains(\"financial instability\"))).take(15).map(c -> [c.chunk_key, c.document().title, c.document().updated_date, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0047\" && (c.content.contains(\"GPT-4\") || c.content.contains(\"API\") || c.content.contains(\"money\") || c.content.contains(\"revenue\"))).take(10).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0047#01",
+        "doc:0048#01",
+        "doc:0516#05",
+        "doc:0333#03",
+        "doc:0047#00",
+        "doc:0048#00"
+      ],
+      "fused_chunk_keys": [
+        "doc:0047#01",
+        "doc:0048#01",
+        "doc:0516#05",
+        "doc:0333#03",
+        "doc:0047#00",
+        "doc:0048#38"
+      ]
+    },
+    {
+      "qi": 9,
+      "question_type": "inference_query",
+      "query": "Which company, as reported by both TechCrunch and The Verge, has spent billions to maintain its default search engine status on various platforms and is also accused of harming news publishers’ revenue through its business practices?",
+      "gold_answer": "Google",
+      "m1_ans": "Google",
+      "static_v2_ans": "Google",
+      "dyn_v2_ans": "Google",
+      "fused_v2_ans": "Google",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:0033\" || c.document().doc_key == \"doc:0237\" || c.document().doc_key == \"doc:0355\" || c.document().doc_key == \"doc:0014\").order_by(c -> c.chunk_index).take(40).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0033\" || d.doc_key == \"doc:0237\" || d.doc_key == \"doc:0355\" || d.doc_key == \"doc:0014\").map(d -> [d.doc_key, d.folder().name, d.folder().parent().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"26.3\") || c.content.contains(\"$26\") || (c.content.contains(\"billions\") && c.content.contains(\"default\"))).order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0014\" || c.document().doc_key == \"doc:0015\" || c.document().doc_key == \"doc:0033\" || c.document().doc_key == \"doc:0237\").order_by(c -> c.chunk_index).take(60).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0015#00",
+        "doc:0014#00",
+        "doc:0033#00",
+        "doc:0237#00",
+        "doc:0355#00",
+        "doc:0014#01"
+      ],
+      "fused_chunk_keys": [
+        "doc:0015#00",
+        "doc:0237#00",
+        "doc:0033#00",
+        "doc:0014#01",
+        "doc:0237#01",
+        "doc:0014#00"
+      ]
+    },
+    {
+      "qi": 10,
+      "question_type": "comparison_query",
+      "query": "Does 'The Age' article suggest that Australia's Davis Cup team is aiming for an improvement in their performance compared to the previous year, while the 'Sporting News' article indicates that the South Africa national rugby team has already achieved an improvement to reach the Rugby World Cup semi-finals?",
+      "gold_answer": "Yes",
+      "m1_ans": "No",
+      "static_v2_ans": "Yes",
+      "dyn_v2_ans": "Yes",
+      "fused_v2_ans": "No",
+      "dyn_expressions": [
+        "documents.filter(d -> d.folder().name.contains(\"The Age\") && (d.title.contains(\"Davis Cup\") || d.summary.contains(\"Davis Cup\"))).map(d -> [d.doc_key, d.folder().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"Sporting News\") && (d.title.contains(\"South Africa\") || d.summary.contains(\"South Africa\")) && (d.title.contains(\"semi\") || d.summary.contains(\"semi-final\") || d.summary.contains(\"semi-final\"))).map(d -> [d.doc_key, d.folder().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0451\").order_by(c -> c.chunk_index).take(12).map(c -> [c.chunk_key, c.section_path, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0167\").order_by(c -> c.chunk_index).take(16).map(c -> [c.chunk_key, c.section_path, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"The Age\") && (d.title.contains(\"Davis Cup\") || d.summary.contains(\"Davis Cup\"))).map(d -> [d.doc_key, d.updated_date, d.title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0451\" && c.chunk_index >= 3).order_by(c -> c.chunk_index).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"Sporting News\") && (d.title.contains(\"Springboks\") || d.summary.contains(\"Springboks\") || d.title.contains(\"South Africa\"))).map(d -> [d.doc_key, d.updated_date, d.title]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0451#03",
+        "doc:0167#02",
+        "doc:0167#01",
+        "doc:0451#04",
+        "doc:0167#00",
+        "doc:0451#00"
+      ],
+      "fused_chunk_keys": [
+        "doc:0167#02",
+        "doc:0451#04",
+        "doc:0409#03",
+        "doc:0209#12",
+        "doc:0167#00",
+        "doc:0451#00"
+      ]
+    },
+    {
+      "qi": 11,
+      "question_type": "temporal_query",
+      "query": "After the TechCrunch report on October 7, 2023, concerning Dave Clark's comments on Flexport, and the subsequent TechCrunch article on October 30, 2023, regarding Ryan Petersen's actions at Flexport, was there a change in the nature of the events reported?",
+      "gold_answer": "Yes",
+      "m1_ans": "Insufficient information",
+      "static_v2_ans": "Yes",
+      "dyn_v2_ans": "Yes",
+      "fused_v2_ans": "Yes",
+      "dyn_expressions": [
+        "documents.filter(d -> d.folder().name.contains(\"TechCrunch\") && (d.updated_date == \"2023-10-07\" || d.updated_date == \"2023-10-30\")).map(d -> [d.doc_key, d.folder().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Flexport\") || d.summary.contains(\"Flexport\")).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title]).take(40).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0011\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "documents.filter(d -> d.summary.contains(\"Petersen\") || d.title.contains(\"Petersen\")).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title]).take(20).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0011\").order_by(c -> c.chunk_index).take(12).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0537\").order_by(c -> c.chunk_index).take(12).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0537\").order_by(c -> c.chunk_index).take(12).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Petersen\") && c.document().folder().name.contains(\"TechCrunch\")).order_by(c -> c.document().updated_date).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().updated_date, c.document().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0536\").order_by(c -> c.chunk_index).take(10).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0011#02",
+        "doc:0537#04",
+        "doc:0011#01",
+        "doc:0537#03",
+        "doc:0011#00",
+        "doc:0011#03"
+      ],
+      "fused_chunk_keys": [
+        "doc:0011#02",
+        "doc:0537#04",
+        "doc:0116#05",
+        "doc:0608#04",
+        "doc:0011#01",
+        "doc:0537#03"
+      ]
+    },
+    {
+      "qi": 12,
+      "question_type": "comparison_query",
+      "query": "Does 'The Independent - Life and Style' article suggesting Prince William's emotional state regarding Princess Diana's death align with the same publication's depiction of the events leading up to her death in 'The Crown season six'?",
+      "gold_answer": "Yes",
+      "m1_ans": "Insufficient information",
+      "static_v2_ans": "Yes",
+      "dyn_v2_ans": "Yes",
+      "fused_v2_ans": "Yes",
+      "dyn_expressions": [
+        "documents.filter(d -> d.doc_key == \"doc:0266\" || d.doc_key == \"doc:0265\").map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0266\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.temporal_gap_days, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0265\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.temporal_gap_days, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0266\").order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.chunk_index, c.section_path, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0265\").order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.chunk_index, c.section_path, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0265\" && c.chunk_index >= 4).order_by(c -> c.chunk_index).take(10).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0266\" && c.chunk_index >= 3).order_by(c -> c.chunk_index).take(5).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0266#02",
+        "doc:0265#01",
+        "doc:0265#06",
+        "doc:0266#03",
+        "doc:0266#01",
+        "doc:0265#05"
+      ],
+      "fused_chunk_keys": [
+        "doc:0265#01",
+        "doc:0266#02",
+        "doc:0018#00",
+        "doc:0360#04",
+        "doc:0266#00",
+        "doc:0265#06"
+      ]
+    },
+    {
+      "qi": 13,
+      "question_type": "inference_query",
+      "query": "Which entity is currently engaged with Amazon to address competition concerns, facilitating dialogue with consumer groups against Meta, deploying staff within its AI Office for future regulations, and has previously focused on illegal content and disinformation issues related to the Israel-Hamas war, as reported by TechCrunch?",
+      "gold_answer": "European Commission",
+      "m1_ans": "European Commission",
+      "static_v2_ans": "European Commission",
+      "dyn_v2_ans": "European Commission",
+      "fused_v2_ans": "European Commission",
+      "dyn_expressions": [
+        "documents.filter(d -> d.folder().name.contains(\"TechCrunch\") && (d.title.contains(\"AI Office\") || d.title.contains(\"consumer groups\") || d.title.contains(\"AI Act\"))).map(d -> [d.doc_key, d.author, d.updated_date, d.title, d.summary]).take(20).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0039\").outgoing_doc_links().order_desc_by(l -> l.weight).take(12).map(l -> [l.link_kind, l.weight, l.temporal_gap_days, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0025\" || d.doc_key == \"doc:0024\").outgoing_doc_links().order_desc_by(l -> l.weight).take(14).map(l -> [l.link_kind, l.weight, l.source_doc().doc_key, l.target_doc().doc_key, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"AI Office\")).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.document().title, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"facilitating\") || c.content.contains(\"dialogue with consumer groups\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().updated_date, c.document().title, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0039\" || c.document().doc_key == \"doc:0025\").order_by(c -> c.chunk_index).take(24).map(c -> [c.chunk_key, c.document().doc_key, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().folder().name.contains(\"TechCrunch\") && (c.content.contains(\"AI office\") || c.content.contains(\"AI Office\") || c.content.contains(\"AI Act\") && c.content.contains(\"staff\"))).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().updated_date, c.document().title, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0140\" || c.document().doc_key == \"doc:0525\").order_by(c -> c.chunk_index).take(16).map(c -> [c.chunk_key, c.document().doc_key, c.document().updated_date, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0039#00",
+        "doc:0025#00",
+        "doc:0140#00",
+        "doc:0525#06",
+        "doc:0525#07",
+        "doc:0564#11"
+      ],
+      "fused_chunk_keys": [
+        "doc:0025#00",
+        "doc:0140#01",
+        "doc:0039#01",
+        "doc:0525#06",
+        "doc:0039#00",
+        "doc:0140#00"
+      ]
+    },
+    {
+      "qi": 14,
+      "question_type": "inference_query",
+      "query": "Which company, known for its dominance in the e-reader space and for offering exclusive invite-only deals during sales events, faced a stock decline due to an antitrust lawsuit reported by 'The Sydney Morning Herald' and discussed by sellers in a 'Cnbc | World Business News Leader' article?",
+      "gold_answer": "Amazon",
+      "m1_ans": "Insufficient information",
+      "static_v2_ans": "Amazon",
+      "dyn_v2_ans": "Amazon",
+      "fused_v2_ans": "Amazon",
+      "dyn_expressions": [
+        "documents.filter(d -> d.doc_key == \"doc:0002\").outgoing_doc_links().order_desc_by(l -> l.weight).take(12).map(l -> [l.link_kind, l.weight, l.temporal_gap_days, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().author, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"Sydney\") && d.title.contains(\"Amazon\")).map(d -> [d.doc_key, d.folder().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Amazon\") && (d.title.contains(\"antitrust\") || d.title.contains(\"FTC\"))).map(d -> [d.doc_key, d.folder().name, d.author, d.updated_date, d.title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0001\" && (c.content.contains(\"Amazon\") || c.content.contains(\"antitrust\") || c.content.contains(\"FTC\"))).take(10).map(c -> [c.chunk_key, c.chunk_index, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"Sydney\") && (d.summary.contains(\"Amazon\") || d.title.contains(\"Amazon\") || d.summary.contains(\"antitrust\"))).map(d -> [d.doc_key, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0002\").order_by(c -> c.chunk_index).take(10).map(c -> [c.chunk_key, c.chunk_index, c.section_path, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0001#04",
+        "doc:0002#01",
+        "doc:0002#00",
+        "doc:0002#02",
+        "doc:0002#03",
+        "doc:0002#04"
+      ],
+      "fused_chunk_keys": [
+        "doc:0001#04",
+        "doc:0002#02",
+        "doc:0485#00",
+        "doc:0028#03",
+        "doc:0002#01",
+        "doc:0002#09"
+      ]
+    },
+    {
+      "qi": 15,
+      "question_type": "temporal_query",
+      "query": "Was there no change in the portrayal of Google's influence on the digital ecosystem between the report from The Verge on Google's impact on the internet's appearance published on November 1, 2023, and the report from TechCrunch on a class action antitrust suit against Google published later?",
+      "gold_answer": "no",
+      "m1_ans": "Insufficient information",
+      "static_v2_ans": "No",
+      "dyn_v2_ans": "Yes",
+      "fused_v2_ans": "No",
+      "dyn_expressions": [
+        "documents.filter(d -> d.folder().name.contains(\"The Verge\") && d.updated_date == \"2023-11-01\").map(d -> [d.doc_key, d.folder().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0033\").outgoing_doc_links().order_desc_by(l -> l.weight).take(12).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0033\").order_by(c -> c.chunk_index).take(14).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0115\").filter(c -> c.content.contains(\"Google\")).order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.chunk_index, c.section_path, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0115\").filter(c -> c.content.contains(\"Google\") && (c.content.contains(\"internet\") || c.content.contains(\"algorithm\") || c.content.contains(\"control\") || c.content.contains(\"power\"))).order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0115\").order_by(c -> c.chunk_index).take(60).filter(c -> c.chunk_index > 30).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0115#01",
+        "doc:0033#00",
+        "doc:0115#00",
+        "doc:0033#02",
+        "doc:0033#01",
+        "doc:0033#03"
+      ],
+      "fused_chunk_keys": [
+        "doc:0033#05",
+        "doc:0115#01",
+        "doc:0015#00",
+        "doc:0237#01",
+        "doc:0033#03",
+        "doc:0033#00"
+      ]
+    },
+    {
+      "qi": 16,
+      "question_type": "comparison_query",
+      "query": "Does the Sporting News article suggest that streaming services do not require a subscription for viewing the Cowboys vs. 49ers game, in contrast to the Polygon article's claim about film availability on streaming platforms without a subscription?",
+      "gold_answer": "no",
+      "m1_ans": "No",
+      "static_v2_ans": "No",
+      "dyn_v2_ans": "No",
+      "fused_v2_ans": "No",
+      "dyn_expressions": [
+        "documents.filter(d -> d.folder().name.contains(\"Sporting News\") && (d.title.contains(\"Cowboys\") || d.title.contains(\"49ers\"))).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"Sporting News\") && (d.title.contains(\"stream\") || d.summary.contains(\"stream\"))).take(20).map(d -> [d.doc_key, d.updated_date, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0382\" || d.doc_key == \"doc:0275\").map(d -> [d.doc_key, d.folder().name, d.folder().parent().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0275\").order_by(c -> c.chunk_index).take(14).map(c -> [c.chunk_key, c.chunk_index, c.section_path, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0382\").order_by(c -> c.chunk_index).take(14).map(c -> [c.chunk_key, c.chunk_index, c.section_path, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0275\" && c.chunk_index >= 8).order_by(c -> c.chunk_index).take(8).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0382\" && c.chunk_index >= 5).order_by(c -> c.chunk_index).take(6).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0275#00",
+        "doc:0382#00",
+        "doc:0382#06",
+        "doc:0275#01",
+        "doc:0275#02",
+        "doc:0275#03"
+      ],
+      "fused_chunk_keys": [
+        "doc:0382#00",
+        "doc:0275#00",
+        "doc:0597#00",
+        "doc:0392#00",
+        "doc:0275#13",
+        "doc:0382#06"
+      ]
+    },
+    {
+      "qi": 17,
+      "question_type": "temporal_query",
+      "query": "Has the advice provided by Sporting News to bettors regarding the evaluation of betting opportunities and offers involved reading requirements, going with the favored Eagles, and focusing on hype between the reports published on September 28, 2023, and December 18, 2023?",
+      "gold_answer": "no",
+      "m1_ans": "No",
+      "static_v2_ans": "No",
+      "dyn_v2_ans": "No",
+      "fused_v2_ans": "No",
+      "dyn_expressions": [
+        "documents.filter(d -> d.folder().name.contains(\"Sporting News\") && d.updated_date >= \"2023-09-28\" && d.updated_date <= \"2023-12-18\").map(d -> [d.doc_key, d.updated_date, d.author, d.title]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0202\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.temporal_gap_days, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"Sporting News\") && d.updated_date >= \"2023-09-28\" && d.updated_date <= \"2023-12-18\" && (d.title.contains(\"Tips\") || d.title.contains(\"advice\") || d.title.contains(\"How to\") || d.title.contains(\"Guide\") || d.title.contains(\"Mistakes\"))).map(d -> [d.doc_key, d.updated_date, d.author, d.title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0202\").order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().folder().name.contains(\"Sporting News\") && c.document().updated_date >= \"2023-09-28\" && c.document().updated_date <= \"2023-12-18\" && (c.content.contains(\"hype\") || c.content.contains(\"terms and conditions\") || c.content.contains(\"reading\") || c.content.contains(\"favored Eagles\") || c.content.contains(\"Eagles are favored\"))).take(40).map(c -> [c.chunk_key, c.document().doc_key, c.document().updated_date, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"Sporting News\") && d.updated_date >= \"2023-09-28\" && d.updated_date <= \"2023-12-18\" && (d.title.contains(\"bonus\") || d.title.contains(\"promo\") || d.title.contains(\"offers\") || d.title.contains(\"Betting\"))).map(d -> [d.doc_key, d.updated_date, d.author, d.title]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0062#02",
+        "doc:0202#00",
+        "doc:0202#01",
+        "doc:0202#02",
+        "doc:0202#03",
+        "doc:0202#04"
+      ],
+      "fused_chunk_keys": [
+        "doc:0202#05",
+        "doc:0062#02",
+        "doc:0386#03",
+        "doc:0264#03",
+        "doc:0202#00",
+        "doc:0202#01"
+      ]
+    },
+    {
+      "qi": 18,
+      "question_type": "inference_query",
+      "query": "Which company, covered by Engadget and Polygon, is set to release an updated gaming hardware with over 300 improvements on November 16, emphasizing a singular performance target for developers?",
+      "gold_answer": "Valve",
+      "m1_ans": "Valve",
+      "static_v2_ans": "Valve",
+      "dyn_v2_ans": "Valve (Steam Deck OLED)",
+      "fused_v2_ans": "Valve",
+      "dyn_expressions": [
+        "documents.filter(d -> (d.folder().name == \"Engadget\" || d.folder().name == \"Polygon\") && (d.updated_date == \"2023-11-16\" || d.updated_date == \"2023-11-15\" || d.updated_date == \"2023-11-17\")).map(d -> [d.doc_key, d.folder().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0354\").outgoing_doc_links().order_desc_by(l -> l.weight).take(12).map(l -> [l.link_kind, l.weight, l.temporal_gap_days, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Steam Deck\") || d.summary.contains(\"Steam Deck\")).map(d -> [d.doc_key, d.folder().name, d.author, d.updated_date, d.title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0524\").order_by(c -> c.chunk_index).take(14).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0169\").order_by(c -> c.chunk_index).take(14).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0354\").order_by(c -> c.chunk_index).take(14).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"300 improvements\") || c.content.contains(\"over 300\") || c.content.contains(\"more than 300\")).take(10).map(c -> [c.chunk_key, c.document().folder().name, c.document().updated_date, c.document().doc_key, c.content]).to_list()",
+        "chunks.filter(c -> (c.document().doc_key == \"doc:0354\" || c.document().doc_key == \"doc:0169\") && (c.content.contains(\"single\") || c.content.contains(\"target\"))).map(c -> [c.chunk_key, c.document().doc_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0524#01",
+        "doc:0354#01",
+        "doc:0169#02",
+        "doc:0524#00",
+        "doc:0524#02",
+        "doc:0524#03"
+      ],
+      "fused_chunk_keys": [
+        "doc:0169#02",
+        "doc:0524#05",
+        "doc:0354#01",
+        "doc:0236#00",
+        "doc:0524#04",
+        "doc:0524#01"
+      ]
+    },
+    {
+      "qi": 19,
+      "question_type": "temporal_query",
+      "query": "Was there inconsistency in Jada Pinkett Smith's statements regarding what she learned from her children after The Independent - Life and Style's report on her views on self-acceptance published at 13:41:30, and before The Independent - Life and Style's subsequent report on the same topic published at 15:48:10 on the same day?",
+      "gold_answer": "no",
+      "m1_ans": "Insufficient information",
+      "static_v2_ans": "No",
+      "dyn_v2_ans": "No",
+      "fused_v2_ans": "No",
+      "dyn_expressions": [
+        "documents.filter(d -> d.folder().name.contains(\"Life and Style\") && d.title.contains(\"Jada\")).map(d -> [d.doc_key, d.title, d.author, d.updated_date, d.updated_at, d.summary]).to_list()",
+        "documents.filter(d -> d.title.contains(\"self-acceptance\") || d.summary.contains(\"self-acceptance\")).map(d -> [d.doc_key, d.title, d.folder().name, d.author, d.updated_date, d.updated_at, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"self-acceptance\")).take(30).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"Life and Style\") && (d.title.contains(\"acceptance\") || d.title.contains(\"accept\") || d.title.contains(\"learned\") || d.title.contains(\"children\"))).map(d -> [d.doc_key, d.title, d.author, d.updated_date, d.summary]).to_list()",
+        "documents.filter(d -> d.summary.contains(\"Jada\") && d.updated_date == \"2023-10-16\").map(d -> [d.doc_key, d.title, d.author, d.updated_date, d.updated_at, d.summary]).to_list()",
+        "chunks.filter(c -> (c.document().doc_key == \"doc:0036\" || c.document().doc_key == \"doc:0360\") && c.content.contains(\"guru\")).map(c -> [c.chunk_key, c.document().doc_key, c.document().updated_at, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0036#01",
+        "doc:0360#04",
+        "doc:0018#01",
+        "doc:0036#00",
+        "doc:0360#00",
+        "doc:0018#00"
+      ],
+      "fused_chunk_keys": [
+        "doc:0360#04",
+        "doc:0036#01",
+        "doc:0018#00",
+        "doc:0159#00",
+        "doc:0360#00",
+        "doc:0018#01"
+      ]
+    },
+    {
+      "qi": 20,
+      "question_type": "temporal_query",
+      "query": "Was the news about Taylor Swift's relationship with Travis Kelce inconsistent with the later report from The Independent - Life and Style on December 6, 2023?",
+      "gold_answer": "no",
+      "m1_ans": "No",
+      "static_v2_ans": "No",
+      "dyn_v2_ans": "Yes",
+      "fused_v2_ans": "No",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:0174\" || c.document().doc_key == \"doc:0295\").order_by(c -> c.chunk_index).take(40).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0174\" || d.doc_key == \"doc:0295\").map(d -> [d.doc_key, d.folder().name, d.folder().parent().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0295\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.temporal_gap_days, l.shared_tags, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0174\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.temporal_gap_days, l.shared_tags, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0059\").order_by(c -> c.chunk_index).take(12).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0174\").order_by(c -> c.chunk_index).take(10).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0295\").order_by(c -> c.chunk_index).take(10).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0174#00",
+        "doc:0295#00",
+        "doc:0295#01",
+        "doc:0174#03",
+        "doc:0295#02",
+        "doc:0174#01"
+      ],
+      "fused_chunk_keys": [
+        "doc:0174#00",
+        "doc:0295#00",
+        "doc:0559#00",
+        "doc:0021#00",
+        "doc:0295#01",
+        "doc:0174#03"
+      ]
+    },
+    {
+      "qi": 21,
+      "question_type": "temporal_query",
+      "query": "Has the portrayal of Google's market practices in reports by The Age before October 22, 2023, remained consistent with the depiction in The Verge's coverage of the Epic v. Google case, and with TechCrunch's report on the class action antitrust suit filed against Google?",
+      "gold_answer": "no",
+      "m1_ans": "Insufficient information",
+      "static_v2_ans": "Yes",
+      "dyn_v2_ans": "Insufficient information",
+      "fused_v2_ans": "Yes",
+      "dyn_expressions": [
+        "documents.filter(d -> d.folder().name.contains(\"The Age\") && d.updated_date < \"2023-10-22\").map(d -> [d.doc_key, d.folder().name, d.folder().parent().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0355\" || d.doc_key == \"doc:0033\").map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"The Age\") && d.updated_date < \"2023-10-22\" && (d.title.contains(\"Google\") || d.summary.contains(\"Google\"))).map(d -> [d.doc_key, d.author, d.updated_date, d.folder().parent().name, d.title]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0355\" || d.doc_key == \"doc:0033\").outgoing_doc_links().order_desc_by(l -> l.weight).take(20).map(l -> [l.source_doc().doc_key, l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"The Age\") && d.updated_date < \"2023-10-22\" && (d.title.contains(\"Googl\") || d.title.contains(\"googl\") || d.summary.contains(\"Googl\"))).map(d -> [d.doc_key, d.author, d.updated_date, d.folder().parent().name, d.title]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"The Age\") && d.updated_date < \"2023-10-22\" && d.folder().parent().name.contains(\"echnology\")).order_desc_by(d -> d.updated_at).take(30).map(d -> [d.doc_key, d.author, d.updated_date, d.title]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0355#01",
+        "doc:0033#01",
+        "doc:0027#01",
+        "doc:0355#00",
+        "doc:0033#00",
+        "doc:0027#00"
+      ],
+      "fused_chunk_keys": [
+        "doc:0033#00",
+        "doc:0355#00",
+        "doc:0027#01",
+        "doc:0032#03",
+        "doc:0355#01",
+        "doc:0033#01"
+      ]
+    },
+    {
+      "qi": 22,
+      "question_type": "comparison_query",
+      "query": "Does the TechCrunch article suggest that Amazon's large language model (LLM) is not trained on kids' responses, while The Age article raises concerns about TikTok's pixel collecting data without consent?",
+      "gold_answer": "Yes",
+      "m1_ans": "Insufficient information",
+      "static_v2_ans": "Yes",
+      "dyn_v2_ans": "Yes",
+      "fused_v2_ans": "Yes",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:0188\").order_by(c -> c.chunk_index).take(14).map(c -> [c.chunk_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0189\").order_by(c -> c.chunk_index).take(14).map(c -> [c.chunk_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0188\").order_by(c -> c.chunk_index).take(12).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0188\" && c.content.contains(\"train\")).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0189\" && (c.content.contains(\"consent\") || c.content.contains(\"without\"))).map(c -> [c.chunk_key, c.chunk_index, c.section_path]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0188#05",
+        "doc:0189#00",
+        "doc:0189#01",
+        "doc:0188#02",
+        "doc:0188#00",
+        "doc:0188#01"
+      ],
+      "fused_chunk_keys": [
+        "doc:0189#00",
+        "doc:0188#05",
+        "doc:0304#06",
+        "doc:0107#00",
+        "doc:0188#01",
+        "doc:0189#02"
+      ]
+    },
+    {
+      "qi": 23,
+      "question_type": "comparison_query",
+      "query": "Did the report from Cnbc | World Business News Leader on \"Nike's Latin America and Asia Pacific unit\" or the article from Fortune on the \"U.S. home sales price\" both report a decrease in their respective financial figures?",
+      "gold_answer": "no",
+      "m1_ans": "Insufficient information",
+      "static_v2_ans": "No",
+      "dyn_v2_ans": "No",
+      "fused_v2_ans": "No",
+      "dyn_expressions": [
+        "documents.filter(d -> d.folder().name.contains(\"Cnbc\") && d.title.contains(\"Nike misses revenue expectations\")).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.title]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"Fortune\") && (d.title.contains(\"home sales\") || d.summary.contains(\"home sales price\") || d.title.contains(\"existing home sales\"))).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0215\").order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().folder().name.contains(\"Fortune\") && c.content.contains(\"home sales price\")).order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().updated_date, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0215\" && c.chunk_index >= 3 && c.chunk_index <= 5).order_by(c -> c.chunk_index).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0112\").order_by(c -> c.chunk_index).take(15).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0215#03",
+        "doc:0112#03",
+        "doc:0112#00",
+        "doc:0215#00",
+        "doc:0215#01",
+        "doc:0215#02"
+      ],
+      "fused_chunk_keys": [
+        "doc:0215#03",
+        "doc:0112#00",
+        "doc:0479#00",
+        "doc:0097#00",
+        "doc:0215#07",
+        "doc:0112#03"
+      ]
+    },
+    {
+      "qi": 24,
+      "question_type": "temporal_query",
+      "query": "Did the coverage of ski resorts by 'The Independent - Travel' change after their report on the 'Swiss slopes of Zermatt and pistes of Vail in Colorado' on October 13th, 2023, compared to their subsequent report on 'Tremblant Ski Resort' on October 25th, 2023?",
+      "gold_answer": "no",
+      "m1_ans": "Yes",
+      "static_v2_ans": "Yes",
+      "dyn_v2_ans": "Yes",
+      "fused_v2_ans": "Yes",
+      "dyn_expressions": [
+        "documents.filter(d -> d.doc_key == \"doc:0573\" || d.doc_key == \"doc:0572\").map(d -> [d.doc_key, d.title, d.author, d.updated_date, d.folder().name, d.folder().parent().name, d.summary, d.tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0573\" || c.document().doc_key == \"doc:0572\").order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.chunk_index, c.section_path, c.content]).to_list()",
+        "chunks.filter(c -> (c.document().doc_key == \"doc:0573\" || c.document().doc_key == \"doc:0572\") && c.chunk_index > 1).order_by(c -> c.chunk_index).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0573\").outgoing_doc_links().order_desc_by(l -> l.weight).take(10).map(l -> [l.link_kind, l.weight, l.shared_tags, l.temporal_gap_days, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> (c.document().doc_key == \"doc:0573\") && c.chunk_index >= 4).order_by(c -> c.chunk_index).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> (c.document().doc_key == \"doc:0572\") && c.chunk_index >= 4).order_by(c -> c.chunk_index).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0573#00",
+        "doc:0572#00",
+        "doc:0573#04",
+        "doc:0572#02",
+        "doc:0573#02",
+        "doc:0572#04"
+      ],
+      "fused_chunk_keys": [
+        "doc:0573#00",
+        "doc:0572#02",
+        "doc:0555#00",
+        "doc:0513#01",
+        "doc:0573#04",
+        "doc:0572#00"
+      ]
+    },
+    {
+      "qi": 25,
+      "question_type": "inference_query",
+      "query": "Which company, according to articles from TechCrunch and The Verge, not only spent billions to maintain its default search engine status across various devices and platforms but was also considered by a major tech competitor as the only valid option for such services at the time of their deal, and is simultaneously facing a class action lawsuit for allegedly harming news publishers' revenues through its business practices?",
+      "gold_answer": "Google",
+      "m1_ans": "Google",
+      "static_v2_ans": "Google",
+      "dyn_v2_ans": "Google",
+      "fused_v2_ans": "Google",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:0033\").order_by(c -> c.chunk_index).take(8).map(c -> [c.chunk_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0014\").order_by(c -> c.chunk_index).take(10).map(c -> [c.chunk_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0237\" || c.document().doc_key == \"doc:0015\").filter(c -> c.content.contains(\"billion\")).order_by(c -> c.chunk_index).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0033#00",
+        "doc:0014#03",
+        "doc:0237#01",
+        "doc:0015#00",
+        "doc:0033#01",
+        "doc:0033#02"
+      ],
+      "fused_chunk_keys": [
+        "doc:0033#00",
+        "doc:0237#01",
+        "doc:0015#00",
+        "doc:0014#03",
+        "doc:0033#05",
+        "doc:0014#01"
+      ]
+    },
+    {
+      "qi": 26,
+      "question_type": "comparison_query",
+      "query": "Do 'The Verge' and 'Engadget' articles both suggest that 'Consumers' have guides or opportunities to make better purchasing decisions, while 'TechCrunch' discusses 'Consumers' desire for a new model in a different sector?",
+      "gold_answer": "Yes",
+      "m1_ans": "Insufficient information",
+      "static_v2_ans": "Insufficient information",
+      "dyn_v2_ans": "Yes",
+      "fused_v2_ans": "Yes",
+      "dyn_expressions": [
+        "documents.filter(d -> (d.folder().name.contains(\"Engadget\") || d.folder().name.contains(\"The Verge\")) && (d.title.contains(\"best\") || d.summary.contains(\"Consumers\") || d.summary.contains(\"buying\") || d.title.contains(\"guide\"))).take(30).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.folder().name.contains(\"TechCrunch\") && (d.summary.contains(\"Consumers\") || d.summary.contains(\"consumers\") || d.title.contains(\"model\"))).take(30).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"purchasing decision\") || c.content.contains(\"purchase decisions\") || c.content.contains(\"buying decision\") || c.content.contains(\"buying guide\")).take(30).map(c -> [c.chunk_key, c.document().folder().name, c.document().updated_date, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0026\").outgoing_doc_links().order_desc_by(l -> l.weight).take(12).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> (c.document().folder().name.contains(\"The Verge\") || c.document().folder().name.contains(\"Engadget\")) && (c.content.contains(\"buying guide\") || c.content.contains(\"help you decide\") || c.content.contains(\"worth your money\") || c.content.contains(\"make better\") || c.content.contains(\"buying advice\"))).take(30).map(c -> [c.chunk_key, c.document().folder().name, c.document().doc_key, c.document().updated_date, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0508\").outgoing_doc_links().order_desc_by(l -> l.weight).take(12).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0222#00",
+        "doc:0026#00",
+        "doc:0205#00",
+        "doc:0090#00",
+        "doc:0222#01",
+        "doc:0222#04"
+      ],
+      "fused_chunk_keys": [
+        "doc:0039#02",
+        "doc:0222#00",
+        "doc:0026#00",
+        "doc:0301#05",
+        "doc:0205#00",
+        "doc:0090#00"
+      ]
+    },
+    {
+      "qi": 27,
+      "question_type": "inference_query",
+      "query": "Who is the individual associated with OpenAI, recognized for both his vision of AI agents and his generosity, and has made headlines in both Fortune and TechCrunch for his controversial departure from the company?",
+      "gold_answer": "Sam Altman",
+      "m1_ans": "Sam Altman",
+      "static_v2_ans": "Sam Altman",
+      "dyn_v2_ans": "Sam Altman",
+      "fused_v2_ans": "Sam Altman",
+      "dyn_expressions": [
+        "documents.filter(d -> d.doc_key == \"doc:0516\" || d.doc_key == \"doc:0332\").map(d -> [d.doc_key, d.folder().name, d.folder().parent().name, d.updated_date, d.author, d.title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0516\").order_by(c -> c.chunk_index).take(6).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0332\").order_by(c -> c.chunk_index).take(8).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"generous\") && c.content.contains(\"agent\")).take(10).map(c -> [c.chunk_key, c.document().folder().name, c.document().updated_date, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.folder().name == \"Fortune\" && d.title.contains(\"Altman\")).map(d -> [d.doc_key, d.updated_date, d.author, d.title]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Altman\") && (c.content.contains(\"agents\") || c.content.contains(\"agentic\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Altman\") && (c.content.contains(\"generos\") || c.content.contains(\"generos\") || c.content.contains(\"philanthrop\") || c.content.contains(\"donat\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().folder().name, c.document().updated_date, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0332#05",
+        "doc:0516#00",
+        "doc:0332#00",
+        "doc:0332#01",
+        "doc:0516#01",
+        "doc:0516#02"
+      ],
+      "fused_chunk_keys": [
+        "doc:0332#05",
+        "doc:0516#00",
+        "doc:0333#00",
+        "doc:0415#00",
+        "doc:0332#00",
+        "doc:0516#05"
+      ]
+    },
+    {
+      "qi": 28,
+      "question_type": "inference_query",
+      "query": "What company, recently reported by TechCrunch to have made significant profitability in the third quarter, has also faced criticism for not adequately preventing incidents and streamlining driver sign-ups, despite being aware of safety concerns since 2014 and introducing new app features to address them?",
+      "gold_answer": "Uber",
+      "m1_ans": "Uber",
+      "static_v2_ans": "Uber",
+      "dyn_v2_ans": "Uber",
+      "fused_v2_ans": "Uber",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:0337\").order_by(c -> c.chunk_index).take(12).map(c -> [c.chunk_key, c.document().folder().name, c.document().updated_date, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0337\").outgoing_doc_links().order_desc_by(l -> l.weight).take(20).map(l -> [l.link_kind, l.weight, l.temporal_gap_days, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Uber\") || d.summary.contains(\"Uber\") || d.title.contains(\"safety\") || d.summary.contains(\"safety\")).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title, d.summary]).take(40).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0367\").order_by(c -> c.chunk_index).take(14).map(c -> [c.chunk_key, c.document().folder().name, c.document().updated_date, c.document().author, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> (d.summary.contains(\"Uber\") || d.title.contains(\"Uber\")) && (d.summary.contains(\"2014\") || d.summary.contains(\"sign-up\") || d.summary.contains(\"driver sign\") || d.summary.contains(\"assault\") || d.summary.contains(\"incident\"))).map(d -> [d.doc_key, d.folder().name, d.updated_date, d.author, d.title, d.summary]).take(30).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0367\" && c.chunk_index >= 3).order_by(c -> c.chunk_index).take(6).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0337\" && c.chunk_index >= 3).order_by(c -> c.chunk_index).take(4).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0337#00",
+        "doc:0367#00",
+        "doc:0367#03",
+        "doc:0337#03",
+        "doc:0367#05",
+        "doc:0337#05"
+      ],
+      "fused_chunk_keys": [
+        "doc:0337#00",
+        "doc:0367#00",
+        "doc:0537#03",
+        "doc:0514#03",
+        "doc:0367#03",
+        "doc:0337#03"
+      ]
+    },
+    {
+      "qi": 29,
+      "question_type": "temporal_query",
+      "query": "After TechCrunch reported on October 31, 2023, about Google's financial strategies to maintain its search engine dominance, and again on December 15, 2023, about a class action antitrust suit filed against Google, was there inconsistency in the portrayal of Google's competitive practices according to TechCrunch?",
+      "gold_answer": "no",
+      "m1_ans": "No",
+      "static_v2_ans": "No",
+      "dyn_v2_ans": "No",
+      "fused_v2_ans": "No",
+      "dyn_expressions": [
+        "documents.filter(d -> d.doc_key == \"doc:0237\" || d.doc_key == \"doc:0033\").map(d -> [d.doc_key, d.folder().name, d.folder().parent().name, d.author, d.updated_date, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0237\" || c.document().doc_key == \"doc:0033\").order_by(c -> c.chunk_key).take(30).map(c -> [c.chunk_key, c.document().doc_key, c.chunk_index, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:0237\").outgoing_doc_links().order_desc_by(l -> l.weight).take(10).map(l -> [l.link_kind, l.weight, l.shared_tags, l.temporal_gap_days, l.target_doc().doc_key, l.target_doc().folder().name, l.target_doc().updated_date, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0237\").order_by(c -> c.chunk_index).take(8).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:0033\").order_by(c -> c.chunk_index).take(8).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "doc:0237#00",
+        "doc:0033#00",
+        "doc:0237#01",
+        "doc:0033#01",
+        "doc:0033#02",
+        "doc:0033#03"
+      ],
+      "fused_chunk_keys": [
+        "doc:0237#00",
+        "doc:0033#00",
+        "doc:0015#02",
+        "doc:0042#07",
+        "doc:0033#05",
+        "doc:0033#03"
+      ]
+    }
+  ]
+}

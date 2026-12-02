@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "72ce8a0bffee0a99285089fda71dd693a4716e1347f07e70b2994a663ff5f6b2",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 6782,
+  "input_tokens" : 119,
+  "output_tokens" : 159,
+  "timestamp_utc" : "2026-11-24T11:17:23.499909Z",
+  "text" : "SELECT COUNT(*) FROM bakingfillingrecord b JOIN equipment be ON be.id = b.bake_equipment_id JOIN productionline bl ON bl.id = be.production_line_id JOIN equipment fe ON fe.id = b.fill_equipment_id JOIN productionline fl ON fl.id = fe.production_line_id WHERE bl.line_stage = 'OVEN' AND fl.line_stage = 'FILLER'"
+}

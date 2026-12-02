@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "01c360a5698d4419b656965ead4671821e233f41fa5904a246b6c76ff77f99de",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5195,
+  "input_tokens" : 410,
+  "output_tokens" : 100,
+  "timestamp_utc" : "2026-11-24T10:49:34.619489Z",
+  "text" : "stackingProcessRecords.filter(s -> s.cathode_notched().calendered_roll().coating_roll().slurry_batch().solid_content_pct != null).avg(s -> s.cathode_notched().calendered_roll().coating_roll().slurry_batch().solid_content_pct)"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e410a15dc91a97a1554d636ab58b53ee50daf9ef7aee74bfc02f42bf777ee925",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 11024,
+  "input_tokens" : 1890,
+  "output_tokens" : 363,
+  "timestamp_utc" : "2026-11-24T08:36:10.481047Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"fleur-de-lis\"}"
+}

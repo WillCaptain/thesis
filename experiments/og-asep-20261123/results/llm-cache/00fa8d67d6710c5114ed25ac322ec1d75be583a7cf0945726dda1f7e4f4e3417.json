@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "00fa8d67d6710c5114ed25ac322ec1d75be583a7cf0945726dda1f7e4f4e3417",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 11969,
+  "input_tokens" : 107,
+  "output_tokens" : 26,
+  "timestamp_utc" : "2026-11-24T07:19:21.456709Z",
+  "text" : "workOrders.avg(w -> w.first_pass_yield_pct)"
+}

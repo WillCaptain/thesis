@@ -1,0 +1,38 @@
+{
+  "status": "planned-not-implemented",
+  "layers": {
+    "ontology_source": "Univ-Bench OWL (locked)",
+    "instance_source": "UBA 1.7 OWL files (regenerable; not vendored)",
+    "entitir_mapping": "not frozen as a fixture in D03",
+    "auth_action_overlay": "none; RQ5 predefined decisions later and must be labeled author overlay"
+  },
+  "supported_candidate_without_owl_reasoner": {
+    "definition": "Asserted rdf:type of named generated classes plus explicit object/data properties in the OWL files. Same spirit as Brick named-fragment mapping: no OWL equivalence, transitivity, inverse, or realization.",
+    "example_classes": ["GraduateStudent", "UndergraduateStudent", "University", "Department", "Course", "Publication"],
+    "example_properties": ["takesCourse", "memberOf", "worksFor", "publicationAuthor", "subOrganizationOf (asserted edges only)"]
+  },
+  "unsupported_without_reasoner": [
+    "rdfs:subClassOf closure (Professor, Person, Student, Publication hierarchies)",
+    "subPropertyOf (memberOf family)",
+    "owl:TransitiveProperty on subOrganizationOf (Query 11)",
+    "realization of Chair via headOf (Query 12; no Chair instances in data)",
+    "inverse hasAlumnus / degreeFrom family (Query 13)"
+  ],
+  "queries": [
+    {"id": "Q1", "inference": "none per official comment", "mapping": "extensional candidate"},
+    {"id": "Q2", "inference": "none required if typed individuals are asserted", "mapping": "extensional candidate (triangle pattern)"},
+    {"id": "Q3", "inference": "Publication hierarchy", "mapping": "unsupported unless hierarchy materialized"},
+    {"id": "Q4", "inference": "Professor subclasses", "mapping": "unsupported unless hierarchy materialized"},
+    {"id": "Q5", "inference": "Person hierarchy + memberOf subproperties", "mapping": "unsupported"},
+    {"id": "Q6", "inference": "Student hierarchy including implicit GraduateStudent", "mapping": "unsupported"},
+    {"id": "Q7", "inference": "Student hierarchy", "mapping": "unsupported"},
+    {"id": "Q8", "inference": "Student hierarchy", "mapping": "unsupported"},
+    {"id": "Q9", "inference": "Student + Faculty hierarchies", "mapping": "unsupported"},
+    {"id": "Q10", "inference": "implicit GraduateStudent subclass of Student", "mapping": "unsupported"},
+    {"id": "Q11", "inference": "transitive subOrganizationOf", "mapping": "unsupported"},
+    {"id": "Q12", "inference": "Chair realization via headOf", "mapping": "unsupported"},
+    {"id": "Q13", "inference": "inverse alumnus", "mapping": "unsupported"},
+    {"id": "Q14", "inference": "none per official comment", "mapping": "extensional candidate"}
+  ],
+  "note": "D04 owns SPARQL vs VirtualSet query tags. D03 only freezes inputs and this support domain. Official answers.zip assumes OWL reasoning for many queries; it is not an Entitir extensional oracle."
+}

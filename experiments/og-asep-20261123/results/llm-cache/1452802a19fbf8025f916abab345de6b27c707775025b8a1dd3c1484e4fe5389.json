@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "1452802a19fbf8025f916abab345de6b27c707775025b8a1dd3c1484e4fe5389",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5794,
+  "input_tokens" : 73,
+  "output_tokens" : 29,
+  "timestamp_utc" : "2026-11-24T10:54:50.401856Z",
+  "text" : "SELECT MAX(end_soc_pct) FROM chargeeventrecord"
+}

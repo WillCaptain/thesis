@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "16f30134575b184e60ba180a4d8fe40c005fc2d309ff7577807269bcd3e774dc",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 2714,
+  "input_tokens" : 14760,
+  "output_tokens" : 204,
+  "timestamp_utc" : "2026-11-24T11:32:49.663575Z",
+  "text" : "batteryPacks.filter(p -> p.packFaultAlerts().exists() && p.packChargeEvents().exists()).sum(p -> p.nominal_energy_kwh)"
+}

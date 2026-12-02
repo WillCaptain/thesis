@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c1b69a4130ca17799cd65f6d1e69d3f678543431f0dfe900cb8057d228d76d09",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 3133,
+  "input_tokens" : 13331,
+  "output_tokens" : 192,
+  "timestamp_utc" : "2026-11-24T08:20:04.917799Z",
+  "text" : "lfpCathodeQualities.max(q -> q.residual_iron_ppm)"
+}

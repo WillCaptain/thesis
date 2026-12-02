@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3a4fc56eb09e9a41c7ea10a4ec27f37a35eaeabdaaf2b3e8926e52bb8d8d1bca",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 7499,
+  "input_tokens" : 92,
+  "output_tokens" : 271,
+  "timestamp_utc" : "2026-11-24T10:52:20.974584Z",
+  "text" : "SELECT COUNT(*) FROM packchargeevent WHERE pack_id IN (SELECT pack_id FROM packmaterialconsumption) AND pack_id IN (SELECT pack_id FROM packidentitylink);"
+}

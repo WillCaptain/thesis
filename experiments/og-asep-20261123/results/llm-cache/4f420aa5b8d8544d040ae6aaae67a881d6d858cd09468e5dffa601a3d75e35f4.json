@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4f420aa5b8d8544d040ae6aaae67a881d6d858cd09468e5dffa601a3d75e35f4",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 11649,
+  "input_tokens" : 1444,
+  "output_tokens" : 539,
+  "timestamp_utc" : "2026-11-24T08:34:44.681019Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Miranda Lambert\\\") || d.title.contains(\\\"Carrie Underwood\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Miranda Lambert\\\") && c.content.contains(\\\"spouse\\\") || c.content.contains(\\\"married\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Blake Shelton\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

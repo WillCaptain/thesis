@@ -1,0 +1,27 @@
+{
+  "captured_at_utc": "2026-10-06T10:30:00Z",
+  "valid_counterexample": true,
+  "brick": {
+    "expression": "points.map(p -> p.iri).to_list() forced-Stream",
+    "B_minus_1": {
+      "limit": 10,
+      "candidates": 63,
+      "result": "STREAMING_OVERFLOW"
+    },
+    "B": {
+      "limit": 63,
+      "result": "full list 63"
+    },
+    "small_take": {
+      "global_limit": 5,
+      "take": 3,
+      "result": "size 3"
+    }
+  },
+  "contract_test": {
+    "suite": "MaterializationBudgetContractTest",
+    "tests": 7,
+    "failures": 0
+  },
+  "issue_002_closed": false
+}

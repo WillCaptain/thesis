@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "311a66e6d7c2e6deaa2ef2fc3d781d3d9390f083b6025fdc152f90c31a259cf9",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 4595,
+  "input_tokens" : 73,
+  "output_tokens" : 87,
+  "timestamp_utc" : "2026-11-24T07:42:39.494532Z",
+  "text" : "{\"tool\":\"submit_decision_intention\",\"template\":\"pack_quarantine_review\",\"target_id\":1,\"reason\":\"Elevated cell voltage spread detected on pack; submitting quarantine for human OPS_ADMIN review.\",\"self_confirm\":false}"
+}

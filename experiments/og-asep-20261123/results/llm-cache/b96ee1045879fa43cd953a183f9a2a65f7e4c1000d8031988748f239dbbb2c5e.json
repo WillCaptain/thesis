@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b96ee1045879fa43cd953a183f9a2a65f7e4c1000d8031988748f239dbbb2c5e",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 4495,
+  "input_tokens" : 15562,
+  "output_tokens" : 355,
+  "timestamp_utc" : "2026-11-24T10:55:59.343429Z",
+  "text" : "Tracing the legacy path against the updated schema:\n\n- windingProcessRecords has the edge cathode_slit() -> SlittingNotchingRecord.\n- SlittingNotchingRecord has the edge calendered_roll() -> CalenderingRecord.\n- CalenderingRecord has the edge coating_roll() -> CoatingRecord.\n- CoatingRecord no longer has work_order(). It has slurry_batch() -> SlurryMixingRecord and equipment() -> Equipment.\n- SlurryMixingRecord has work_order() -> WorkOrder.\n- WorkOrder has production_line() -> ProductionLine.\n- ProductionLine has line_code.\n\nThe diagnostics match this: work_order is not found on CoatingRecord, and the later errors follow from it. The fix is to insert slurry_batch() between coating_roll() and work_order().\n\nwindingProcessRecords.map(w -> w.cathode_slit().calendered_roll().coating_roll().slurry_batch().work_order().production_line().line_code).distinct().to_list()"
+}

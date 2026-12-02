@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "bc355acdc5a7af8869dfe6a8722de56764bf85199f1d3134fb98871d7ed8a184",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 16983,
+  "input_tokens" : 1587,
+  "output_tokens" : 369,
+  "timestamp_utc" : "2026-11-24T08:45:53.498666Z",
+  "text" : "<parameter name=\"expr1\">{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:01054\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Embassy of the Philippines\\\") || c.content.contains(\\\"Philippine embassy\\\") || c.content.contains(\\\"embassy from the Philippines\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

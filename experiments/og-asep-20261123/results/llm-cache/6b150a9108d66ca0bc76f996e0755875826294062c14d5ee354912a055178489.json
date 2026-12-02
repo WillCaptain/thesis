@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "6b150a9108d66ca0bc76f996e0755875826294062c14d5ee354912a055178489",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8390,
+  "input_tokens" : 2274,
+  "output_tokens" : 506,
+  "timestamp_utc" : "2026-11-24T08:24:46.341791Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:02757\",\"p:02756\",\"p:02760\",\"p:02753\",\"p:07997\"],\"answer\":\"National Football League (NFL), a major professional sports league\"}"
+}

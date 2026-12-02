@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "7085aff5d66dedaf9a65e48f2b74c8a7d131e90785793a0d5f81b74147c6b129",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6808,
+  "input_tokens" : 485,
+  "output_tokens" : 295,
+  "timestamp_utc" : "2026-11-24T08:23:25.526130Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:00807\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:00804\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Baby I\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

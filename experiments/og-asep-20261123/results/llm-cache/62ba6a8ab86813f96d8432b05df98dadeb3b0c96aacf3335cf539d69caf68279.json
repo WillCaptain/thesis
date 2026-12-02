@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "62ba6a8ab86813f96d8432b05df98dadeb3b0c96aacf3335cf539d69caf68279",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 1973,
+  "input_tokens" : 72,
+  "output_tokens" : 28,
+  "timestamp_utc" : "2026-11-24T07:20:37.837428Z",
+  "text" : "SELECT AVG(first_pass_yield_pct) FROM workorder;"
+}

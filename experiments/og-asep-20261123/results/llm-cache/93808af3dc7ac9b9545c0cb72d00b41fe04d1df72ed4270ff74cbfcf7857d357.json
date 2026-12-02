@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "93808af3dc7ac9b9545c0cb72d00b41fe04d1df72ed4270ff74cbfcf7857d357",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9484,
+  "input_tokens" : 2420,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:34:45.541051Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:00683\\\" && (c.content.contains(\\\"Ramos\\\") || c.content.contains(\\\"Gusm\\\") || c.content.contains(\\\"Ruak\\\") || c.content.contains(\\\"Guterres\\\") || c.content.contains(\\\"Prime Minister\\\"))).take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:00683\\\")."
+}

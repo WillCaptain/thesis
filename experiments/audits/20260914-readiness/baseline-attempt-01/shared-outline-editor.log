@@ -1,0 +1,37 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< org.example:outline-editor >---------------------
+[INFO] Building outline-editor ? Stateless Monaco editor backend for Outline hosts 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ outline-editor ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ outline-editor ---
+[INFO] skip non existing resourceDirectory /private/tmp/thesis-readiness-20260914/shared/outline-editor/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ outline-editor ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 2 source files with javac [debug target 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ outline-editor ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ outline-editor ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ outline-editor ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ outline-editor ---
+[INFO] Building jar: /private/tmp/thesis-readiness-20260914/shared/outline-editor/target/outline-editor-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ outline-editor ---
+[INFO] Installing /private/tmp/thesis-readiness-20260914/shared/outline-editor/pom.xml to /tmp/thesis-readiness-20260914/m2/org/example/outline-editor/1.0-SNAPSHOT/outline-editor-1.0-SNAPSHOT.pom
+[INFO] Installing /private/tmp/thesis-readiness-20260914/shared/outline-editor/target/outline-editor-1.0-SNAPSHOT.jar to /tmp/thesis-readiness-20260914/m2/org/example/outline-editor/1.0-SNAPSHOT/outline-editor-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.064 s
+[INFO] Finished at: 2026-09-14T10:32:52+08:00
+[INFO] ------------------------------------------------------------------------

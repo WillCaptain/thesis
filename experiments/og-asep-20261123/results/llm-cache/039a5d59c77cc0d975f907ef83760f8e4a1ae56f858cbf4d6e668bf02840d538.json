@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "039a5d59c77cc0d975f907ef83760f8e4a1ae56f858cbf4d6e668bf02840d538",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7647,
+  "input_tokens" : 804,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:43:12.476322Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Storm of the Century\\\") || d.title.contains(\\\"Stephen King\\\") || d.title.contains(\\\"Herman Wouk\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Storm of the Century\\\") && c.content.contains(\\\"film\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c"
+}

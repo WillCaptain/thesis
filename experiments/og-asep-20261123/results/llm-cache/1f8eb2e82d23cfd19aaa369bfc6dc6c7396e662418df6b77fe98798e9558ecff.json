@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "1f8eb2e82d23cfd19aaa369bfc6dc6c7396e662418df6b77fe98798e9558ecff",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2537,
+  "input_tokens" : 75,
+  "output_tokens" : 75,
+  "timestamp_utc" : "2026-11-24T07:20:54.777581Z",
+  "text" : "SELECT COUNT(*) FROM packcellbinding pcb JOIN batterypack bp ON pcb.pack_id = bp.id WHERE bp.pack_sn = 'PACK-2026-00001'"
+}

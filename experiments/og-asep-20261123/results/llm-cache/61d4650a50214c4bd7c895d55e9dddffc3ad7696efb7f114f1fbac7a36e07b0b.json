@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "61d4650a50214c4bd7c895d55e9dddffc3ad7696efb7f114f1fbac7a36e07b0b",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 4575,
+  "input_tokens" : 66,
+  "output_tokens" : 22,
+  "timestamp_utc" : "2026-11-24T07:19:21.809643Z",
+  "text" : "SELECT SUM(planned_qty) FROM workorder"
+}

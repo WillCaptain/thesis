@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "468b6ac13946d05145974a07cc3b50c326cf45f7d8d21ee41a940085a2b54ddd",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5323,
+  "input_tokens" : 97,
+  "output_tokens" : 34,
+  "timestamp_utc" : "2026-11-24T10:50:45.420833Z",
+  "text" : "materialLots.filter(l -> l.warehouse_zone != \"QUARANTINE\").count()"
+}

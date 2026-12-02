@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "90dcb09b523ad71c30dc62eff2d02724162db65e1935ecd53839a97a6891fef8",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6652,
+  "input_tokens" : 2036,
+  "output_tokens" : 402,
+  "timestamp_utc" : "2026-11-24T08:48:38.489850Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:01088\"],\"answer\":\"Wittenberg (Saxony-Anhalt, Germany)\"}"
+}

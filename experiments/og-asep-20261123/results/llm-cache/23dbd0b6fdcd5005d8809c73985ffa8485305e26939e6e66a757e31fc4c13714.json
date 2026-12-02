@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "23dbd0b6fdcd5005d8809c73985ffa8485305e26939e6e66a757e31fc4c13714",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6938,
+  "input_tokens" : 115,
+  "output_tokens" : 141,
+  "timestamp_utc" : "2026-11-24T10:49:19.828499Z",
+  "text" : "SELECT SUM(planned_qty) FROM workorder w WHERE EXISTS (SELECT 1 FROM coatingrecord c WHERE c.work_order_id = w.id AND c.polarity = 'CATHODE') AND EXISTS (SELECT 1 FROM slurrymixingrecord s WHERE s.work_order_id = w.id AND s.solid_content_pct > 60.0)"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "878bfc77336b5d43244b5f55c78c3a81d6db1caaa4f86860b35dd21452ebae37",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7990,
+  "input_tokens" : 2800,
+  "output_tokens" : 449,
+  "timestamp_utc" : "2026-11-24T08:25:19.384307Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:02757\",\"p:00732\",\"p:02760\",\"p:02753\",\"p:02756\"],\"answer\":\"a major professional sports league (the National Football League, one of the major North American professional leagues)\"}"
+}

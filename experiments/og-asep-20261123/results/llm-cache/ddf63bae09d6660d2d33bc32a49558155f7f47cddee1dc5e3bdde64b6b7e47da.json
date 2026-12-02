@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ddf63bae09d6660d2d33bc32a49558155f7f47cddee1dc5e3bdde64b6b7e47da",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6954,
+  "input_tokens" : 1723,
+  "output_tokens" : 175,
+  "timestamp_utc" : "2026-11-24T08:28:06.419867Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:04133\",\"p:04134\",\"p:07974\"],\"answer\":\"James Meredith\"}"
+}

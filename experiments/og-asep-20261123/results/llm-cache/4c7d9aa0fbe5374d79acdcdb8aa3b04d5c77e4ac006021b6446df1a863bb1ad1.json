@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4c7d9aa0fbe5374d79acdcdb8aa3b04d5c77e4ac006021b6446df1a863bb1ad1",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4949,
+  "input_tokens" : 104,
+  "output_tokens" : 32,
+  "timestamp_utc" : "2026-11-24T11:18:17.683826Z",
+  "text" : "packAlarmRecords.map(a -> a.alarm_code).distinct().to_list()"
+}

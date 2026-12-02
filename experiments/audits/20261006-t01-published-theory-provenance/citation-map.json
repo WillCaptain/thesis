@@ -1,0 +1,22 @@
+{
+  "rule": "Do not edit papers/. Thesis cites published arXiv via refs.bib keys. Formal venue/DOI still blank in publications.md pending author certificates.",
+  "keys": {
+    "zhang2026gcp": {
+      "chapters": [
+        "02-related-work.md",
+        "04-gcp.md"
+      ],
+      "entitir_readme": "https://arxiv.org/abs/2607.19693",
+      "publications_md": "placeholder rows only; not filled from papers/ directory names"
+    },
+    "zhang2026virtualset": {
+      "chapters": [
+        "02-related-work.md",
+        "06-virtualset-query.md"
+      ],
+      "entitir_readme": "https://arxiv.org/abs/2607.18821",
+      "publications_md": "placeholder rows only"
+    }
+  },
+  "claim_boundary": "arXiv versions recorded here are the published theory sources for C0/C2 background. They do not mint formal RQ2/RQ4 numbers. S0 candidate remains non-S4."
+}

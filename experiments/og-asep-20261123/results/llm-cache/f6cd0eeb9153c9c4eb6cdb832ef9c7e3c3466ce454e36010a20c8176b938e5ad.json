@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f6cd0eeb9153c9c4eb6cdb832ef9c7e3c3466ce454e36010a20c8176b938e5ad",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2344,
+  "input_tokens" : 96,
+  "output_tokens" : 57,
+  "timestamp_utc" : "2026-11-24T07:20:33.458103Z",
+  "text" : "SELECT AVG(oct_weld_depth_mm) FROM tabandcaseweldrecord WHERE mylar_wrap_intact_flag = 1;"
+}

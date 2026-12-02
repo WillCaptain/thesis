@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f2a13d8ae39cbeb838309ff6990f0bea0d4db929c3b7f7bc0e85d7bf28331a14",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6562,
+  "input_tokens" : 522,
+  "output_tokens" : 434,
+  "timestamp_utc" : "2026-11-24T08:27:41.389148Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Census county division\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Census Bureau\\\") && c.content.contains(\\\"square miles\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Census Bureau\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

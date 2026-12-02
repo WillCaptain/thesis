@@ -1,0 +1,91 @@
+{
+  "sample_id" : "brick-v1-bldg3-forward-navigation",
+  "mode" : "stream",
+  "result" : [ "http://buildsys.org/ontologies/bldg3#AHU01", "http://buildsys.org/ontologies/bldg3#AHU01", "http://buildsys.org/ontologies/bldg3#AHU01", "http://buildsys.org/ontologies/bldg3#AHU01", "http://buildsys.org/ontologies/bldg3#AHU01", "http://buildsys.org/ontologies/bldg3#chiller", "http://buildsys.org/ontologies/bldg3#chiller", "http://buildsys.org/ontologies/bldg3#chiller" ],
+  "state" : "ok",
+  "eval_ns" : 2353743666,
+  "lowering_capture" : [ "SELECT * FROM point  /* materialize */", "SELECT * FROM equipment WHERE id = 1  /* findById */", "SELECT * FROM equipment WHERE id = 2  /* findById */" ],
+  "completed_repository_reads" : [ {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findAll",
+    "table" : "point",
+    "rows_returned" : 8,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findById",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

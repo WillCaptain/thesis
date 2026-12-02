@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d61352f7e3fff538fccf58d0993c31b2b05e4d58d55121dc623988b4bbe68dca",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 2866,
+  "input_tokens" : 15678,
+  "output_tokens" : 40,
+  "timestamp_utc" : "2026-11-24T10:56:16.011504Z",
+  "text" : "workOrders.filter(wo -> wo.production_line().workshop().room_humidity_mode == \"dry\").count()"
+}

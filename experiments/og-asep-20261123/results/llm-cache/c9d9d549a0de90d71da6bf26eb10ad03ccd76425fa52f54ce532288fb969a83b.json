@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c9d9d549a0de90d71da6bf26eb10ad03ccd76425fa52f54ce532288fb969a83b",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6678,
+  "input_tokens" : 92,
+  "output_tokens" : 29,
+  "timestamp_utc" : "2026-11-24T10:50:40.746011Z",
+  "text" : "productionLines.filter(l -> l.assembly_route != \"STACKING\").count()"
+}

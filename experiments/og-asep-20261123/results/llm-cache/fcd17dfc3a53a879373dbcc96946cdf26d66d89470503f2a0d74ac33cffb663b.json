@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "fcd17dfc3a53a879373dbcc96946cdf26d66d89470503f2a0d74ac33cffb663b",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9625,
+  "input_tokens" : 1696,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:33:23.046575Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Blanton\\\") || d.title.contains(\\\"Buffalo Trace\\\") || d.title.contains(\\\"Sazerac\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Blanton\\\") && c.content.contains(\\\"head"
+}

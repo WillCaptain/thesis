@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3e60294b58e6e556d1f3516e3a00a8d1f48e592c125a2ab6fe52d2c84088c9f9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 18229,
+  "input_tokens" : 472,
+  "output_tokens" : 432,
+  "timestamp_utc" : "2026-11-24T08:34:39.894049Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Top Gun\\\") && c.content.contains(\\\"guitar\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Top Gun\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:04849\\\" || c.document().doc_key == \\\"doc:04841\\\" || c.document().doc_key == \\\"doc:07472\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}\n```"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "bdfe2c33406b18e61b8bd97da5ccbf806c0bce891a531e6b4600f8500d9e4915",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5289,
+  "input_tokens" : 78,
+  "output_tokens" : 50,
+  "timestamp_utc" : "2026-11-24T07:19:53.224325Z",
+  "text" : "SELECT COUNT(DISTINCT cell_id) FROM cellusageprofile WHERE estimated_soh_pct < 90.0"
+}

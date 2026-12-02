@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4847a3f91890651e966f77c7012c078e3bbcc82b7291202bc6331355050d5af7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9970,
+  "input_tokens" : 3646,
+  "output_tokens" : 291,
+  "timestamp_utc" : "2026-11-24T08:33:26.888352Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:01627\"],\"answer\":\"By the early 1980s\"}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "42b34177b2802ad7328c07accb1159d4f28b8dc3ac4e373dd9e7820a84a2eb29",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 9905,
+  "input_tokens" : 88,
+  "output_tokens" : 289,
+  "timestamp_utc" : "2026-11-24T11:19:47.584563Z",
+  "text" : "SELECT SUM(bp.series_cell_count) FROM batterypack bp WHERE EXISTS (SELECT 1 FROM packrecallcase r WHERE r.pack_id = bp.id) AND EXISTS (SELECT 1 FROM packmaterialconsumption m WHERE m.pack_id = bp.id);"
+}

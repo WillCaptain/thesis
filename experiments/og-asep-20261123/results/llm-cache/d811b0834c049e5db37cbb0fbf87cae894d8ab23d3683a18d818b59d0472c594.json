@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d811b0834c049e5db37cbb0fbf87cae894d8ab23d3683a18d818b59d0472c594",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5616,
+  "input_tokens" : 337,
+  "output_tokens" : 60,
+  "timestamp_utc" : "2026-11-24T10:49:33.538167Z",
+  "text" : "batteryPacks.filter(p -> p.packRecallCases().exists() && p.packMaterialConsumptions().exists()).sum(p -> p.series_cell_count)"
+}

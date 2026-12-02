@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "396ac81f5b784f988b8af55ddd8aee403ba947627c1bbe65e75d81831a58e7cb",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9669,
+  "input_tokens" : 1293,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:34:08.136169Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter("
+}

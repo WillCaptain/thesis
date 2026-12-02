@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ccbbb94bfbeded2fb0878478bc02ed83e085d3c6f5a02d2fd8b7812dcf92d805",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2357,
+  "input_tokens" : 75,
+  "output_tokens" : 30,
+  "timestamp_utc" : "2026-11-24T10:52:02.395100Z",
+  "text" : "SELECT AVG(max_temperature_spread_c) FROM packchargeevent"
+}

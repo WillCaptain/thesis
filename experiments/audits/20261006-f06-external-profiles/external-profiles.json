@@ -1,0 +1,63 @@
+{
+  "captured_at_utc": "2026-10-06T03:36:00Z",
+  "rule": "A profile that is not executed must be reported as not-run; never as zero-failure pass.",
+  "profiles": {
+    "default-offline": {
+      "description": "Frozen disposable workspace Maven suites with tests skipped for upstream and full default tests for ontology/aip/world-entitir.",
+      "env": {
+        "SPIDER_DIR": "<workspace>/absent-spider",
+        "BIRD_DIR": "<workspace>/absent-bird"
+      },
+      "unset": [
+        "ENTITIR_EXPERIENCE_TEST_URL",
+        "ENTITIR_EVENT_GOAL_TEST_URL",
+        "ENTITIR_RECOVERY_TEST_URL",
+        "ENTITIR_RUNTIME_JOURNAL_TEST_URL",
+        "ENTITIR_DOMAIN_TEST_URL",
+        "ENTITIR_OWNERSHIP_TEST_URL",
+        "AIPP_REPLAY_TEST_URL",
+        "LLM_API_KEY"
+      ],
+      "runner": "experiments/scripts/run_readiness_baseline.py",
+      "evidence": "experiments/audits/20261006-f03-failure-triage/"
+    },
+    "published-corpus": {
+      "description": "Opt-in Spider/BIRD engine suites. Requires licensed local corpus trees.",
+      "env_example": {
+        "SPIDER_DIR": "/Users/imac/Documents/code/spider_data/spider_data",
+        "BIRD_DIR": "/Users/imac/Documents/code/spider_data/bird_data/dev_20240627"
+      },
+      "host_corpus_present_at_capture": {
+        "SPIDER_DIR": true,
+        "BIRD_DIR": true
+      },
+      "default_baseline_status": "not-run",
+      "note": "Do not fold Spider/BIRD accuracy into S0 default gate or Ch.9 formal tables."
+    },
+    "postgres-local": {
+      "description": "Disposable PostgreSQL databases on a verified local server; URL names must match EnabledIfEnvironmentVariable regexes.",
+      "env_keys": [
+        "ENTITIR_EXPERIENCE_TEST_URL",
+        "ENTITIR_EVENT_GOAL_TEST_URL",
+        "ENTITIR_RECOVERY_TEST_URL",
+        "ENTITIR_RUNTIME_JOURNAL_TEST_URL",
+        "ENTITIR_DOMAIN_TEST_URL",
+        "ENTITIR_OWNERSHIP_TEST_URL",
+        "AIPP_REPLAY_TEST_URL"
+      ],
+      "url_pattern": "jdbc:postgresql://localhost:5432/entitir_*_[0-9]+",
+      "cleanup": "drop only databases created for the run",
+      "evidence": "experiments/audits/20261006-f07-postgres-local/"
+    },
+    "live-llm": {
+      "description": "Requires LLM_API_KEY; never part of default-offline pass criteria.",
+      "env_keys": ["LLM_API_KEY"],
+      "default_baseline_status": "not-run"
+    },
+    "online-component": {
+      "description": "Deployed Host/Ones acceptance; separate from disposable freeze builds.",
+      "default_baseline_status": "not-run",
+      "constraint": "No live Brick world mutate/delete for S0 gates."
+    }
+  }
+}

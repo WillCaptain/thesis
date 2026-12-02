@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4041c74e0531921dc4bb0997f838717a97eb3fbc595269ecbf9b0018848d53d4",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6226,
+  "input_tokens" : 1169,
+  "output_tokens" : 313,
+  "timestamp_utc" : "2026-11-24T08:28:30.979157Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"University of Oklahoma\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"University of Oklahoma\\\") && (c.content.contains(\\\"employ\\\") || c.content.contains(\\\"staff\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

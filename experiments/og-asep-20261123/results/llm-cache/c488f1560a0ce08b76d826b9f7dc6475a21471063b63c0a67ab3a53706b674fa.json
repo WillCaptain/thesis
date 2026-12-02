@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c488f1560a0ce08b76d826b9f7dc6475a21471063b63c0a67ab3a53706b674fa",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3914,
+  "input_tokens" : 107,
+  "output_tokens" : 24,
+  "timestamp_utc" : "2026-11-24T11:18:51.122865Z",
+  "text" : "separatorQualities.avg(s -> s.porosity_pct)"
+}

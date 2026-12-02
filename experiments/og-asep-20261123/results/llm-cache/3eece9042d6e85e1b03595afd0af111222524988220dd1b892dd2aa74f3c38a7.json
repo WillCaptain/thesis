@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3eece9042d6e85e1b03595afd0af111222524988220dd1b892dd2aa74f3c38a7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9907,
+  "input_tokens" : 1543,
+  "output_tokens" : 376,
+  "timestamp_utc" : "2026-11-24T08:45:46.398752Z",
+  "text" : "<parameter=\"action\">eval</parameter>\n<parameter name=\"expressions\">[\"documents.filter(d -> d.title.contains(\\\"Appleton\\\") || d.title.contains(\\\"Swift County\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\", \"chunks.filter(c -> c.content.contains(\\\"Appleton\\\") && c.content.contains(\\\"Swift County\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]</parameter>\n</invoke>"
+}

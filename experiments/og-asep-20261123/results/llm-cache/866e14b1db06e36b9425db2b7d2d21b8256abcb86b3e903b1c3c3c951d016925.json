@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "866e14b1db06e36b9425db2b7d2d21b8256abcb86b3e903b1c3c3c951d016925",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5250,
+  "input_tokens" : 123,
+  "output_tokens" : 60,
+  "timestamp_utc" : "2026-11-24T11:19:29.406460Z",
+  "text" : "batteryPacks.filter(p -> p.packRecallCases().exists() && p.packMaterialConsumptions().exists()).sum(p -> p.series_cell_count)"
+}

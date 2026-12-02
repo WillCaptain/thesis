@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f91bca6448e4bac9a50af728b38e79770771e20402b0947623fa936f6027666d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7433,
+  "input_tokens" : 494,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:36:45.871233Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Estonia\\\") && c.content.contains(\\\"imperial\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:00480\\\" && c.content.contains(\\\"intervene\\\")).take(10).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Imperialism\\\") || d.title.contains(\\\"Estonia\\\"))."
+}

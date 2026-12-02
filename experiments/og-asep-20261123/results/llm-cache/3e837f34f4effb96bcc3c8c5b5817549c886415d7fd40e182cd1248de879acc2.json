@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3e837f34f4effb96bcc3c8c5b5817549c886415d7fd40e182cd1248de879acc2",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7930,
+  "input_tokens" : 1797,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:27:49.393977Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Census County Division\\\") && c.content.contains(\\\"square miles\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"United States Census Bureau\\\") && c.content.contains(\\\"Census County Division\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.cont"
+}

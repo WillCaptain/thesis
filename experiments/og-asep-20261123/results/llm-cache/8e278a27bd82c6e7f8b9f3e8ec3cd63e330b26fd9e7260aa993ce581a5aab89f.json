@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "8e278a27bd82c6e7f8b9f3e8ec3cd63e330b26fd9e7260aa993ce581a5aab89f",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2513,
+  "input_tokens" : 95,
+  "output_tokens" : 45,
+  "timestamp_utc" : "2026-11-24T07:20:49.415913Z",
+  "text" : "SELECT EXISTS(SELECT 1 FROM batterypack WHERE rated_energy_kwh > 200.0)"
+}

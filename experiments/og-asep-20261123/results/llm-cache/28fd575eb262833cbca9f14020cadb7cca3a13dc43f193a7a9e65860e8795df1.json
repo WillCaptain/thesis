@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "28fd575eb262833cbca9f14020cadb7cca3a13dc43f193a7a9e65860e8795df1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5763,
+  "input_tokens" : 103,
+  "output_tokens" : 147,
+  "timestamp_utc" : "2026-11-24T10:52:16.381935Z",
+  "text" : "SELECT COUNT(*) FROM batterypack bp WHERE EXISTS (SELECT 1 FROM packmaterialconsumption pmc WHERE pmc.pack_id = bp.id AND pmc.component_role = 'BMS') AND EXISTS (SELECT 1 FROM packchargeevent pce WHERE pce.pack_id = bp.id AND pce.peak_current_a >= 100.0)"
+}

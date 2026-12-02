@@ -1,0 +1,1667 @@
+{
+  "benchmark": "HippoRAG Official MuSiQue Benchmark (1,000 Multi-Hop Queries over 11,656 Wikipedia Passages)",
+  "live_environment": {
+    "host": "12th.ai",
+    "world_id": "07f68456-1eca-4b8e-a69b-413ae5f9774e",
+    "world_name": "Ontology-RAG MuSiQue Benchmark",
+    "llm_model": "deepseek-v4.1-flash-1017",
+    "embedder": "BAAI/bge-base-en-v1.5 (109M, 768d)",
+    "world_counts": {
+      "n_folders": 65,
+      "n_folder_links": 129,
+      "n_docs": 9838,
+      "n_doc_links": 20309,
+      "n_chunks": 11656
+    },
+    "n_queries": 1000,
+    "hop_distribution": {
+      "2hop": 518,
+      "3hop": 316,
+      "4hop": 166
+    },
+    "total_live_entitir_data_eval_calls": 7704,
+    "valid_entitir_data_eval_calls": 7588,
+    "failed_entitir_data_eval_calls": 116,
+    "outline_virtualset_compile_pass_pct": 98.49,
+    "avg_dynamic_agent_latency_s": 31.66
+  },
+  "published_baselines_reference": {
+    "BM25 (HippoRAG NeurIPS 2024 Table 1)": {
+      "R@2": 31.1,
+      "R@5": 41.2
+    },
+    "Contriever (110M, HippoRAG Table 1)": {
+      "R@2": 34.8,
+      "R@5": 46.6
+    },
+    "GTR-base (110M, HippoRAG Table 1)": {
+      "R@2": 37.9,
+      "R@5": 49.0
+    },
+    "ColBERTv2 (110M, HippoRAG Table 1)": {
+      "R@2": 37.9,
+      "R@5": 49.2
+    },
+    "HippoRAG (Contriever + GPT-3.5 OpenIE + PPR, NeurIPS 2024)": {
+      "R@2": 40.9,
+      "R@5": 51.9
+    },
+    "HippoRAG (ColBERTv2 + GPT-3.5 OpenIE + PPR, NeurIPS 2024)": {
+      "R@2": 43.4,
+      "R@5": 54.4
+    },
+    "IRCoT + HippoRAG (Multi-step LLM + KG, NeurIPS 2024 Table 2)": {
+      "R@2": 47.5,
+      "R@5": 59.9,
+      "EM": 35.1,
+      "F1": 45.3
+    }
+  },
+  "methods": {
+    "M0_BM25": {
+      "overall": {
+        "count": 1000,
+        "R@2": 34.87,
+        "R@5": 44.79,
+        "R@10": 51.08,
+        "Hits@5": 84.6,
+        "AllGold@5": 11.3,
+        "AllGold@10": 14.9
+      },
+      "2hop": {
+        "count": 518,
+        "R@2": 42.66,
+        "R@5": 52.9,
+        "R@10": 58.98,
+        "Hits@5": 84.94,
+        "AllGold@5": 20.85,
+        "AllGold@10": 27.22
+      },
+      "3hop": {
+        "count": 316,
+        "R@2": 29.96,
+        "R@5": 40.08,
+        "R@10": 47.57,
+        "Hits@5": 87.66,
+        "AllGold@5": 1.27,
+        "AllGold@10": 2.22
+      },
+      "4hop": {
+        "count": 166,
+        "R@2": 19.88,
+        "R@5": 28.46,
+        "R@10": 33.13,
+        "Hits@5": 77.71,
+        "AllGold@5": 0.6,
+        "AllGold@10": 0.6
+      }
+    },
+    "M1_Flat_BGE_Base": {
+      "overall": {
+        "count": 1000,
+        "R@2": 42.69,
+        "R@5": 55.07,
+        "R@10": 63.5,
+        "Hits@5": 92.9,
+        "AllGold@5": 20.3,
+        "AllGold@10": 30.5,
+        "EM": 35.0,
+        "F1": 42.32,
+        "QA_Acc": 44.1
+      },
+      "2hop": {
+        "count": 518,
+        "R@2": 52.99,
+        "R@5": 64.86,
+        "R@10": 72.59,
+        "Hits@5": 94.21,
+        "AllGold@5": 35.52,
+        "AllGold@10": 48.84,
+        "EM": 44.21,
+        "F1": 51.85,
+        "QA_Acc": 51.93
+      },
+      "3hop": {
+        "count": 316,
+        "R@2": 37.24,
+        "R@5": 51.27,
+        "R@10": 60.76,
+        "Hits@5": 93.67,
+        "AllGold@5": 6.01,
+        "AllGold@10": 15.51,
+        "EM": 31.65,
+        "F1": 39.9,
+        "QA_Acc": 43.67
+      },
+      "4hop": {
+        "count": 166,
+        "R@2": 20.93,
+        "R@5": 31.78,
+        "R@10": 40.36,
+        "Hits@5": 87.35,
+        "AllGold@5": 0.0,
+        "AllGold@10": 1.81,
+        "EM": 12.65,
+        "F1": 17.15,
+        "QA_Acc": 20.48
+      }
+    },
+    "M2_Pure_Tree": {
+      "overall": {
+        "count": 1000,
+        "R@2": 40.01,
+        "R@5": 53.32,
+        "R@10": 60.9,
+        "Hits@5": 91.2,
+        "AllGold@5": 19.5,
+        "AllGold@10": 27.1
+      },
+      "2hop": {
+        "count": 518,
+        "R@2": 50.39,
+        "R@5": 63.9,
+        "R@10": 70.95,
+        "Hits@5": 93.82,
+        "AllGold@5": 33.98,
+        "AllGold@10": 44.79
+      },
+      "3hop": {
+        "count": 316,
+        "R@2": 33.33,
+        "R@5": 48.0,
+        "R@10": 56.96,
+        "Hits@5": 90.19,
+        "AllGold@5": 6.01,
+        "AllGold@10": 11.71
+      },
+      "4hop": {
+        "count": 166,
+        "R@2": 20.33,
+        "R@5": 30.42,
+        "R@10": 37.05,
+        "Hits@5": 84.94,
+        "AllGold@5": 0.0,
+        "AllGold@10": 1.2
+      }
+    },
+    "Static_OntoRAG_v2_Base": {
+      "overall": {
+        "count": 1000,
+        "R@2": 42.38,
+        "R@5": 57.28,
+        "R@10": 67.38,
+        "Hits@5": 91.3,
+        "AllGold@5": 25.5,
+        "AllGold@10": 37.4
+      },
+      "2hop": {
+        "count": 518,
+        "R@2": 55.6,
+        "R@5": 68.53,
+        "R@10": 76.83,
+        "Hits@5": 92.47,
+        "AllGold@5": 44.59,
+        "AllGold@10": 56.37
+      },
+      "3hop": {
+        "count": 316,
+        "R@2": 31.75,
+        "R@5": 49.79,
+        "R@10": 62.45,
+        "Hits@5": 91.77,
+        "AllGold@5": 7.28,
+        "AllGold@10": 22.15
+      },
+      "4hop": {
+        "count": 166,
+        "R@2": 21.39,
+        "R@5": 36.45,
+        "R@10": 47.29,
+        "Hits@5": 86.75,
+        "AllGold@5": 0.6,
+        "AllGold@10": 7.23
+      }
+    },
+    "Static_OntoRAG_v2_ClauseGraph": {
+      "overall": {
+        "count": 1000,
+        "R@2": 42.81,
+        "R@5": 57.95,
+        "R@10": 67.52,
+        "Hits@5": 91.1,
+        "AllGold@5": 26.1,
+        "AllGold@10": 37.1,
+        "EM": 38.8,
+        "F1": 45.37,
+        "QA_Acc": 47.8
+      },
+      "2hop": {
+        "count": 518,
+        "R@2": 56.08,
+        "R@5": 68.73,
+        "R@10": 76.74,
+        "Hits@5": 92.66,
+        "AllGold@5": 44.79,
+        "AllGold@10": 56.18,
+        "EM": 47.88,
+        "F1": 54.96,
+        "QA_Acc": 56.37
+      },
+      "3hop": {
+        "count": 316,
+        "R@2": 31.43,
+        "R@5": 50.95,
+        "R@10": 62.55,
+        "Hits@5": 91.14,
+        "AllGold@5": 8.86,
+        "AllGold@10": 21.84,
+        "EM": 33.86,
+        "F1": 40.03,
+        "QA_Acc": 42.41
+      },
+      "4hop": {
+        "count": 166,
+        "R@2": 23.04,
+        "R@5": 37.65,
+        "R@10": 48.19,
+        "Hits@5": 86.14,
+        "AllGold@5": 0.6,
+        "AllGold@10": 6.63,
+        "EM": 19.88,
+        "F1": 25.57,
+        "QA_Acc": 31.33
+      }
+    },
+    "Dynamic_Once_LLM_VirtualSet_v2": {
+      "overall": {
+        "count": 1000,
+        "R@2": 65.78,
+        "R@5": 82.22,
+        "R@10": 85.34,
+        "Hits@5": 96.6,
+        "AllGold@5": 63.3,
+        "AllGold@10": 68.1,
+        "EM": 55.8,
+        "F1": 66.85,
+        "QA_Acc": 69.8
+      },
+      "2hop": {
+        "count": 518,
+        "R@2": 82.34,
+        "R@5": 90.15,
+        "R@10": 92.95,
+        "Hits@5": 96.33,
+        "AllGold@5": 83.98,
+        "AllGold@10": 88.22,
+        "EM": 62.74,
+        "F1": 73.39,
+        "QA_Acc": 75.29
+      },
+      "3hop": {
+        "count": 316,
+        "R@2": 54.85,
+        "R@5": 81.22,
+        "R@10": 84.39,
+        "Hits@5": 98.42,
+        "AllGold@5": 54.43,
+        "AllGold@10": 59.81,
+        "EM": 55.06,
+        "F1": 67.45,
+        "QA_Acc": 71.84
+      },
+      "4hop": {
+        "count": 166,
+        "R@2": 34.94,
+        "R@5": 59.34,
+        "R@10": 63.4,
+        "Hits@5": 93.98,
+        "AllGold@5": 15.66,
+        "AllGold@10": 21.08,
+        "EM": 35.54,
+        "F1": 45.29,
+        "QA_Acc": 48.8
+      }
+    },
+    "Static_Plus_Dynamic_RRF_Fusion_v2": {
+      "overall": {
+        "count": 1000,
+        "R@2": 59.54,
+        "R@5": 78.27,
+        "R@10": 86.58,
+        "Hits@5": 97.2,
+        "AllGold@5": 54.6,
+        "AllGold@10": 69.3,
+        "EM": 54.7,
+        "F1": 63.76,
+        "QA_Acc": 66.4
+      },
+      "2hop": {
+        "count": 518,
+        "R@2": 73.17,
+        "R@5": 86.2,
+        "R@10": 93.82,
+        "Hits@5": 96.91,
+        "AllGold@5": 75.48,
+        "AllGold@10": 88.42,
+        "EM": 61.58,
+        "F1": 71.03,
+        "QA_Acc": 72.59
+      },
+      "3hop": {
+        "count": 316,
+        "R@2": 50.53,
+        "R@5": 75.84,
+        "R@10": 85.86,
+        "Hits@5": 98.73,
+        "AllGold@5": 43.04,
+        "AllGold@10": 62.66,
+        "EM": 53.16,
+        "F1": 63.14,
+        "QA_Acc": 67.09
+      },
+      "4hop": {
+        "count": 166,
+        "R@2": 34.19,
+        "R@5": 58.13,
+        "R@10": 65.36,
+        "Hits@5": 95.18,
+        "AllGold@5": 11.45,
+        "AllGold@10": 22.29,
+        "EM": 36.14,
+        "F1": 42.22,
+        "QA_Acc": 45.78
+      }
+    },
+    "DualMode_Ontology_RAG_Best": {
+      "overall": {
+        "count": 1000,
+        "R@2": 59.54,
+        "R@5": 78.27,
+        "R@10": 86.58,
+        "Hits@5": 97.2,
+        "AllGold@5": 54.6,
+        "AllGold@10": 69.3,
+        "EM": 55.8,
+        "F1": 66.85,
+        "QA_Acc": 69.8
+      },
+      "2hop": {
+        "count": 518,
+        "R@2": 73.17,
+        "R@5": 86.2,
+        "R@10": 93.82,
+        "Hits@5": 96.91,
+        "AllGold@5": 75.48,
+        "AllGold@10": 88.42,
+        "EM": 62.74,
+        "F1": 73.39,
+        "QA_Acc": 75.29
+      },
+      "3hop": {
+        "count": 316,
+        "R@2": 50.53,
+        "R@5": 75.84,
+        "R@10": 85.86,
+        "Hits@5": 98.73,
+        "AllGold@5": 43.04,
+        "AllGold@10": 62.66,
+        "EM": 55.06,
+        "F1": 67.45,
+        "QA_Acc": 71.84
+      },
+      "4hop": {
+        "count": 166,
+        "R@2": 34.19,
+        "R@5": 58.13,
+        "R@10": 65.36,
+        "Hits@5": 95.18,
+        "AllGold@5": 11.45,
+        "AllGold@10": 22.29,
+        "EM": 35.54,
+        "F1": 45.29,
+        "QA_Acc": 48.8
+      }
+    }
+  },
+  "sample_traces": [
+    {
+      "qi": 0,
+      "qid": "2hop__13548_13529",
+      "hop_type": "2hop",
+      "query": "When was the person who Messi's goals in Copa del Rey compared to get signed by Barcelona?",
+      "gold_answer": "June 1982",
+      "aliases": [],
+      "gold_passages": [
+        "p:00001",
+        "p:00002"
+      ],
+      "m1_ans": "June 1982",
+      "static_v2_ans": "1982",
+      "dyn_v2_ans": "June 1982",
+      "fused_v2_ans": "Unknown",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00000\").take(15).map(c -> [c.chunk_key, c.section_path, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Copa del Rey\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Diego Maradona\")).take(5).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().title.contains(\"Diego Maradona\") && c.content.contains(\"Barcelona\")).take(10).map(c -> [c.chunk_key, c.section_path, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Maradona\") && c.content.contains(\"signed\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.tags.contains(\"Maradona\") || d.title.contains(\"Maradona\")).take(10).map(d -> [d.doc_key, d.title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00001\").take(8).map(c -> [c.chunk_key, c.section_path]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00001",
+        "p:00002",
+        "p:00000",
+        "p:00009",
+        "p:00011",
+        "p:00003"
+      ],
+      "fused_chunk_keys": [
+        "p:00001",
+        "p:00000",
+        "p:00012",
+        "p:00004",
+        "p:09017",
+        "p:00011"
+      ]
+    },
+    {
+      "qi": 1,
+      "qid": "3hop1__9285_5188_23307",
+      "hop_type": "3hop",
+      "query": "What month did the Tripartite discussions begin between Britain, France, and the country where, despite being headquartered in the nation called the nobilities commonwealth, the top-ranking Warsaw Pact operatives originated?",
+      "gold_answer": "mid-June",
+      "aliases": [],
+      "gold_passages": [
+        "p:00022",
+        "p:00029",
+        "p:00035"
+      ],
+      "m1_ans": "June",
+      "static_v2_ans": "June",
+      "dyn_v2_ans": "June",
+      "fused_v2_ans": "June",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00014\").take(15).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00010\").take(15).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00014\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00014\" && c.content.contains(\"Tripartite\")).take(12).map(c -> [c.chunk_key, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Supreme Commander\") && (c.document().title.contains(\"Warsaw Pact\") || c.content.contains(\"Warsaw Pact\"))).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00010\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:06123\" && (c.content.contains(\"Commonwealth\") || c.content.contains(\"nobility\") || c.content.contains(\"noble\"))).take(10).map(c -> [c.chunk_key, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Tripartite\") && (c.content.contains(\"Britain\") || c.content.contains(\"France\"))).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:10282",
+        "p:00035",
+        "p:00029",
+        "p:07192",
+        "p:00031",
+        "p:00025"
+      ],
+      "fused_chunk_keys": [
+        "p:00029",
+        "p:10282",
+        "p:00031",
+        "p:07193",
+        "p:10941",
+        "p:07192"
+      ]
+    },
+    {
+      "qi": 2,
+      "qid": "2hop__766973_770570",
+      "hop_type": "2hop",
+      "query": "What county is Erik Hort's birthplace a part of?",
+      "gold_answer": "Rockland County",
+      "aliases": [
+        "Rockland County, New York"
+      ],
+      "gold_passages": [
+        "p:00044",
+        "p:00059"
+      ],
+      "m1_ans": "Rockland County",
+      "static_v2_ans": "Rockland County",
+      "dyn_v2_ans": "Rockland County",
+      "fused_v2_ans": "Rockland County",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00038\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00023\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00038\" || d.doc_key == \"doc:00023\").outgoing_doc_links().order_desc_by(l -> l.weight).take(20).map(l -> [l.link_kind, l.weight, l.source_doc().doc_key, l.source_doc().title, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Rockland County\")).take(5).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00038\" || c.document().doc_key == \"doc:00023\").take(15).map(c -> [c.chunk_key, c.document().title, c.chunk_index]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00059",
+        "p:00044",
+        "p:01287",
+        "p:02504"
+      ],
+      "fused_chunk_keys": [
+        "p:00059",
+        "p:00044",
+        "p:01287",
+        "p:02504",
+        "p:02387",
+        "p:07188"
+      ]
+    },
+    {
+      "qi": 3,
+      "qid": "2hop__170823_120171",
+      "hop_type": "2hop",
+      "query": "What year did the publisher of Labyrinth end?",
+      "gold_answer": "1986",
+      "aliases": [],
+      "gold_passages": [
+        "p:00062",
+        "p:00067"
+      ],
+      "m1_ans": "1986",
+      "static_v2_ans": "Unknown",
+      "dyn_v2_ans": "1986",
+      "fused_v2_ans": "1986",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00046\" || c.document().doc_key == \"doc:00041\").take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00046\" || d.doc_key == \"doc:00041\").take(5).map(d -> [d.doc_key, d.title, d.summary, d.tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00041\").take(10).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00041\").outgoing_doc_links().order_desc_by(l -> l.weight).take(10).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00046\").take(10).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00067",
+        "p:00062",
+        "p:02227"
+      ],
+      "fused_chunk_keys": [
+        "p:00067",
+        "p:00062",
+        "p:02227",
+        "p:00079",
+        "p:00069",
+        "p:00078"
+      ]
+    },
+    {
+      "qi": 4,
+      "qid": "2hop__511454_120259",
+      "hop_type": "2hop",
+      "query": "When was Lady Godiva's birthplace abolished?",
+      "gold_answer": "918",
+      "aliases": [],
+      "gold_passages": [
+        "p:00083",
+        "p:00084"
+      ],
+      "m1_ans": "Unknown",
+      "static_v2_ans": "Unknown",
+      "dyn_v2_ans": "Unknown",
+      "fused_v2_ans": "Unknown",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:08207\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:08207\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Godiva\") || d.tags.contains(\"Godiva\")).take(15).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Lady Godiva\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Coventry\") || d.title.contains(\"Mercia\") || d.title.contains(\"Leofric\")).take(15).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Godiva\") || c.content.contains(\"Leofric\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Coventry\")).take(15).map(d -> [d.doc_key, d.title, d.tags]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Coventry\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:09657",
+        "p:00090",
+        "p:00084",
+        "p:04720",
+        "p:05136",
+        "p:05648"
+      ],
+      "fused_chunk_keys": [
+        "p:09657",
+        "p:00090",
+        "p:00084",
+        "p:04720",
+        "p:05136",
+        "p:05648"
+      ]
+    },
+    {
+      "qi": 5,
+      "qid": "4hop2__71753_648517_70784_79935",
+      "hop_type": "4hop",
+      "query": "When was the region immediately north of the region where Israel is located and the location of the Battle of Qurah and Umm al Maradim created?",
+      "gold_answer": "1930",
+      "aliases": [],
+      "gold_passages": [
+        "p:00102",
+        "p:00104",
+        "p:00110",
+        "p:00112"
+      ],
+      "m1_ans": "Unknown",
+      "static_v2_ans": "Unknown",
+      "dyn_v2_ans": "January 21, 1991",
+      "fused_v2_ans": "January 21, 1991",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00089\" || c.document().doc_key == \"doc:00087\").take(12).map(c -> [c.chunk_key, c.document().title, c.section_path, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00083\" || c.document().doc_key == \"doc:00567\").take(12).map(c -> [c.chunk_key, c.document().title, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00089\" || d.doc_key == \"doc:00087\" || d.doc_key == \"doc:00083\" || d.doc_key == \"doc:00567\").outgoing_doc_links().order_desc_by(l -> l.weight).take(30).map(l -> [l.link_kind, l.weight, l.source_doc().title, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00108",
+        "p:00110",
+        "p:00104",
+        "p:00629",
+        "p:01591",
+        "p:01743"
+      ],
+      "fused_chunk_keys": [
+        "p:00110",
+        "p:00108",
+        "p:00104",
+        "p:00629",
+        "p:09049",
+        "p:01591"
+      ]
+    },
+    {
+      "qi": 6,
+      "qid": "4hop1__94201_642284_131926_89261",
+      "hop_type": "4hop",
+      "query": "Where does the body of water by the city where the Southeast Library designer died empty into the Gulf of Mexico?",
+      "gold_answer": "the Mississippi River Delta",
+      "aliases": [
+        "Mississippi River Delta"
+      ],
+      "gold_passages": [
+        "p:00119",
+        "p:00120",
+        "p:00124",
+        "p:00133"
+      ],
+      "m1_ans": "Mississippi River",
+      "static_v2_ans": "Mississippi River",
+      "dyn_v2_ans": "Mississippi River",
+      "fused_v2_ans": "Mississippi River Delta",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00110\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00110\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Ralph Rapson\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Ralph Rapson\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Minneapolis\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Mississippi River\") && c.content.contains(\"Gulf of Mexico\")).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Rapson\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.tags.contains(\"Rapson\") || d.summary.contains(\"Rapson\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00133",
+        "p:00119",
+        "p:00124",
+        "p:00120",
+        "p:00131",
+        "p:00121"
+      ],
+      "fused_chunk_keys": [
+        "p:00133",
+        "p:00121",
+        "p:00119",
+        "p:00124",
+        "p:00120",
+        "p:00122"
+      ]
+    },
+    {
+      "qi": 7,
+      "qid": "4hop1__152562_5274_458768_33633",
+      "hop_type": "4hop",
+      "query": "When did the explorer reach the city where the headquarters of the only group larger than Vilaiyaadu Mankatha's record label is located?",
+      "gold_answer": "August 3, 1769",
+      "aliases": [],
+      "gold_passages": [
+        "p:00146",
+        "p:00147",
+        "p:00148",
+        "p:00158"
+      ],
+      "m1_ans": "Unknown",
+      "static_v2_ans": "Unknown",
+      "dyn_v2_ans": "Unknown",
+      "fused_v2_ans": "Unknown",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00124\" || c.document().doc_key == \"doc:00123\").take(14).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Universal Music\") || d.tags.contains(\"Universal Music Group\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00123\" || d.doc_key == \"doc:00124\").outgoing_doc_links().order_desc_by(l -> l.weight).take(20).map(l -> [l.link_kind, l.weight, l.source_doc().title, l.target_doc().doc_key, l.target_doc().title]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Universal Music Group\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Universal Music Group\") && c.content.contains(\"headquarters\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Universal Music Group\") && c.document().title.contains(\"Universal\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Universal Music Group\") && (c.content.contains(\"Santa Monica\") || c.content.contains(\"Hilversum\") || c.content.contains(\"Netherlands\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:04747\").take(14).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Santa Monica\") || d.title.contains(\"Universal Music\")).take(10).map(d -> [d.doc_key, d.title, d.tags]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00146",
+        "p:00147",
+        "p:00150",
+        "p:00154",
+        "p:00156",
+        "p:01875"
+      ],
+      "fused_chunk_keys": [
+        "p:00146",
+        "p:00147",
+        "p:00140",
+        "p:05545",
+        "p:00141",
+        "p:00154"
+      ]
+    },
+    {
+      "qi": 8,
+      "qid": "3hop1__305282_282081_73772",
+      "hop_type": "3hop",
+      "query": "When was the start of the battle of the birthplace of the performer of III?",
+      "gold_answer": "December 14, 1814",
+      "aliases": [],
+      "gold_passages": [
+        "p:00161",
+        "p:00168",
+        "p:00178"
+      ],
+      "m1_ans": "Unknown",
+      "static_v2_ans": "Unknown",
+      "dyn_v2_ans": "December 14, 1814",
+      "fused_v2_ans": "8 January 1815",
+      "dyn_expressions": [
+        "documents.filter(d -> d.doc_key == \"doc:00143\" || d.doc_key == \"doc:00145\").outgoing_doc_links().order_desc_by(l -> l.weight).take(30).map(l -> [l.source_doc().title, l.link_kind, l.weight, l.target_doc().title, l.target_doc().doc_key, l.target_doc().tags]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00146\" || d.doc_key == \"doc:00148\").outgoing_doc_links().order_desc_by(l -> l.weight).take(30).map(l -> [l.source_doc().title, l.link_kind, l.weight, l.target_doc().title, l.target_doc().doc_key, l.target_doc().tags]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:03324\" || d.doc_key == \"doc:08347\").outgoing_doc_links().order_desc_by(l -> l.weight).take(30).map(l -> [l.source_doc().title, l.link_kind, l.weight, l.target_doc().title, l.target_doc().doc_key, l.target_doc().tags]).to_list()",
+        "documents.filter(d -> d.title.contains(\"III\")).take(30).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00143\" || d.doc_key == \"doc:00145\" || d.doc_key == \"doc:00146\").chunks().take(8).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00135\").chunks().take(5).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"New Orleans\") || d.tags.contains(\"New Orleans\")).take(20).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.title.contains(\"III (\")).take(30).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Stanton Moore\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00161",
+        "p:00183",
+        "p:00184",
+        "p:00169",
+        "p:00171",
+        "p:00172"
+      ],
+      "fused_chunk_keys": [
+        "p:00169",
+        "p:00171",
+        "p:00172",
+        "p:00174",
+        "p:00161",
+        "p:00183"
+      ]
+    },
+    {
+      "qi": 9,
+      "qid": "2hop__655505_110949",
+      "hop_type": "2hop",
+      "query": "What is the Till dom ensamma performer's birth date?",
+      "gold_answer": "11 September 1962",
+      "aliases": [],
+      "gold_passages": [
+        "p:00184",
+        "p:00192"
+      ],
+      "m1_ans": "11 September 1962",
+      "static_v2_ans": "11 September 1962",
+      "dyn_v2_ans": "11 September 1962",
+      "fused_v2_ans": "11 September 1962",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00157\").take(15).map(c -> [c.chunk_key, c.document().title, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00157\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00165\").take(10).map(c -> [c.chunk_key, c.document().title, c.section_path, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00165\").take(15).map(c -> [c.chunk_key, c.section_path]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:04675\").take(5).map(c -> [c.chunk_key, c.section_path]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00184",
+        "p:00192",
+        "p:05463"
+      ],
+      "fused_chunk_keys": [
+        "p:00184",
+        "p:00192",
+        "p:05463",
+        "p:00182",
+        "p:01065",
+        "p:01062"
+      ]
+    },
+    {
+      "qi": 10,
+      "qid": "2hop__619265_45326",
+      "hop_type": "2hop",
+      "query": "How many episodes are in season 5 of the series with The Bag or the Bat?",
+      "gold_answer": "12",
+      "aliases": [],
+      "gold_passages": [
+        "p:00200",
+        "p:00213"
+      ],
+      "m1_ans": "12",
+      "static_v2_ans": "12",
+      "dyn_v2_ans": "12",
+      "fused_v2_ans": "12",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00173\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00173\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Ray Donovan\")).take(15).map(d -> [d.doc_key, d.title, d.tags, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Ray Donovan\") && c.content.contains(\"season 5\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00186\").take(10).map(c -> [c.chunk_key, c.chunk_index, c.section_path, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00200",
+        "p:00213",
+        "p:02594",
+        "p:07555",
+        "p:10623"
+      ],
+      "fused_chunk_keys": [
+        "p:00200",
+        "p:00213",
+        "p:02594",
+        "p:00216",
+        "p:03656",
+        "p:07555"
+      ]
+    },
+    {
+      "qi": 11,
+      "qid": "4hop3__754156_88460_30152_20999",
+      "hop_type": "4hop",
+      "query": "How were the people from whom new coins were a proclamation of independence by the Somali Muslim Ajuran Empire expelled from the country between Thailand and A Lim's country?",
+      "gold_answer": "The dynasty regrouped and defeated the Portuguese",
+      "aliases": [],
+      "gold_passages": [
+        "p:00217",
+        "p:00220",
+        "p:00225",
+        "p:00235"
+      ],
+      "m1_ans": "Unknown",
+      "static_v2_ans": "Unknown",
+      "dyn_v2_ans": "Unknown",
+      "fused_v2_ans": "Unknown",
+      "dyn_expressions": [
+        "",
+        "documents.filter(d -> d.title.contains(\"Ajuran\") || d.tags.contains(\"Ajuran\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Ajuran\") && c.content.contains(\"coin\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Portuguese\") && c.content.contains(\"Malacca\") && c.content.contains(\"expel\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Portuguese\")).take(10).map(d -> [d.doc_key, d.title, d.tags]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Lim\")).take(15).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Portuguese\") && c.content.contains(\"expelled\")).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00217",
+        "p:00229",
+        "p:00298",
+        "p:03462",
+        "p:06743",
+        "p:09187"
+      ],
+      "fused_chunk_keys": [
+        "p:00217",
+        "p:00220",
+        "p:05561",
+        "p:05560",
+        "p:00223",
+        "p:00229"
+      ]
+    },
+    {
+      "qi": 12,
+      "qid": "2hop__199513_801817",
+      "hop_type": "2hop",
+      "query": "What is the birthplace of the person after whom São José dos Campos was named?",
+      "gold_answer": "Nazareth",
+      "aliases": [],
+      "gold_passages": [
+        "p:00239",
+        "p:00254"
+      ],
+      "m1_ans": "Unknown",
+      "static_v2_ans": "Lisbon",
+      "dyn_v2_ans": "Bethlehem",
+      "fused_v2_ans": "Bethlehem",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00205\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00205\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00205\").map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Saint Joseph\") || d.title.contains(\"Joseph of Nazareth\") || d.title.contains(\"Joseph (\")).take(15).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.tags.contains(\"Saint Joseph\") || d.title.contains(\"Saint Joseph\")).take(15).map(d -> [d.doc_key, d.title, d.tags]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Joseph\") ).take(30).map(d -> [d.doc_key, d.title]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Bethlehem\") || d.tags.contains(\"Bethlehem\")).take(15).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Joseph of Nazareth\") || c.content.contains(\"Saint Joseph\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00239",
+        "p:00254",
+        "p:09845",
+        "p:01850",
+        "p:02443",
+        "p:02457"
+      ],
+      "fused_chunk_keys": [
+        "p:00239",
+        "p:00254",
+        "p:09845",
+        "p:01850",
+        "p:02443",
+        "p:02457"
+      ]
+    },
+    {
+      "qi": 13,
+      "qid": "3hop1__820301_720914_41132",
+      "hop_type": "3hop",
+      "query": "How many times did plague occur in the place where Crucifixion's creator died?",
+      "gold_answer": "22",
+      "aliases": [],
+      "gold_passages": [
+        "p:00259",
+        "p:00267",
+        "p:00273"
+      ],
+      "m1_ans": "Unknown",
+      "static_v2_ans": "22",
+      "dyn_v2_ans": "22 times",
+      "fused_v2_ans": "22 times",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00225\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00225\").outgoing_doc_links().order_desc_by(l -> l.weight).take(12).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Titian\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Venice\") || d.tags.contains(\"Venice\")).take(15).map(d -> [d.doc_key, d.title, d.tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:01065\").take(15).map(c -> [c.chunk_key, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"plague\") || c.content.contains(\"Plague\")).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Titian\")).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00224\" && (c.content.contains(\"Venice\") || c.content.contains(\"Titian\"))).take(10).map(c -> [c.chunk_key, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00259",
+        "p:00267",
+        "p:01198",
+        "p:00262",
+        "p:00264",
+        "p:00273"
+      ],
+      "fused_chunk_keys": [
+        "p:00267",
+        "p:00259",
+        "p:00264",
+        "p:00260",
+        "p:01198",
+        "p:00262"
+      ]
+    },
+    {
+      "qi": 14,
+      "qid": "3hop1__136129_87694_124169",
+      "hop_type": "3hop",
+      "query": "What year did the Governor of the city where the basilica named after the same saint as the one that Mantua Cathedral is dedicated to die?",
+      "gold_answer": "1952",
+      "aliases": [],
+      "gold_passages": [
+        "p:00279",
+        "p:00286",
+        "p:00293"
+      ],
+      "m1_ans": "1952",
+      "static_v2_ans": "Unknown",
+      "dyn_v2_ans": "1952",
+      "fused_v2_ans": "1952",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:07128\" || c.document().doc_key == \"doc:00236\").take(20).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00236\" || d.doc_key == \"doc:00243\" || d.doc_key == \"doc:09420\").outgoing_doc_links().order_desc_by(l -> l.weight).take(20).map(l -> [l.link_kind, l.weight, l.source_doc().title, l.target_doc().doc_key, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:02432\").take(15).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Camillo Serafini\") || c.content.contains(\"Governor of Vatican City\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.document().title.contains(\"St. Peter's Basilica\") || c.document().title.contains(\"Camillo\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Camillo Serafini\") || d.title.contains(\"Serafini\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:08378",
+        "p:00286",
+        "p:00279",
+        "p:00294",
+        "p:02914",
+        "p:02803"
+      ],
+      "fused_chunk_keys": [
+        "p:08378",
+        "p:00286",
+        "p:00279",
+        "p:11160",
+        "p:01097",
+        "p:00294"
+      ]
+    },
+    {
+      "qi": 15,
+      "qid": "2hop__354635_174222",
+      "hop_type": "2hop",
+      "query": "What company succeeded the owner of Empire Sports Network?",
+      "gold_answer": "Time Warner Cable",
+      "aliases": [
+        "Time Warner"
+      ],
+      "gold_passages": [
+        "p:00299",
+        "p:00313"
+      ],
+      "m1_ans": "Comcast",
+      "static_v2_ans": "Comcast",
+      "dyn_v2_ans": "Time Warner Cable",
+      "fused_v2_ans": "Time Warner Cable",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00254\").take(20).map(c -> [c.chunk_key, c.document().title, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00254\").outgoing_doc_links().order_desc_by(l -> l.weight).take(20).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Adelphia\") || d.tags.contains(\"Adelphia\")).take(10).map(d -> [d.doc_key, d.title, d.tags, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Adelphia\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Adelphia Communications Corporation\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Time Warner Cable\") || d.title.contains(\"Comcast\") || d.title.contains(\"Adelphia\")).take(15).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Adelphia\")).take(15).map(d -> [d.doc_key, d.title, d.tags]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Empire Sports\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00299",
+        "p:00313",
+        "p:00301",
+        "p:00343",
+        "p:00729",
+        "p:00737"
+      ],
+      "fused_chunk_keys": [
+        "p:00299",
+        "p:00313",
+        "p:00301",
+        "p:00343",
+        "p:00729",
+        "p:00737"
+      ]
+    },
+    {
+      "qi": 16,
+      "qid": "3hop1__849312_503371_21711",
+      "hop_type": "3hop",
+      "query": "When was the Palau de la Generalitat constructed in the city where Martin from the region where Perdiguera is located died?",
+      "gold_answer": "built in the 15th century",
+      "aliases": [
+        "15th century"
+      ],
+      "gold_passages": [
+        "p:00318",
+        "p:00321",
+        "p:00330"
+      ],
+      "m1_ans": "1400",
+      "static_v2_ans": "15th century",
+      "dyn_v2_ans": "15th century",
+      "fused_v2_ans": "15th century",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00275\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00275\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Palau de la Generalitat\") || d.title.contains(\"Generalitat\")).take(10).map(d -> [d.doc_key, d.title, d.tags, d.summary]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Martin of Aragon\") || d.title.contains(\"Martin of Aragon\") || d.title.contains(\"Martin the Humane\") || d.title.contains(\"Aragon\")).take(20).map(d -> [d.doc_key, d.title, d.tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00272\").take(12).map(c -> [c.chunk_key, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Palau de la Generalitat\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Martin\") && (c.content.contains(\"Barcelona\") || c.content.contains(\"died\"))).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Barcelona\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00321",
+        "p:00318",
+        "p:00330",
+        "p:06460",
+        "p:06461",
+        "p:06664"
+      ],
+      "fused_chunk_keys": [
+        "p:00321",
+        "p:00330",
+        "p:03963",
+        "p:00318",
+        "p:06460",
+        "p:06461"
+      ]
+    },
+    {
+      "qi": 17,
+      "qid": "2hop__511296_577502",
+      "hop_type": "2hop",
+      "query": "Who married the actor from Terminator?",
+      "gold_answer": "Maria Shriver",
+      "aliases": [],
+      "gold_passages": [
+        "p:00337",
+        "p:00354"
+      ],
+      "m1_ans": "Lexa Doig",
+      "static_v2_ans": "Lexa Doig",
+      "dyn_v2_ans": "Maria Shriver",
+      "fused_v2_ans": "Maria Shriver",
+      "dyn_expressions": [
+        "documents.filter(d -> d.doc_key == \"doc:00291\" || d.doc_key == \"doc:08592\" || d.doc_key == \"doc:09738\").take(5).map(d -> [d.doc_key, d.title, d.summary, d.tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00291\" || c.document().doc_key == \"doc:08592\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00291\" || d.doc_key == \"doc:08592\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00504\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Maria Shriver\") || d.tags.contains(\"Shriver\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00504\" && c.content.contains(\"Shriver\")).take(10).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Maria Shriver\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Shriver\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00504\").count()",
+        "documents.filter(d -> d.tags.contains(\"Arnold Schwarzenegger\")).take(15).map(d -> [d.doc_key, d.title]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00337",
+        "p:00354",
+        "p:10125",
+        "p:00566",
+        "p:05826",
+        "p:05934"
+      ],
+      "fused_chunk_keys": [
+        "p:00337",
+        "p:10125",
+        "p:00354",
+        "p:00566",
+        "p:10331",
+        "p:11534"
+      ]
+    },
+    {
+      "qi": 18,
+      "qid": "2hop__731956_126089",
+      "hop_type": "2hop",
+      "query": "Who was in charge of the place where Castricum is located?",
+      "gold_answer": "Johan Remkes",
+      "aliases": [],
+      "gold_passages": [
+        "p:00357",
+        "p:00363"
+      ],
+      "m1_ans": "Unknown",
+      "static_v2_ans": "Johan Remkes",
+      "dyn_v2_ans": "Johan Remkes",
+      "fused_v2_ans": "Johan Remkes",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00311\" || c.document().doc_key == \"doc:00317\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00311\" || d.doc_key == \"doc:00317\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.source_doc().title, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00357",
+        "p:00363",
+        "p:00358",
+        "p:04101",
+        "p:08539",
+        "p:06157"
+      ],
+      "fused_chunk_keys": [
+        "p:00357",
+        "p:00363",
+        "p:00358",
+        "p:04101",
+        "p:06157",
+        "p:08539"
+      ]
+    },
+    {
+      "qi": 19,
+      "qid": "2hop__123545_47134",
+      "hop_type": "2hop",
+      "query": "Who is the mascot of the university related to Randy Conrads?",
+      "gold_answer": "Benny Beaver",
+      "aliases": [],
+      "gold_passages": [
+        "p:00368",
+        "p:00378"
+      ],
+      "m1_ans": "Unknown",
+      "static_v2_ans": "Benny Beaver",
+      "dyn_v2_ans": "Benny Beaver",
+      "fused_v2_ans": "Benny Beaver",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00322\").take(12).map(c -> [c.chunk_key, c.document().title, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00322\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00332\").take(12).map(c -> [c.chunk_key, c.document().title, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Oregon State\") || d.tags.contains(\"Oregon State University\")).take(15).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Benny Beaver\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title == \"Oregon State University\" || d.title.contains(\"Oregon State Beavers\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00368",
+        "p:00378",
+        "p:04400",
+        "p:04591"
+      ],
+      "fused_chunk_keys": [
+        "p:00368",
+        "p:00378",
+        "p:04400",
+        "p:04591",
+        "p:06508",
+        "p:00373"
+      ]
+    },
+    {
+      "qi": 20,
+      "qid": "3hop1__786632_831637_91775",
+      "hop_type": "3hop",
+      "query": "What does seal stand for in the U.S. military branch that operates destroyers, as well as the USS Edsall?",
+      "gold_answer": "Sea, Air, and Land",
+      "aliases": [],
+      "gold_passages": [
+        "p:00387",
+        "p:00396",
+        "p:00399"
+      ],
+      "m1_ans": "Sea, Air, and Land",
+      "static_v2_ans": "Sea, Air, and Land",
+      "dyn_v2_ans": "Sea, Air, and Land",
+      "fused_v2_ans": "Sea, Air, and Land",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00344\" || c.document().doc_key == \"doc:00350\" || c.document().doc_key == \"doc:00341\").take(15).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00344\" || d.doc_key == \"doc:00350\" || d.doc_key == \"doc:00341\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.source_doc().title, l.target_doc().doc_key, l.target_doc().title]).to_list()",
+        "documents.filter(d -> d.title.contains(\"United States Navy\") && !d.title.contains(\"SEALs\") && !d.title.contains(\"List\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:01157\" || c.document().doc_key == \"doc:07523\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00396",
+        "p:00399",
+        "p:00390",
+        "p:00387",
+        "p:01287",
+        "p:08857"
+      ],
+      "fused_chunk_keys": [
+        "p:00396",
+        "p:00399",
+        "p:00387",
+        "p:06199",
+        "p:01287",
+        "p:00390"
+      ]
+    },
+    {
+      "qi": 21,
+      "qid": "2hop__124412_402641",
+      "hop_type": "2hop",
+      "query": "Who is the child of Chiang Hsiao-wen's father?",
+      "gold_answer": "Chiang Hsiao-wu",
+      "aliases": [
+        "Alex Chiang"
+      ],
+      "gold_passages": [
+        "p:00409",
+        "p:00411"
+      ],
+      "m1_ans": "Unknown",
+      "static_v2_ans": "Chiang Hsiao-wen",
+      "dyn_v2_ans": "Chiang Hsiao-wu",
+      "fused_v2_ans": "Unknown",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00362\" || c.document().doc_key == \"doc:00361\").take(15).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00361\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00364\" || c.document().doc_key == \"doc:09760\").take(15).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Chiang Hsiao-yung\") || d.title.contains(\"Winston Chang\") || d.title.contains(\"John Chiang\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Hsiao-yung\") || c.content.contains(\"Winston Chang\") || c.content.contains(\"John Chiang\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.tags.contains(\"Chiang Ching-kuo\")).take(15).map(d -> [d.doc_key, d.title]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Chiang\")).take(20).map(d -> [d.doc_key, d.title]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Chiang Hsiao-wen\") || c.content.contains(\"Chiang Ching-kuo\")).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().title]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00409",
+        "p:00408",
+        "p:00411",
+        "p:11561",
+        "p:07249",
+        "p:07255"
+      ],
+      "fused_chunk_keys": [
+        "p:00409",
+        "p:00411",
+        "p:00408",
+        "p:11561",
+        "p:07249",
+        "p:07255"
+      ]
+    },
+    {
+      "qi": 22,
+      "qid": "2hop__159215_779396",
+      "hop_type": "2hop",
+      "query": "Where was the person who wrote about the rioting being a dividing factor in Birmingham educated?",
+      "gold_answer": "University of Glasgow",
+      "aliases": [],
+      "gold_passages": [
+        "p:00433",
+        "p:00439"
+      ],
+      "m1_ans": "Greenock Grammar School",
+      "static_v2_ans": "Greenock Grammar School",
+      "dyn_v2_ans": "University of Glasgow",
+      "fused_v2_ans": "University of Glasgow",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00386\").take(15).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00386\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00392\").take(15).map(c -> [c.chunk_key, c.document().title, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"James Watt\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00392\").outgoing_doc_links().order_desc_by(l -> l.weight).take(20).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Greenock Grammar\") || c.content.contains(\"educated\") && c.content.contains(\"Watt\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Greenock\")).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Greenock\") || d.tags.contains(\"Greenock\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00433",
+        "p:00439",
+        "p:02333",
+        "p:02338",
+        "p:04944",
+        "p:00428"
+      ],
+      "fused_chunk_keys": [
+        "p:00433",
+        "p:00439",
+        "p:00428",
+        "p:02333",
+        "p:02338",
+        "p:04944"
+      ]
+    },
+    {
+      "qi": 23,
+      "qid": "2hop__59048_827343",
+      "hop_type": "2hop",
+      "query": "Whose sister played Susie in miracle on 34th street?",
+      "gold_answer": "Lana Wood",
+      "aliases": [],
+      "gold_passages": [
+        "p:00447",
+        "p:00456"
+      ],
+      "m1_ans": "Unknown",
+      "static_v2_ans": "Unknown",
+      "dyn_v2_ans": "Lana Wood",
+      "fused_v2_ans": "Lana Wood",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00411\" || c.document().doc_key == \"doc:00400\").take(16).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00411\" || d.doc_key == \"doc:00400\").outgoing_doc_links().order_desc_by(l -> l.weight).take(20).map(l -> [l.link_kind, l.weight, l.source_doc().title, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Susie\")).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Natalie Wood\") || d.title.contains(\"Lana Wood\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Miracle on 34th\")).take(15).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00411\").take(15).map(c -> [c.chunk_key, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Natalie Wood\")).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00400\").take(15).map(c -> [c.chunk_key, c.section_path, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00447",
+        "p:00456",
+        "p:00459",
+        "p:00450",
+        "p:00463",
+        "p:00451"
+      ],
+      "fused_chunk_keys": [
+        "p:00447",
+        "p:00459",
+        "p:00451",
+        "p:00456",
+        "p:00455",
+        "p:00450"
+      ]
+    },
+    {
+      "qi": 24,
+      "qid": "4hop1__726675_508773_85832_745702",
+      "hop_type": "4hop",
+      "query": "Who is the child of the Italian navigator who explored the eastern coast of the continent César Gaytan was born in for the English?",
+      "gold_answer": "Sebastian Cabot",
+      "aliases": [],
+      "gold_passages": [
+        "p:00470",
+        "p:00474",
+        "p:00476",
+        "p:00482"
+      ],
+      "m1_ans": "Sebastian Cabot",
+      "static_v2_ans": "Sebastian Cabot",
+      "dyn_v2_ans": "Sebastian Cabot",
+      "fused_v2_ans": "Sebastian Cabot",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00421\" || c.document().doc_key == \"doc:00426\" || c.document().doc_key == \"doc:00431\").take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00426\" || d.doc_key == \"doc:00421\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.source_doc().title, l.target_doc().doc_key, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:01160\").take(6).map(c -> [c.chunk_key, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00431\").map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:03490\").take(4).map(c -> [c.chunk_key, c.section_path, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00470",
+        "p:01290",
+        "p:04058",
+        "p:00482",
+        "p:00476",
+        "p:00431"
+      ],
+      "fused_chunk_keys": [
+        "p:00470",
+        "p:04058",
+        "p:00476",
+        "p:00482",
+        "p:01290",
+        "p:00431"
+      ]
+    },
+    {
+      "qi": 25,
+      "qid": "2hop__693444_220151",
+      "hop_type": "2hop",
+      "query": "Who is the spouse of Young Man Luther's author?",
+      "gold_answer": "Joan Erikson",
+      "aliases": [],
+      "gold_passages": [
+        "p:00496",
+        "p:00503"
+      ],
+      "m1_ans": "Joan Erikson",
+      "static_v2_ans": "Joan Erikson",
+      "dyn_v2_ans": "Joan Erikson",
+      "fused_v2_ans": "Joan Erikson",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00445\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00445\").outgoing_doc_links().order_desc_by(l -> l.weight).take(12).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Erik Erikson\") || d.tags.contains(\"Erikson\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Erikson\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Joan Erikson\") || c.content.contains(\"Joan Mowat\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Joan Erikson\") || d.tags.contains(\"Joan Erikson\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00452\").take(12).map(c -> [c.chunk_key, c.chunk_index, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Erikson\")).take(15).map(d -> [d.doc_key, d.title, d.tags]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00496",
+        "p:00503",
+        "p:01814"
+      ],
+      "fused_chunk_keys": [
+        "p:00496",
+        "p:00503",
+        "p:01814",
+        "p:00491",
+        "p:01088",
+        "p:00488"
+      ]
+    },
+    {
+      "qi": 26,
+      "qid": "3hop1__108833_720914_41132",
+      "hop_type": "3hop",
+      "query": "How many times did the plague occur in the city where the painter of The Bacchanal of the Andrians died?",
+      "gold_answer": "22",
+      "aliases": [],
+      "gold_passages": [
+        "p:00504",
+        "p:00267",
+        "p:00273"
+      ],
+      "m1_ans": "22 times",
+      "static_v2_ans": "22 times",
+      "dyn_v2_ans": "two",
+      "fused_v2_ans": "two",
+      "dyn_expressions": [
+        "documents.filter(d -> d.doc_key == \"doc:00453\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00453\").take(12).map(c -> [c.chunk_key, c.document().title, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Titian\") || d.tags.contains(\"Titian\")).take(15).map(d -> [d.doc_key, d.title, d.summary, d.tags]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Titian\") && (c.content.contains(\"1576\") || c.content.contains(\"died\"))).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Venice\") || d.title.contains(\"Plague\")).take(20).map(d -> [d.doc_key, d.title, d.tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:01065\" && c.content.contains(\"plague\")).take(12).map(c -> [c.chunk_key, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Plague\") || d.tags.contains(\"Plague\")).take(20).map(d -> [d.doc_key, d.title, d.tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:01065\" && c.content.contains(\"Plague\")).take(12).map(c -> [c.chunk_key, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"1576\") || d.title.contains(\"Titian\") || d.title.contains(\"Pest\")).take(20).map(d -> [d.doc_key, d.title, d.tags]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00504",
+        "p:03477",
+        "p:00143",
+        "p:00259",
+        "p:00261",
+        "p:00265"
+      ],
+      "fused_chunk_keys": [
+        "p:00504",
+        "p:03477",
+        "p:00143",
+        "p:00259",
+        "p:00261",
+        "p:00265"
+      ]
+    },
+    {
+      "qi": 27,
+      "qid": "2hop__347686_127399",
+      "hop_type": "2hop",
+      "query": "In what year was the group who performed Attics To Eden formed?",
+      "gold_answer": "2005",
+      "aliases": [],
+      "gold_passages": [
+        "p:00516",
+        "p:00527"
+      ],
+      "m1_ans": "2005",
+      "static_v2_ans": "2005",
+      "dyn_v2_ans": "2005",
+      "fused_v2_ans": "2005",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00462\" || c.document().doc_key == \"doc:00473\").take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00462\" || d.doc_key == \"doc:00473\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.source_doc().doc_key, l.source_doc().title, l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00473\").take(10).map(c -> [c.chunk_key, c.content]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:05074\" || c.document().doc_key == \"doc:00459\").take(8).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00516",
+        "p:00527",
+        "p:05932",
+        "p:00513",
+        "p:07914",
+        "p:01287"
+      ],
+      "fused_chunk_keys": [
+        "p:00516",
+        "p:00527",
+        "p:05932",
+        "p:00513",
+        "p:07914",
+        "p:01287"
+      ]
+    },
+    {
+      "qi": 28,
+      "qid": "3hop1__33845_42197_18397",
+      "hop_type": "3hop",
+      "query": "Where did the arguer that the country Directive 10/2 called for actions against had become an imperialist power declare he would intervene in the Korean conflict?",
+      "gold_answer": "the Politburo",
+      "aliases": [
+        "Politburo"
+      ],
+      "gold_passages": [
+        "p:00537",
+        "p:00550",
+        "p:00551"
+      ],
+      "m1_ans": "Politburo",
+      "static_v2_ans": "Unknown",
+      "dyn_v2_ans": "Politburo",
+      "fused_v2_ans": "Politburo",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00491\").take(15).map(c -> [c.chunk_key, c.document().title, c.section_path, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00491\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Directive 10/2\") || c.content.contains(\"10/2\")).take(15).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"imperialist power\")).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"intervene\") && c.content.contains(\"Korean\")).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Sino-Soviet\") || d.tags.contains(\"Sino-Soviet\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.content.contains(\"Mao\") && c.content.contains(\"intervene\")).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Mao\") || d.tags.contains(\"Mao Zedong\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "documents.filter(d -> d.title.contains(\"Zedong\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().title.contains(\"Zedong\") || c.document().title.contains(\"Mao Zedong\")).take(20).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00551",
+        "p:00550",
+        "p:00537",
+        "p:00540",
+        "p:00545",
+        "p:00548"
+      ],
+      "fused_chunk_keys": [
+        "p:00551",
+        "p:00550",
+        "p:00537",
+        "p:03728",
+        "p:00545",
+        "p:00540"
+      ]
+    },
+    {
+      "qi": 29,
+      "qid": "2hop__645448_77615",
+      "hop_type": "2hop",
+      "query": "When did military instruction start at the place where Larry Alcala was educated?",
+      "gold_answer": "1912",
+      "aliases": [],
+      "gold_passages": [
+        "p:00553",
+        "p:00570"
+      ],
+      "m1_ans": "1912",
+      "static_v2_ans": "1912",
+      "dyn_v2_ans": "1912",
+      "fused_v2_ans": "1912",
+      "dyn_expressions": [
+        "chunks.filter(c -> c.document().doc_key == \"doc:00508\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.doc_key == \"doc:00508\").outgoing_doc_links().order_desc_by(l -> l.weight).take(12).map(l -> [l.link_kind, l.weight, l.target_doc().doc_key, l.target_doc().title, l.target_doc().tags]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00493\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.title.contains(\"University of the Philippines\")).take(15).map(d -> [d.doc_key, d.title, d.summary]).to_list()",
+        "chunks.filter(c -> c.document().title.contains(\"University of the Philippines\") || c.content.contains(\"University of the Philippines\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()",
+        "documents.filter(d -> d.tags.contains(\"University of the Philippines\")).take(10).map(d -> [d.doc_key, d.title]).to_list()",
+        "chunks.filter(c -> c.document().doc_key == \"doc:00493\").take(6).map(c -> [c.chunk_key, c.content]).to_list()"
+      ],
+      "dyn_chunk_keys": [
+        "p:00570",
+        "p:00553",
+        "p:03477"
+      ],
+      "fused_chunk_keys": [
+        "p:00570",
+        "p:00553",
+        "p:03477",
+        "p:00555",
+        "p:00554",
+        "p:01789"
+      ]
+    }
+  ]
+}

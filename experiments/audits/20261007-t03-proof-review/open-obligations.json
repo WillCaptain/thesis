@@ -1,0 +1,44 @@
+{
+  "captured_at_utc": "2026-10-07T00:18:53Z",
+  "obligations": [
+    {
+      "id": "O-T03-01",
+      "text": "Never cite A.13 outside A.8.1 Brick support domain without new proof",
+      "blocks": [
+        "G02",
+        "ch.6 overclaim"
+      ]
+    },
+    {
+      "id": "O-T03-02",
+      "text": "Never equate PermissionRegistry READ with operator calculus",
+      "blocks": [
+        "ch.7",
+        "A06 formal wording"
+      ]
+    },
+    {
+      "id": "O-T03-03",
+      "text": "Never equate object promote with DB isolation",
+      "blocks": [
+        "ch.8",
+        "R04"
+      ]
+    },
+    {
+      "id": "O-T03-04",
+      "text": "Sigma_W remains inventory until RQ1 measurement; H01 pack is not a proof",
+      "blocks": [
+        "ch.3",
+        "abstract"
+      ]
+    },
+    {
+      "id": "O-T03-05",
+      "text": "T05 must apply ledger wording to ch.3–8 without expanding proved set",
+      "blocks": [
+        "T05"
+      ]
+    }
+  ]
+}

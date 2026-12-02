@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ca1bbcbc660fb9cbd5dcc1b9b2366130012dd66fe4d818b5ae06f8eea46c8258",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 4581,
+  "input_tokens" : 111,
+  "output_tokens" : 33,
+  "timestamp_utc" : "2026-11-24T10:54:52.527663Z",
+  "text" : "packRecallCases.map(c -> c.failure_symptom_code).distinct().to_list()"
+}

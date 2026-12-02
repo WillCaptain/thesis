@@ -1,0 +1,303 @@
+{
+  "task": "T02",
+  "captured_at_utc": "2026-10-06T08:26:42.726624+00:00",
+  "status_vocab": [
+    "已发表基础",
+    "已实现待评估",
+    "部分实现",
+    "拟研究"
+  ],
+  "published_arxiv": {
+    "gcp": "2607.19693 v4 (T01)",
+    "virtualset": "2607.18821 v2 (T01)",
+    "papers_dir": "read-only; not edited"
+  },
+  "s0_is_not_s4": true,
+  "no_formal_rq_numbers": true,
+  "claims": [
+    {
+      "id": "C0",
+      "statement": "Outline can serve as a unified language connecting ontology structure, query, action, decision, and governance.",
+      "status": "部分实现",
+      "published_base": {
+        "what": "Outline as carrier language; GCP static semantics; VirtualSet collection algebra as published layers.",
+        "cite": [
+          "outlineproject",
+          "zhang2026gcp v4",
+          "zhang2026virtualset v2"
+        ],
+        "must_not_reclaim": "OEM algorithm, four-dimensional constraints, receiver-preserving this, VirtualSet operator set as new PhD inventions."
+      },
+      "phd_new": {
+        "what": "Executable ontology-world signature Sigma_W and the claim that one language boundary can connect schema, query, action, decision, permission, event.",
+        "not_yet": "Cross-layer preservation theorem; whole-world experiment. Facade sharing is not a proof."
+      },
+      "formal_definition": {
+        "exists": "chapters/03-outline-oem.md Sigma_W (static). Dynamic state sketched in ch.3 later sections.",
+        "obligation_t03": "Type preservation across schema-runtime-query-action; support domain of the signature; unproved properties narrowed."
+      },
+      "implementation": [
+        "OntologyWorld",
+        "EntitySchema",
+        "WorldCompileService",
+        "WorldSession"
+      ],
+      "tests": [
+        "OntologyWorldTest",
+        "WorldCompileServiceTest",
+        "MultiDomainReleaseLifecycleTest"
+      ],
+      "counterexample": "A working OntologyWorld facade with disconnected SQL strings, Host tools, or markdown decisions would satisfy 'features exist' while violating C0.",
+      "rq": [
+        "RQ1"
+      ],
+      "chapters": [
+        "01-introduction.md",
+        "03-outline-oem.md",
+        "05-ontology-persistence.md",
+        "07-controlled-decisions.md",
+        "08-world-evolution.md"
+      ],
+      "issues": [],
+      "downstream_may_assume": "Sigma_W is the static object inventory. D04/Q/R must tag samples against those objects, not invent a second world model."
+    },
+    {
+      "id": "C1",
+      "statement": "A unified language reduces semantic drift among multiple representations.",
+      "status": "拟研究",
+      "published_base": {
+        "what": "None as a measured drift result.",
+        "cite": [],
+        "must_not_reclaim": "Do not treat TypeEvalPy or BIRD/Spider accuracy as drift reduction."
+      },
+      "phd_new": {
+        "what": "Operational definition of drift, three-condition baseline (multi-rep / schema-first / Outline), 10 class x 2 compatibility tasks (H01–H04).",
+        "not_yet": "No participants, hidden acceptance, or quantified drift. Code sharing EntitySchema is only indirect evidence."
+      },
+      "formal_definition": {
+        "exists": "Problem statement in ch.1; protocol still H01.",
+        "obligation_t03": "None until H01 freezes the metric. Do not prove C1 from C0."
+      },
+      "implementation": [
+        "EntitySchema",
+        "WorldSession",
+        "DomainOutlineModuleGenerator"
+      ],
+      "tests": [
+        "schema/transform regressions — indirect only"
+      ],
+      "counterexample": "Same Outline text with divergent SQL column names or Host tool catalogs is a drift event even if types check.",
+      "rq": [
+        "RQ1"
+      ],
+      "chapters": [
+        "01-introduction.md",
+        "09-experiments.md"
+      ],
+      "issues": [],
+      "downstream_may_assume": "C1 stays 拟研究. Q/R/A pilots must not be written as RQ1 results."
+    },
+    {
+      "id": "C2",
+      "statement": "Type constraints can run from ontology declaration through query execution.",
+      "status": "部分实现",
+      "published_base": {
+        "what": "GCP inference; VirtualSet typed operators; GCPToSQL/stream as published query layer (arXiv 2607.19693 v4, 2607.18821 v2).",
+        "cite": [
+          "zhang2026gcp",
+          "zhang2026virtualset"
+        ],
+        "must_not_reclaim": "Do not re-state VirtualSet paper accuracy tables as new PhD RQ2 formal numbers."
+      },
+      "phd_new": {
+        "what": "Brick-mapped supported fragment (D02: 24 equipment / 63 points); SQL vs forced-Stream vs independent oracles; structural reject; resource-bound refuse; LUBM/WatDiv as auxiliary inputs (D03) not yet mapped.",
+        "not_yet": "RQ2 formal denominator, full operator composition, ISSUE-002 budget on all materialisation entries, OWL inference queries."
+      },
+      "formal_definition": {
+        "exists": "ch.6 support fragment (draft); appendix A lowering obligations (T03).",
+        "obligation_t03": "Lowering soundness only on the declared support domain; fallback must be reported not hidden."
+      },
+      "implementation": [
+        "GCPToSQL",
+        "LazySetValue",
+        "StreamSetValue",
+        "SQLiteRepository"
+      ],
+      "tests": [
+        "SoundnessParityTest",
+        "ProjectionLoweringParityTest",
+        "EvalFilterSelectionTest",
+        "BrickRq2StructuralIllegalPilotTest",
+        "BrickRq4UseSiteImpactPilotTest"
+      ],
+      "counterexample": "Silent truncation, Stream fallback billed as SQL fast path, or using OWL answers.zip as Entitir oracle.",
+      "rq": [
+        "RQ2",
+        "RQ5"
+      ],
+      "chapters": [
+        "04-gcp.md",
+        "06-virtualset-query.md",
+        "09-experiments.md"
+      ],
+      "issues": [
+        "ISSUE-002"
+      ],
+      "downstream_may_assume": "D04 tags legal/illegal only on Brick supported fragment plus declared LUBM extensional candidates (Q1/Q2/Q14) and WatDiv as SPARQL-shape-not-VS until lowering exists. Q01 defines budget; must not assume it is already closed."
+    },
+    {
+      "id": "C3",
+      "statement": "Safe decisions must govern both evidence acquisition and state change.",
+      "status": "部分实现",
+      "published_base": {
+        "what": "VirtualSet as a typed generation target (published). Not operator-level auth.",
+        "cite": [
+          "zhang2026virtualset"
+        ],
+        "must_not_reclaim": "Do not claim DISCOVER/FILTER/TRAVERSE/... as published VirtualSet results."
+      },
+      "phd_new": {
+        "what": "Dual boundary (evidence ops vs action/decision); coarse READ/WRITE/DECIDE/ADMIN; effect analysis; recovery approval slices; proposed operator-permission algebra (ledger §4) still 拟研究.",
+        "not_yet": "Unified field/edge/operator/sink monitor; SQL and Stream sharing one auth plan; recovery current-principal; Host replay (ISSUE-001, ISSUE-003)."
+      },
+      "formal_definition": {
+        "exists": "ch.7 dual boundary (draft); ledger §4 proposed allow(op,r,f,e,s).",
+        "obligation_t03": "Do not treat PermissionRegistry ontology-level READ as the operator calculus."
+      },
+      "implementation": [
+        "PermissionRegistry",
+        "ExpressionEffectAnalyzer",
+        "ResumptionEngine",
+        "EvalExpressionTool",
+        "RecoveryActionsController"
+      ],
+      "tests": [
+        "PermissionControlTest",
+        "OntologyPermissionTest",
+        "ResumptionParameterContractTest",
+        "RecoveredActionApprovalTest",
+        "RecoveryApprovalIdentityTest"
+      ],
+      "counterexample": "Agent cannot WRITE but can FILTER/PROJECT salary via queryIds READ; optional checkers default-allow; resume(id,params) without current principal.",
+      "rq": [
+        "RQ3"
+      ],
+      "chapters": [
+        "06-virtualset-query.md",
+        "07-controlled-decisions.md"
+      ],
+      "issues": [
+        "ISSUE-001",
+        "ISSUE-003"
+      ],
+      "downstream_may_assume": "A01 starts from the proposed operator table and the current coarse registry as the implemented baseline, not as the verified calculus."
+    },
+    {
+      "id": "C4",
+      "statement": "World compile and publish can control ontology-evolution risk.",
+      "status": "部分实现",
+      "published_base": {
+        "what": "None as a published evolution theorem.",
+        "cite": [],
+        "must_not_reclaim": "GCP module inference is not a release-isolation theorem."
+      },
+      "phd_new": {
+        "what": "Draft/compile/staging/promote; persisted release snapshots; runtime clone; live staging_version_conflict gate (pilot); independent JSON compatibility labels and use-site impact (engine pilots).",
+        "not_yet": "Repository isolation, joint transaction, nine-phase inject, S4 co-freeze, ISSUE-005."
+      },
+      "formal_definition": {
+        "exists": "ch.8 lifecycle (draft).",
+        "obligation_t03": "Ownership of schema/data/policy/action/decision/runtime versions (R01). Object separation does not imply DB isolation."
+      },
+      "implementation": [
+        "WorldCompileService",
+        "WorldSession.promoteToProduction",
+        "WorldSession.buildRuntimeClone",
+        "WorldDraftStore",
+        "PublishedSuspensionLifecycle"
+      ],
+      "tests": [
+        "WorldCompileServiceTest",
+        "PublishedEnvironmentRestoreTest",
+        "PublishedSuspensionLifecycleTest",
+        "MultiDomainReleaseLifecycleTest"
+      ],
+      "counterexample": "Promote with expected_staging_version mismatch must not activate; silent reuse of repository across staging/production would violate isolation claims.",
+      "rq": [
+        "RQ4"
+      ],
+      "chapters": [
+        "08-world-evolution.md",
+        "09-experiments.md"
+      ],
+      "issues": [
+        "ISSUE-005"
+      ],
+      "downstream_may_assume": "R01 must name storage ownership explicitly. Do not treat F09 S0 candidate as S4. Live Brick production v10 remains read-only evidence, not a mutation playground."
+    },
+    {
+      "id": "C5",
+      "statement": "Unknown events can be handled by retrieving prior decision experience, synthesizing typed VirtualSet temporary decisions, and publishing after verification — a controlled self-evolution loop.",
+      "status": "已实现待评估",
+      "published_base": {
+        "what": "Typed VirtualSet as LLM generation target (published). Not the experience/promotion loop.",
+        "cite": [
+          "zhang2026virtualset"
+        ],
+        "must_not_reclaim": "Do not present the Entitir experience loop as a VirtualSet paper result."
+      },
+      "phd_new": {
+        "what": "Cross-repo mechanism: skill search, orchestrator explore, draft/staging/promote, experience plan/postcondition/feedback/promotion.",
+        "not_yet": "Unified sample_id benchmark, goal oracle, pollution, ISSUES-004; last experimental stage U01–U04. Type-correct expressions are not semantically correct."
+      },
+      "formal_definition": {
+        "exists": "ch.7 unknown-event sketch; ch.8 promotion.",
+        "obligation_t03": "Separate matched/explored/approved/executed/goal_verified/learned/promoted. Do not prove C5 from C2."
+      },
+      "implementation": [
+        "ScoredSkill",
+        "DecisionSearchTool",
+        "AIPDecisionOrchestrator",
+        "EventGoalService",
+        "ExperiencePlanExecutionService",
+        "ExperiencePostconditionEvaluator",
+        "ExperienceFeedbackService",
+        "ExperiencePromotionService"
+      ],
+      "tests": [
+        "ExperiencePlanTest",
+        "ExperiencePostconditionTest",
+        "ExperienceEvolutionTest",
+        "ProviderEventContinuationTest",
+        "HrEaiOutlineCompilationPublishTest"
+      ],
+      "counterexample": "A type-correct VirtualSet that writes the wrong setpoint; promoting polluted experience; running U-stage before G05/H04/P04.",
+      "rq": [
+        "RQ3"
+      ],
+      "chapters": [
+        "07-controlled-decisions.md",
+        "08-world-evolution.md",
+        "09-experiments.md"
+      ],
+      "issues": [
+        "ISSUE-004"
+      ],
+      "downstream_may_assume": "Q/R/A/G/H/P must complete and be audited before U01. No unknown-event numbers in ch.9 main results until then."
+    }
+  ],
+  "issues_frozen_open": {
+    "ISSUE-001": "operator auth monitor — C3, A01+",
+    "ISSUE-002": "shared materialisation budget — C2, Q01+",
+    "ISSUE-003": "recovery re-auth / current principal — C3, A03+",
+    "ISSUE-004": "unknown-event benchmark — C5, last",
+    "ISSUE-005": "publish atomicity / data isolation — C4, R01+"
+  },
+  "t03_proof_queue": [
+    "C0 type/state preservation on Sigma_W",
+    "C2 lowering on Brick supported fragment only",
+    "C3 operator calculus not identified with registry READ",
+    "C4 version ownership vs repository reuse"
+  ],
+  "t05_rewrite_queue": "chapters 03–08 follow this ledger; do not write design goals as verified properties"
+}

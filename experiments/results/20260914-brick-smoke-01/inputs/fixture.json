@@ -1,0 +1,1160 @@
+{
+  "protocol": {
+    "protocol_id": "brick-sql-stream-smoke-v1",
+    "stage": "smoke",
+    "seed": 42,
+    "models": [
+      "bldg1",
+      "bldg2",
+      "bldg3"
+    ],
+    "max_points_per_model": 32,
+    "query_ids": [
+      "equipment-count",
+      "point-count",
+      "point-kind-filter",
+      "point-projection",
+      "forward-navigation",
+      "reverse-navigation-count",
+      "ordered-window",
+      "empty-filter"
+    ],
+    "selection": "Unique-owner explicit hasPoint/isPointOf pairs whose endpoint types reach Equipment/Point via named rdfs:subClassOf only; rank by SHA256(seed|model|equipmentIRI|pointIRI), take first 32; assign integer IDs by IRI order.",
+    "comparison": "Scalar equality; projection/navigation results as bags; ordered-window as ordered sequence; normal pushdown and forced in-memory compared separately to hand-written SQL and Python reference operations.",
+    "timeout_seconds_per_path": 45,
+    "allowed_outcomes": [
+      "pass",
+      "reject",
+      "fail",
+      "timeout",
+      "unsupported"
+    ],
+    "limitations": [
+      "Author-defined Entitir mapping",
+      "No complete OWL/SHACL entailment",
+      "No policy/action overlay",
+      "No LLM",
+      "No live deployment",
+      "No resource-bound claim",
+      "No formal claim",
+      "Instance licensing requires confirmation before public redistribution"
+    ]
+  },
+  "parser": {
+    "rdflib": "7.1.4"
+  },
+  "definitions": [
+    {
+      "class": "Equipment",
+      "class type": "entity",
+      "plural": "Equipments",
+      "iri": "String",
+      "kind": "String",
+      "<points": "[Point]"
+    },
+    {
+      "class": "Point",
+      "class type": "entity",
+      "plural": "Points",
+      "iri": "String",
+      "kind": "String",
+      "equipment": "Equipment"
+    }
+  ],
+  "models": [
+    {
+      "id": "bldg1",
+      "equipments": [
+        {
+          "id": 1,
+          "iri": "http://buildsys.org/ontologies/bldg1#AHU01",
+          "kind": "https://brickschema.org/schema/Brick#Air_Handler_Unit",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Air_Handler_Unit"
+          ]
+        },
+        {
+          "id": 2,
+          "iri": "http://buildsys.org/ontologies/bldg1#AHU02",
+          "kind": "https://brickschema.org/schema/Brick#Air_Handler_Unit",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Air_Handler_Unit"
+          ]
+        },
+        {
+          "id": 3,
+          "iri": "http://buildsys.org/ontologies/bldg1#VAVRM100",
+          "kind": "https://brickschema.org/schema/Brick#VAV",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#VAV"
+          ]
+        },
+        {
+          "id": 4,
+          "iri": "http://buildsys.org/ontologies/bldg1#VAVRM103",
+          "kind": "https://brickschema.org/schema/Brick#VAV",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#VAV"
+          ]
+        },
+        {
+          "id": 5,
+          "iri": "http://buildsys.org/ontologies/bldg1#VAVRM107A",
+          "kind": "https://brickschema.org/schema/Brick#VAV",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#VAV"
+          ]
+        },
+        {
+          "id": 6,
+          "iri": "http://buildsys.org/ontologies/bldg1#VAVRM107B",
+          "kind": "https://brickschema.org/schema/Brick#VAV",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#VAV"
+          ]
+        },
+        {
+          "id": 7,
+          "iri": "http://buildsys.org/ontologies/bldg1#VAVRM110",
+          "kind": "https://brickschema.org/schema/Brick#VAV",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#VAV"
+          ]
+        },
+        {
+          "id": 8,
+          "iri": "http://buildsys.org/ontologies/bldg1#VAVRM112",
+          "kind": "https://brickschema.org/schema/Brick#VAV",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#VAV"
+          ]
+        },
+        {
+          "id": 9,
+          "iri": "http://buildsys.org/ontologies/bldg1#VAVRM115",
+          "kind": "https://brickschema.org/schema/Brick#VAV",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#VAV"
+          ]
+        },
+        {
+          "id": 10,
+          "iri": "http://buildsys.org/ontologies/bldg1#VAVRM120",
+          "kind": "https://brickschema.org/schema/Brick#VAV",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#VAV"
+          ]
+        },
+        {
+          "id": 11,
+          "iri": "http://buildsys.org/ontologies/bldg1#chiller",
+          "kind": "https://brickschema.org/schema/Brick#Chiller",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Chiller"
+          ]
+        },
+        {
+          "id": 12,
+          "iri": "http://buildsys.org/ontologies/bldg1#damperVAVRM103",
+          "kind": "https://brickschema.org/schema/Brick#Damper",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Damper"
+          ]
+        },
+        {
+          "id": 13,
+          "iri": "http://buildsys.org/ontologies/bldg1#damperVAVRM107B",
+          "kind": "https://brickschema.org/schema/Brick#Damper",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Damper"
+          ]
+        },
+        {
+          "id": 14,
+          "iri": "http://buildsys.org/ontologies/bldg1#damperVAVRM110",
+          "kind": "https://brickschema.org/schema/Brick#Damper",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Damper"
+          ]
+        },
+        {
+          "id": 15,
+          "iri": "http://buildsys.org/ontologies/bldg1#damperVAVRM120",
+          "kind": "https://brickschema.org/schema/Brick#Damper",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Damper"
+          ]
+        }
+      ],
+      "points": [
+        {
+          "id": 1,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.AHU.AHU01.CCV",
+          "kind": "https://brickschema.org/schema/Brick#Cooling_Command",
+          "equipment_id": 1,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Cooling_Command",
+            "https://brickschema.org/schema/Brick#Valve_Command"
+          ]
+        },
+        {
+          "id": 2,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.AHU.AHU02.CCV",
+          "kind": "https://brickschema.org/schema/Brick#Cooling_Command",
+          "equipment_id": 2,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Cooling_Command",
+            "https://brickschema.org/schema/Brick#Valve_Command"
+          ]
+        },
+        {
+          "id": 3,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.AHU.AHU02.Cooling_Valve_Output",
+          "kind": "https://brickschema.org/schema/Brick#Cooling_Command",
+          "equipment_id": 2,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Cooling_Command",
+            "https://brickschema.org/schema/Brick#Valve_Command"
+          ]
+        },
+        {
+          "id": 4,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.AHU.AHU02.Supply_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor",
+          "equipment_id": 2,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 5,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.CHW.Loop_Chilled_Water_Supply_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Chilled_Water_Supply_Temperature_Sensor",
+          "equipment_id": 11,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Chilled_Water_Supply_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 6,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.CHW.Pump1_Start/Stop",
+          "kind": "https://brickschema.org/schema/Brick#Start_Stop_Command",
+          "equipment_id": 11,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Start_Stop_Command"
+          ]
+        },
+        {
+          "id": 7,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM107A.Zone_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Sensor",
+          "equipment_id": 5,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 8,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM107A.Zone_Air_Temp_Setpoint",
+          "kind": "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Setpoint",
+          "equipment_id": 5,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Setpoint"
+          ]
+        },
+        {
+          "id": 9,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM107B.Zone_Air_Damper_Command",
+          "kind": "https://brickschema.org/schema/Brick#Damper_Position_Setpoint",
+          "equipment_id": 13,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Damper_Position_Setpoint"
+          ]
+        },
+        {
+          "id": 10,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM107B.Zone_Heating_Mode",
+          "kind": "https://brickschema.org/schema/Brick#Heating_Command",
+          "equipment_id": 6,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Heating_Command"
+          ]
+        },
+        {
+          "id": 11,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM107B.Zone_Supply_Air_Flow",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Flow_Sensor",
+          "equipment_id": 6,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Flow_Sensor"
+          ]
+        },
+        {
+          "id": 12,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM115.Zone_Reheat_Valve_Command",
+          "kind": "https://brickschema.org/schema/Brick#Command",
+          "equipment_id": 9,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Command"
+          ]
+        },
+        {
+          "id": 13,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM115.Zone_Supply_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor",
+          "equipment_id": 9,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 14,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM120.Zone_Air_Damper_Command",
+          "kind": "https://brickschema.org/schema/Brick#Damper_Position_Setpoint",
+          "equipment_id": 15,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Damper_Position_Setpoint"
+          ]
+        },
+        {
+          "id": 15,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU01.RM120.Zone_Reheat_Valve_Command",
+          "kind": "https://brickschema.org/schema/Brick#Command",
+          "equipment_id": 10,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Command"
+          ]
+        },
+        {
+          "id": 16,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM100.Zone_Supply_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor",
+          "equipment_id": 3,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 17,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM103.Zone_Air_Damper_Command",
+          "kind": "https://brickschema.org/schema/Brick#Damper_Position_Setpoint",
+          "equipment_id": 12,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Damper_Position_Setpoint"
+          ]
+        },
+        {
+          "id": 18,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM103.Zone_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Sensor",
+          "equipment_id": 4,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 19,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM103.Zone_Air_Temp_Setpoint",
+          "kind": "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Setpoint",
+          "equipment_id": 4,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Setpoint"
+          ]
+        },
+        {
+          "id": 20,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM103.Zone_Heating_Mode",
+          "kind": "https://brickschema.org/schema/Brick#Heating_Command",
+          "equipment_id": 4,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Heating_Command"
+          ]
+        },
+        {
+          "id": 21,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM103.Zone_Supply_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor",
+          "equipment_id": 4,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 22,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Air_Control_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Setpoint",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Setpoint"
+          ]
+        },
+        {
+          "id": 23,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Air_Damper_Command",
+          "kind": "https://brickschema.org/schema/Brick#Damper_Position_Setpoint",
+          "equipment_id": 14,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Damper_Position_Setpoint"
+          ]
+        },
+        {
+          "id": 24,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Sensor",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 25,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Heating_Mode",
+          "kind": "https://brickschema.org/schema/Brick#Heating_Command",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Heating_Command"
+          ]
+        },
+        {
+          "id": 26,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Reheat_Valve_Command",
+          "kind": "https://brickschema.org/schema/Brick#Command",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Command"
+          ]
+        },
+        {
+          "id": 27,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Supply_Air_Flow",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Flow_Sensor",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Flow_Sensor"
+          ]
+        },
+        {
+          "id": 28,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM110.Zone_Supply_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 29,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM112.Zone_Air_Temp_Setpoint",
+          "kind": "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Setpoint",
+          "equipment_id": 8,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Zone_Air_Temperature_Setpoint"
+          ]
+        },
+        {
+          "id": 30,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM112.Zone_Percent_Air_Flow",
+          "kind": "https://brickschema.org/schema/Brick#Air_Flow_Sensor",
+          "equipment_id": 8,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Air_Flow_Sensor"
+          ]
+        },
+        {
+          "id": 31,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM112.Zone_Supply_Air_Flow",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Flow_Sensor",
+          "equipment_id": 8,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Flow_Sensor"
+          ]
+        },
+        {
+          "id": 32,
+          "iri": "http://buildsys.org/ontologies/bldg1#bldg1.ZONE.AHU02.RM112.Zone_Supply_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor",
+          "equipment_id": 8,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor"
+          ]
+        }
+      ],
+      "filter_kind": "https://brickschema.org/schema/Brick#Air_Flow_Sensor",
+      "mapping_report": {
+        "input_triples": 532,
+        "input_predicates": {
+          "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 135,
+          "http://www.w3.org/2000/01/rdf-schema#label": 94,
+          "http://www.w3.org/2002/07/owl#imports": 1,
+          "https://brickschema.org/schema/Brick#area": 1,
+          "https://brickschema.org/schema/Brick#feeds": 16,
+          "https://brickschema.org/schema/Brick#hasPart": 16,
+          "https://brickschema.org/schema/Brick#hasPoint": 93,
+          "https://brickschema.org/schema/Brick#hasUnits": 1,
+          "https://brickschema.org/schema/Brick#isFedBy": 2,
+          "https://brickschema.org/schema/Brick#isPartOf": 8,
+          "https://brickschema.org/schema/Brick#value": 1,
+          "https://brickschema.org/schema/Brick/ref#hasExternalReference": 82,
+          "https://brickschema.org/schema/Brick/ref#hasTimeseriesId": 82
+        },
+        "explicit_relation_pairs": 93,
+        "eligible_pairs": 93,
+        "exclusions": {},
+        "selected_pairs": 32,
+        "omitted_by_smoke_cap": 61,
+        "retained_iri_nodes": 47,
+        "multi_typed_selected_nodes": 3,
+        "type_projection": "Lexicographically first supported type in kind; all original types retained as source_types provenance.",
+        "unmapped": [
+          "Other RDF predicates",
+          "blank nodes/literal values/external references",
+          "OWL equivalence/restrictions/import reasoning",
+          "SHACL",
+          "units/timeseries/actuation"
+        ]
+      },
+      "queries": [
+        {
+          "id": "equipment-count",
+          "sample_id": "brick-v1-bldg1-equipment-count",
+          "expression": "equipments.count()",
+          "oracle_sql": "SELECT COUNT(*) FROM equipment",
+          "parameters": [],
+          "comparison": "scalar"
+        },
+        {
+          "id": "point-count",
+          "sample_id": "brick-v1-bldg1-point-count",
+          "expression": "points.count()",
+          "oracle_sql": "SELECT COUNT(*) FROM point",
+          "parameters": [],
+          "comparison": "scalar"
+        },
+        {
+          "id": "point-kind-filter",
+          "sample_id": "brick-v1-bldg1-point-kind-filter",
+          "expression": "points.filter(p -> p.kind == \"https://brickschema.org/schema/Brick#Air_Flow_Sensor\").count()",
+          "oracle_sql": "SELECT COUNT(*) FROM point WHERE kind = ?",
+          "parameters": [
+            "https://brickschema.org/schema/Brick#Air_Flow_Sensor"
+          ],
+          "comparison": "scalar"
+        },
+        {
+          "id": "point-projection",
+          "sample_id": "brick-v1-bldg1-point-projection",
+          "expression": "points.map(p -> p.iri).to_list()",
+          "oracle_sql": "SELECT iri FROM point",
+          "parameters": [],
+          "comparison": "bag"
+        },
+        {
+          "id": "forward-navigation",
+          "sample_id": "brick-v1-bldg1-forward-navigation",
+          "expression": "points.map(p -> p.equipment().iri).to_list()",
+          "oracle_sql": "SELECT e.iri FROM point p JOIN equipment e ON p.equipment_id=e.id",
+          "parameters": [],
+          "comparison": "bag"
+        },
+        {
+          "id": "reverse-navigation-count",
+          "sample_id": "brick-v1-bldg1-reverse-navigation-count",
+          "expression": "equipments.map(e -> e.points().count()).sum(x -> x)",
+          "oracle_sql": "SELECT SUM(n) FROM (SELECT e.id, COUNT(p.id) AS n FROM equipment e LEFT JOIN point p ON e.id=p.equipment_id GROUP BY e.id)",
+          "parameters": [],
+          "comparison": "scalar"
+        },
+        {
+          "id": "ordered-window",
+          "sample_id": "brick-v1-bldg1-ordered-window",
+          "expression": "points.order_by(p -> p.iri).skip(1).take(3).map(p -> p.iri).to_list()",
+          "oracle_sql": "SELECT iri FROM point ORDER BY iri LIMIT 3 OFFSET 1",
+          "parameters": [],
+          "comparison": "sequence"
+        },
+        {
+          "id": "empty-filter",
+          "sample_id": "brick-v1-bldg1-empty-filter",
+          "expression": "points.filter(p -> p.id < 0).count()",
+          "oracle_sql": "SELECT COUNT(*) FROM point WHERE id < 0",
+          "parameters": [],
+          "comparison": "scalar"
+        }
+      ]
+    },
+    {
+      "id": "bldg2",
+      "equipments": [
+        {
+          "id": 1,
+          "iri": "http://buildsys.org/ontologies/bldg2#AC02",
+          "kind": "https://brickschema.org/schema/Brick#Air_Handler_Unit",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Air_Handler_Unit"
+          ]
+        },
+        {
+          "id": 2,
+          "iri": "http://buildsys.org/ontologies/bldg2#AC03",
+          "kind": "https://brickschema.org/schema/Brick#Air_Handler_Unit",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Air_Handler_Unit"
+          ]
+        },
+        {
+          "id": 3,
+          "iri": "http://buildsys.org/ontologies/bldg2#AC04",
+          "kind": "https://brickschema.org/schema/Brick#Air_Handler_Unit",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Air_Handler_Unit"
+          ]
+        },
+        {
+          "id": 4,
+          "iri": "http://buildsys.org/ontologies/bldg2#AC2",
+          "kind": "https://brickschema.org/schema/Brick#Air_Handler_Unit",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Air_Handler_Unit"
+          ]
+        },
+        {
+          "id": 5,
+          "iri": "http://buildsys.org/ontologies/bldg2#AC3",
+          "kind": "https://brickschema.org/schema/Brick#Air_Handler_Unit",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Air_Handler_Unit"
+          ]
+        },
+        {
+          "id": 6,
+          "iri": "http://buildsys.org/ontologies/bldg2#AC4",
+          "kind": "https://brickschema.org/schema/Brick#Air_Handler_Unit",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Air_Handler_Unit"
+          ]
+        },
+        {
+          "id": 7,
+          "iri": "http://buildsys.org/ontologies/bldg2#chiller",
+          "kind": "https://brickschema.org/schema/Brick#Chiller",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Chiller"
+          ]
+        }
+      ],
+      "points": [
+        {
+          "id": 1,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC02.Outside_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Outside_Air_Temperature_Sensor",
+          "equipment_id": 1,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Outside_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 2,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC02.Return_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Return_Air_Temperature_Sensor",
+          "equipment_id": 1,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Return_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 3,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC03.Outside_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Outside_Air_Temperature_Sensor",
+          "equipment_id": 2,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Outside_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 4,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC04.Outside_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Outside_Air_Temperature_Sensor",
+          "equipment_id": 3,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Outside_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 5,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC2.CCV",
+          "kind": "https://brickschema.org/schema/Brick#Cooling_Command",
+          "equipment_id": 4,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Cooling_Command",
+            "https://brickschema.org/schema/Brick#Valve_Command"
+          ]
+        },
+        {
+          "id": 6,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC2.Heating_Valve_Output",
+          "kind": "https://brickschema.org/schema/Brick#Command",
+          "equipment_id": 4,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Command"
+          ]
+        },
+        {
+          "id": 7,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC2.Supply_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor",
+          "equipment_id": 4,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 8,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC2.Supply_Air_Temp_Setpoint",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Setpoint",
+          "equipment_id": 4,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Setpoint"
+          ]
+        },
+        {
+          "id": 9,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC3.CCV",
+          "kind": "https://brickschema.org/schema/Brick#Cooling_Command",
+          "equipment_id": 5,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Cooling_Command",
+            "https://brickschema.org/schema/Brick#Valve_Command"
+          ]
+        },
+        {
+          "id": 10,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC3.Heating_Valve_Output",
+          "kind": "https://brickschema.org/schema/Brick#Command",
+          "equipment_id": 5,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Command"
+          ]
+        },
+        {
+          "id": 11,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC3.Supply_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor",
+          "equipment_id": 5,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 12,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC3.Supply_Air_Temp_Setpoint",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Setpoint",
+          "equipment_id": 5,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Setpoint"
+          ]
+        },
+        {
+          "id": 13,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC4.CCV",
+          "kind": "https://brickschema.org/schema/Brick#Cooling_Command",
+          "equipment_id": 6,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Cooling_Command",
+            "https://brickschema.org/schema/Brick#Valve_Command"
+          ]
+        },
+        {
+          "id": 14,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC4.Heating_Valve_Output",
+          "kind": "https://brickschema.org/schema/Brick#Command",
+          "equipment_id": 6,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Command"
+          ]
+        },
+        {
+          "id": 15,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC4.Supply_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor",
+          "equipment_id": 6,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 16,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC4.Supply_Air_Temp_Setpoint",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Setpoint",
+          "equipment_id": 6,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Setpoint"
+          ]
+        },
+        {
+          "id": 17,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.CHW.Building_Chilled_Water_Return_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 18,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.CHW.Building_Chilled_Water_Supply_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Chilled_Water_Supply_Temperature_Sensor",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Chilled_Water_Supply_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 19,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.CHW.ECONOMIZER",
+          "kind": "https://brickschema.org/schema/Brick#Damper_Position_Command",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Damper_Position_Command"
+          ]
+        },
+        {
+          "id": 20,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.CHW.ENABLE",
+          "kind": "https://brickschema.org/schema/Brick#Enable_Command",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Enable_Command"
+          ]
+        },
+        {
+          "id": 21,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.CHW.Loop_Chilled_Water_Flow",
+          "kind": "https://brickschema.org/schema/Brick#Chilled_Water_Flow_Sensor",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Chilled_Water_Flow_Sensor"
+          ]
+        },
+        {
+          "id": 22,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.CHW.Loop_Chilled_Water_Return_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 23,
+          "iri": "http://buildsys.org/ontologies/bldg2#bldg2.CHW.Loop_Chilled_Water_Supply_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Chilled_Water_Supply_Temperature_Sensor",
+          "equipment_id": 7,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Chilled_Water_Supply_Temperature_Sensor"
+          ]
+        }
+      ],
+      "filter_kind": "https://brickschema.org/schema/Brick#Chilled_Water_Flow_Sensor",
+      "mapping_report": {
+        "input_triples": 604,
+        "input_predicates": {
+          "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 168,
+          "http://www.w3.org/2000/01/rdf-schema#label": 78,
+          "http://www.w3.org/2002/07/owl#imports": 1,
+          "https://brickschema.org/schema/Brick#area": 1,
+          "https://brickschema.org/schema/Brick#feeds": 50,
+          "https://brickschema.org/schema/Brick#hasPart": 50,
+          "https://brickschema.org/schema/Brick#hasPoint": 75,
+          "https://brickschema.org/schema/Brick#hasUnits": 1,
+          "https://brickschema.org/schema/Brick#isFedBy": 6,
+          "https://brickschema.org/schema/Brick#isPointOf": 1,
+          "https://brickschema.org/schema/Brick#value": 1,
+          "https://brickschema.org/schema/Brick/ref#hasExternalReference": 86,
+          "https://brickschema.org/schema/Brick/ref#hasTimeseriesId": 86
+        },
+        "explicit_relation_pairs": 76,
+        "eligible_pairs": 23,
+        "exclusions": {
+          "outside_named_subclass_fragment": 53
+        },
+        "selected_pairs": 23,
+        "omitted_by_smoke_cap": 0,
+        "retained_iri_nodes": 30,
+        "multi_typed_selected_nodes": 3,
+        "type_projection": "Lexicographically first supported type in kind; all original types retained as source_types provenance.",
+        "unmapped": [
+          "Other RDF predicates",
+          "blank nodes/literal values/external references",
+          "OWL equivalence/restrictions/import reasoning",
+          "SHACL",
+          "units/timeseries/actuation"
+        ]
+      },
+      "queries": [
+        {
+          "id": "equipment-count",
+          "sample_id": "brick-v1-bldg2-equipment-count",
+          "expression": "equipments.count()",
+          "oracle_sql": "SELECT COUNT(*) FROM equipment",
+          "parameters": [],
+          "comparison": "scalar"
+        },
+        {
+          "id": "point-count",
+          "sample_id": "brick-v1-bldg2-point-count",
+          "expression": "points.count()",
+          "oracle_sql": "SELECT COUNT(*) FROM point",
+          "parameters": [],
+          "comparison": "scalar"
+        },
+        {
+          "id": "point-kind-filter",
+          "sample_id": "brick-v1-bldg2-point-kind-filter",
+          "expression": "points.filter(p -> p.kind == \"https://brickschema.org/schema/Brick#Chilled_Water_Flow_Sensor\").count()",
+          "oracle_sql": "SELECT COUNT(*) FROM point WHERE kind = ?",
+          "parameters": [
+            "https://brickschema.org/schema/Brick#Chilled_Water_Flow_Sensor"
+          ],
+          "comparison": "scalar"
+        },
+        {
+          "id": "point-projection",
+          "sample_id": "brick-v1-bldg2-point-projection",
+          "expression": "points.map(p -> p.iri).to_list()",
+          "oracle_sql": "SELECT iri FROM point",
+          "parameters": [],
+          "comparison": "bag"
+        },
+        {
+          "id": "forward-navigation",
+          "sample_id": "brick-v1-bldg2-forward-navigation",
+          "expression": "points.map(p -> p.equipment().iri).to_list()",
+          "oracle_sql": "SELECT e.iri FROM point p JOIN equipment e ON p.equipment_id=e.id",
+          "parameters": [],
+          "comparison": "bag"
+        },
+        {
+          "id": "reverse-navigation-count",
+          "sample_id": "brick-v1-bldg2-reverse-navigation-count",
+          "expression": "equipments.map(e -> e.points().count()).sum(x -> x)",
+          "oracle_sql": "SELECT SUM(n) FROM (SELECT e.id, COUNT(p.id) AS n FROM equipment e LEFT JOIN point p ON e.id=p.equipment_id GROUP BY e.id)",
+          "parameters": [],
+          "comparison": "scalar"
+        },
+        {
+          "id": "ordered-window",
+          "sample_id": "brick-v1-bldg2-ordered-window",
+          "expression": "points.order_by(p -> p.iri).skip(1).take(3).map(p -> p.iri).to_list()",
+          "oracle_sql": "SELECT iri FROM point ORDER BY iri LIMIT 3 OFFSET 1",
+          "parameters": [],
+          "comparison": "sequence"
+        },
+        {
+          "id": "empty-filter",
+          "sample_id": "brick-v1-bldg2-empty-filter",
+          "expression": "points.filter(p -> p.id < 0).count()",
+          "oracle_sql": "SELECT COUNT(*) FROM point WHERE id < 0",
+          "parameters": [],
+          "comparison": "scalar"
+        }
+      ]
+    },
+    {
+      "id": "bldg3",
+      "equipments": [
+        {
+          "id": 1,
+          "iri": "http://buildsys.org/ontologies/bldg3#AHU01",
+          "kind": "https://brickschema.org/schema/Brick#Air_Handler_Unit",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Air_Handler_Unit"
+          ]
+        },
+        {
+          "id": 2,
+          "iri": "http://buildsys.org/ontologies/bldg3#chiller",
+          "kind": "https://brickschema.org/schema/Brick#Chiller",
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Chiller"
+          ]
+        }
+      ],
+      "points": [
+        {
+          "id": 1,
+          "iri": "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Cooling_Valve_Output",
+          "kind": "https://brickschema.org/schema/Brick#Cooling_Command",
+          "equipment_id": 1,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Cooling_Command",
+            "https://brickschema.org/schema/Brick#Valve_Command"
+          ]
+        },
+        {
+          "id": 2,
+          "iri": "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Heating_Valve_Output",
+          "kind": "https://brickschema.org/schema/Brick#Command",
+          "equipment_id": 1,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Command"
+          ]
+        },
+        {
+          "id": 3,
+          "iri": "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Mixed_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Mixed_Air_Temperature_Sensor",
+          "equipment_id": 1,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Mixed_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 4,
+          "iri": "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Outside_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Outside_Air_Temperature_Sensor",
+          "equipment_id": 1,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Outside_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 5,
+          "iri": "http://buildsys.org/ontologies/bldg3#bldg3.AHU.AHU01.Supply_Air_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor",
+          "equipment_id": 1,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Supply_Air_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 6,
+          "iri": "http://buildsys.org/ontologies/bldg3#bldg3.CHW.ECONOMIZER",
+          "kind": "https://brickschema.org/schema/Brick#Damper_Position_Command",
+          "equipment_id": 2,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Damper_Position_Command"
+          ]
+        },
+        {
+          "id": 7,
+          "iri": "http://buildsys.org/ontologies/bldg3#bldg3.CHW.Loop_Chilled_Water_Return_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor",
+          "equipment_id": 2,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor"
+          ]
+        },
+        {
+          "id": 8,
+          "iri": "http://buildsys.org/ontologies/bldg3#bldg3.CHW.Loop_Chilled_Water_Supply_Temp",
+          "kind": "https://brickschema.org/schema/Brick#Chilled_Water_Supply_Temperature_Sensor",
+          "equipment_id": 2,
+          "source_types": [
+            "https://brickschema.org/schema/Brick#Chilled_Water_Supply_Temperature_Sensor"
+          ]
+        }
+      ],
+      "filter_kind": "https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor",
+      "mapping_report": {
+        "input_triples": 64,
+        "input_predicates": {
+          "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 16,
+          "http://www.w3.org/2000/01/rdf-schema#label": 12,
+          "http://www.w3.org/2002/07/owl#imports": 1,
+          "https://brickschema.org/schema/Brick#area": 1,
+          "https://brickschema.org/schema/Brick#hasPoint": 11,
+          "https://brickschema.org/schema/Brick#hasUnits": 1,
+          "https://brickschema.org/schema/Brick#isFedBy": 1,
+          "https://brickschema.org/schema/Brick#value": 1,
+          "https://brickschema.org/schema/Brick/ref#hasExternalReference": 10,
+          "https://brickschema.org/schema/Brick/ref#hasTimeseriesId": 10
+        },
+        "explicit_relation_pairs": 11,
+        "eligible_pairs": 8,
+        "exclusions": {
+          "outside_named_subclass_fragment": 3
+        },
+        "selected_pairs": 8,
+        "omitted_by_smoke_cap": 0,
+        "retained_iri_nodes": 10,
+        "multi_typed_selected_nodes": 1,
+        "type_projection": "Lexicographically first supported type in kind; all original types retained as source_types provenance.",
+        "unmapped": [
+          "Other RDF predicates",
+          "blank nodes/literal values/external references",
+          "OWL equivalence/restrictions/import reasoning",
+          "SHACL",
+          "units/timeseries/actuation"
+        ]
+      },
+      "queries": [
+        {
+          "id": "equipment-count",
+          "sample_id": "brick-v1-bldg3-equipment-count",
+          "expression": "equipments.count()",
+          "oracle_sql": "SELECT COUNT(*) FROM equipment",
+          "parameters": [],
+          "comparison": "scalar"
+        },
+        {
+          "id": "point-count",
+          "sample_id": "brick-v1-bldg3-point-count",
+          "expression": "points.count()",
+          "oracle_sql": "SELECT COUNT(*) FROM point",
+          "parameters": [],
+          "comparison": "scalar"
+        },
+        {
+          "id": "point-kind-filter",
+          "sample_id": "brick-v1-bldg3-point-kind-filter",
+          "expression": "points.filter(p -> p.kind == \"https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor\").count()",
+          "oracle_sql": "SELECT COUNT(*) FROM point WHERE kind = ?",
+          "parameters": [
+            "https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor"
+          ],
+          "comparison": "scalar"
+        },
+        {
+          "id": "point-projection",
+          "sample_id": "brick-v1-bldg3-point-projection",
+          "expression": "points.map(p -> p.iri).to_list()",
+          "oracle_sql": "SELECT iri FROM point",
+          "parameters": [],
+          "comparison": "bag"
+        },
+        {
+          "id": "forward-navigation",
+          "sample_id": "brick-v1-bldg3-forward-navigation",
+          "expression": "points.map(p -> p.equipment().iri).to_list()",
+          "oracle_sql": "SELECT e.iri FROM point p JOIN equipment e ON p.equipment_id=e.id",
+          "parameters": [],
+          "comparison": "bag"
+        },
+        {
+          "id": "reverse-navigation-count",
+          "sample_id": "brick-v1-bldg3-reverse-navigation-count",
+          "expression": "equipments.map(e -> e.points().count()).sum(x -> x)",
+          "oracle_sql": "SELECT SUM(n) FROM (SELECT e.id, COUNT(p.id) AS n FROM equipment e LEFT JOIN point p ON e.id=p.equipment_id GROUP BY e.id)",
+          "parameters": [],
+          "comparison": "scalar"
+        },
+        {
+          "id": "ordered-window",
+          "sample_id": "brick-v1-bldg3-ordered-window",
+          "expression": "points.order_by(p -> p.iri).skip(1).take(3).map(p -> p.iri).to_list()",
+          "oracle_sql": "SELECT iri FROM point ORDER BY iri LIMIT 3 OFFSET 1",
+          "parameters": [],
+          "comparison": "sequence"
+        },
+        {
+          "id": "empty-filter",
+          "sample_id": "brick-v1-bldg3-empty-filter",
+          "expression": "points.filter(p -> p.id < 0).count()",
+          "oracle_sql": "SELECT COUNT(*) FROM point WHERE id < 0",
+          "parameters": [],
+          "comparison": "scalar"
+        }
+      ]
+    }
+  ]
+}

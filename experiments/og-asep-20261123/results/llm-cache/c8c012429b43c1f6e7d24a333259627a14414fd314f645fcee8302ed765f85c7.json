@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c8c012429b43c1f6e7d24a333259627a14414fd314f645fcee8302ed765f85c7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 12522,
+  "input_tokens" : 649,
+  "output_tokens" : 469,
+  "timestamp_utc" : "2026-11-24T08:33:04.937079Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Drexel Heights\\\") || d.title.contains(\\\"Arizona\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Drexel Heights\\\") && c.content.contains(\\\"Pima County\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"wettest\\\") && c.content.contains(\\\"Arizona\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

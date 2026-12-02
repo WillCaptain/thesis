@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "89934081a052444d6bb556e67b878b362389765dab966e03e7ecb6fa7e274f1b",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 5436,
+  "input_tokens" : 13130,
+  "output_tokens" : 115,
+  "timestamp_utc" : "2026-11-24T08:14:34.030964Z",
+  "text" : "Legacy uses c.pack(), but the updated schema has the BatteryCell edge named parent_pack(). Everything else (cell_index_in_pack, pack_sn) still exists.\n\nbatteryCells.filter(c -> c.cell_index_in_pack <= 5).map(c -> c.parent_pack().pack_sn).to_list()"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4a03ee5ddd25f551a1928b7b49a2b1319553f74e85eb49510d65928634e5539f",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 41717,
+  "input_tokens" : 1376,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:31:37.574501Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:00710\\\" || c.document().doc_key == \\\"doc:01088\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Sylvester\\\") && (c.content.contains(\\\"Old French\\\") || c.content.contains(\\\"Vulgar Latin\\\") || c.content.contains(\\\"Medieval Latin\\\") || c.content.contains(\\\"Carolingian\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Latin\\\") && (c.content.contains(\\\"Charlem"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "7e1c2463a9be198c6f0511ac03e9dd9aa6927fbd7fdd72030aed87a2bdee8724",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5553,
+  "input_tokens" : 82,
+  "output_tokens" : 252,
+  "timestamp_utc" : "2026-11-24T11:21:10.780448Z",
+  "text" : "packAlarmRecords.count()"
+}

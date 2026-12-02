@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "6ed2abaa0aba032729680b7a625f6bd633bcc5e4164678ef65ec11c3c759dfa4",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8098,
+  "input_tokens" : 1755,
+  "output_tokens" : 513,
+  "timestamp_utc" : "2026-11-24T08:34:10.021316Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:03764\"],\"answer\":\"Not determined: the retrieved passages establish only that WIRR (90.9 FM) is licensed to Virginia, Minnesota, and is owned by Minnesota Public Radio, which places the station in Minnesota. No passage gives Richmond's region or any winter daytime temperature figure, so the average cannot be verified from this evidence.\"}"
+}

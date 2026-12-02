@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b26218a2ef596f8a7b804bc8226bdbacc7734e759b1a95e5e88fc42a20e292d0",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6835,
+  "input_tokens" : 150,
+  "output_tokens" : 88,
+  "timestamp_utc" : "2026-11-24T10:48:30.820724Z",
+  "text" : "workOrders.filter(w -> w.coatingRecords().any(c -> c.polarity == \"CATHODE\") && w.slurryMixingRecords().any(s -> s.solid_content_pct > 60.0)).sum(w -> w.planned_qty)"
+}

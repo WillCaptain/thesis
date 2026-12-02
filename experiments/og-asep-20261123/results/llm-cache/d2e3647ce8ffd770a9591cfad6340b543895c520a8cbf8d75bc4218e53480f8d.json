@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d2e3647ce8ffd770a9591cfad6340b543895c520a8cbf8d75bc4218e53480f8d",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6394,
+  "input_tokens" : 408,
+  "output_tokens" : 268,
+  "timestamp_utc" : "2026-11-24T10:50:24.824536Z",
+  "text" : "SELECT DISTINCT f.factory_code\nFROM stackingprocessrecord s\nJOIN slittingnotchingrecord sn ON s.cathode_notched_id = sn.id\nJOIN calenderingrecord c ON sn.calendered_roll_id = c.id\nJOIN coatingrecord co ON c.coating_roll_id = co.id\nJOIN slurrymixingrecord sm ON co.slurry_batch_id = sm.id\nJOIN workorder w ON sm.work_order_id = w.id\nJOIN productionline pl ON w.production_line_id = pl.id\nJOIN workshop ws ON pl.workshop_id = ws.id\nJOIN factory f ON ws.factory_id = f.id\nWHERE f.factory_code IS NOT NULL"
+}

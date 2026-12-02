@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d27a65c34e2a71b3aa6948b82ca8b2fda77ba33a6992277356bcac29e5e6eadd",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6379,
+  "input_tokens" : 138,
+  "output_tokens" : 57,
+  "timestamp_utc" : "2026-11-24T10:50:07.006956Z",
+  "text" : "stackingProcessRecords.map(s -> s.cathode_notched().calendered_roll().coating_roll().work_order().work_order_no).distinct().to_list()"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4596de3e7585ec5f40ca228116132a9f8384c888c571e10183f528e1ccbec039",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 80,
+  "latency_ms" : 4793,
+  "input_tokens" : 621,
+  "output_tokens" : 54,
+  "timestamp_utc" : "2026-11-24T08:28:44.507957Z",
+  "text" : "Waseca County"
+}

@@ -1,0 +1,6 @@
+{
+  "artifacts" : [ "e5a-battery-scale.jsonl", "e5b-vector-pgvector-verify.jsonl", "e5c-routine-and-dualmode-pareto.jsonl", "summary.json" ],
+  "track" : "E5-RQ5",
+  "run_utc" : "2026-11-23T23:08:52.720485Z",
+  "pg_version" : "PostgreSQL 16.13 + pgvector 0.8.0 (127.0.0.1:5432 disposable)"
+}

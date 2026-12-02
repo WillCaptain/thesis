@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2ae984f9ef2a290e518a5f917f1f811d95abc2ecc9f6c8dfc62eaff0b549c94e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10873,
+  "input_tokens" : 1267,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:33:58.450973Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Myanmar\\\")).take(8).map(d -> [d.doc_key, d.title,"
+}

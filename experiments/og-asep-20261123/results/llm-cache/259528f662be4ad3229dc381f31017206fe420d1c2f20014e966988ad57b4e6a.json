@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "259528f662be4ad3229dc381f31017206fe420d1c2f20014e966988ad57b4e6a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4700,
+  "input_tokens" : 80,
+  "output_tokens" : 96,
+  "timestamp_utc" : "2026-11-24T11:21:11.541514Z",
+  "text" : "chargeEventRecords.count()"
+}

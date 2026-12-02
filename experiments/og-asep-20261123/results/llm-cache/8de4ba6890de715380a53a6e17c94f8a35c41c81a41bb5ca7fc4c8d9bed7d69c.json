@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "8de4ba6890de715380a53a6e17c94f8a35c41c81a41bb5ca7fc4c8d9bed7d69c",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3855,
+  "input_tokens" : 77,
+  "output_tokens" : 63,
+  "timestamp_utc" : "2026-11-24T07:19:06.739868Z",
+  "text" : "SELECT COUNT(*) FROM formationagingrecord f JOIN equipment e ON f.equipment_id = e.id WHERE e.health_status = 'RELEASED'"
+}

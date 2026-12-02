@@ -1,0 +1,37 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< org.example:aipp-protocol-spring >------------------
+[INFO] Building AIPP Protocol — Spring Boot host attach 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ aipp-protocol-spring ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ aipp-protocol-spring ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ aipp-protocol-spring ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug target 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ aipp-protocol-spring ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ aipp-protocol-spring ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ aipp-protocol-spring ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ aipp-protocol-spring ---
+[INFO] Building jar: /private/tmp/thesis-f01-workspace-20261006/shared/aipp-protocol-spring/target/aipp-protocol-spring-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ aipp-protocol-spring ---
+[INFO] Installing /private/tmp/thesis-f01-workspace-20261006/shared/aipp-protocol-spring/pom.xml to /tmp/thesis-f01-workspace-20261006/m2/org/example/aipp-protocol-spring/1.0-SNAPSHOT/aipp-protocol-spring-1.0-SNAPSHOT.pom
+[INFO] Installing /private/tmp/thesis-f01-workspace-20261006/shared/aipp-protocol-spring/target/aipp-protocol-spring-1.0-SNAPSHOT.jar to /tmp/thesis-f01-workspace-20261006/m2/org/example/aipp-protocol-spring/1.0-SNAPSHOT/aipp-protocol-spring-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.291 s
+[INFO] Finished at: 2026-10-06T08:43:01+08:00
+[INFO] ------------------------------------------------------------------------

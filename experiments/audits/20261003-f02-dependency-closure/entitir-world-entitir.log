@@ -1,0 +1,170 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< org.example:world-entitir >----------------------
+[INFO] Building world.entitir — AI-Native Application (OntologyWorld Designer) 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ world-entitir ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ world-entitir ---
+[INFO] Copying 30 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ world-entitir ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 113 source files with javac [debug target 21] to target/classes
+[INFO] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WorldSessionStore.java: Some input files use or override a deprecated API.
+[INFO] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WorldSessionStore.java: Recompile with -Xlint:deprecation for details.
+[INFO] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/PublishedDecisionActivationBridge.java: Some input files use unchecked or unsafe operations.
+[INFO] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/PublishedDecisionActivationBridge.java: Recompile with -Xlint:unchecked for details.
+[INFO] -------------------------------------------------------------
+[WARNING] COMPILATION WARNING : 
+[INFO] -------------------------------------------------------------
+[WARNING] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/CompletionsController.java:[2288,28] deprecated item is not annotated with @Deprecated
+[WARNING] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/DecisionDraftSync.java:[58,32] deprecated item is not annotated with @Deprecated
+[WARNING] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WidgetsController.java:[230,31] deprecated item is not annotated with @Deprecated
+[INFO] 3 warnings 
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[11,43] cannot find symbol
+  symbol:   class EvalPresentation
+  location: package org.twelve.entitir.application.data
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[13,43] cannot find symbol
+  symbol:   class RuntimeEvaluate
+  location: package org.twelve.entitir.application.data
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[162,60] cannot find symbol
+  symbol:   class WorldVersionService
+  location: package org.twelve.entitir.application.world
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WorldEntitirApplication.java:[37,44] cannot find symbol
+  symbol:   class WorldVersionService
+  location: package org.twelve.entitir.application.world
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WorldEntitirApplication.java:[85,5] cannot find symbol
+  symbol:   class WorldVersionService
+  location: class org.twelve.entitir.worldapp.WorldEntitirApplication
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/EntitirServiceGateway.java:[202,22] cannot find symbol
+  symbol:   method listVersions(java.lang.String)
+  location: variable client of type org.twelve.entitir.client.EntitirServiceClient
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/EntitirServiceGateway.java:[209,22] cannot find symbol
+  symbol:   method snapshotVersion(java.lang.String,java.lang.String)
+  location: variable client of type org.twelve.entitir.client.EntitirServiceClient
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/EntitirServiceGateway.java:[215,33] cannot find symbol
+  symbol:   method revertVersion(java.lang.String,int)
+  location: variable client of type org.twelve.entitir.client.EntitirServiceClient
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/EntitirServiceGateway.java:[223,22] cannot find symbol
+  symbol:   method markVersionWentLive(java.lang.String,int)
+  location: variable client of type org.twelve.entitir.client.EntitirServiceClient
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/EntitirServiceGateway.java:[233,22] no suitable method found for eval(java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+    method org.twelve.entitir.client.EntitirServiceClient.eval(java.lang.String,java.lang.String) is not applicable
+      (actual and formal argument lists differ in length)
+    method org.twelve.entitir.client.EntitirServiceClient.eval(java.lang.String,java.lang.String,java.lang.String) is not applicable
+      (actual and formal argument lists differ in length)
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4987,28] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4987,60] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4988,44] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4990,27] cannot find symbol
+  symbol:   variable RuntimeEvaluate
+  location: class org.twelve.entitir.worldapp.ToolsController
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4991,28] cannot find symbol
+  symbol:   variable RuntimeEvaluate
+  location: class org.twelve.entitir.worldapp.ToolsController
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4992,37] cannot find symbol
+  symbol:   variable RuntimeEvaluate
+  location: class org.twelve.entitir.worldapp.ToolsController
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4993,50] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4994,50] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4998,44] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[5011,59] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[5010,32] cannot find symbol
+  symbol:   variable RuntimeEvaluate
+  location: class org.twelve.entitir.worldapp.ToolsController
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[5085,23] cannot find symbol
+  symbol:   variable EvalPresentation
+  location: class org.twelve.entitir.worldapp.ToolsController
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[5087,64] cannot find symbol
+  symbol:   variable EvalPresentation
+  location: class org.twelve.entitir.worldapp.ToolsController
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/RemoteDiscardingPersistence.java:[82,9] method does not override or implement a method from a supertype
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/RemoteDiscardingPersistence.java:[83,9] method does not override or implement a method from a supertype
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WorldEntitirApplication.java:[86,20] cannot find symbol
+  symbol:   class WorldVersionService
+  location: class org.twelve.entitir.worldapp.WorldEntitirApplication
+[INFO] 26 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.648 s
+[INFO] Finished at: 2026-10-03T15:13:21+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project world-entitir: Compilation failure: Compilation failure: 
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[11,43] cannot find symbol
+[ERROR]   symbol:   class EvalPresentation
+[ERROR]   location: package org.twelve.entitir.application.data
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[13,43] cannot find symbol
+[ERROR]   symbol:   class RuntimeEvaluate
+[ERROR]   location: package org.twelve.entitir.application.data
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[162,60] cannot find symbol
+[ERROR]   symbol:   class WorldVersionService
+[ERROR]   location: package org.twelve.entitir.application.world
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WorldEntitirApplication.java:[37,44] cannot find symbol
+[ERROR]   symbol:   class WorldVersionService
+[ERROR]   location: package org.twelve.entitir.application.world
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WorldEntitirApplication.java:[85,5] cannot find symbol
+[ERROR]   symbol:   class WorldVersionService
+[ERROR]   location: class org.twelve.entitir.worldapp.WorldEntitirApplication
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/EntitirServiceGateway.java:[202,22] cannot find symbol
+[ERROR]   symbol:   method listVersions(java.lang.String)
+[ERROR]   location: variable client of type org.twelve.entitir.client.EntitirServiceClient
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/EntitirServiceGateway.java:[209,22] cannot find symbol
+[ERROR]   symbol:   method snapshotVersion(java.lang.String,java.lang.String)
+[ERROR]   location: variable client of type org.twelve.entitir.client.EntitirServiceClient
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/EntitirServiceGateway.java:[215,33] cannot find symbol
+[ERROR]   symbol:   method revertVersion(java.lang.String,int)
+[ERROR]   location: variable client of type org.twelve.entitir.client.EntitirServiceClient
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/EntitirServiceGateway.java:[223,22] cannot find symbol
+[ERROR]   symbol:   method markVersionWentLive(java.lang.String,int)
+[ERROR]   location: variable client of type org.twelve.entitir.client.EntitirServiceClient
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/EntitirServiceGateway.java:[233,22] no suitable method found for eval(java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+[ERROR]     method org.twelve.entitir.client.EntitirServiceClient.eval(java.lang.String,java.lang.String) is not applicable
+[ERROR]       (actual and formal argument lists differ in length)
+[ERROR]     method org.twelve.entitir.client.EntitirServiceClient.eval(java.lang.String,java.lang.String,java.lang.String) is not applicable
+[ERROR]       (actual and formal argument lists differ in length)
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4987,28] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4987,60] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4988,44] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4990,27] cannot find symbol
+[ERROR]   symbol:   variable RuntimeEvaluate
+[ERROR]   location: class org.twelve.entitir.worldapp.ToolsController
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4991,28] cannot find symbol
+[ERROR]   symbol:   variable RuntimeEvaluate
+[ERROR]   location: class org.twelve.entitir.worldapp.ToolsController
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4992,37] cannot find symbol
+[ERROR]   symbol:   variable RuntimeEvaluate
+[ERROR]   location: class org.twelve.entitir.worldapp.ToolsController
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4993,50] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4994,50] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[4998,44] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[5011,59] package RuntimeEvaluate does not exist
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[5010,32] cannot find symbol
+[ERROR]   symbol:   variable RuntimeEvaluate
+[ERROR]   location: class org.twelve.entitir.worldapp.ToolsController
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[5085,23] cannot find symbol
+[ERROR]   symbol:   variable EvalPresentation
+[ERROR]   location: class org.twelve.entitir.worldapp.ToolsController
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java:[5087,64] cannot find symbol
+[ERROR]   symbol:   variable EvalPresentation
+[ERROR]   location: class org.twelve.entitir.worldapp.ToolsController
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/RemoteDiscardingPersistence.java:[82,9] method does not override or implement a method from a supertype
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/RemoteDiscardingPersistence.java:[83,9] method does not override or implement a method from a supertype
+[ERROR] /private/tmp/thesis-f01-workspace-20261003/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WorldEntitirApplication.java:[86,20] cannot find symbol
+[ERROR]   symbol:   class WorldVersionService
+[ERROR]   location: class org.twelve.entitir.worldapp.WorldEntitirApplication
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

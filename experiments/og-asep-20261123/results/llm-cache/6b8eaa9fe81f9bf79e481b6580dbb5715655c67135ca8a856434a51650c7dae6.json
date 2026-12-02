@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "6b8eaa9fe81f9bf79e481b6580dbb5715655c67135ca8a856434a51650c7dae6",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8080,
+  "input_tokens" : 831,
+  "output_tokens" : 376,
+  "timestamp_utc" : "2026-11-24T08:24:33.555033Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Acornsoft\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Starship Command\\\") && c.content.contains(\\\"Acornsoft\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Acorn\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

@@ -1,0 +1,55 @@
+\section{Flowable: a Small Reactive Streams Core}
+\label{sec:flowable}
+
+\subsection{Design goals}
+\label{sec:flow-goals}
+
+Flowable is Outline's default reactive capability: Reactive Streams semantics (demand and cancel) in a \emph{small} operator core, with growth via future-this rather than megacore releases.
+The core includes factories (\texttt{from\_array}, \texttt{just}, \texttt{range}, \ldots), intermediates (\texttt{map}, \texttt{filter}, \texttt{take}, \texttt{flat\_map} with concurrency one), \texttt{subject}, and terminals such as \texttt{to\_list} / pull subscribe.
+Non-goals are deliberate: no public \texttt{Processor} API and no claim of a full Reactor/Rx operator matrix.
+The point of shipping Flowable is not ``we copied Reactive Streams,'' but:
+
+\begin{quote}
+RS semantics in a small core, plus user-grown operators that stay typed on the chain.
+\end{quote}
+
+\subsection{Application growth}
+\label{sec:flow-app}
+
+Listing~\ref{lst:outline-tag} is the canonical application pattern: wrap \texttt{from\_array(xs)} with \texttt{tag}, defined as \texttt{this.map(\ldots)}.
+Because stdlib \texttt{map}/\texttt{filter}/\texttt{take} construct with \texttt{this\{\ldots\}}, \texttt{tag} remains applicable before and after those operators.
+No transformer object is required; no wrap fa\c{c}ade for the core surface is required.
+
+Table~\ref{tab:escape} contrasts the three exits from the motivating example.
+
+\begin{table}[t]
+\centering
+\caption{Escaping the tradeoff for one domain operator (\texttt{tag}).}
+\label{tab:escape}
+\footnotesize
+\begin{tabular}{@{}p{2.1cm}p{3.2cm}p{3.4cm}p{3.0cm}@{}}
+\toprule
+& Path~A \texttt{compose} & Path~B wrap-all & Future-this \\
+\midrule
+Add domain op
+  & transformer / extra \texttt{map}
+  & after full fa\c{c}ade
+  & few lines on factory \\
+After inherited op
+  & base type
+  & subtype if every op wrapped
+  & family retained (CRR) \\
+Checked chain
+  & yes (base API)
+  & yes (if fa\c{c}ade typed)
+  & yes (family API) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{What we verify here}
+\label{sec:flow-verify}
+
+Regression test \texttt{FlowableExtendTest} executes Listing~\ref{lst:outline-tag} and asserts the tagged list result.
+\texttt{FlowableExtendNegativeTest} asserts that an unknown member after \texttt{filter} fails inference---the checked-chain half of the claim.
+Ceremony numbers appear in Section~\ref{sec:eval}.

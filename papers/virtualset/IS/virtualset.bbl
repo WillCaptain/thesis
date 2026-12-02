@@ -1,0 +1,60 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{dli-paper}
+W.~Zhang, Generic constraints projection: Structural type inference for a
+  dynamic ontology language, Tech. rep., Shanghai Jiao Tong University,
+  companion technical report, under submission; provided as supplementary
+  material. arXiv identifier to be added when pinned (2026).
+
+\bibitem{li-bird-2023}
+J.~Li, B.~Hui, G.~Qu, J.~Yang, B.~Li, B.~Li, B.~Wang, B.~Qin, R.~Geng, N.~Huo,
+  X.~Zhou, C.~Ma, G.~Li, K.~C. Chang, F.~Huang, R.~Cheng, Y.~Li, Can {LLM}
+  already serve as a database interface? a {BIg} bench for large-scale database
+  grounded text-to-{SQL}s, in: Advances in Neural Information Processing
+  Systems (NeurIPS), Datasets and Benchmarks Track, 2023.
+
+\bibitem{yu-spider-2018}
+T.~Yu, R.~Zhang, K.~Yang, M.~Yasunaga, D.~Wang, Z.~Li, J.~Ma, I.~Li, Q.~Yao,
+  S.~Roman, Z.~Zhang, D.~Radev, Spider: A large-scale human-labeled dataset for
+  complex and cross-domain semantic parsing and text-to-{SQL} task, in:
+  Proceedings of EMNLP, 2018.
+
+\bibitem{scholak-picard-2021}
+T.~Scholak, N.~Schucher, D.~Bahdanau, {PICARD}: Parsing incrementally for
+  constrained auto-regressive decoding from language models, in: Proceedings of
+  EMNLP, 2021.
+
+\bibitem{pourreza-2023-dinsql}
+M.~Pourreza, D.~Rafiei, {DIN-SQL}: Decomposed in-context learning of
+  text-to-{SQL} with self-correction, in: Advances in Neural Information
+  Processing Systems (NeurIPS), 2023.
+
+\bibitem{gao-dailsql-2024}
+D.~Gao, H.~Wang, Y.~Li, X.~Sun, Y.~Qian, B.~Ding, J.~Zhou, Text-to-{SQL}
+  empowered by large language models: A benchmark evaluation, Proceedings of
+  the VLDB Endowment 17~(5) (2024) 1132--1145.
+
+\bibitem{wang-mac-sql}
+B.~Wang, C.~Ren, J.~Yang, X.~Liang, J.~Bai, L.~Chai, Z.~Yan, Q.-W. Zhang,
+  D.~Yin, X.~Sun, Z.~Li, {MAC-SQL}: A multi-agent collaborative framework for
+  text-to-{SQL}, in: Proceedings of COLING, 2025.
+
+\bibitem{gao-xiyansql-2024}
+Y.~Gao, Y.~Liu, X.~Li, X.~Shi, Y.~Zhu, Y.~Wang, S.~Li, W.~Li, Y.~Hong, Z.~Luo,
+  J.~Gao, L.~Mou, Y.~Li, {XiYan-SQL}: A multi-generator ensemble framework for
+  text-to-{SQL}, arXiv preprint arXiv:2411.08599 (2024).
+
+\bibitem{beurerkellner-2023-lmql}
+L.~Beurer-Kellner, M.~Fischer, M.~Vechev, Prompting is programming: A query
+  language for large language models, in: Proceedings of PLDI, 2023.
+
+\bibitem{willard-2023}
+B.~T. Willard, R.~Louf, Efficient guided generation for large language models,
+  arXiv preprint arXiv:2307.09702 (2023).
+
+\end{thebibliography}

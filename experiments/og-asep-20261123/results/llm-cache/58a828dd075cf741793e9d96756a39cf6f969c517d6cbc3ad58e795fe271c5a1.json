@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "58a828dd075cf741793e9d96756a39cf6f969c517d6cbc3ad58e795fe271c5a1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10181,
+  "input_tokens" : 1867,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:45:11.854688Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Appleton\\\") && c.content.contains(\\\"Swift County\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content"
+}

@@ -1,0 +1,49 @@
+{
+  "captured_at_utc": "2026-10-06T09:09:16.237879+00:00",
+  "layers": [
+    {
+      "layer": "schema",
+      "owner": "draft definitions \u2192 compiled published forest / PublishedMetaSource",
+      "versioned_with": "stagingVersion / productionVersion",
+      "isolated_storage": "not proven"
+    },
+    {
+      "layer": "data",
+      "owner": "EntitirRepository (SQLite or Postgres)",
+      "versioned_with": "table rows; not automatically a release id column",
+      "isolated_storage": "FALSE by default (clone shares repo)"
+    },
+    {
+      "layer": "policy",
+      "owner": "PermissionRegistry on the world instance",
+      "versioned_with": "world instance; cache bypass is R03",
+      "isolated_storage": "instance-level only"
+    },
+    {
+      "layer": "action",
+      "owner": "actionSpecs registered on each clone",
+      "versioned_with": "recipe / world instance",
+      "isolated_storage": "code copy; side effects share repo/handlers"
+    },
+    {
+      "layer": "decision",
+      "owner": "decisionTemplates on each clone",
+      "versioned_with": "recipe / world instance",
+      "isolated_storage": "templates copied; durable drafts in WorldDraftStore"
+    },
+    {
+      "layer": "runtime",
+      "owner": "OntologyWorld staging vs production pointers",
+      "versioned_with": "productionMajorVersion",
+      "isolated_storage": "TRUE for Java objects; FALSE for default repository"
+    },
+    {
+      "layer": "events",
+      "owner": "InMemoryWorldEventBus per clone",
+      "versioned_with": "bus instance",
+      "isolated_storage": "new bus on clone; durable outbox is a different store"
+    }
+  ],
+  "issue_005_closed": false,
+  "live_world_mutations": false
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "70b52911118045e5d51cda99e86c745112bd01b205d08a0c19d6bdd34bbf6c0d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10272,
+  "input_tokens" : 333,
+  "output_tokens" : 547,
+  "timestamp_utc" : "2026-11-24T08:39:53.849016Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:08782\\\" || c.document().doc_key == \\\"doc:08787\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"first home run\\\") && c.content.contains(\\\"Yankee Stadium\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}\n```"
+}

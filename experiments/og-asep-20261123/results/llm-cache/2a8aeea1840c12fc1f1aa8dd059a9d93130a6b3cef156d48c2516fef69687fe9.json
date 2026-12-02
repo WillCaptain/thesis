@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2a8aeea1840c12fc1f1aa8dd059a9d93130a6b3cef156d48c2516fef69687fe9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7689,
+  "input_tokens" : 1149,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:27:04.371050Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Kimberly Buffington (unverified: no supporting chunks were retrieved. The father is played by Dennis Quaid per background knowledge, not the seed doc doc:06462 Alan Bl"
+}

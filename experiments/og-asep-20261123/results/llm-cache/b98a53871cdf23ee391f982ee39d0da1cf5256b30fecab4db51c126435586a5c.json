@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b98a53871cdf23ee391f982ee39d0da1cf5256b30fecab4db51c126435586a5c",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9017,
+  "input_tokens" : 461,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:48:09.494658Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Publishers Clearing House\\\") || d.title.contains(\\\"Sweepstakes\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Clearing House\\\") || c.content.contains(\\\"sweepstakes\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:09685\\\" || d.doc_key == \\\"doc:02758\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l ->"
+}

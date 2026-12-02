@@ -1,0 +1,48 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for org.twelve:gcp:jar:1.0-SNAPSHOT
+[WARNING] 'dependencies.dependency.scope' for org.junit.jupiter:junit-jupiter:jar must be one of [provided, compile, runtime, test, system] but is 'predicate'. @ line 34, column 20
+[WARNING] 'dependencies.dependency.scope' for org.assertj:assertj-core:jar must be one of [provided, compile, runtime, test, system] but is 'predicate'. @ line 46, column 20
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] ---------------------------< org.twelve:gcp >---------------------------
+[INFO] Building gcp 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ gcp ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ gcp ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ gcp ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 500 source files with javac [debug target 21] to target/classes
+[INFO] /private/tmp/thesis-f01-workspace-20261006/gcp/src/main/java/org/twelve/gcp/node/expression/BaseNode.java: Some input files use unchecked or unsafe operations.
+[INFO] /private/tmp/thesis-f01-workspace-20261006/gcp/src/main/java/org/twelve/gcp/node/expression/BaseNode.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ gcp ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ gcp ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ gcp ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ gcp ---
+[INFO] Building jar: /private/tmp/thesis-f01-workspace-20261006/gcp/target/gcp-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ gcp ---
+[INFO] Installing /private/tmp/thesis-f01-workspace-20261006/gcp/pom.xml to /tmp/thesis-f01-workspace-20261006/m2/org/twelve/gcp/1.0-SNAPSHOT/gcp-1.0-SNAPSHOT.pom
+[INFO] Installing /private/tmp/thesis-f01-workspace-20261006/gcp/target/gcp-1.0-SNAPSHOT.jar to /tmp/thesis-f01-workspace-20261006/m2/org/twelve/gcp/1.0-SNAPSHOT/gcp-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.188 s
+[INFO] Finished at: 2026-10-06T08:42:39+08:00
+[INFO] ------------------------------------------------------------------------

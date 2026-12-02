@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3cd4b65767d338eedc4dbe054fb3089349307767acffee4306112c1339d65882",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8149,
+  "input_tokens" : 2647,
+  "output_tokens" : 370,
+  "timestamp_utc" : "2026-11-24T08:46:18.965327Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:00133\",\"p:00119\",\"p:01260\",\"p:07577\"],\"answer\":\"southward\"}"
+}

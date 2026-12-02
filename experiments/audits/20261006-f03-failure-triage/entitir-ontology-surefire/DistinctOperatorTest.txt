@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: DistinctOperatorTest
+-------------------------------------------------------------------------------
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.249 s -- in DistinctOperatorTest

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "08c14489b4b18d703d4bce4c7809a4e42e0618435ccfa193a13b5b8686beae49",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9872,
+  "input_tokens" : 1331,
+  "output_tokens" : 425,
+  "timestamp_utc" : "2026-11-24T08:33:51.928826Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:04633\\\" || c.document().doc_key == \\\"doc:00682\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Timor\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Timor\\\") && c.content.contains(\\\"President\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

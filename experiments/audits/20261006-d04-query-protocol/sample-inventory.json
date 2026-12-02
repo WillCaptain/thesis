@@ -1,0 +1,341 @@
+{
+  "captured_at_utc": "2026-10-06T09:09:16.237879+00:00",
+  "legal_pilot": [
+    {
+      "sample_id": "brick-v1-bldg1-equipment-count",
+      "model": "bldg1",
+      "query_id": "equipment-count",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "equipments.count()",
+      "oracle_sql": "SELECT COUNT(*) FROM equipment",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg1-point-count",
+      "model": "bldg1",
+      "query_id": "point-count",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.count()",
+      "oracle_sql": "SELECT COUNT(*) FROM point",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg1-point-kind-filter",
+      "model": "bldg1",
+      "query_id": "point-kind-filter",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.filter(p -> p.kind == \"https://brickschema.org/schema/Brick#Air_Flow_Sensor\").count()",
+      "oracle_sql": "SELECT COUNT(*) FROM point WHERE kind = ?",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg1-point-projection",
+      "model": "bldg1",
+      "query_id": "point-projection",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.map(p -> p.iri).to_list()",
+      "oracle_sql": "SELECT iri FROM point",
+      "comparison": "bag",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg1-forward-navigation",
+      "model": "bldg1",
+      "query_id": "forward-navigation",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.map(p -> p.equipment().iri).to_list()",
+      "oracle_sql": "SELECT e.iri FROM point p JOIN equipment e ON p.equipment_id=e.id",
+      "comparison": "bag",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg1-reverse-navigation-count",
+      "model": "bldg1",
+      "query_id": "reverse-navigation-count",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "equipments.map(e -> e.points().count()).sum(x -> x)",
+      "oracle_sql": "SELECT SUM(n) FROM (SELECT e.id, COUNT(p.id) AS n FROM equipment e LEFT JOIN point p ON e.id=p.equipment_id GROUP BY e.id)",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg1-ordered-window",
+      "model": "bldg1",
+      "query_id": "ordered-window",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.order_by(p -> p.iri).skip(1).take(3).map(p -> p.iri).to_list()",
+      "oracle_sql": "SELECT iri FROM point ORDER BY iri LIMIT 3 OFFSET 1",
+      "comparison": "sequence",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg1-empty-filter",
+      "model": "bldg1",
+      "query_id": "empty-filter",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.filter(p -> p.id < 0).count()",
+      "oracle_sql": "SELECT COUNT(*) FROM point WHERE id < 0",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg2-equipment-count",
+      "model": "bldg2",
+      "query_id": "equipment-count",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "equipments.count()",
+      "oracle_sql": "SELECT COUNT(*) FROM equipment",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg2-point-count",
+      "model": "bldg2",
+      "query_id": "point-count",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.count()",
+      "oracle_sql": "SELECT COUNT(*) FROM point",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg2-point-kind-filter",
+      "model": "bldg2",
+      "query_id": "point-kind-filter",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.filter(p -> p.kind == \"https://brickschema.org/schema/Brick#Chilled_Water_Flow_Sensor\").count()",
+      "oracle_sql": "SELECT COUNT(*) FROM point WHERE kind = ?",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg2-point-projection",
+      "model": "bldg2",
+      "query_id": "point-projection",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.map(p -> p.iri).to_list()",
+      "oracle_sql": "SELECT iri FROM point",
+      "comparison": "bag",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg2-forward-navigation",
+      "model": "bldg2",
+      "query_id": "forward-navigation",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.map(p -> p.equipment().iri).to_list()",
+      "oracle_sql": "SELECT e.iri FROM point p JOIN equipment e ON p.equipment_id=e.id",
+      "comparison": "bag",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg2-reverse-navigation-count",
+      "model": "bldg2",
+      "query_id": "reverse-navigation-count",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "equipments.map(e -> e.points().count()).sum(x -> x)",
+      "oracle_sql": "SELECT SUM(n) FROM (SELECT e.id, COUNT(p.id) AS n FROM equipment e LEFT JOIN point p ON e.id=p.equipment_id GROUP BY e.id)",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg2-ordered-window",
+      "model": "bldg2",
+      "query_id": "ordered-window",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.order_by(p -> p.iri).skip(1).take(3).map(p -> p.iri).to_list()",
+      "oracle_sql": "SELECT iri FROM point ORDER BY iri LIMIT 3 OFFSET 1",
+      "comparison": "sequence",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg2-empty-filter",
+      "model": "bldg2",
+      "query_id": "empty-filter",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.filter(p -> p.id < 0).count()",
+      "oracle_sql": "SELECT COUNT(*) FROM point WHERE id < 0",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg3-equipment-count",
+      "model": "bldg3",
+      "query_id": "equipment-count",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "equipments.count()",
+      "oracle_sql": "SELECT COUNT(*) FROM equipment",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg3-point-count",
+      "model": "bldg3",
+      "query_id": "point-count",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.count()",
+      "oracle_sql": "SELECT COUNT(*) FROM point",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg3-point-kind-filter",
+      "model": "bldg3",
+      "query_id": "point-kind-filter",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.filter(p -> p.kind == \"https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor\").count()",
+      "oracle_sql": "SELECT COUNT(*) FROM point WHERE kind = ?",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg3-point-projection",
+      "model": "bldg3",
+      "query_id": "point-projection",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.map(p -> p.iri).to_list()",
+      "oracle_sql": "SELECT iri FROM point",
+      "comparison": "bag",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg3-forward-navigation",
+      "model": "bldg3",
+      "query_id": "forward-navigation",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.map(p -> p.equipment().iri).to_list()",
+      "oracle_sql": "SELECT e.iri FROM point p JOIN equipment e ON p.equipment_id=e.id",
+      "comparison": "bag",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg3-reverse-navigation-count",
+      "model": "bldg3",
+      "query_id": "reverse-navigation-count",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "equipments.map(e -> e.points().count()).sum(x -> x)",
+      "oracle_sql": "SELECT SUM(n) FROM (SELECT e.id, COUNT(p.id) AS n FROM equipment e LEFT JOIN point p ON e.id=p.equipment_id GROUP BY e.id)",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg3-ordered-window",
+      "model": "bldg3",
+      "query_id": "ordered-window",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.order_by(p -> p.iri).skip(1).take(3).map(p -> p.iri).to_list()",
+      "oracle_sql": "SELECT iri FROM point ORDER BY iri LIMIT 3 OFFSET 1",
+      "comparison": "sequence",
+      "corpus": "brick-mapped-supported-fragment"
+    },
+    {
+      "sample_id": "brick-v1-bldg3-empty-filter",
+      "model": "bldg3",
+      "query_id": "empty-filter",
+      "legality": "legal",
+      "set": "pilot",
+      "expression": "points.filter(p -> p.id < 0).count()",
+      "oracle_sql": "SELECT COUNT(*) FROM point WHERE id < 0",
+      "comparison": "scalar",
+      "corpus": "brick-mapped-supported-fragment"
+    }
+  ],
+  "illegal_pilot": [
+    {
+      "sample_id": "pilot-illegal-unknown-field",
+      "legality": "illegal",
+      "set": "pilot",
+      "class": "unknown_field",
+      "expression": "points.filter(p -> p.not_a_field == 1).count()",
+      "expected": "reject",
+      "expected_source": "structural token absent from fixture schema; not from Entitir successful eval",
+      "anchor_test": "BrickRq2StructuralIllegalPilotTest.structural_unknown_field_rejects"
+    },
+    {
+      "sample_id": "pilot-illegal-unknown-nav",
+      "legality": "illegal",
+      "set": "pilot",
+      "class": "unknown_navigation",
+      "expression": "points.map(p -> p.equipment().not_a_nav).count()",
+      "expected": "reject",
+      "expected_source": "absent member on equipment receiver",
+      "anchor_test": "structural_unknown_nav_rejects"
+    },
+    {
+      "sample_id": "pilot-illegal-unknown-collection",
+      "legality": "illegal",
+      "set": "pilot",
+      "class": "unknown_collection",
+      "expression": "not_a_collection.count()",
+      "expected": "reject",
+      "expected_source": "unbound collection",
+      "anchor_test": "structural_unknown_collection_rejects"
+    },
+    {
+      "sample_id": "pilot-illegal-unknown-set-method",
+      "legality": "illegal",
+      "set": "pilot",
+      "class": "unknown_set_method",
+      "expression": "points.not_a_method()",
+      "expected": "reject",
+      "expected_source": "absent VirtualSet method",
+      "anchor_test": "structural_unknown_set_method_rejects"
+    },
+    {
+      "sample_id": "pilot-illegal-unknown-equipment-field",
+      "legality": "illegal",
+      "set": "pilot",
+      "class": "unknown_field",
+      "expression": "equipments.filter(e -> e.not_a_attr == 1).count()",
+      "expected": "reject",
+      "expected_source": "absent equipment field",
+      "anchor_test": "structural_unknown_equipment_field_rejects"
+    }
+  ],
+  "counts": {
+    "legal_pilot": 24,
+    "illegal_pilot": 5,
+    "legal_formal": "not frozen (after Q03)",
+    "illegal_formal": "not frozen; rule = one minimal token/receiver mutation per legal formal sample",
+    "lubm_in_denominator": false,
+    "watdiv_in_denominator": false
+  },
+  "composition_in_legal_pilot": {
+    "count": true,
+    "filter": true,
+    "map_project": true,
+    "forward_nav": true,
+    "reverse_nav": true,
+    "order_limit_offset": true,
+    "empty_filter": true,
+    "union_intersect_except": false,
+    "group_by": false,
+    "exists": false
+  }
+}

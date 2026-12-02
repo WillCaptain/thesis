@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg1-point-count",
+  "mode" : "normal",
+  "result" : 32,
+  "state" : "ok",
+  "eval_ns" : 1206861542,
+  "lowering_capture" : [ "SELECT COUNT(*) FROM (SELECT id FROM point)" ],
+  "completed_repository_reads" : [ {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d4d15d08427d16d65c9ac7cf0e2ad7e947167c3b92128f639b4eb80b74d26d56",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3242,
+  "input_tokens" : 77,
+  "output_tokens" : 63,
+  "timestamp_utc" : "2026-11-24T07:20:25.118298Z",
+  "text" : "SELECT COUNT(*) FROM formationagingrecord f JOIN equipment e ON f.equipment_id = e.id WHERE e.health_status = 'RELEASED'"
+}

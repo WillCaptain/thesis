@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "22c59ffbb4eacdf460f05b321821b7195b32d807c1b6463b6b3576c82cd6f723",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 7239,
+  "input_tokens" : 187,
+  "output_tokens" : 400,
+  "timestamp_utc" : "2026-11-24T10:53:17.648930Z",
+  "text" : ""
+}

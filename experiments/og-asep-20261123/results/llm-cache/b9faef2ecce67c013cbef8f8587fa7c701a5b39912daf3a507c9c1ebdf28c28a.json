@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b9faef2ecce67c013cbef8f8587fa7c701a5b39912daf3a507c9c1ebdf28c28a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7216,
+  "input_tokens" : 295,
+  "output_tokens" : 347,
+  "timestamp_utc" : "2026-11-24T08:39:04.609543Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Erwin Speckler\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Erwin Speckler\\\") && c.content.contains(\\\"died\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Irish Channel\\\") && c.content.contains(\\\"lowered\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4fa4527a662dec0f2637276771e70fa7aa2bb8e718d5f6a6b60e6d202942e142",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10323,
+  "input_tokens" : 314,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:34:50.840311Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Phoe Pyonn Cho\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Ph"
+}

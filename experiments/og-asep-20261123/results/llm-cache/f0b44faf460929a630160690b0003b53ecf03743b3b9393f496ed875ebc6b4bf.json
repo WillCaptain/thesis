@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f0b44faf460929a630160690b0003b53ecf03743b3b9393f496ed875ebc6b4bf",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 2674,
+  "input_tokens" : 15645,
+  "output_tokens" : 41,
+  "timestamp_utc" : "2026-11-24T10:55:15.495115Z",
+  "text" : "coatingRecords.map(c -> c.slurry_batch().work_order().work_order_no).distinct().to_list()"
+}

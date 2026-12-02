@@ -1,0 +1,37 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< org.example:db-ops >-------------------------
+[INFO] Building db-ops ? atomic operations + sql logs 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ db-ops ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ db-ops ---
+[INFO] skip non existing resourceDirectory /private/tmp/thesis-readiness-20260914/shared/db-ops/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ db-ops ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 5 source files with javac [debug target 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ db-ops ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ db-ops ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ db-ops ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ db-ops ---
+[INFO] Building jar: /private/tmp/thesis-readiness-20260914/shared/db-ops/target/db-ops-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ db-ops ---
+[INFO] Installing /private/tmp/thesis-readiness-20260914/shared/db-ops/pom.xml to /tmp/thesis-readiness-20260914/m2/org/example/db-ops/1.0-SNAPSHOT/db-ops-1.0-SNAPSHOT.pom
+[INFO] Installing /private/tmp/thesis-readiness-20260914/shared/db-ops/target/db-ops-1.0-SNAPSHOT.jar to /tmp/thesis-readiness-20260914/m2/org/example/db-ops/1.0-SNAPSHOT/db-ops-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.868 s
+[INFO] Finished at: 2026-09-14T10:32:46+08:00
+[INFO] ------------------------------------------------------------------------

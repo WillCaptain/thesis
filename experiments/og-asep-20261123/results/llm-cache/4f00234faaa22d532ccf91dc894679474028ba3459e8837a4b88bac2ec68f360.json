@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4f00234faaa22d532ccf91dc894679474028ba3459e8837a4b88bac2ec68f360",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8104,
+  "input_tokens" : 1698,
+  "output_tokens" : 262,
+  "timestamp_utc" : "2026-11-24T08:24:13.548830Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:00968\",\"p:00969\"],\"answer\":\"Keturah\"}"
+}

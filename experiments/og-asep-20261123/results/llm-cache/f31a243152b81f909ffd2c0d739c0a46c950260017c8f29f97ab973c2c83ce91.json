@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f31a243152b81f909ffd2c0d739c0a46c950260017c8f29f97ab973c2c83ce91",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 80,
+  "latency_ms" : 7145,
+  "input_tokens" : 1056,
+  "output_tokens" : 50,
+  "timestamp_utc" : "2026-11-24T08:27:39.583708Z",
+  "text" : "James Meredith"
+}

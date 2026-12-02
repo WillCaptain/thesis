@@ -1,0 +1,87 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyperFirstAtBeginDocument{\AtBeginDocument}
+\HyperFirstAtBeginDocument{\ifx\hyper@anchor\@undefined
+\global\let\oldcontentsline\contentsline
+\gdef\contentsline#1#2#3#4{\oldcontentsline{#1}{#2}{#3}}
+\global\let\oldnewlabel\newlabel
+\gdef\newlabel#1#2{\newlabelxx{#1}#2}
+\gdef\newlabelxx#1#2#3#4#5#6{\oldnewlabel{#1}{{#2}{#3}}}
+\AtEndDocument{\ifx\hyper@anchor\@undefined
+\let\contentsline\oldcontentsline
+\let\newlabel\oldnewlabel
+\fi}
+\fi}
+\global\let\hyper@last\relax 
+\gdef\HyperFirstAtBeginDocument#1{#1}
+\providecommand*\HyPL@Entry[1]{}
+\emailauthor{will.zhang@sjtu.edu.cn}{Will Zhang\corref {cor1}}
+\Newlabel{cor1}{1}
+\HyPL@Entry{0<</S/D>>}
+\Newlabel{sjtu}{a}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{2}{section.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces The two failure modes. Read errors can be detected after execution by comparing answers; write errors must be prevented before execution because the effect itself is the damage.}}{2}{figure.1}\protected@file@percent }
+\newlabel{fig:1}{{1}{2}{The two failure modes. Read errors can be detected after execution by comparing answers; write errors must be prevented before execution because the effect itself is the damage}{figure.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Motivating Example}{4}{section.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces VirtualSet ontology-world architecture. A shared System Outline and live World Outline are type authority; Global and World Recipes are non-authoritative guidance. The LLM emits one L4 expression that L3 GCP checks against the World Outline. Type-clean reads use SQL where translatable or bounded stream interpretation otherwise; actions use the same stream substrate inside the simulated world and reach external systems only through an event-gated approval boundary.}}{5}{figure.2}\protected@file@percent }
+\newlabel{fig:2}{{2}{5}{VirtualSet ontology-world architecture. A shared System Outline and live World Outline are type authority; Global and World Recipes are non-authoritative guidance. The LLM emits one L4 expression that L3 GCP checks against the World Outline. Type-clean reads use SQL where translatable or bounded stream interpretation otherwise; actions use the same stream substrate inside the simulated world and reach external systems only through an event-gated approval boundary}{figure.2}{}}
+\citation{dli-paper}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Substrate and Abstraction}{7}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4}Dual-Mode Execution}{8}{section.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Dual-mode execution. GCP2SQL is the economical path for translatable read chains; GCP2Stream is the bounded interpreter for the complex read tail and for action bodies. The parity oracle empirically pins the two read implementations over the exercised operator-composition space.}}{9}{figure.3}\protected@file@percent }
+\newlabel{fig:7}{{3}{9}{Dual-mode execution. GCP2SQL is the economical path for translatable read chains; GCP2Stream is the bounded interpreter for the complex read tail and for action bodies. The parity oracle empirically pins the two read implementations over the exercised operator-composition space}{figure.3}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Generation and Repair Loop}{10}{section.5}\protected@file@percent }
+\citation{li-bird-2023}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces The shipped LLM-facing generation loop. The control flow is deliberately simple: the substrate supplies the guard, bounded repair handles type failures, and lazy voting is used only when the first result is suspicious. The measured repair counts are from the deepseek-chat machinery audit on the 1,072-question evaluation split.}}{11}{figure.4}\protected@file@percent }
+\newlabel{fig:8}{{4}{11}{The shipped LLM-facing generation loop. The control flow is deliberately simple: the substrate supplies the guard, bounded repair handles type failures, and lazy voting is used only when the first result is suspicious. The measured repair counts are from the deepseek-chat machinery audit on the 1,072-question evaluation split}{figure.4}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6}Evaluation Design}{11}{section.6}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Evaluation protocol. Configuration is frozen on the 462-question development slice; all BIRD claims are measured on the 1,072-question evaluation split with model, evidence, value dictionary, grading, timeout, and zero-shot condition held constant.}}{12}{figure.5}\protected@file@percent }
+\newlabel{fig:10}{{5}{12}{Evaluation protocol. Configuration is frozen on the 462-question development slice; all BIRD claims are measured on the 1,072-question evaluation split with model, evidence, value dictionary, grading, timeout, and zero-shot condition held constant}{figure.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7}Results}{13}{section.7}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Per-database BIRD STRICT margins for the deepseek-reasoner glossary-on comparison. The SQL arm receives the official BIRD glossary rendered as compact SQL-native table/column descriptions and uses SQL-side repair/voting. The aggregate margin is +43 questions (+4.0 points). Bar length is proportional to percentage-point margin.}}{14}{figure.6}\protected@file@percent }
+\newlabel{fig:11a}{{6}{14}{Per-database BIRD STRICT margins for the deepseek-reasoner glossary-on comparison. The SQL arm receives the official BIRD glossary rendered as compact SQL-native table/column descriptions and uses SQL-side repair/voting. The aggregate margin is +43 questions (+4.0 points). Bar length is proportional to percentage-point margin}{figure.6}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces BIRD evaluation split, deepseek-reasoner, STRICT execution accuracy. The SQL arm receives the official BIRD glossary source and SQL-side repair/voting.}}{14}{table.1}\protected@file@percent }
+\newlabel{tab:bird-main}{{1}{14}{BIRD evaluation split, deepseek-reasoner, STRICT execution accuracy. The SQL arm receives the official BIRD glossary source and SQL-side repair/voting}{table.1}{}}
+\citation{yu-spider-2018}
+\@writefile{toc}{\contentsline {section}{\numberline {8}Guarded Decisions and Deployment}{15}{section.8}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces The guarded write chain. Action bodies use the same type-checked expression language as reads, execute first in the simulated world through the stream runtime, and reach external systems only through an event-gated listener.}}{15}{figure.7}\protected@file@percent }
+\newlabel{fig:9}{{7}{15}{The guarded write chain. Action bodies use the same type-checked expression language as reads, execute first in the simulated world through the stream runtime, and reach external systems only through an event-gated listener}{figure.7}{}}
+\citation{scholak-picard-2021,pourreza-2023-dinsql,gao-dailsql-2024,wang-mac-sql,gao-xiyansql-2024}
+\citation{beurerkellner-2023-lmql,willard-2023}
+\@writefile{toc}{\contentsline {section}{\numberline {9}Related Work}{16}{section.9}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {10}Limitations}{17}{section.10}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {11}Conclusion}{17}{section.11}\protected@file@percent }
+\bibstyle{elsarticle-num}
+\bibdata{refs}
+\bibcite{dli-paper}{{1}{}{{}}{{}}}
+\bibcite{li-bird-2023}{{2}{}{{}}{{}}}
+\bibcite{yu-spider-2018}{{3}{}{{}}{{}}}
+\bibcite{scholak-picard-2021}{{4}{}{{}}{{}}}
+\bibcite{pourreza-2023-dinsql}{{5}{}{{}}{{}}}
+\bibcite{gao-dailsql-2024}{{6}{}{{}}{{}}}
+\bibcite{wang-mac-sql}{{7}{}{{}}{{}}}
+\bibcite{gao-xiyansql-2024}{{8}{}{{}}{{}}}
+\bibcite{beurerkellner-2023-lmql}{{9}{}{{}}{{}}}
+\bibcite{willard-2023}{{10}{}{{}}{{}}}
+\@writefile{toc}{\let\numberline\tmptocnumberline}
+\@writefile{toc}{\contentsline {section}{\numberline {Appendix \nobreakspace  {}A}Appendix: Supplementary Figures}{20}{appendix.A}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {Appendix \nobreakspace  {}A.1}GCP Projection}{20}{subsection.A.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {A.8}{\ignorespaces GCP constraint projection. Four dimensions populate a stable definition-time Genericable template; a fresh projection session checks the actual receiver against a copied template without rewriting the definition, and rejects accesses outside the receiver closure.}}{20}{figure.8}\protected@file@percent }
+\newlabel{fig:3}{{A.8}{20}{GCP constraint projection. Four dimensions populate a stable definition-time Genericable template; a fresh projection session checks the actual receiver against a copied template without rewriting the definition, and rejects accesses outside the receiver closure}{figure.8}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {A.9}{\ignorespaces Future \texttt  {this}. A generic stream operator that returns the base type erases the entity dimension; future \texttt  {this} preserves the receiver's concrete VirtualSet type across the chain.}}{21}{figure.9}\protected@file@percent }
+\newlabel{fig:4}{{A.9}{21}{Future \texttt {this}. A generic stream operator that returns the base type erases the entity dimension; future \texttt {this} preserves the receiver's concrete VirtualSet type across the chain}{figure.9}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {A.10}{\ignorespaces Generation-and-repair trace. Token-anchored GCP errors expose the missing symbol and the receiver closure, allowing the LLM to repair the expression before any database execution.}}{21}{figure.10}\protected@file@percent }
+\newlabel{fig:5}{{A.10}{21}{Generation-and-repair trace. Token-anchored GCP errors expose the missing symbol and the receiver closure, allowing the LLM to repair the expression before any database execution}{figure.10}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {A.11}{\ignorespaces Lazy VirtualSet execution. Non-terminal chain operators extend a symbolic \texttt  {QuerySpec}; a terminal operator commits the accumulated chain to one SQL statement when the chain remains translatable.}}{21}{figure.11}\protected@file@percent }
+\newlabel{fig:6}{{A.11}{21}{Lazy VirtualSet execution. Non-terminal chain operators extend a symbolic \texttt {QuerySpec}; a terminal operator commits the accumulated chain to one SQL statement when the chain remains translatable}{figure.11}{}}
+\providecommand\NAT@force@numbers{}\NAT@force@numbers
+\@writefile{toc}{\contentsline {subsection}{\numberline {Appendix \nobreakspace  {}A.2}Future \texttt  {this}}{22}{subsection.A.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {Appendix \nobreakspace  {}A.3}Motivating Repair Trace}{22}{subsection.A.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {Appendix \nobreakspace  {}A.4}Lazy VirtualSet Execution}{22}{subsection.A.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {Appendix \nobreakspace  {}A.5}Repair Load and Baseline Symmetry}{22}{subsection.A.5}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {A.12}{\ignorespaces Repair load and baseline-asymmetry decomposition for the deepseek-chat machinery audit. Most questions are type-clean on the first generation; the paired advantage lives in the clean-first-shot subset, while repair/voting keeps rejected expressions from becoming forfeits.}}{22}{figure.12}\protected@file@percent }
+\newlabel{fig:11b}{{A.12}{22}{Repair load and baseline-asymmetry decomposition for the deepseek-chat machinery audit. Most questions are type-clean on the first generation; the paired advantage lives in the clean-first-shot subset, while repair/voting keeps rejected expressions from becoming forfeits}{figure.12}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {Appendix \nobreakspace  {}A.6}Model Checkpoint Replication}{22}{subsection.A.6}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {A.13}{\ignorespaces Per-database margin replication across construct models for the original plain-SQL reference comparison. The corrected glossary-on SQL audit is reported separately in Fig.\nobreakspace  {}\ref  {fig:11a}. Bar length is proportional to percentage-point margin.}}{22}{figure.13}\protected@file@percent }
+\newlabel{fig:11c}{{A.13}{22}{Per-database margin replication across construct models for the original plain-SQL reference comparison. The corrected glossary-on SQL audit is reported separately in Fig.~\ref {fig:11a}. Bar length is proportional to percentage-point margin}{figure.13}{}}
+\gdef \@abspage@last{22}

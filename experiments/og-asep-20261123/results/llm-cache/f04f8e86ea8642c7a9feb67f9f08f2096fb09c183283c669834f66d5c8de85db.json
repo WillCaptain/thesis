@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f04f8e86ea8642c7a9feb67f9f08f2096fb09c183283c669834f66d5c8de85db",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5573,
+  "input_tokens" : 113,
+  "output_tokens" : 45,
+  "timestamp_utc" : "2026-11-24T10:54:04.375685Z",
+  "text" : "batteryCells.filter(c -> c.assembly_route == \"STACKING\" && c.grade_code != \"SCRAP\").count()"
+}

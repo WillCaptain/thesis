@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "24ef8b3a596f3ae463559cd6614172292f2de37094235f69757007efbd0703c7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 4927,
+  "input_tokens" : 92,
+  "output_tokens" : 29,
+  "timestamp_utc" : "2026-11-24T10:53:53.970375Z",
+  "text" : "productionLines.filter(l -> l.assembly_route != \"STACKING\").count()"
+}

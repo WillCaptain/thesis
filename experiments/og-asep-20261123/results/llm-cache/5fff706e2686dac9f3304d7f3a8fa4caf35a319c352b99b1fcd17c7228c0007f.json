@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5fff706e2686dac9f3304d7f3a8fa4caf35a319c352b99b1fcd17c7228c0007f",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3531,
+  "input_tokens" : 14766,
+  "output_tokens" : 139,
+  "timestamp_utc" : "2026-11-24T11:26:17.472334Z",
+  "text" : "Changes in the new schema: `estimated_dcir_growth_pct` is now `dcir_growth_ratio_pct`, and `BatteryCell` has `parent_pack()` instead of `pack()`.\n\ncellUsageProfiles.filter(u -> u.dcir_growth_ratio_pct > 20.0).map(u -> u.cell().parent_pack().pack_sn).distinct().to_list()"
+}

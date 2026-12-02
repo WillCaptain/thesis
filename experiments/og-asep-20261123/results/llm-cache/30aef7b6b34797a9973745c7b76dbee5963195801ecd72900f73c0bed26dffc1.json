@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "30aef7b6b34797a9973745c7b76dbee5963195801ecd72900f73c0bed26dffc1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 4523,
+  "input_tokens" : 1333,
+  "output_tokens" : 179,
+  "timestamp_utc" : "2026-11-24T08:29:30.420665Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:10324\"],\"answer\":\"Real World Records\"}"
+}

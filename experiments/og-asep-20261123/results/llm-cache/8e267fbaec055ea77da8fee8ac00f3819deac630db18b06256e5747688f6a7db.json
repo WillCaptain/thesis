@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "8e267fbaec055ea77da8fee8ac00f3819deac630db18b06256e5747688f6a7db",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3299,
+  "input_tokens" : 96,
+  "output_tokens" : 56,
+  "timestamp_utc" : "2026-11-24T07:19:17.931594Z",
+  "text" : "SELECT AVG(oct_weld_depth_mm) FROM tabandcaseweldrecord WHERE mylar_wrap_intact_flag = 1"
+}

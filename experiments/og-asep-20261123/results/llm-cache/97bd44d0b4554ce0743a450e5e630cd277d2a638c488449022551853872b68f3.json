@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "97bd44d0b4554ce0743a450e5e630cd277d2a638c488449022551853872b68f3",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8821,
+  "input_tokens" : 1522,
+  "output_tokens" : 470,
+  "timestamp_utc" : "2026-11-24T08:25:11.340687Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"National Football League\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"National Football League\\\") && c.content.contains(\\\"professional\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

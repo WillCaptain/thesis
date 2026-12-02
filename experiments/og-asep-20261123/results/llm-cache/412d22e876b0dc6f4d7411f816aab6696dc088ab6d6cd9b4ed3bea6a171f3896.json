@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "412d22e876b0dc6f4d7411f816aab6696dc088ab6d6cd9b4ed3bea6a171f3896",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8504,
+  "input_tokens" : 1063,
+  "output_tokens" : 310,
+  "timestamp_utc" : "2026-11-24T08:45:48.428518Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Unable to determine: no supporting chunks were verified. The only retrieved evidence is that Långa nätter's label is Sony Music Entertainment, and the chain to the larger group and its headquarters city was never confirmed.\"}"
+}

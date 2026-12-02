@@ -1,0 +1,49 @@
+{
+  "candidate_id": "20261006-s0-pilot-candidate",
+  "sealed_at_utc": "2026-10-06T04:02:57.578165+00:00",
+  "not_s4_formal_freeze": true,
+  "purpose": "Baseline to begin research pilots (RQ2/RQ4 prep); not a shared formal experiment freeze.",
+  "repositories": {
+    "entitir": "812cdce1364a2582460686743783bfdb4a4a994a",
+    "thesis": "0f2fad038f837d6a7ebca63cb2393089a4a35841",
+    "shared": "251476a77102b7e4e999016e74a40cf8ae4e0c42",
+    "gcp": "dbfa10d3c9a24de8b010661a1e8c01e862d11817",
+    "outline": "f6b5a5171d946dff04bd8a88ef8cd90740a3af9a",
+    "msll": "0226f896246752326c8cdce4c166ba59971e5e32",
+    "ones": "be69c968d09b3da36c43960e5a28f9cc6f2f9b19"
+  },
+  "source_workspace": "/tmp/thesis-f08-workspace-20261006",
+  "source_snapshot": {
+    "audit": "experiments/audits/20261006-f08-full-regression-inputs/",
+    "tar": "experiments/audits/20261006-f08-full-regression-inputs/source-snapshot.tar.gz",
+    "tar_sha256": "4768f6cc11849e79f9b09560281e49dc269367f21ff36eca15340497f958c5cc",
+    "build_inputs": "experiments/audits/20261006-f08-full-regression-inputs/build-inputs.json",
+    "post_snapshot_patch": {
+      "path": "entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/ExperiencePlanExecutionService.java",
+      "reason": "infer-lock serialization for concurrent plan validate",
+      "workspace_sha256": "e48281f88f513b062ac9591e29ea230f69fa7eeda16bc29b6db61fcd6c1491b2",
+      "entitir_tree_sha256": "e48281f88f513b062ac9591e29ea230f69fa7eeda16bc29b6db61fcd6c1491b2",
+      "matches_entitir_tree": true
+    }
+  },
+  "rebuild": {
+    "steps": [
+      "Extract or recreate disposable workspace via experiments/scripts/prepare_workspace.py",
+      "Ensure ExperiencePlanExecutionService matches entitir HEAD (infer-lock fix)",
+      "Run experiments/scripts/run_readiness_baseline.py (default-offline)",
+      "Optional postgres-local: experiments/audits/20261006-f07-postgres-local/run-postgres-local.sh"
+    ]
+  },
+  "gate_evidence": {
+    "F08": "experiments/audits/20261006-f08-full-regression/regression-manifest.json",
+    "F07_postgres_local": "experiments/audits/20261006-f07-postgres-local/",
+    "F06_profiles": "experiments/audits/20261006-f06-external-profiles/external-profiles.json"
+  },
+  "known_limits": [
+    "default-offline does not mount Spider/BIRD; those suites are not-run, not zero-failure",
+    "PostgreSQL and LLM suites require explicit profiles; F07 covered postgres-local once",
+    "Live Ones/Brick worlds are out of scope for this candidate seal",
+    "Not an S4 joint formal freeze; RQ2/RQ4 formal protocols still required later"
+  ],
+  "f08_verdict": "PASS"
+}

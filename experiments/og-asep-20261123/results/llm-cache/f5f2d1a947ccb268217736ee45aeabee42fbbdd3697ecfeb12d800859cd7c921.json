@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f5f2d1a947ccb268217736ee45aeabee42fbbdd3697ecfeb12d800859cd7c921",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 300,
+  "latency_ms" : 5026,
+  "input_tokens" : 13110,
+  "output_tokens" : 34,
+  "timestamp_utc" : "2026-11-24T07:28:13.621530Z",
+  "text" : "tabAndCaseWeldRecords.avg(w -> w.laser_penetration_mm)"
+}

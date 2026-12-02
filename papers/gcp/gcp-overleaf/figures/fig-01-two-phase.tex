@@ -1,0 +1,47 @@
+\begin{tikzpicture}[
+  font=\small,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=9mm},
+  phase/.style={box, fill=black!6, minimum width=42mm},
+  session/.style={box, fill=black!10, minimum width=43mm},
+  residual/.style={box, fill=black!14, minimum width=43mm},
+  note/.style={align=center, font=\scriptsize, text=black!70},
+  flow/.style={-{Latex[length=2mm]}, thick},
+  copyflow/.style={flow, dashed},
+  feedback/.style={-{Latex[length=2mm]}, thick, black!70}
+]
+\node[phase] (evidence) {
+  \textbf{definition-time evidence}\\[1mm]
+  values $\to \tau_e\;(\sqcup)$\quad declaration $\to \tau_d$\\
+  context $\to \tau_h\;(\sqcap)$\quad structure $\to \tau_f\;(\sqcap)$
+};
+\node[phase, right=14mm of evidence] (stable) {
+  \textbf{stable template}\\[1mm]
+  $C_{\mathrm{def}}(x)=
+    \langle\tau_e,\tau_d,\tau_h,\tau_f\rangle$\\
+  $\mathrm{requiredShape}(x)=\tau_h\sqcap\tau_f$
+};
+\draw[flow] (evidence) -- node[above, note] {finite fixed point} (stable);
+
+\node[session, right=19mm of stable, yshift=13mm] (ordinary) {
+  \textbf{ordinary call: fresh session}\\[1mm]
+  copy $C_{\mathrm{def}}(x)$,\quad
+  $\tau_x'=\mathrm{norm}(\tau_e\sqcup\tau_v)$\\
+  check bounds,\quad return $\sigma(R)$
+};
+\node[residual, right=19mm of stable, yshift=-16mm] (curry) {
+  \textbf{partial call: residual function}\\[1mm]
+  retain projected copies of\\
+  unsaturated Genericables
+};
+\draw[copyflow] (stable.east) -- ++(8mm,0) |- node[pos=.72, above, note] {copy} (ordinary.west);
+\draw[copyflow] (stable.east) -- ++(8mm,0) |- node[pos=.72, below, note] {copy} (curry.west);
+
+\node[note, right=10mm of ordinary] (discard) {result used\\session discarded};
+\draw[flow] (ordinary) -- (discard);
+
+% Partial call yields a new function that re-enters definition-time evidence.
+\draw[feedback] (curry.south)
+  -- ++(0,-10mm)
+  -| node[pos=.25, below, note] {new function value for later projection}
+  (evidence.south);
+\end{tikzpicture}

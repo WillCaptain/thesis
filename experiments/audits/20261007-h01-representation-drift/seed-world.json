@@ -1,0 +1,101 @@
+{
+  "seed_id": "rq1-h01-brick-seed-v1",
+  "domain": "Brick Equipment/Point supported fragment (D02)",
+  "definitions": [
+    {
+      "class": "Equipment",
+      "class type": "entity",
+      "plural": "Equipments",
+      "iri": "String",
+      "kind": "String",
+      "~create": true
+    },
+    {
+      "class": "Point",
+      "class type": "entity",
+      "plural": "Points",
+      "iri": "String",
+      "kind": "String",
+      "equipment": "Equipment",
+      "~create": true
+    }
+  ],
+  "rows": {
+    "equipment": [
+      {
+        "iri": "eq:AHU-1",
+        "kind": "AHU"
+      },
+      {
+        "iri": "eq:VAV-1",
+        "kind": "VAV"
+      }
+    ],
+    "point": [
+      {
+        "iri": "pt:SAT-1",
+        "kind": "Supply_Air_Temperature",
+        "equipment_iri": "eq:AHU-1"
+      },
+      {
+        "iri": "pt:ZAT-1",
+        "kind": "Zone_Air_Temperature",
+        "equipment_iri": "eq:VAV-1"
+      }
+    ]
+  },
+  "principals": {
+    "admin": [
+      "READ",
+      "WRITE",
+      "DECIDE",
+      "ADMIN"
+    ],
+    "reader": {
+      "Equipment": [
+        "READ"
+      ],
+      "Point": [
+        "READ"
+      ]
+    },
+    "denied_point_field": {
+      "note": "FineGrainPolicy deny Point.kind for reader in A02 overlay when bound"
+    }
+  },
+  "behavioral_probes": [
+    {
+      "id": "Q1",
+      "kind": "query",
+      "expr": "equipments.filter(e => e.kind == \"AHU\").count()",
+      "expect_display": "1"
+    },
+    {
+      "id": "Q2",
+      "kind": "query",
+      "expr": "points.filter(p => p.equipment.kind == \"AHU\").count()",
+      "expect_display": "1"
+    },
+    {
+      "id": "P1",
+      "kind": "permission",
+      "principal": "reader",
+      "ontology": "Equipment",
+      "perm": "READ",
+      "expect": "allow"
+    },
+    {
+      "id": "P2",
+      "kind": "permission",
+      "principal": "reader",
+      "ontology": "Equipment",
+      "perm": "WRITE",
+      "expect": "deny"
+    },
+    {
+      "id": "A1",
+      "kind": "action_contract",
+      "note": "no resilient action in seed; decision templates empty; probes must stay empty across conditions"
+    }
+  ]
+}

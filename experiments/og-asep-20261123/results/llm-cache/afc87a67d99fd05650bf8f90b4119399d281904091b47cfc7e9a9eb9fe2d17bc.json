@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "afc87a67d99fd05650bf8f90b4119399d281904091b47cfc7e9a9eb9fe2d17bc",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 3517,
+  "input_tokens" : 15495,
+  "output_tokens" : 259,
+  "timestamp_utc" : "2026-11-24T10:57:25.485995Z",
+  "text" : "Following the schema: stackingProcessRecords has edge cathode_notched()->SlittingNotchingRecord, which has calendered_roll()->CalenderingRecord. CalenderingRecord has upstream_coated_foil()->CoatingRecord (the legacy `coating_roll()` is renamed). CoatingRecord has slurry_batch()->SlurryMixingRecord, which has work_order()->WorkOrder, then production_line()->ProductionLine, workshop()->Workshop, factory()->Factory, and factory_code.\n\nstackingProcessRecords.map(s -> s.cathode_notched().calendered_roll().upstream_coated_foil().slurry_batch().work_order().production_line().workshop().factory().factory_code).distinct().to_list()"
+}

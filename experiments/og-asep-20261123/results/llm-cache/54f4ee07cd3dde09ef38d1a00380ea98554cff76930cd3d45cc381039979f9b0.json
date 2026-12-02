@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "54f4ee07cd3dde09ef38d1a00380ea98554cff76930cd3d45cc381039979f9b0",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4083,
+  "input_tokens" : 371,
+  "output_tokens" : 488,
+  "timestamp_utc" : "2026-11-24T11:32:14.623074Z",
+  "text" : "I can't produce a safe migrated expression yet. The PR note says the DCIR growth metric was renamed and the BatteryCell-to-pack edge was refactored, but it doesn't give the new identifiers. Guessing them could yield a query that compiles but returns the wrong pack serial numbers.\n\nPlease share the updated ontology definitions for `CellUsageProfile` (the DCIR growth attribute) and `BatteryCell` (the parent-pack relation), or the diff for those types. Once I have them, I'll return the single migrated VirtualSet expression."
+}

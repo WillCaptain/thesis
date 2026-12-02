@@ -1,0 +1,20 @@
+{
+  "captured_at_utc": "2026-10-06T23:47:07Z",
+  "entitir_commit": "2c977aaf41a3377389e38a738508cbd97723d4dd",
+  "suites": [
+    {
+      "name": "AuthMonitorContractTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "name": "BrickAuthEntityLevelPilotTest",
+      "result": "pass"
+    },
+    {
+      "name": "EvalExpressionToolSimulateTest",
+      "result": "pass_after_ontology_install"
+    }
+  ]
+}

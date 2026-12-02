@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d4df25a67258a206370eca0119caff95f20ed6ab17f5f6b271b40290c83181ac",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7629,
+  "input_tokens" : 583,
+  "output_tokens" : 370,
+  "timestamp_utc" : "2026-11-24T08:26:06.720224Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().title.contains(\\\"Breakfast at Tiffany\\\")).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Breakfast at Tiffany\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Paul\\\") && c.content.contains(\\\"Holly\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

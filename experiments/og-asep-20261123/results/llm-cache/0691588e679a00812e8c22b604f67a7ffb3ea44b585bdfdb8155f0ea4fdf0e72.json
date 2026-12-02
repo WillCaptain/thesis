@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0691588e679a00812e8c22b604f67a7ffb3ea44b585bdfdb8155f0ea4fdf0e72",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9173,
+  "input_tokens" : 1665,
+  "output_tokens" : 439,
+  "timestamp_utc" : "2026-11-24T08:47:28.545389Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:00466\",\"p:00478\"],\"answer\":\"Sebastian Cabot\"}"
+}

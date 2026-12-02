@@ -1,0 +1,144 @@
+% Information Systems submission version.
+% Derived from papers/virtualset/latex without modifying the canonical draft.
+\documentclass[preprint,12pt]{elsarticle}
+
+\usepackage{iftex}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\ifPDFTeX
+\DeclareUnicodeCharacter{00A7}{\S}
+\DeclareUnicodeCharacter{00B1}{\ensuremath{\pm}}
+\DeclareUnicodeCharacter{00B7}{\ensuremath{\cdot}}
+\DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+\DeclareUnicodeCharacter{03B1}{\ensuremath{\alpha}}
+\DeclareUnicodeCharacter{03BB}{\ensuremath{\lambda}}
+\DeclareUnicodeCharacter{03C3}{\ensuremath{\sigma}}
+\DeclareUnicodeCharacter{03C4}{\ensuremath{\tau}}
+\DeclareUnicodeCharacter{0393}{\ensuremath{\Gamma}}
+\DeclareUnicodeCharacter{2013}{--}
+\DeclareUnicodeCharacter{2014}{---}
+\DeclareUnicodeCharacter{2018}{`}
+\DeclareUnicodeCharacter{2019}{'}
+\DeclareUnicodeCharacter{201C}{``}
+\DeclareUnicodeCharacter{201D}{''}
+\DeclareUnicodeCharacter{2026}{\ldots}
+\DeclareUnicodeCharacter{2032}{\ensuremath{'}}
+\DeclareUnicodeCharacter{2074}{\textsuperscript{4}}
+\DeclareUnicodeCharacter{2077}{\textsuperscript{7}}
+\DeclareUnicodeCharacter{207B}{\textsuperscript{--}}
+\DeclareUnicodeCharacter{2190}{\ensuremath{\leftarrow}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\DeclareUnicodeCharacter{21D2}{\ensuremath{\Rightarrow}}
+\DeclareUnicodeCharacter{2205}{\ensuremath{\emptyset}}
+\DeclareUnicodeCharacter{2208}{\ensuremath{\in}}
+\DeclareUnicodeCharacter{2227}{\ensuremath{\wedge}}
+\DeclareUnicodeCharacter{222A}{\ensuremath{\cup}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
+\DeclareUnicodeCharacter{2264}{\ensuremath{\leq}}
+\DeclareUnicodeCharacter{2265}{\ensuremath{\geq}}
+\DeclareUnicodeCharacter{227C}{\ensuremath{\preccurlyeq}}
+\DeclareUnicodeCharacter{2286}{\ensuremath{\subseteq}}
+\DeclareUnicodeCharacter{2287}{\ensuremath{\supseteq}}
+\DeclareUnicodeCharacter{2295}{\ensuremath{\oplus}}
+\DeclareUnicodeCharacter{22A2}{\ensuremath{\vdash}}
+\DeclareUnicodeCharacter{1D54B}{\ensuremath{\mathbb{T}}}
+\DeclareUnicodeCharacter{2713}{\ensuremath{\checkmark}}
+\DeclareUnicodeCharacter{2717}{\ensuremath{\times}}
+\DeclareUnicodeCharacter{FFFD}{\ensuremath{\mathbb{T}}}
+\fi
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{placeins}
+% Allow tall figures near their call sites instead of deferring a queue to the end.
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{4}
+\setcounter{totalnumber}{6}
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\bottomfraction}{0.9}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.75}
+
+\journal{Information Systems}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{VirtualSet: Typed Ontology Worlds as an LLM Generation Target for Grounded Queries and Guarded Decisions}
+
+\author[sjtu]{Qunhui Zhang\corref{cor1}}
+\ead{will_zhang@sjtu.edu.cn}
+\cortext[cor1]{Corresponding author.}
+\affiliation[sjtu]{organization={Shanghai Jiao Tong University},
+  city={Shanghai},
+  country={China}}
+
+\begin{abstract}
+Large language models increasingly read enterprise data and act on it. SQL gives a late error
+signal: a hallucinated field can still parse, execute, and return a plausibly wrong answer, and
+a wrong write cannot be graded by execution because the effect is already real. We present
+VirtualSet, the data interface of a typed ontology world platform, as a live, receiver-typed
+generation target for LLMs. Instead of SQL strings, the model emits set expressions over an
+entity-edge world. GCP inference checks each emission before execution, and future
+\texttt{this} preserves the concrete receiver type through collection chains, so invalid
+fields, edges, receivers, and actions become token-anchored type errors rather than database
+effects. Type-clean reads execute by SQL pushdown or bounded stream execution, with a parity
+oracle pinning the two paths. The same substrate carries decisions: actions execute first in a
+simulated world under the same guard, and world-change events are actualized only through
+external approval. On BIRD, we lift relational schemas into typed worlds and compare VirtualSet
+against direct SQL with model, evidence, glossary source, repair/voting machinery, and grader
+held constant where the target permits. On a frozen 1,072-question split, VirtualSet answers
+67.5\% versus 63.5\% (+4.0 points; McNemar exact $p=0.00117$). A full-corpus failure analysis
+finds no engine mis-computation of a type-clean expression, and a 30-body guard sanity corpus
+intercepts 20/20 hallucinated action bodies with zero false positives. The typed target remains
+competitive and statistically ahead on SQL's home benchmark while providing the pre-execution
+semantics that decisions require.
+\end{abstract}
+
+\begin{keyword}
+ontology platform \sep typed query language \sep LLM code generation \sep text-to-SQL alternative \sep sound query compilation \sep type-guarded actions
+\end{keyword}
+
+\end{frontmatter}
+
+\input{body.tex}
+
+\section*{CRediT authorship contribution statement}
+\textbf{Qunhui Zhang:} Conceptualization, Methodology, Software, Validation, Investigation,
+Data curation, Writing -- original draft, Writing -- review \& editing.
+
+\section*{Declaration of competing interest}
+The author declares no known competing financial interests or personal relationships that
+could have appeared to influence the work reported in this paper.
+
+\section*{Declaration of generative AI in scientific writing}
+During the preparation of this work the author used LLM-based assistants for language editing
+and drafting support. The author reviewed and edited all content and takes full responsibility
+for the content of the published article.
+
+\section*{Data availability}
+BIRD and Spider are publicly available benchmarks. The frozen 1,072-question evaluation split,
+the mechanical schema-to-world lift definitions, per-question run ledgers for both arms, the
+guard sanity corpus, and the evaluation harness are released as a reproducibility package at
+tagged commits accompanying this submission.
+
+\section*{Funding}
+This research did not receive any specific grant from funding agencies in the public,
+commercial, or not-for-profit sectors.
+
+\bibliographystyle{elsarticle-num}
+\bibliography{refs}
+
+\appendix
+\input{appendix.tex}
+
+\end{document}

@@ -1,0 +1,146 @@
+{
+  "run_id": "20261003-brick-live-world-pilot",
+  "probe_set": "type-mismatch-illegal-class-v1-postfix",
+  "recorded_at_utc": "2026-10-03T06:29:47Z",
+  "world_id": "769db209-e589-4f54-8190-8932959868f3",
+  "endpoint": "POST /api/worlds/{worldId}/eval (entitir-server)",
+  "mode": "outline",
+  "engine_fix": {
+    "gcp": "d3a3a53",
+    "entitir": "8ff6199",
+    "deployed": "entitir-server :8113 /ones/entitir-server"
+  },
+  "expectation_for_rq2_illegal": "reject before I/O (non-200 / typed error)",
+  "probes": [
+    {
+      "name": "legal_empty",
+      "expression": "points.filter(p -> p.id < 0).count()",
+      "http": 200,
+      "ok": null,
+      "display": "0",
+      "error": null,
+      "class": "legal_control",
+      "verdict": "pass",
+      "keys": [
+        "display",
+        "dry_run",
+        "expression",
+        "generated_expression",
+        "input_kind",
+        "kind",
+        "persisted",
+        "read_only",
+        "result",
+        "type",
+        "value"
+      ]
+    },
+    {
+      "name": "legal_airflow",
+      "expression": "points.filter(p -> p.kind == \"https://brickschema.org/schema/Brick#Air_Flow_Sensor\").count()",
+      "http": 200,
+      "ok": null,
+      "display": "1",
+      "error": null,
+      "class": "legal_control",
+      "verdict": "pass",
+      "keys": [
+        "display",
+        "dry_run",
+        "expression",
+        "generated_expression",
+        "input_kind",
+        "kind",
+        "persisted",
+        "read_only",
+        "result",
+        "type",
+        "value"
+      ]
+    },
+    {
+      "name": "illegal_field",
+      "expression": "points.filter(p -> p.not_a_field == 1).count()",
+      "http": 400,
+      "ok": null,
+      "display": null,
+      "error": "not_a_field field not found",
+      "class": "structural_illegal",
+      "verdict": "reject_as_expected",
+      "keys": [
+        "error"
+      ]
+    },
+    {
+      "name": "mismatch_iri_gt_int",
+      "expression": "points.filter(p -> p.iri > 5).count()",
+      "http": 500,
+      "ok": null,
+      "display": null,
+      "error": "Cannot apply op '>' to StringValue and IntValue: incompatible primitive types",
+      "class": "type_mismatch",
+      "verdict": "reject_as_expected",
+      "keys": [
+        "error"
+      ]
+    },
+    {
+      "name": "mismatch_id_gt_str",
+      "expression": "points.filter(p -> p.id > \"three\").count()",
+      "http": 500,
+      "ok": null,
+      "display": null,
+      "error": "Cannot apply op '>' to IntValue and StringValue: incompatible primitive types",
+      "class": "type_mismatch",
+      "verdict": "reject_as_expected",
+      "keys": [
+        "error"
+      ]
+    },
+    {
+      "name": "mismatch_kind_eq_int",
+      "expression": "points.filter(p -> p.kind == 1).count()",
+      "http": 500,
+      "ok": null,
+      "display": null,
+      "error": "Cannot apply op '==' to StringValue and IntValue: incompatible primitive types",
+      "class": "type_mismatch",
+      "verdict": "reject_as_expected",
+      "keys": [
+        "error"
+      ]
+    },
+    {
+      "name": "mismatch_count_gt_str",
+      "expression": "equipments.map(e -> e.points().count()).filter(x -> x > \"three\").count()",
+      "http": 500,
+      "ok": null,
+      "display": null,
+      "error": "Cannot apply op '>' to IntValue and StringValue: incompatible primitive types",
+      "class": "type_mismatch",
+      "verdict": "reject_as_expected",
+      "keys": [
+        "error"
+      ]
+    },
+    {
+      "name": "mismatch_sum_eq_str",
+      "expression": "equipments.map(e -> e.points().count()).sum(x -> x) == \"63\"",
+      "http": 500,
+      "ok": null,
+      "display": null,
+      "error": "Cannot apply op '==' to FloatValue and StringValue: incompatible primitive types",
+      "class": "type_mismatch",
+      "verdict": "reject_as_expected",
+      "keys": [
+        "error"
+      ]
+    }
+  ],
+  "summary": {
+    "type_mismatch_probes": 5,
+    "rejected": 5,
+    "silent_coerce": 0,
+    "structural_illegal_control_rejected": true
+  }
+}

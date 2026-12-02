@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "8d1c2fccb00ef7846265e42e2be58d25a300cf579615cb2fbd043b5b28b11241",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6955,
+  "input_tokens" : 1933,
+  "output_tokens" : 415,
+  "timestamp_utc" : "2026-11-24T08:46:00.517858Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Biggest Loser Brunei\\\") || c.content.contains(\\\"Brunei\\\") && c.content.contains(\\\"network\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Biggest Loser Brunei\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}\n```"
+}

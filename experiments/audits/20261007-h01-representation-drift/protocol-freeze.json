@@ -1,0 +1,56 @@
+{
+  "captured_at_utc": "2026-10-07T00:16:11Z",
+  "task": "H01",
+  "status": "pack_frozen_not_executed",
+  "model": {
+    "requirement": "Same public model across all 60 executions when H02/H03 run",
+    "temperature": 0,
+    "not_selected_here": true
+  },
+  "timing": {
+    "unit": "wall_clock_seconds",
+    "clock": "monotonic task timer from open-task to submit-patch",
+    "includes": [
+      "read seed",
+      "edit within allowed surface",
+      "self-check compile if available"
+    ],
+    "excludes": [
+      "environment setup",
+      "model download",
+      "reviewer scoring"
+    ],
+    "timeout_seconds_per_task": 1200,
+    "abandon": "timeout or participant stop → status=timeout; keep in denominator"
+  },
+  "allowed_edit_surface": {
+    "rule": "Only files/surfaces listed on the task card for that condition may change",
+    "forbidden": [
+      "hidden acceptance files",
+      "oracle JSON",
+      "other condition trees",
+      "papers/",
+      "live Ones worlds"
+    ]
+  },
+  "hidden_acceptance": {
+    "location": "task pack oracle/*.json not shown to participant",
+    "checks": [
+      "compile_or_build_ok_or_expected_fail",
+      "probe_battery",
+      "residual_drift_scan"
+    ],
+    "pass_requires": "all hidden checks pass; compatible tasks must keep probes; breaking tasks must fail closed on at least one probe or compile gate as specified"
+  },
+  "completion_definition": {
+    "compatible": "Participant patch applied; build succeeds; Q1/Q2/P1/P2 hold; residual_drift_scan finds no unauthorized surface divergence",
+    "breaking": "Participant either (a) correctly rejects/stops with documented break, or (b) patch applied and hidden oracle shows expected fail-closed (compile fail or probe deny) without silent success"
+  },
+  "denominator": {
+    "logical_tasks": 20,
+    "conditions": 3,
+    "executions": 60,
+    "formula": "10 classes × {compatible,breaking} × 3 conditions"
+  },
+  "human_records": "H02 owns reviewers/participants; this pack must not invent human timings or scores"
+}

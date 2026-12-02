@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "eab0f2cb45357c5427c2077230969101d583e40818b504e12c676efe882b5bd3",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 7090,
+  "input_tokens" : 67,
+  "output_tokens" : 23,
+  "timestamp_utc" : "2026-11-24T11:18:35.633886Z",
+  "text" : "SELECT COUNT(*) FROM packalarmrecord"
+}

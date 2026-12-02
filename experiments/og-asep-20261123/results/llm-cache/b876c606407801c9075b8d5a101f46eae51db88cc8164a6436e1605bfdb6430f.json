@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b876c606407801c9075b8d5a101f46eae51db88cc8164a6436e1605bfdb6430f",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7572,
+  "input_tokens" : 1637,
+  "output_tokens" : 480,
+  "timestamp_utc" : "2026-11-24T08:48:04.425110Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:06073\"],\"answer\":\"1839 (Springfield became Illinois's capital in 1839; this assumes Brantley York was born in Illinois, which I could not verify)\"}"
+}

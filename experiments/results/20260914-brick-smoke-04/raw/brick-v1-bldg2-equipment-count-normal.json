@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg2-equipment-count",
+  "mode" : "normal",
+  "result" : 7,
+  "state" : "ok",
+  "eval_ns" : 1360952000,
+  "lowering_capture" : [ "SELECT COUNT(*) FROM (SELECT id FROM equipment)" ],
+  "completed_repository_reads" : [ {
+    "method" : "count",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

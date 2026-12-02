@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e49cfb808d34f51b2ee13e1c964da032b7dba610f7b46b0495e5dcdee1860858",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8323,
+  "input_tokens" : 784,
+  "output_tokens" : 445,
+  "timestamp_utc" : "2026-11-24T08:36:28.793151Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().title.contains(\\\"McAfee\\\") || c.content.contains(\\\"McAfee's Benchmark\\\")).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"McAfee\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"McAfee\\\") && c.content.contains(\\\"manufactur\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

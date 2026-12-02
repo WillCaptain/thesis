@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d2d47010333cda2ca3331bd9ad880e1f20acfb1f3d64242d8354abd9441074b1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 11104,
+  "input_tokens" : 1426,
+  "output_tokens" : 241,
+  "timestamp_utc" : "2026-11-24T08:35:02.474054Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:01627\"],\"answer\":\"A decade after the 1973 oil crisis (around 1983)\"}"
+}

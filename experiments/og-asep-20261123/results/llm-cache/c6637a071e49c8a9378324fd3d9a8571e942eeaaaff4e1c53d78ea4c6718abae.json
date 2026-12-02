@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c6637a071e49c8a9378324fd3d9a8571e942eeaaaff4e1c53d78ea4c6718abae",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7175,
+  "input_tokens" : 2489,
+  "output_tokens" : 372,
+  "timestamp_utc" : "2026-11-24T08:39:11.831020Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:10344\"],\"answer\":\"To stem the flow of Allied merchant shipping (cut Britain's imported supplies) in the Battle of the Atlantic, a tonnage war.\"}"
+}

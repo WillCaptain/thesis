@@ -1,0 +1,90 @@
+{
+  "protected_paths": [
+    "papers/",
+    "paper/"
+  ],
+  "protected_file_count": 199,
+  "byte_identical": true,
+  "sibling_repository_deltas": {
+    "entitir": {
+      "head_unchanged": true,
+      "changed_files_during_session": [
+        "ontology/spec/entitir.md",
+        "ontology/src/main/java/org/twelve/entitir/ontology/action/ActionSuspension.java",
+        "ontology/src/main/java/org/twelve/entitir/ontology/action/ResumptionEngine.java",
+        "ontology/src/main/java/org/twelve/entitir/ontology/experience/ExperiencePlanRun.java",
+        "ontology/src/main/java/org/twelve/entitir/ontology/experience/ExperienceRegistry.java",
+        "ontology/src/main/java/org/twelve/entitir/ontology/store/SQLiteOntologyMetaStore.java",
+        "ontology/src/main/java/org/twelve/entitir/ontology/store/SuspensionStore.java",
+        "ontology/src/main/java/org/twelve/entitir/ontology/world/OntologyWorld.java",
+        "ontology/src/test/java/DecisionActionContractTest.java",
+        "ontology/src/test/java/RecoveredActionApprovalTest.java",
+        "ontology/src/test/java/RecoveryAuditTest.java",
+        "world-entitir/scripts/__pycache__/test-experience-host.cpython-314.pyc",
+        "world-entitir/scripts/test-experience-evolution.sh",
+        "world-entitir/scripts/test-experience-host.py",
+        "world-entitir/spec/domain-completion-pass.md",
+        "world-entitir/spec/event-experience-steps.md",
+        "world-entitir/spec/experience-host-integration.md",
+        "world-entitir/spec/experience-maintenance.md",
+        "world-entitir/spec/experience-plan-authoring.md",
+        "world-entitir/spec/experience-plan-execution.md",
+        "world-entitir/spec/experience-plan-mutation-approval.md",
+        "world-entitir/spec/recovery-shared-boundary-design.md",
+        "world-entitir/spec/recovery-shared-boundary-plan.md",
+        "world-entitir/spec/typed-parameters-recovery.md",
+        "world-entitir/src/main/java/org/twelve/entitir/worldapp/ExperienceMaintenanceService.java",
+        "world-entitir/src/main/java/org/twelve/entitir/worldapp/ExperiencePlanExecutionService.java",
+        "world-entitir/src/main/java/org/twelve/entitir/worldapp/PostgresSuspensionStore.java",
+        "world-entitir/src/main/java/org/twelve/entitir/worldapp/RecoveryActionsController.java",
+        "world-entitir/src/main/java/org/twelve/entitir/worldapp/ToolsController.java",
+        "world-entitir/src/main/resources/static/widgets/experience-queue/experience-queue.js",
+        "world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePlanExecutionTest.java",
+        "world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePlanMutationTest.java",
+        "world-entitir/src/test/java/org/twelve/entitir/worldapp/ExperiencePostgresTest.java",
+        "world-entitir/src/test/java/org/twelve/entitir/worldapp/PostgresSuspensionStoreTest.java",
+        "world-entitir/src/test/java/org/twelve/entitir/worldapp/RecoveryActionsControllerTest.java",
+        "world-entitir/src/test/java/org/twelve/entitir/worldapp/RecoveryApprovalWriteTest.java"
+      ]
+    },
+    "ones": {
+      "head_unchanged": true,
+      "changed_files_during_session": [
+        "platform/qa/once-computer-use-audit-20260913/browser-live-fixture.cjs",
+        "platform/qa/once-computer-use-audit-20260913/calculator-diagnosis-20260914.md",
+        "platform/qa/once-computer-use-audit-20260913/live-case.js",
+        "platform/qa/once-computer-use-audit-20260913/local-install-20260914.md",
+        "world-one/docs/README.md",
+        "world-one/docs/agent-loop-audit-and-improvement-20260914.md",
+        "world-one/docs/desktop-assistant-loop-improvement-plan.md",
+        "world-one/src/main/java/org/twelve/entitir/worldone/AgentTranscript.java",
+        "world-one/src/main/java/org/twelve/entitir/worldone/GenericAgentLoop.java",
+        "world-one/src/main/java/org/twelve/entitir/worldone/HostSystemPrompts.java",
+        "world-one/src/main/java/org/twelve/entitir/worldone/ToolCallIdentity.java",
+        "world-one/src/main/java/org/twelve/entitir/worldone/ToolOutcome.java",
+        "world-one/src/main/java/org/twelve/entitir/worldone/llm/gateway/GatewayChatSession.java",
+        "world-one/src/main/java/org/twelve/entitir/worldone/llm/gateway/InvocationCancellation.java",
+        "world-one/src/test/java/org/twelve/entitir/worldone/AgentLoopControlTest.java",
+        "world-one/src/test/java/org/twelve/entitir/worldone/AgentTranscriptTest.java",
+        "world-one/src/test/java/org/twelve/entitir/worldone/ToolCallGatewaySerializationTest.java",
+        "world-one/src/test/java/org/twelve/entitir/worldone/llm/gateway/GatewayChatSessionTest.java"
+      ]
+    },
+    "shared": {
+      "head_unchanged": true,
+      "changed_files_during_session": []
+    },
+    "gcp": {
+      "head_unchanged": true,
+      "changed_files_during_session": []
+    },
+    "outline": {
+      "head_unchanged": true,
+      "changed_files_during_session": []
+    },
+    "msll": {
+      "head_unchanged": true,
+      "changed_files_during_session": []
+    }
+  }
+}

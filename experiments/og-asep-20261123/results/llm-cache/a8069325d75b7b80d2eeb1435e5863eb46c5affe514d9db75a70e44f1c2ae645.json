@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "a8069325d75b7b80d2eeb1435e5863eb46c5affe514d9db75a70e44f1c2ae645",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6942,
+  "input_tokens" : 1416,
+  "output_tokens" : 291,
+  "timestamp_utc" : "2026-11-24T08:47:07.793448Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"south\"}"
+}

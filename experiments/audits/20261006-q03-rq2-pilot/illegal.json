@@ -1,0 +1,8 @@
+{
+  "captured_at_utc": "2026-10-06T10:30:00Z",
+  "expected_source": "D04 sample-inventory structural tokens, not Entitir success",
+  "anchor": "BrickRq2StructuralIllegalPilotTest",
+  "tests": 5,
+  "failures": 0,
+  "note": "unknown_collection may match Cannot access member count on null as well as the token name"
+}

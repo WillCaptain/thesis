@@ -1,0 +1,30 @@
+{
+  "captured_at_utc": "2026-10-06T23:56:13Z",
+  "entitir_commit": "0edef499792ca29d4833d5c723b808d2bd7fc60d",
+  "suites": [
+    {
+      "name": "ResumeReauthContractTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "name": "RecoveredActionApprovalTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "name": "RecoveryAuditTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "name": "ResumptionParameterContractTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0
+    }
+  ]
+}

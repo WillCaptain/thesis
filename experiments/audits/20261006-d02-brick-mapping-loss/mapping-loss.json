@@ -1,0 +1,154 @@
+{
+  "task": "D02",
+  "captured_at_utc": "2026-10-06T04:10:34.306977+00:00",
+  "input_identity": "experiments/datasets/brick-1.4.4/fixture.json mapping_report (derived from locked bldg TTL; D01 checksums match)",
+  "layers": {
+    "original_rdf": "Locked Mortar Turtle (D01). Triple counts in mapping_report.input_triples.",
+    "inference": "Not performed. No OWL/SHACL/import closure. Named rdfs:subClassOf fragment only for eligibility.",
+    "mapping": "Author-defined Entitir Equipment/Point records; unique-owner hasPoint/isPointOf pairs; lexicographic first supported type in kind; source_types retain originals.",
+    "overlay": "None in brick-sql-stream-smoke-v1 (no policy/action/LLM)."
+  },
+  "supported": {
+    "definition": "Selected unique-owner hasPoint/isPointOf pairs whose endpoint types reach Equipment/Point via named rdfs:subClassOf only; ranked by SHA256(seed|model|equipmentIRI|pointIRI); first 32 pairs per model (seed 42).",
+    "seed": 42,
+    "max_points_per_model": 32
+  },
+  "unsupported": [
+    "RDF predicates other than the selected ownership pairs (feeds, hasPart, labels, imports, units, timeseries ids, external refs, literals, blank nodes)",
+    "OWL equivalence/restrictions/import reasoning",
+    "SHACL",
+    "pairs whose types fall outside the named subclass fragment (exclusions.outside_named_subclass_fragment)",
+    "pairs omitted by smoke cap (omitted_by_smoke_cap)",
+    "policy/action overlay"
+  ],
+  "models": [
+    {
+      "id": "bldg1",
+      "equipment_count": 15,
+      "point_count": 32,
+      "filter_kind": "https://brickschema.org/schema/Brick#Air_Flow_Sensor",
+      "mapping_report": {
+        "input_triples": 532,
+        "input_predicates": {
+          "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 135,
+          "http://www.w3.org/2000/01/rdf-schema#label": 94,
+          "http://www.w3.org/2002/07/owl#imports": 1,
+          "https://brickschema.org/schema/Brick#area": 1,
+          "https://brickschema.org/schema/Brick#feeds": 16,
+          "https://brickschema.org/schema/Brick#hasPart": 16,
+          "https://brickschema.org/schema/Brick#hasPoint": 93,
+          "https://brickschema.org/schema/Brick#hasUnits": 1,
+          "https://brickschema.org/schema/Brick#isFedBy": 2,
+          "https://brickschema.org/schema/Brick#isPartOf": 8,
+          "https://brickschema.org/schema/Brick#value": 1,
+          "https://brickschema.org/schema/Brick/ref#hasExternalReference": 82,
+          "https://brickschema.org/schema/Brick/ref#hasTimeseriesId": 82
+        },
+        "explicit_relation_pairs": 93,
+        "eligible_pairs": 93,
+        "exclusions": {},
+        "selected_pairs": 32,
+        "omitted_by_smoke_cap": 61,
+        "retained_iri_nodes": 47,
+        "multi_typed_selected_nodes": 3,
+        "type_projection": "Lexicographically first supported type in kind; all original types retained as source_types provenance.",
+        "unmapped": [
+          "Other RDF predicates",
+          "blank nodes/literal values/external references",
+          "OWL equivalence/restrictions/import reasoning",
+          "SHACL",
+          "units/timeseries/actuation"
+        ]
+      }
+    },
+    {
+      "id": "bldg2",
+      "equipment_count": 7,
+      "point_count": 23,
+      "filter_kind": "https://brickschema.org/schema/Brick#Chilled_Water_Flow_Sensor",
+      "mapping_report": {
+        "input_triples": 604,
+        "input_predicates": {
+          "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 168,
+          "http://www.w3.org/2000/01/rdf-schema#label": 78,
+          "http://www.w3.org/2002/07/owl#imports": 1,
+          "https://brickschema.org/schema/Brick#area": 1,
+          "https://brickschema.org/schema/Brick#feeds": 50,
+          "https://brickschema.org/schema/Brick#hasPart": 50,
+          "https://brickschema.org/schema/Brick#hasPoint": 75,
+          "https://brickschema.org/schema/Brick#hasUnits": 1,
+          "https://brickschema.org/schema/Brick#isFedBy": 6,
+          "https://brickschema.org/schema/Brick#isPointOf": 1,
+          "https://brickschema.org/schema/Brick#value": 1,
+          "https://brickschema.org/schema/Brick/ref#hasExternalReference": 86,
+          "https://brickschema.org/schema/Brick/ref#hasTimeseriesId": 86
+        },
+        "explicit_relation_pairs": 76,
+        "eligible_pairs": 23,
+        "exclusions": {
+          "outside_named_subclass_fragment": 53
+        },
+        "selected_pairs": 23,
+        "omitted_by_smoke_cap": 0,
+        "retained_iri_nodes": 30,
+        "multi_typed_selected_nodes": 3,
+        "type_projection": "Lexicographically first supported type in kind; all original types retained as source_types provenance.",
+        "unmapped": [
+          "Other RDF predicates",
+          "blank nodes/literal values/external references",
+          "OWL equivalence/restrictions/import reasoning",
+          "SHACL",
+          "units/timeseries/actuation"
+        ]
+      }
+    },
+    {
+      "id": "bldg3",
+      "equipment_count": 2,
+      "point_count": 8,
+      "filter_kind": "https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor",
+      "mapping_report": {
+        "input_triples": 64,
+        "input_predicates": {
+          "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 16,
+          "http://www.w3.org/2000/01/rdf-schema#label": 12,
+          "http://www.w3.org/2002/07/owl#imports": 1,
+          "https://brickschema.org/schema/Brick#area": 1,
+          "https://brickschema.org/schema/Brick#hasPoint": 11,
+          "https://brickschema.org/schema/Brick#hasUnits": 1,
+          "https://brickschema.org/schema/Brick#isFedBy": 1,
+          "https://brickschema.org/schema/Brick#value": 1,
+          "https://brickschema.org/schema/Brick/ref#hasExternalReference": 10,
+          "https://brickschema.org/schema/Brick/ref#hasTimeseriesId": 10
+        },
+        "explicit_relation_pairs": 11,
+        "eligible_pairs": 8,
+        "exclusions": {
+          "outside_named_subclass_fragment": 3
+        },
+        "selected_pairs": 8,
+        "omitted_by_smoke_cap": 0,
+        "retained_iri_nodes": 10,
+        "multi_typed_selected_nodes": 1,
+        "type_projection": "Lexicographically first supported type in kind; all original types retained as source_types provenance.",
+        "unmapped": [
+          "Other RDF predicates",
+          "blank nodes/literal values/external references",
+          "OWL equivalence/restrictions/import reasoning",
+          "SHACL",
+          "units/timeseries/actuation"
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "equipment": 24,
+    "points": 63,
+    "input_triples": 1200,
+    "explicit_relation_pairs": 180,
+    "eligible_pairs": 124,
+    "selected_pairs": 63,
+    "omitted_by_smoke_cap": 61,
+    "outside_named_subclass_fragment": 56
+  }
+}

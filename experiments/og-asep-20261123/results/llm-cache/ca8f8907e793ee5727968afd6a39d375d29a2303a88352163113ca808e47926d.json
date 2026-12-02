@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ca8f8907e793ee5727968afd6a39d375d29a2303a88352163113ca808e47926d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6553,
+  "input_tokens" : 3001,
+  "output_tokens" : 369,
+  "timestamp_utc" : "2026-11-24T08:28:21.510900Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\"New Zealand\") && (c.content.contains(\"dominion\") || c.content.contains(\"Dominion\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

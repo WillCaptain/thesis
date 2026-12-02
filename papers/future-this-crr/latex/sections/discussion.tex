@@ -1,0 +1,67 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{What we are not claiming}
+\label{sec:disc-not}
+
+Future-this is a \emph{lightweight practical} exit from the compose-versus-rewrite tradeoff in annotation-light Outline.
+It is not a claim that no typed language has self types, that Scala factories are irrelevant (Section~\ref{sec:rw-factory}), or that Path~A cannot ship product pipelines.
+Gatherers and \texttt{compose} remain the right tools when a base-typed stage is enough.
+Our claim is narrower and sharper: when the desired API is a concrete family with domain methods at arbitrary chain positions, industrial Stream/RS practice today forces Path~A's erasure or Path~B's rewrite---and neither dynamic fluency nor self-type \emph{naming} alone restores checked CRR under allocating operators.
+
+\subsection{Naming versus construction, again}
+\label{sec:disc-name}
+
+Reviewers steeped in MyType literature may read CRR as ``yet another self type.''
+The distinction we insist on is operational: stream \texttt{map} must \emph{allocate}.
+Languages and encodings that only improve the \emph{name} of the return type still leave implementors to invent factories or wraps.
+Outline's contribution on the practice axis is a surface form \texttt{this\{\ldots\}} used by a small RS core so applications do not invent that factory.
+
+\subsection{Grammar as an engineering property}
+\label{sec:disc-grammar}
+
+For COLA-class venues, annotation load and fluent readability are first-class.
+The conjunction ``JS-like surface + checked CRR'' is part of the contribution, not marketing around a type rule.
+Teams choosing Reactor transformers often do so because the typed-subtype alternative is ceremonially out of reach; future-this changes that cost model on Outline's carrier.
+
+\subsection{Allocation and performance}
+\label{sec:disc-perf}
+
+Every Path~B wrap and every honest stream \texttt{map} already allocates a new publisher; \texttt{this\{\ldots\}} is the same class of cost---construct a new family value and wire \texttt{subscribe}---not an extra interpretive layer on top of an otherwise allocation-free chain.
+Backpressure remains the Reactive Streams protocol on the constructed publisher; we do not claim a new scheduling model.
+We have not published a head-to-head throughput or GC study against Reactor; that is future work and orthogonal to the extensibility claim of this paper.
+Until then, the fair comparison is ceremony and type retention, not asymptotics of \texttt{map}.
+
+\subsection{Operator FAQ}
+\label{sec:disc-faq}
+
+\paragraph{Inheritance / second families.}
+The concrete \emph{receiver} family is what \texttt{map} reconstructs.
+If the receiver is an application extension of Flowable (or an AiFlow session family), \texttt{map} returns that same family, not a stripped base---that is CRR.
+AiFlow is a second family with the same construction discipline, not a subclass that falls back to Flowable after the first operator (Section~\ref{sec:aiflow}).
+
+\paragraph{\texttt{flatMap} and element types.}
+Element type may change ($A$ to $B$) while the \emph{family} remains the receiver family: schema $(A \rightarrow \mathit{Publisher}\langle B\rangle) \rightarrow \mathit{This}\langle B\rangle$ in the usual RS style, with allocation via \texttt{this\{\ldots\}}.
+We do not develop a separate variance calculus here; Flowable's \texttt{flat\_map} follows the same construction rule as \texttt{map}.
+
+\paragraph{Overrides.}
+Entity extension merge follows Outline's rules (\emph{new is old}, override, overload).
+A later extension may override \texttt{tag}; \texttt{this\{\ldots\}} preserves sibling members of the receiver family under construction.
+Conflict resolution detail is carrier documentation; CRR only requires that the surviving member set remain on the constructed value.
+
+\paragraph{Hot sources.}
+Subjects and other hot sources still allocate new publishers under \texttt{map}/\texttt{filter}.
+Future-this applies unchanged; cold-vs-hot affects when work starts, not whether the family must be reconstructed.
+
+\paragraph{Language feature vs library.}
+\texttt{this\{\ldots\}} is a language-level construction form checked by GCP.
+A host library in Java cannot invent an equivalent without either Path~B wrap-all or compiler/plugin support that reifies the same construction+retention rule.
+The ideas may transfer via language extensions; they are not a pure library pattern on today's \texttt{Flux}.
+
+\subsection{Limitations and future work}
+\label{sec:disc-limits}
+
+Flowable is intentionally small; porting a Reactor-sized matrix is out of scope.
+We have not yet published a multi-team field study of migration from Path~A transformers.
+Deeper interaction theorems with GCP---including T-ThisExtend and Outline$_0$ receiver retention---belong in the companion~\cite{gcp2026}; readers seeking proofs should start there (arXiv:\texttt{2607.19693}).
+Natural next steps for \emph{this} paper include performance measurements against wrap-based fa\c{c}ades, larger AiFlow case studies, and optional Gatherers live demos on JDK~24+.

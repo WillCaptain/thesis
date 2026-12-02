@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d1413fb296ca74fcdc6e14edd8254f0075e1f0d9bed55cc7be556ad4a31a8f1a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6584,
+  "input_tokens" : 1860,
+  "output_tokens" : 502,
+  "timestamp_utc" : "2026-11-24T08:25:24.958991Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Union of European Football Associations\"}"
+}

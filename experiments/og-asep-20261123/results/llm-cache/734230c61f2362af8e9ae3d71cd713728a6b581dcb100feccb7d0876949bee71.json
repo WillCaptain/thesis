@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "734230c61f2362af8e9ae3d71cd713728a6b581dcb100feccb7d0876949bee71",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2211,
+  "input_tokens" : 73,
+  "output_tokens" : 29,
+  "timestamp_utc" : "2026-11-24T07:19:47.963570Z",
+  "text" : "SELECT MAX(end_soc_pct) FROM chargeeventrecord"
+}

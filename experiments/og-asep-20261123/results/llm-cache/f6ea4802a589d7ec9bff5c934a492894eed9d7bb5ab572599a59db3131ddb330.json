@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f6ea4802a589d7ec9bff5c934a492894eed9d7bb5ab572599a59db3131ddb330",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2938,
+  "input_tokens" : 101,
+  "output_tokens" : 53,
+  "timestamp_utc" : "2026-11-24T07:20:41.980410Z",
+  "text" : "SELECT EXISTS(SELECT 1 FROM cellteardownrecord WHERE teardown_anode_fe_ppm > 250.0)"
+}

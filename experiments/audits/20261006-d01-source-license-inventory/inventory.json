@@ -1,0 +1,78 @@
+{
+  "task": "D01",
+  "captured_at_utc": "2026-10-06T04:10:34.306977+00:00",
+  "scope": "Freeze source/license/redistribution for Brick/Mortar lock plus auxiliary corpora used by F03/F08. No overwrite of locked bytes. No live world writes.",
+  "brick_ontology": {
+    "versions_locked": [
+      "1.4.4",
+      "1.4.3",
+      "1.4.2"
+    ],
+    "official_urls": [
+      "https://brickschema.org/schema/1.4.4/Brick.ttl",
+      "https://brickschema.org/schema/1.4.3/Brick.ttl",
+      "https://brickschema.org/schema/1.4.2/Brick.ttl"
+    ],
+    "license_spdx": "BSD-3-Clause",
+    "license_source": "https://raw.githubusercontent.com/BrickSchema/Brick/v1.4.4/LICENSE",
+    "github_spdx": "BSD-3-Clause",
+    "copyright": "Brick Consortium, Inc. (2016-2023)",
+    "redistribution": "Allowed under BSD-3-Clause with copyright/disclaimer retained. Locked copies are in experiments/datasets/brick-1.4.4/raw/.",
+    "live_head_20261006": "HTTP 200; ETag matches lock for all three Turtle files."
+  },
+  "mortar_instances": {
+    "models": [
+      "bldg1",
+      "bldg2",
+      "bldg3"
+    ],
+    "official_listing": "https://brickschema.org/resources/ (Mortardata Brick Models)",
+    "official_urls": [
+      "https://brickschema.org/ttl/mortar/bldg1.ttl",
+      "https://brickschema.org/ttl/mortar/bldg2.ttl",
+      "https://brickschema.org/ttl/mortar/bldg3.ttl"
+    ],
+    "paper": "Fierro et al., Mortar: An Open Testbed for Portable Building Analytics, BuildSys 2018, DOI 10.1145/3276774.3276796",
+    "software_repo": {
+      "url": "https://github.com/SoftwareDefinedBuildings/mortar",
+      "spdx": "BSD-3-Clause",
+      "note": "Covers Mortar software/testbed repository, not a per-file SPDX on brickschema.org TTL dumps."
+    },
+    "instance_spdx": "NOASSERTION",
+    "instance_spdx_rationale": "brickschema.org/resources publishes the TTL files as anonymized Mortar models but does not attach a model-specific license statement to each dump. D01 does not upgrade sources.lock.json license fields. Public redistribution of the instance TTL remains gated on author/legal confirmation.",
+    "live_head_20261006": "HTTP 200; ETag matches lock for bldg1/2/3.",
+    "swap_policy": "Forbidden. RQ2/RQ4 Brick numbers bind these three SHA-256 identities only."
+  },
+  "spider": {
+    "bib": "yu2018spider",
+    "dataset_home": "https://github.com/taoyds/spider",
+    "code_spdx": "Apache-2.0",
+    "local_copy": "/Users/imac/Documents/code/spider_data/spider_data (machine-local; not in thesis git)",
+    "in_thesis_repo": false,
+    "f08_status": "absent unless ENTITIR_SPIDER_DIR is set; default-offline treats as skipped/absent",
+    "redistribution": "Do not copy Spider databases into thesis/. Cite Yu et al. 2018. Dataset terms beyond GitHub Apache-2.0 LICENSE for code are not SPDX-frozen here."
+  },
+  "bird": {
+    "bib": "li2023bird",
+    "dataset_home": "https://bird-bench.github.io/",
+    "code_repo": "https://github.com/AlibabaResearch/DAMO-ConvAI",
+    "code_spdx": "MIT (DAMO-ConvAI repository)",
+    "data_spdx": "NOASSERTION: dataset dump terms not separately SPDX-verified in this audit",
+    "local_copy": "/Users/imac/Documents/code/spider_data/bird_data/dev_20240627 (machine-local; not in thesis git)",
+    "in_thesis_repo": false,
+    "f08_status": "absent unless ENTITIR_BIRD_DIR is set"
+  },
+  "spider2": {
+    "bib": "lei2025spider2",
+    "note": "Citation only in refs.bib. No freeze copy in thesis datasets. Not used by Brick RQ2/RQ4 protocol."
+  },
+  "lubm_watdiv": {
+    "status": "not frozen",
+    "blocked_on": "D03",
+    "note": "D01 records that LUBM/WatDiv are planned auxiliary generators. No generator version/seed is locked today. Do not treat any ad-hoc local LUBM file as protocol input."
+  },
+  "live_brick_world": {
+    "id": "769db209 (production v10)",
+    "action": "untouched"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d086238451d506179400f5b571e3e6b5afa89363315c05a352285037f3b461df",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5755,
+  "input_tokens" : 75,
+  "output_tokens" : 44,
+  "timestamp_utc" : "2026-11-24T11:18:32.607062Z",
+  "text" : "SELECT DISTINCT alarm_code FROM packalarmrecord WHERE alarm_code IS NOT NULL"
+}

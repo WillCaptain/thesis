@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5cd3b1426647a3d725772ecf69e757aa610d981a71a47ceafa6d2c918042c03b",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 6690,
+  "input_tokens" : 133,
+  "output_tokens" : 40,
+  "timestamp_utc" : "2026-11-24T11:17:08.603113Z",
+  "text" : "bakingFillingRecords.map(r -> r.fill_equipment().equipment_code).distinct().to_list()"
+}

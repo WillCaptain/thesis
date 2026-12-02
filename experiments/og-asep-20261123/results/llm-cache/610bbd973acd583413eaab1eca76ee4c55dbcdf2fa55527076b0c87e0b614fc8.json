@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "610bbd973acd583413eaab1eca76ee4c55dbcdf2fa55527076b0c87e0b614fc8",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3094,
+  "input_tokens" : 74,
+  "output_tokens" : 29,
+  "timestamp_utc" : "2026-11-24T07:20:31.122611Z",
+  "text" : "SELECT MAX(unsealed_exposure_hours) FROM materiallot"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4d004417654052aea706a589056179c25461ae362b2b6fc2adb768ed9d078e67",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7456,
+  "input_tokens" : 2304,
+  "output_tokens" : 549,
+  "timestamp_utc" : "2026-11-24T08:37:18.923099Z",
+  "text" : "```json\n{\"action\":\"answer\",\"top_chunks\":[\"p:09037\",\"p:04186\",\"p:05684\",\"p:08203\",\"p:04693\"],\"answer\":\"to stem the flow of merchant shipping (the Allied supply flow to Britain)\"}\n```"
+}

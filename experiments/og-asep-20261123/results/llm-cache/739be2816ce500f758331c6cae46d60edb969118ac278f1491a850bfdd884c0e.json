@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "739be2816ce500f758331c6cae46d60edb969118ac278f1491a850bfdd884c0e",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5529,
+  "input_tokens" : 14701,
+  "output_tokens" : 116,
+  "timestamp_utc" : "2026-11-24T11:22:33.649058Z",
+  "text" : "In the updated schema, PackCellBinding has no pack() edge; it only has cell()->BatteryCell, and BatteryCell has pack()->BatteryPack. The legacy query therefore migrates by going through the cell.\n\npackCellBindings.filter(b -> b.cell().pack().pack_sn == \"PACK-2026-00001\").count()"
+}

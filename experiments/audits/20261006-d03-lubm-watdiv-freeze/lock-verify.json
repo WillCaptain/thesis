@@ -1,0 +1,51 @@
+{
+  "captured_at_utc": "2026-10-06T06:09:24.529543+00:00",
+  "files": [
+    {
+      "path": "datasets/lubm-uba-1.7/raw/answers.zip",
+      "bytes": 89677,
+      "sha256": "aedb3d6c36d1f80fb3708e04b5720afe24ac5ac5d2c8e700021f3eed2f1b3307"
+    },
+    {
+      "path": "datasets/lubm-uba-1.7/raw/uba1.7.zip",
+      "bytes": 35075,
+      "sha256": "3d44f468e36b7f3cd532f0f5693a019d020877846397b1fa657367cbd53f380a"
+    },
+    {
+      "path": "datasets/lubm-uba-1.7/raw/build.xml",
+      "bytes": 1037,
+      "sha256": "e649b4599722932c948feb26a6f44e0608b634a98325d7bc793c4ca5fd3a2f6b"
+    },
+    {
+      "path": "datasets/lubm-uba-1.7/raw/univ-bench.owl",
+      "bytes": 14433,
+      "sha256": "e6eca926fcb7d6c7925ea0c48f7c5d79abc2818f89e7432fd16561aafeb3f67a"
+    },
+    {
+      "path": "datasets/lubm-uba-1.7/raw/GeneratorLinuxFix.zip",
+      "bytes": 9141,
+      "sha256": "cc92e7a8373306086c593b519b15a5991f859d40e220e04cebb994d0cdc44be4"
+    },
+    {
+      "path": "datasets/lubm-uba-1.7/raw/queries-sparql.txt",
+      "bytes": 7195,
+      "sha256": "c34fd26ecb6fb9f0a2f185d73b72505ef0abf25705d831e6eed3c896557cd104"
+    },
+    {
+      "path": "datasets/lubm-uba-1.7/raw/ubt1.1.zip",
+      "bytes": 33663,
+      "sha256": "5e14f14ab8b5fd0fd4feb8b9ded4e096c54b7ff15d16aa77ffed0c322fdcfe2d"
+    },
+    {
+      "path": "datasets/lubm-uba-1.7/raw/answers.htm",
+      "bytes": 1219,
+      "sha256": "a91c1618e764a9c7e9b6845e843264870fcae4c933d0a9b556dd06a5b98d6029"
+    },
+    {
+      "path": "datasets/watdiv-0.6/raw/watdiv_v06.tar",
+      "bytes": 307200,
+      "sha256": "fb8d930b74b3fbc8f948101bfaf658a90d2f74002f1fefda465c45ffd33a71d2",
+      "md5": "9eac247dfdec044d7fa0141ea3ad361f"
+    }
+  ]
+}

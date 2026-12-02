@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "cdb4f704a6e40cd02440d5fd952ce12ac67df0380451e490b72fcbde4a167ff3",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7859,
+  "input_tokens" : 902,
+  "output_tokens" : 520,
+  "timestamp_utc" : "2026-11-24T08:24:07.519370Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"1848 (unverified: no supporting chunks were retrieved; the Mexican-American War ended with the Treaty of Guadalupe Hidalgo, signed February 2, 1848)\"}"
+}

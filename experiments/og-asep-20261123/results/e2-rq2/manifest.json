@@ -1,0 +1,10 @@
+{
+  "commits" : {
+    "thesis" : "c04cbfb",
+    "entitir" : "dd9d3d13",
+    "ones" : "93f4744f9"
+  },
+  "track" : "E2-RQ2",
+  "artifacts" : [ "e2a-battery-parity.jsonl", "e2a-battery-illegal.jsonl", "e2b-vector-filter-before-topk.jsonl", "e2b-vector-10k-boundary.jsonl", "summary.json" ],
+  "run_utc" : "2026-11-24T09:47:38.180804Z"
+}

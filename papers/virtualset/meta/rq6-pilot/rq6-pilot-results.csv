@@ -1,0 +1,15 @@
+case,kind,should_be_rejected,B9_decision,receiver_ref_decision,final_receiver,final_member
+trap-01,FIELD_AFTER_NAV,True,accept,reject,Computer,salary
+trap-02,FIELD_AFTER_NAV,True,accept,reject,Computer,position
+trap-03,FIELD_AFTER_NAV,True,accept,reject,Computer,years_of_service
+trap-04,FIELD_AFTER_NAV,True,accept,reject,Computer,name
+trap-05,FIELD_AFTER_NAV,True,accept,reject,Computer,status
+trap-06,FIELD_AFTER_NAV,True,accept,reject,Computer,budget
+trap-07,FIELD_AFTER_NAV,True,accept,reject,Computer,budget
+trap-08,EDGE_AFTER_NAV,True,accept,reject,Computer,department
+legal-01,FIELD_AFTER_NAV,False,accept,accept,Computer,serial_num
+legal-02,FIELD_AFTER_NAV,False,accept,accept,Computer,model
+legal-03,FIELD_AFTER_NAV,False,accept,accept,Computer,value
+legal-04,FIELD_AFTER_NAV,False,accept,accept,Computer,purchase_date
+ctrl-single-invalid,FIELD_SINGLE_HOP,True,reject,reject,Employee,nonexistent_field
+ctrl-single-valid,FIELD_SINGLE_HOP,False,accept,accept,Employee,salary

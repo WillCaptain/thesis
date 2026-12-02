@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "66d82016b87975434990b4b3f53056d3ab051cf47f731c8620c57041539ecafd",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 3475,
+  "input_tokens" : 36,
+  "output_tokens" : 26,
+  "timestamp_utc" : "2026-11-24T07:42:45.668406Z",
+  "text" : "{\"tool\":\"eval_query\",\"expr\":\"materialLots.count()\"}"
+}

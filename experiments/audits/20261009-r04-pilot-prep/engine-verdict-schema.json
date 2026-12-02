@@ -1,0 +1,15 @@
+{
+  "system_label_vocab": [
+    "compatible",
+    "breaking",
+    "unsupported",
+    "error",
+    "not_run"
+  ],
+  "methods": {
+    "IndependentCompat+publish": "Structural JSON member diff + optional WorldSession publishBuiltDraft; NOT independent oracle",
+    "R03_failure_matrix": "Reuse ReleaseFailureInjectionTest phase oracles",
+    "ttl_observe_only": "REAL Brick TTL units wait for human label; engine maps only when D02 fragment mapping exists"
+  },
+  "scoring": "experiments/scripts/score_r04_system_vs_independent.py after R02 freeze"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "010d2ec05f9db108ba7d8273daceef1a52b260e72f7693e29fdab186f01a9549",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7948,
+  "input_tokens" : 851,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:46:22.936591Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:00217\"],\"answer\":\"Portuguese (low confidence: only the Ajuran-coinage hop"
+}

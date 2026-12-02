@@ -1,0 +1,64 @@
+{
+  "captured_at_utc": "2026-10-03T07:11:29.962785+00:00",
+  "repositories": {
+    "thesis": {
+      "comparable": true,
+      "head_unchanged": true,
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "unexplained_changes": 0
+    },
+    "entitir": {
+      "comparable": true,
+      "head_unchanged": true,
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "unexplained_changes": 0
+    },
+    "ones": {
+      "comparable": true,
+      "head_unchanged": true,
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "unexplained_changes": 0
+    },
+    "shared": {
+      "comparable": true,
+      "head_unchanged": true,
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "unexplained_changes": 0
+    },
+    "gcp": {
+      "comparable": true,
+      "head_unchanged": true,
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "unexplained_changes": 0
+    },
+    "outline": {
+      "comparable": true,
+      "head_unchanged": true,
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "unexplained_changes": 0
+    },
+    "msll": {
+      "comparable": true,
+      "head_unchanged": true,
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "unexplained_changes": 0
+    }
+  },
+  "unexplained_changes_total": 0,
+  "protected_files_changed": [],
+  "note": "Two consecutive read-only inventories of the same work tree. A non-zero total means a repository changed between them, so the recorded manifest is not a single frozen state."
+}

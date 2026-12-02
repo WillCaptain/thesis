@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4a21c567466b00939096cb0dbdb6a41d02501ec12b2fd36c8c2afe09a117bb4e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9031,
+  "input_tokens" : 2618,
+  "output_tokens" : 444,
+  "timestamp_utc" : "2026-11-24T08:33:27.482155Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:01297\",\"p:01298\",\"p:01299\",\"p:01312\",\"p:01303\"],\"answer\":\"Not determinable from the retrieved passages; no major sports centers are mentioned. The Yongle Emperor's works here are the Grand Canal restoration and the Tibet/Karmapa missions, and the only edict found (Zhengtong's, to the Karmapa) is not the Yongle Emperor's.\"}"
+}

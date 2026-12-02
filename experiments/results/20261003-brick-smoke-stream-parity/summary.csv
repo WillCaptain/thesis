@@ -1,0 +1,5 @@
+model,total,pass,reject,fail,timeout,unsupported
+bldg1,8,8,0,0,0,0
+bldg2,8,8,0,0,0,0
+bldg3,8,8,0,0,0,0
+ALL,24,24,0,0,0,0

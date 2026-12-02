@@ -1,0 +1,32 @@
+{
+  "captured_at_utc": "2026-10-06T04:10:34.306977+00:00",
+  "papers_dir_modified": false,
+  "gcp": {
+    "arxiv_id": "2607.19693",
+    "abs": "https://arxiv.org/abs/2607.19693",
+    "html_path": "https://arxiv.org/html/2607.19693v3",
+    "head_status": 200,
+    "head_last_modified": "Mon, 24 Aug 2026 21:55:06 GMT",
+    "dateline": "Submitted on 22 Jul 2026 (v1), last revised 17 Aug 2026 (this version, v4)",
+    "current_version": "v4",
+    "title": "Generic Constraints Projection: Four-Dimensional Type Inference for Dynamic Languages",
+    "authors": "Qunhui Zhang",
+    "bib_key": "zhang2026gcp",
+    "bib_note_before": "Version 4, 17 August 2026",
+    "bib_match": true
+  },
+  "virtualset": {
+    "arxiv_id": "2607.18821",
+    "abs": "https://arxiv.org/abs/2607.18821",
+    "html_path": "https://arxiv.org/html/2607.18821v2",
+    "head_status": 200,
+    "head_last_modified": "Mon, 24 Aug 2026 19:31:35 GMT",
+    "dateline": "Submitted on 21 Jul 2026 (v1), last revised 23 Jul 2026 (this version, v2)",
+    "current_version": "v2",
+    "title": "VirtualSet: Typed Ontology Worlds as an LLM Generation Target for Grounded Queries and Guarded Decisions",
+    "authors": "Qunhui Zhang",
+    "bib_key": "zhang2026virtualset",
+    "bib_note_before": null,
+    "bib_match": "title/id match; version note missing before T01"
+  }
+}

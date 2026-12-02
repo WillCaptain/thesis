@@ -1,0 +1,915 @@
+{
+  "captured_from": "run_readiness_baseline.py on /tmp/thesis-f01-workspace-20261006",
+  "source_identity": "experiments/audits/20261006-f01-source-capture/",
+  "f02_closure": "experiments/audits/20261006-f02-dependency-closure/",
+  "prior_report": "experiments/audits/20260914-readiness/REGRESSION-REPORT.md",
+  "modules": {
+    "entitir/ontology": {
+      "old_exit": 1,
+      "new_exit": 0,
+      "old_counts": {
+        "passed": 1106,
+        "failure": 38,
+        "error": 25
+      },
+      "new_counts": {
+        "passed": 1289
+      },
+      "old_total": 1169,
+      "new_total": 1289,
+      "cleared_count": 63,
+      "persisted_keys_count": 0,
+      "novel_count": 0
+    },
+    "entitir/aip": {
+      "old_exit": 1,
+      "new_exit": 1,
+      "old_counts": {
+        "passed": 277,
+        "skipped": 28,
+        "error": 13
+      },
+      "new_counts": {
+        "passed": 303,
+        "failure": 2,
+        "skipped": 28,
+        "error": 13
+      },
+      "old_total": 318,
+      "new_total": 346,
+      "cleared_count": 0,
+      "persisted_keys_count": 41,
+      "novel_count": 2
+    },
+    "entitir/world-entitir": {
+      "old_exit": 0,
+      "new_exit": 1,
+      "old_counts": {
+        "passed": 457,
+        "skipped": 17
+      },
+      "new_counts": {
+        "failure": 3,
+        "passed": 676,
+        "error": 4,
+        "skipped": 28
+      },
+      "old_total": 474,
+      "new_total": 711,
+      "cleared_count": 0,
+      "persisted_keys_count": 17,
+      "novel_count": 18
+    }
+  },
+  "cleared_old_failures": {
+    "entitir/ontology": [
+      "DotCompletionMembersContractTest#eai_employee_enum_fk_copy_literal_create_infers_as_employee",
+      "InlineEntityCreateInferenceTest#inline_entity_copy_as_create_argument_infers",
+      "InlineEntityCreateInferenceTest#inline_entity_copy_bound_to_variable_as_create_argument_infers",
+      "InlineEntityCreateInferenceTest#inline_entity_copy_inside_typed_lambda_infers",
+      "InteractionHostingTest#action_hosting_blocked_without_write_permission",
+      "InteractionHostingTest#action_hosting_executes_with_permission",
+      "InteractionHostingTest#action_hosting_publishes_action_event_for_event_center",
+      "InteractionHostingTest#action_hosting_standard_update_modifies_entity",
+      "InteractionHostingTest#configure_hosting_decision_provides_approval_panel_data",
+      "InteractionHostingTest#configure_hosting_decision_template_registered_and_lifecycle_works",
+      "InteractionHostingTest#configure_hosting_decision_trigger_expression_is_valid_and_evaluates",
+      "InteractionHostingTest#configure_hosting_seed_data",
+      "InteractionHostingTest#define_hosting_enum_converts_to_outline",
+      "InteractionHostingTest#define_hosting_schema_provides_edge_data_for_entity_graph_widget",
+      "InteractionHostingTest#define_hosting_world_builds_from_definitions",
+      "InteractionHostingTest#query_hosting_completions_for_expression_editor_widget",
+      "InteractionHostingTest#query_hosting_count_returns_scalar",
+      "InteractionHostingTest#query_hosting_cross_entity_navigation",
+      "InteractionHostingTest#query_hosting_filter_count",
+      "InteractionHostingTest#query_hosting_forked_infer_validates_before_eval",
+      "InteractionHostingTest#query_hosting_group_by_provides_aggregated_table_data",
+      "InteractionHostingTest#query_hosting_to_list_provides_data_table_rows",
+      "OntologySessionConfidenceTest#sessionEventIncludesAsyncOntologyActivationsInDecisionTaskScope",
+      "OutlineHttpActionTest#",
+      "RetirementLaptopTraceTest#attempt_1_field_not_found_on_retirement_eligible",
+      "RetirementLaptopTraceTest#attempt_2_field_not_found_on_devices_edge",
+      "RetirementLaptopTraceTest#ground_truth_count_is_89",
+      "RetirementLaptopTraceTest#ground_truth_exposure_is_750k",
+      "RetirementLaptopTraceTest#joint_tuple_matches_paper_headline",
+      "StructMapSQLTest#arithmetic_struct_full_row_set",
+      "StructMapSQLTest#dict_struct_map_sql_same_as_entity",
+      "StructMapSQLTest#entity_struct_map_sql",
+      "StructMapSQLTest#interpreter_to_list_matches_direct_repo_projection",
+      "StructMapSQLTest#struct_all_fields_sqlable_stays_projected",
+      "StructMapSQLTest#struct_distinct_count_sql",
+      "StructMapSQLTest#struct_distinct_group_by_all_columns_sql",
+      "StructMapSQLTest#struct_map_after_filter_sql",
+      "StructMapSQLTest#struct_map_division_column_sql",
+      "StructMapSQLTest#struct_map_fk_chain_sql",
+      "StructMapSQLTest#struct_map_modulo_column_sql",
+      "StructMapSQLTest#struct_map_with_arithmetic_column_sql",
+      "StructMapSQLTest#struct_map_with_enum_literal_sql",
+      "StructMapSQLTest#struct_skip_take_sql_and_execution",
+      "StructMapSQLTest#struct_with_host_function_degrades_to_stream",
+      "e2e.EaiOnboardingActionPersistTest#apply_pc_without_preamble_warm_does_not_persist",
+      "e2e.EaiOnboardingActionPersistTest#pickup_pc_via_eval_updates_computer_serial",
+      "e2e.PowerGridFaultE2ETest#step1_relay_reports_fault_triggers_decision",
+      "e2e.PowerGridFaultE2ETest#step2_scada_commands_cover_exactly_7_distinct_non_faulted_lines",
+      "e2e.PowerGridFaultE2ETest#step3_each_scada_command_increases_power_by_one_eighth_nominal",
+      "e2e.PowerGridFaultE2ETest#step4_db_state_reflects_decision_and_sync_status_semantics",
+      "e2e.PowerGridFaultE2ETest#step5_business_listener_only_processes_internal_events",
+      "e2e.PowerGridFaultE2ETest#step6_grid_capacity_after_fault_compensation",
+      "e2e.PowerGridFaultE2ETest#step7_decision_center_records_wire_fault_decision",
+      "e2e.PowerGridFaultE2ETest#step8_session_event_audit",
+      "e2e.WillOnboardingE2ETest#step1_ems_pushes_will_profile_fires_onboarding_started",
+      "e2e.WillOnboardingE2ETest#step2_pipeline_writes_fms_approval_triggers_asset_request",
+      "e2e.WillOnboardingE2ETest#step3_pipeline_writes_bms_badge_active_parallel_and_independent",
+      "e2e.WillOnboardingE2ETest#step4_pipeline_writes_ams_approval_triggers_inventory_pickup",
+      "e2e.WillOnboardingE2ETest#step5_pipeline_writes_fms_salary_active",
+      "e2e.WillOnboardingE2ETest#step6_pipeline_writes_ims_pickup_completed_triggers_activation",
+      "e2e.WillOnboardingE2ETest#step7_audit_trail_all_four_decisions_recorded",
+      "e2e.WillOnboardingE2ETest#step8_final_state_all_five_systems_in_sync",
+      "e2e.WillOnboardingE2ETest#step9_session_complete_event_audit"
+    ],
+    "entitir/aip": [],
+    "entitir/world-entitir": []
+  },
+  "cases": [
+    {
+      "module": "entitir/aip",
+      "test": "DecisionExecutorValidationTest#executor_rejects_registered_action_result_assigned_to_wrong_payload_type",
+      "state": "failure",
+      "root_cause_id": "assertion_drift_or_regression",
+      "owner_repo": "entitir/aip",
+      "message": "\nExpecting actual not to be null",
+      "note": "AssertJ null on expected validation outcome; needs executor-validation triage (F04+)",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "DecisionExecutorValidationTest#onboarding_complete_full_executor_validation_flags_activate_without_reason",
+      "state": "failure",
+      "root_cause_id": "assertion_drift_or_regression",
+      "owner_repo": "entitir/aip",
+      "message": "\nExpecting actual not to be null",
+      "note": "AssertJ null on expected validation outcome; needs executor-validation triage (F04+)",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_data_fidelity_audit",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_eval_latency_probe",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_evidence_threaded_into_prompt",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_grounding_compare",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_int_division_probe",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_join_inflated_count_scan",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_lean_context_is_pure_outline",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_lean_flag_effective",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_let_expr_probe",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_null_predicate_expressible",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_prompt_size_audit",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_prompt_size_vs_sql",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_schema_smoke",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdAuditTest#bird_slow_case_sql_dump",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdEvalTest#bird_dev_ex1",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.BirdSqlBaselineTest#bird_sql_baseline_ex1",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderDefectCensusTest#census",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/dev.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#b5_correlated_and_pergroup_multiagg_diagnostic",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#can_chain_dump",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#cre_doc_ref_template_type_edge_navigates",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#data_fidelity_audit",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#dump_outline",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#engine_sweep",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#filter_belowAvg_then_edgeChain_map_pushes_to_single_sql",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#filter_eq_aggregate_argmax_returns_extremal_row",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#groupby_argmax_entry_returns_key_and_value",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#groupby_unknown_member_rejected_and_eval_fast_fails",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#illposed_dangling_fk_inner_join_drop",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#infer_schema",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#museum_having_count_diagnostic",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#record_dict_serialises_values_only_groupby_keeps_keys",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#reverse_edge_collection_var_naming_and_unbound_rejection",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#reverse_edge_smoke",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#selfedge_map_projection_resolves_parents",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#string_concat_in_projection_is_not_numeric",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#take_scopes_reverse_edge_navigation",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#virtualSet_inference_regressions",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEngineTest#wta_multiagg_and_concat_diagnostic",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderEvalTest#spider_dev_ex1",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderSqlBaselineTest#spider_sql_baseline_ex1",
+      "state": "skipped",
+      "root_cause_id": "external_opt_in_skip",
+      "owner_repo": "aip",
+      "message": "",
+      "note": "Suite skip for Bird/Spider live eval without corpus/API",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/aip",
+      "test": "paper.spider.SpiderVsCompiledSqlDumpTest#dump_vs_compiled_sql_and_results",
+      "state": "error",
+      "root_cause_id": "external_corpus_absent",
+      "owner_repo": "aip",
+      "message": "/tmp/thesis-f01-workspace-20261006/absent-spider/tables.json (No such file or directory)",
+      "note": "Spider corpus not mounted (script sets SPIDER_DIR=absent-spider); not an engine defect",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "AippCapabilityInventoryContractTest#completeToolPlacementSurfaceRemainsCompatible",
+      "state": "failure",
+      "root_cause_id": "contract_count_drift",
+      "owner_repo": "entitir/world-entitir",
+      "message": "expected: <109> but was: <138>",
+      "note": "Tool inventory expected 109 got 138; update contract or shrink surface",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ConfigurationSignedWriteTest#sharedMetadataSeparatesReadWriteAndRefresh",
+      "state": "error",
+      "root_cause_id": "test_impl_field_drift",
+      "owner_repo": "entitir/world-entitir",
+      "message": "Could not find field 'signedEditorApiEnabled' of type [null] on target object [org.twelve.entitir.worldapp.ToolsController@1b384a55] or target class [class org.twelve.entitir.worldapp.ToolsController]",
+      "note": "Reflection expects ToolsController.signedEditorApiEnabled; field renamed/removed",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.DomainOwnershipPostgresTest#failedDraftUpdateRollsBackCatalogAndSuccessfulCommitSurvivesNewStore",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_OWNERSHIP_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.EditorLanguageSignedTest#allMetadataUsesSharedValidatorsAndFullCatalogHasNoCollisions",
+      "state": "error",
+      "root_cause_id": "test_impl_field_drift",
+      "owner_repo": "entitir/world-entitir",
+      "message": "Could not find field 'signedEditorApiEnabled' of type [null] on target object [org.twelve.entitir.worldapp.ToolsController@55ac291a] or target class [class org.twelve.entitir.worldapp.ToolsController]",
+      "note": "Reflection expects ToolsController.signedEditorApiEnabled; field renamed/removed",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.EventGoalPostgresTest#concurrentDeliveryDeduplicatesAndRetainsSnapshotAcrossStoreRestart",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.EventGoalPostgresTest#disabledPoliciesAndChangedReleasesCannotClaimOrAdmit",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.EventGoalPostgresTest#expiredWorkerCannotOverwriteExplicitlyReviewedRetry",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.EventGoalPostgresTest#racingReviewClaimsOnlyOnceAndRetriesNeedFreshAttemptNumber",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.EventGoalPostgresTest#reenablingDoesNotAdmitHistoricalEventsAndRejectedGoalsStayRejected",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePlanMutationTest#racingApprovalClaimsOnlyOneMutationExecution",
+      "state": "error",
+      "root_cause_id": "typecheck_regression",
+      "owner_repo": "entitir",
+      "message": "java.lang.IllegalArgumentException: Step plan_write does not type-check: Expression did not type-check",
+      "note": "plan_write step failed type-check in mutation race test",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#authoredPlanRevisionsPersistAndStaleSavesCannotOverwriteHistory",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#automaticOutlineEvidenceSurvivesRestartAndReplay",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#capturedPlanSurvivesRestartArchiveAndRestoreWithoutEnteringReuse",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#concurrentFirstProposalAndVotesSurviveNewRegistry",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#durableClaimPreventsConcurrentExecutionAndAllowsNewAttempt",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#mutationApprovalAndPartialWriteQuarantineSurviveRestart",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#parameterizedDraftRetainsTypedInputsAcrossRestartAndExecutes",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#planEvidenceReviewSurvivesRestartWithOneConcurrentWinner",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.ExperiencePostgresTest#verificationAndLearningCommitTogetherAndSurviveRestartWithoutDuplicateEvidence",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.HrEaiAutonomousExplorationLiveTest#live_willSerialNumber_usesHrEaiOutline",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [LLM_API_KEY] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.InvocationIdentityPostgresConfigTest#enabledContextUsesDurableClaimsAcrossRestart",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [AIPP_REPLAY_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.InvocationIdentityPostgresConfigTest#enabledContextWithMissingTrustCannotStart",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [AIPP_REPLAY_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.OntologyEventResolutionStorePostgresTest#resolutionIsDurableAndDeduplicatedByStableEventId",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_RUNTIME_JOURNAL_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#auditIsScopedBoundedAndSurvivesJournalDeletionAndReopen",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#handoffKeepsDatabaseOwnerAndRequiresApprovalInReplacement",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#restartRequiresFreshApprovalAndOldEngineCannotExecute",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#runningClaimCannotBeRepeatedOrResetAndSurvivesRestart",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#secondOwnerIsRejectedAndClosedOwnerCannotWriteAfterReplacement",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#worldAndEnvironmentAreIsolatedEvenWithSameSuspensionId",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "persisted"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.RuntimeExecutionJournalPostgresTest#durableHistoryBackfillsAnEmptyLiveProjectionWithoutDuplicates",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_RUNTIME_JOURNAL_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.RuntimeExecutionJournalPostgresTest#executionAndOrderedStepsSurviveStoreRestart",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_RUNTIME_JOURNAL_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.TriggerEditorValidateTest#validatePayload_bool_and_nonBool_both_return_status_and_returnType",
+      "state": "error",
+      "root_cause_id": "fixture_empty_world",
+      "owner_repo": "entitir/world-entitir",
+      "message": "world has no definitions",
+      "note": "validatePayload assumes world definitions; got empty world",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.WorldDomainPostgresTest#saveReloadUpsertAndRenameUseJdbcCompatibleTimestamps",
+      "state": "skipped",
+      "root_cause_id": "external_postgres_or_llm_skip",
+      "owner_repo": "environment/F07",
+      "message": "Environment variable [ENTITIR_DOMAIN_TEST_URL] does not exist",
+      "note": "Requires disposable PG URL or LLM key; not run in this isolated baseline",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.frontend.AnnaOntologyConsumerContractTest#sceneIsDeterministicSemanticAndScriptFree",
+      "state": "failure",
+      "root_cause_id": "frontend_contract",
+      "owner_repo": "entitir/world-entitir",
+      "message": "\nExpecting actual:\n  \"// entity-graph widget \u2014 Plan D ESM module (Phase 3.2)\n// 3.2 strategy: own the canvas-area DOM; existing host JS (renderGraph,\n// initGraphInteractions, switchDesignerTab, schema editor, etc.) continues\n// to operate on these elements via document.getElementById since they kee",
+      "note": "Widget/ESM or CSS token contract mismatch",
+      "vs_20260914": "novel_or_renamed"
+    },
+    {
+      "module": "entitir/world-entitir",
+      "test": "org.twelve.entitir.worldapp.frontend.WidgetNoLocalCssTest#widgetsDoNotShipLocalCss",
+      "state": "failure",
+      "root_cause_id": "frontend_contract",
+      "owner_repo": "entitir/world-entitir",
+      "message": "Local CSS violations in widgets:\n  world-widgets.css:1095 \u2014 uses a literal stylesheet color (`#74c0fc`); consume a shared var(--aipp-*) token\n  world-widgets.css:1095 \u2014 uses a literal stylesheet color (`#74c0fc`); consume a shared var(--aipp-*) token\n  world-widgets.css:1178 \u2014 uses a literal stylesh",
+      "note": "Widget/ESM or CSS token contract mismatch",
+      "vs_20260914": "novel_or_renamed"
+    }
+  ]
+}

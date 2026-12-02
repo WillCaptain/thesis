@@ -1,0 +1,104 @@
+{
+  "captured_at_utc": "2026-10-06T04:07:04.825200+00:00",
+  "heads": [
+    {
+      "url": "https://brickschema.org/schema/1.4.4/Brick.ttl",
+      "status": 200,
+      "resolved": "https://brickschema.org/schema/1.4.4/Brick.ttl",
+      "etag": "\"68177d0f-1ab281\"",
+      "last_modified": "Sun, 04 May 2025 14:43:27 GMT",
+      "content_type": "text/turtle; charset=utf-8",
+      "content_length": "1749633"
+    },
+    {
+      "url": "https://brickschema.org/schema/1.4.3/Brick.ttl",
+      "status": 200,
+      "resolved": "https://brickschema.org/schema/1.4.3/Brick.ttl",
+      "etag": "\"68177d0f-1afa36\"",
+      "last_modified": "Sun, 04 May 2025 14:43:27 GMT",
+      "content_type": "text/turtle; charset=utf-8",
+      "content_length": "1767990"
+    },
+    {
+      "url": "https://brickschema.org/schema/1.4.2/Brick.ttl",
+      "status": 200,
+      "resolved": "https://brickschema.org/schema/1.4.2/Brick.ttl",
+      "etag": "\"68177d0f-1addad\"",
+      "last_modified": "Sun, 04 May 2025 14:43:27 GMT",
+      "content_type": "text/turtle; charset=utf-8",
+      "content_length": "1760685"
+    },
+    {
+      "url": "https://brickschema.org/ttl/mortar/bldg1.ttl",
+      "status": 200,
+      "resolved": "https://brickschema.org/ttl/mortar/bldg1.ttl",
+      "etag": "\"68177d0f-72ff\"",
+      "last_modified": "Sun, 04 May 2025 14:43:27 GMT",
+      "content_type": "text/turtle; charset=utf-8",
+      "content_length": "29439"
+    },
+    {
+      "url": "https://brickschema.org/ttl/mortar/bldg2.ttl",
+      "status": 200,
+      "resolved": "https://brickschema.org/ttl/mortar/bldg2.ttl",
+      "etag": "\"68177d0f-6984\"",
+      "last_modified": "Sun, 04 May 2025 14:43:27 GMT",
+      "content_type": "text/turtle; charset=utf-8",
+      "content_length": "27012"
+    },
+    {
+      "url": "https://brickschema.org/ttl/mortar/bldg3.ttl",
+      "status": 200,
+      "resolved": "https://brickschema.org/ttl/mortar/bldg3.ttl",
+      "etag": "\"68177d0f-e7b\"",
+      "last_modified": "Sun, 04 May 2025 14:43:27 GMT",
+      "content_type": "text/turtle; charset=utf-8",
+      "content_length": "3707"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BrickSchema/Brick/v1.4.4/LICENSE",
+      "status": 200,
+      "resolved": "https://raw.githubusercontent.com/BrickSchema/Brick/v1.4.4/LICENSE",
+      "etag": "\"99766ee557fac5cb04e2f25ce681b1fa450f827e25dfbf4db6d52d71df139228\"",
+      "last_modified": null,
+      "content_type": "text/plain; charset=utf-8",
+      "content_length": "1534"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.19693",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2607.19693",
+      "etag": null,
+      "last_modified": "Mon, 24 Aug 2026 21:55:06 GMT",
+      "content_type": "text/html; charset=utf-8",
+      "content_length": "42801"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.18821",
+      "status": 200,
+      "resolved": "https://arxiv.org/abs/2607.18821",
+      "etag": null,
+      "last_modified": "Mon, 24 Aug 2026 19:31:35 GMT",
+      "content_type": "text/html; charset=utf-8",
+      "content_length": "43346"
+    },
+    {
+      "url": "https://arxiv.org/html/2607.19693v3",
+      "status": 200,
+      "resolved": "https://arxiv.org/html/2607.19693v3",
+      "etag": "\"CMij/Mz8uZYDEAE=\"",
+      "last_modified": "Mon, 24 Aug 2026 19:13:56 GMT",
+      "content_type": "text/html; charset=utf-8",
+      "content_length": "1058333"
+    },
+    {
+      "url": "https://arxiv.org/html/2607.18821v2",
+      "status": 200,
+      "resolved": "https://arxiv.org/html/2607.18821v2",
+      "etag": "\"CMPsksaAupYDEAE=\"",
+      "last_modified": "Mon, 24 Aug 2026 19:31:35 GMT",
+      "content_type": "text/html; charset=utf-8",
+      "content_length": "350506"
+    }
+  ]
+}

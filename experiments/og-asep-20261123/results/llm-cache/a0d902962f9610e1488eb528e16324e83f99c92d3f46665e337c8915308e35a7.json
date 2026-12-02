@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "a0d902962f9610e1488eb528e16324e83f99c92d3f46665e337c8915308e35a7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10512,
+  "input_tokens" : 1438,
+  "output_tokens" : 543,
+  "timestamp_utc" : "2026-11-24T08:34:39.636019Z",
+  "text" : "<invoke-free-text-not-allowed>\nIgnore this line.\n</invoke-free-text-not-allowed>\n\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Richmond\\\") && d.title.contains(\\\"Minnesota\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Richmond\\\") && c.content.contains(\\\"Minnesota\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Minnesota\\\") && (c.content.contains(\\\"winter\\\") || c.content.contains(\\\"January\\\") || c.content.contains(\\\"daytime\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

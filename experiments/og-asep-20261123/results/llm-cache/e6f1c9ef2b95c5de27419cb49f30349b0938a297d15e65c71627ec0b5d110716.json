@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e6f1c9ef2b95c5de27419cb49f30349b0938a297d15e65c71627ec0b5d110716",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6712,
+  "input_tokens" : 79,
+  "output_tokens" : 30,
+  "timestamp_utc" : "2026-11-24T07:19:21.554209Z",
+  "text" : "SELECT MAX(free_fe_ppm) FROM lfpcathodequality"
+}

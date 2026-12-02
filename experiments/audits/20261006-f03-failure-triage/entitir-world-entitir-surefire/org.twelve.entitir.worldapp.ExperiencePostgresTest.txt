@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.twelve.entitir.worldapp.ExperiencePostgresTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 9, Time elapsed: 0.001 s -- in org.twelve.entitir.worldapp.ExperiencePostgresTest

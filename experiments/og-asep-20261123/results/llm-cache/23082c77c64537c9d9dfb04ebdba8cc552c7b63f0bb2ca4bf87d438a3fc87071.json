@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "23082c77c64537c9d9dfb04ebdba8cc552c7b63f0bb2ca4bf87d438a3fc87071",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2070,
+  "input_tokens" : 85,
+  "output_tokens" : 50,
+  "timestamp_utc" : "2026-11-24T07:20:25.511533Z",
+  "text" : "SELECT consumption_stage AS key, COUNT(*) AS cnt FROM materialconsumption GROUP BY consumption_stage;"
+}

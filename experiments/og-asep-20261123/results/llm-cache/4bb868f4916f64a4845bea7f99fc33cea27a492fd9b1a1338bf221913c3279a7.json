@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4bb868f4916f64a4845bea7f99fc33cea27a492fd9b1a1338bf221913c3279a7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6425,
+  "input_tokens" : 1159,
+  "output_tokens" : 289,
+  "timestamp_utc" : "2026-11-24T08:40:42.879438Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:11537\"],\"answer\":\"Universal Music Group (unverified: Mercury Nashville label ownership was not confirmed in retrieved chunks)\"}"
+}

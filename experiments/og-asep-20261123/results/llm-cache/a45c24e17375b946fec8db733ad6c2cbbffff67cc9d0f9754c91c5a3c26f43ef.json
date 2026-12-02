@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "a45c24e17375b946fec8db733ad6c2cbbffff67cc9d0f9754c91c5a3c26f43ef",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4689,
+  "input_tokens" : 77,
+  "output_tokens" : 49,
+  "timestamp_utc" : "2026-11-24T11:20:42.643428Z",
+  "text" : "SELECT COUNT(*) FROM productionline WHERE assembly_route IS NULL OR assembly_route <> 'WINDING'"
+}

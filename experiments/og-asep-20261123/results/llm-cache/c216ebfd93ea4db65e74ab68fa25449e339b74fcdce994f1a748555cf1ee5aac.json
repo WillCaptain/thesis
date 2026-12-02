@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c216ebfd93ea4db65e74ab68fa25449e339b74fcdce994f1a748555cf1ee5aac",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5899,
+  "input_tokens" : 99,
+  "output_tokens" : 58,
+  "timestamp_utc" : "2026-11-24T11:21:12.792959Z",
+  "text" : "SELECT COUNT(*) FROM equipment WHERE health_status = 'RELEASED' AND vendor_name <> 'LEGACY_VENDOR';"
+}

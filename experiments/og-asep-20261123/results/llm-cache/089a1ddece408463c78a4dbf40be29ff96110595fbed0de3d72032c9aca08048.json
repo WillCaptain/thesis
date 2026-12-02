@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "089a1ddece408463c78a4dbf40be29ff96110595fbed0de3d72032c9aca08048",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9999,
+  "input_tokens" : 489,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:48:54.395632Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:03247\\\" || c.document().doc_key == \\\"doc:01716\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Vajiralongkorn\\\") || d.title.contains(\\\"2018 FIFA"
+}

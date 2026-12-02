@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "40574d0016af38e11e5cd8ab40f7f6307e1a1ade6f536ee6b138fcc5db96198f",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6982,
+  "input_tokens" : 110,
+  "output_tokens" : 120,
+  "timestamp_utc" : "2026-11-24T10:49:08.427765Z",
+  "text" : "SELECT COUNT(*) FROM batterycell WHERE pack_id IN (SELECT pack_id FROM packrecallcase WHERE pack_id IS NOT NULL INTERSECT SELECT pack_id FROM packchargeevent WHERE end_soc_pct >= 80.0 AND pack_id IS NOT NULL)"
+}

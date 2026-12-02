@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c62abc5a4729acfed59ccb45b1cd28c454ada2cacfc2a45fe82a3525afbf1806",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8200,
+  "input_tokens" : 638,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:39:25.580025Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:09076\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Mao\\\") || d.title.contains(\\\"Soviet Union\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"social imperialism\\\") && c.content.contains(\\\"intervene\\\")).take(10).map"
+}

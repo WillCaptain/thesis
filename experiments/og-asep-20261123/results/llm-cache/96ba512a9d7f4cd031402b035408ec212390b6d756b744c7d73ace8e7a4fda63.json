@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "96ba512a9d7f4cd031402b035408ec212390b6d756b744c7d73ace8e7a4fda63",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 7419,
+  "input_tokens" : 104,
+  "output_tokens" : 186,
+  "timestamp_utc" : "2026-11-24T11:20:24.881522Z",
+  "text" : "SELECT DISTINCT e.equipment_code FROM bakingfillingrecord b JOIN equipment e ON e.id = b.fill_equipment_id;"
+}

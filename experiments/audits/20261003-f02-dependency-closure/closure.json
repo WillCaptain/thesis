@@ -1,0 +1,230 @@
+[
+  {
+    "module": "gcp",
+    "exit_code": 0,
+    "seconds": 11.2,
+    "log": "gcp.log",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-f01-workspace-20261003/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-f01-workspace-20261003/m2",
+      "clean",
+      "install",
+      "-Dmaven.test.skip=true"
+    ],
+    "suite": "build only; tests skipped (F02 dependency closure)"
+  },
+  {
+    "module": "msll",
+    "exit_code": 0,
+    "seconds": 5.28,
+    "log": "msll.log",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-f01-workspace-20261003/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-f01-workspace-20261003/m2",
+      "clean",
+      "install",
+      "-Dmaven.test.skip=true"
+    ],
+    "suite": "build only; tests skipped (F02 dependency closure)"
+  },
+  {
+    "module": "outline/outline",
+    "exit_code": 0,
+    "seconds": 7.19,
+    "log": "outline-outline.log",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-f01-workspace-20261003/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-f01-workspace-20261003/m2",
+      "clean",
+      "install",
+      "-Dmaven.test.skip=true"
+    ],
+    "suite": "build only; tests skipped (F02 dependency closure)"
+  },
+  {
+    "module": "outline/outline-runtime",
+    "exit_code": 0,
+    "seconds": 3.69,
+    "log": "outline-outline-runtime.log",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-f01-workspace-20261003/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-f01-workspace-20261003/m2",
+      "clean",
+      "install",
+      "-Dmaven.test.skip=true"
+    ],
+    "suite": "build only; tests skipped (F02 dependency closure)"
+  },
+  {
+    "module": "shared/llm-shared",
+    "exit_code": 0,
+    "seconds": 3.74,
+    "log": "shared-llm-shared.log",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-f01-workspace-20261003/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-f01-workspace-20261003/m2",
+      "clean",
+      "install",
+      "-Dmaven.test.skip=true"
+    ],
+    "suite": "build only; tests skipped (F02 dependency closure)"
+  },
+  {
+    "module": "shared/db-ops",
+    "exit_code": 0,
+    "seconds": 2.16,
+    "log": "shared-db-ops.log",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-f01-workspace-20261003/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-f01-workspace-20261003/m2",
+      "clean",
+      "install",
+      "-Dmaven.test.skip=true"
+    ],
+    "suite": "build only; tests skipped (F02 dependency closure)"
+  },
+  {
+    "module": "shared/aipp-protocol",
+    "exit_code": 0,
+    "seconds": 4.92,
+    "log": "shared-aipp-protocol.log",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-f01-workspace-20261003/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-f01-workspace-20261003/m2",
+      "clean",
+      "install",
+      "-Dmaven.test.skip=true"
+    ],
+    "suite": "build only; tests skipped (F02 dependency closure)"
+  },
+  {
+    "module": "shared/aipp-protocol-spring",
+    "exit_code": 0,
+    "seconds": 3.63,
+    "log": "shared-aipp-protocol-spring.log",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-f01-workspace-20261003/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-f01-workspace-20261003/m2",
+      "clean",
+      "install",
+      "-Dmaven.test.skip=true"
+    ],
+    "suite": "build only; tests skipped (F02 dependency closure)"
+  },
+  {
+    "module": "shared/outline-editor",
+    "exit_code": 0,
+    "seconds": 3.41,
+    "log": "shared-outline-editor.log",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-f01-workspace-20261003/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-f01-workspace-20261003/m2",
+      "clean",
+      "install",
+      "-Dmaven.test.skip=true"
+    ],
+    "suite": "build only; tests skipped (F02 dependency closure)"
+  },
+  {
+    "module": "entitir/ontology",
+    "exit_code": 0,
+    "seconds": 11.7,
+    "log": "entitir-ontology.log",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-f01-workspace-20261003/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-f01-workspace-20261003/m2",
+      "clean",
+      "install",
+      "-Dmaven.test.skip=true"
+    ],
+    "suite": "build only; tests skipped (F02 dependency closure)"
+  },
+  {
+    "module": "entitir/aip",
+    "exit_code": 0,
+    "seconds": 5.62,
+    "log": "entitir-aip.log",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-f01-workspace-20261003/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-f01-workspace-20261003/m2",
+      "clean",
+      "install",
+      "-Dmaven.test.skip=true"
+    ],
+    "suite": "build only; tests skipped (F02 dependency closure)"
+  },
+  {
+    "module": "entitir/world-entitir",
+    "exit_code": 1,
+    "seconds": 6.86,
+    "log": "entitir-world-entitir.log",
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-ntp",
+      "-s",
+      "/tmp/thesis-f01-workspace-20261003/settings.xml",
+      "-Dmaven.repo.local=/tmp/thesis-f01-workspace-20261003/m2",
+      "clean",
+      "install",
+      "-Dmaven.test.skip=true"
+    ],
+    "suite": "build only; tests skipped (F02 dependency closure)"
+  }
+]

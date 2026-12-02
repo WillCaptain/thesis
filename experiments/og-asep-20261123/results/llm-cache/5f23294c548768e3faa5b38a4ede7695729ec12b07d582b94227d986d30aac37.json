@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5f23294c548768e3faa5b38a4ede7695729ec12b07d582b94227d986d30aac37",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 5151,
+  "input_tokens" : 15468,
+  "output_tokens" : 180,
+  "timestamp_utc" : "2026-11-24T10:58:07.413827Z",
+  "text" : "Each materialLot now has a `spec_definition()` edge to MaterialSpec, and MaterialSpec has no `material_category` field. The closest replacement is `chemistry_family`, but that describes chemistry rather than category. The material type is better identified by the quality table: LFP cathode lots are the ones with `lfpCathodeQualities`. So I filter on lots that have at least one LFP cathode quality record.\n\nmaterialConsumptions.filter(mc -> mc.material_lot().lfpCathodeQualities().count() > 0).count()"
+}

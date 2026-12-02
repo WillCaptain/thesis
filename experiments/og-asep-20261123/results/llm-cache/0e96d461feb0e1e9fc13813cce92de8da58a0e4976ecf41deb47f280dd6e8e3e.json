@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0e96d461feb0e1e9fc13813cce92de8da58a0e4976ecf41deb47f280dd6e8e3e",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5411,
+  "input_tokens" : 92,
+  "output_tokens" : 113,
+  "timestamp_utc" : "2026-11-24T11:16:34.008243Z",
+  "text" : "SELECT COUNT(*) FROM packchargeevent WHERE pack_id IN (SELECT pack_id FROM packmaterialconsumption WHERE pack_id IS NOT NULL) AND pack_id IN (SELECT pack_id FROM packidentitylink WHERE pack_id IS NOT NULL)"
+}

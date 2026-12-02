@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5ac328b24d0cdbd0b7ba306ca2c13ea4ad0ba56ac34f408e0ac8fd10bad4c048",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 8165,
+  "input_tokens" : 131,
+  "output_tokens" : 66,
+  "timestamp_utc" : "2026-11-24T10:50:28.925035Z",
+  "text" : "cellTeardownRecords.filter(t -> t.teardown_anode_fe_ppm > 300.0).map(t -> t.cell().pack().pack_sn).distinct().to_list()"
+}

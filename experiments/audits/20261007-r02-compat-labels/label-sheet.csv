@@ -1,0 +1,133 @@
+change_id,source,kind_or_mutation,symbol_or_desc,author_hypothesis,independent_label,independent_rater_id,confidence,dispute,adjudication,notes
+REAL-001,real,class_added,Room_Air_Temperature_Sensor,,,,,,,v142_v143; mapped_relevant
+REAL-002,real,class_removed,DeprecationShape,,,,,,,v142_v143
+REAL-003,real,class_removed,ElectricVehicleChargingDirectionalityShape,,,,,,,v142_v143
+REAL-004,real,class_removed,ElectricVehicleChargingTypeShape,,,,,,,v142_v143
+REAL-005,real,class_removed,ElectricVehicleConnectorTypeShape,,,,,,,v142_v143
+REAL-006,real,class_removed,EntityProperty,,,,,,,v142_v143
+REAL-007,real,object_property_added,EntityProperty,,,,,,,v142_v143
+REAL-008,real,object_property_added,aggregate,,,,,,,v142_v143
+REAL-009,real,object_property_added,aliasOf,,,,,,,v142_v143
+REAL-010,real,object_property_added,area,,,,,,,v142_v143
+REAL-011,real,object_property_added,azimuth,,,,,,,v142_v143
+REAL-012,real,object_property_added,buildingPrimaryFunction,,,,,,,v142_v143
+REAL-013,real,object_property_added,buildingThermalTransmittance,,,,,,,v142_v143
+REAL-014,real,object_property_added,conversionEfficiency,,,,,,,v142_v143
+REAL-015,real,object_property_added,coolingCapacity,,,,,,,v142_v143
+REAL-016,real,object_property_added,coordinates,,,,,,,v142_v143
+REAL-017,real,object_property_added,currentFlowType,,,,,,,v142_v143
+REAL-018,real,object_property_added,deprecation,,,,,,,v142_v143
+REAL-019,real,object_property_added,electricVehicleChargerDirectionality,,,,,,,v142_v143
+REAL-020,real,object_property_added,electricVehicleChargerType,,,,,,,v142_v143
+REAL-021,real,object_property_added,electricVehicleConnectorType,,,,,,,v142_v143
+REAL-022,real,object_property_added,electricalComplexPower,,,,,,,v142_v143
+REAL-023,real,object_property_added,electricalFlow,,,,,,,v142_v143
+REAL-024,real,object_property_added,electricalPhaseCount,,,,,,,v142_v143
+REAL-025,real,object_property_added,electricalPhases,,,,,,,v142_v143
+REAL-026,real,object_property_added,grossArea,,,,,,,v142_v143
+REAL-027,real,object_property_added,hasQuantity,,,,,,,v142_v143
+REAL-028,real,object_property_added,hasSubstance,,,,,,,v142_v143
+REAL-029,real,object_property_added,isVirtualMeter,,,,,,,v142_v143; mapped_relevant
+REAL-030,real,object_property_added,lastKnownValue,,,,,,,v142_v143
+REAL-031,real,object_property_added,measuredModuleConversionEfficiency,,,,,,,v142_v143
+REAL-032,real,object_property_added,measuredPowerInput,,,,,,,v142_v143
+REAL-033,real,object_property_added,measuredPowerOutput,,,,,,,v142_v143
+REAL-034,real,object_property_added,netArea,,,,,,,v142_v143
+REAL-035,real,object_property_added,operationalStage,,,,,,,v142_v143
+REAL-036,real,object_property_added,operationalStageCount,,,,,,,v142_v143
+REAL-037,real,object_property_added,panelArea,,,,,,,v142_v143
+REAL-038,real,object_property_added,ratedCurrentInput,,,,,,,v142_v143
+REAL-039,real,object_property_added,ratedCurrentOutput,,,,,,,v142_v143
+REAL-040,real,object_property_added,ratedMaximumCurrentInput,,,,,,,v142_v143
+REAL-041,real,object_property_added,ratedMaximumCurrentOutput,,,,,,,v142_v143
+REAL-042,real,object_property_added,ratedMaximumVoltageInput,,,,,,,v142_v143
+REAL-043,real,object_property_added,ratedMaximumVoltageOutput,,,,,,,v142_v143
+REAL-044,real,object_property_added,ratedMinimumCurrentInput,,,,,,,v142_v143
+REAL-045,real,object_property_added,ratedMinimumCurrentOutput,,,,,,,v142_v143
+REAL-046,real,object_property_added,ratedMinimumVoltageInput,,,,,,,v142_v143
+REAL-047,real,object_property_added,ratedMinimumVoltageOutput,,,,,,,v142_v143
+REAL-048,real,object_property_added,ratedModuleConversionEfficiency,,,,,,,v142_v143
+REAL-049,real,object_property_added,ratedPowerInput,,,,,,,v142_v143
+REAL-050,real,object_property_added,ratedPowerOutput,,,,,,,v142_v143
+REAL-051,real,object_property_added,ratedVoltageInput,,,,,,,v142_v143
+REAL-052,real,object_property_added,ratedVoltageOutput,,,,,,,v142_v143
+REAL-053,real,object_property_added,resolution,,,,,,,v142_v143
+REAL-054,real,object_property_added,temperatureCoefficientofPmax,,,,,,,v142_v143; mapped_relevant
+REAL-055,real,object_property_added,thermalTransmittance,,,,,,,v142_v143
+REAL-056,real,object_property_added,tilt,,,,,,,v142_v143
+REAL-057,real,object_property_added,volume,,,,,,,v142_v143
+REAL-058,real,object_property_added,yearBuilt,,,,,,,v142_v143
+REAL-059,real,object_property_removed,Relationship,,,,,,,v142_v143
+REAL-060,real,subclass_added,Class<:Entity,,,,,,,v142_v143
+REAL-061,real,subclass_added,EntityProperty<:Relationship,,,,,,,v142_v143
+REAL-062,real,subclass_added,EntityPropertyValue<:Entity,,,,,,,v142_v143
+REAL-063,real,subclass_added,Tag<:Entity,,,,,,,v142_v143
+REAL-064,real,subclass_removed,Ethernet_Port<:Data_Network_Equipment,,,,,,,v142_v143; mapped_relevant
+REAL-065,real,subclass_removed,Refrigerant_Level_Sensor<:Sensor,,,,,,,v142_v143; mapped_relevant
+REAL-066,real,subclass_removed,Sensor_Equipment<:ICT_Equipment,,,,,,,v142_v143; mapped_relevant
+REAL-067,real,subclass_removed,Wireless_Access_Point<:Data_Network_Equipment,,,,,,,v142_v143; mapped_relevant
+REAL-068,real,class_removed,Radioactivity_Concentration_Sensor,,,,,,,v143_v144; mapped_relevant
+REAL-069,real,object_property_removed,EntityProperty,,,,,,,v143_v144
+REAL-070,real,object_property_removed,latitude,,,,,,,v143_v144
+REAL-071,real,object_property_removed,longitude,,,,,,,v143_v144
+REAL-072,real,datatype_property_removed,ambientTemperatureOfMeasurement,,,,,,,v143_v144; mapped_relevant
+SYN-001,synthetic,rename_field,Equipment.iri → Equipment.identifier; update queries,compatible_candidate,,,,,,
+SYN-002,synthetic,rename_field,Equipment.iri → Equipment.identifier; leave SQL column map stale,breaking_candidate,,,,,,
+SYN-003,synthetic,add_optional_field,Add Equipment.site:String optional; no required backfill,compatible_candidate,,,,,,
+SYN-004,synthetic,add_optional_field,Add Equipment.site as required without default/backfill,breaking_candidate,,,,,,
+SYN-005,synthetic,remove_field,Remove unused annotation field never queried,compatible_candidate,,,,,,
+SYN-006,synthetic,remove_field,Remove Point.kind while Q2 uses p.kind,breaking_candidate,,,,,,
+SYN-007,synthetic,change_type,Widen kind String→String|Symbol with adapters,compatible_candidate,,,,,,
+SYN-008,synthetic,change_type,Narrow Point.kind String→Int without migration,breaking_candidate,,,,,,
+SYN-009,synthetic,add_edge,Add Equipment.points reverse nav matching hasPoint,compatible_candidate,,,,,,
+SYN-010,synthetic,add_edge,Add edge to non-existent ontology Target,breaking_candidate,,,,,,
+SYN-011,synthetic,rename_ontology,Equipment→Device with plural/alias bridge,compatible_candidate,,,,,,
+SYN-012,synthetic,rename_ontology,Equipment→Device; Host catalog still says Equipment,breaking_candidate,,,,,,
+SYN-013,synthetic,extract_subtype,AHU subtype of Equipment; existing rows remain Equipment,compatible_candidate,,,,,,
+SYN-014,synthetic,extract_subtype,Move all AHU rows to AHU type; break Equipment filters,breaking_candidate,,,,,,
+SYN-015,synthetic,permission_tighten,Deny Point.kind to reader; queries avoid field,compatible_candidate,,,,,,
+SYN-016,synthetic,permission_tighten,Deny Point READ while published decision still reads points,breaking_candidate,,,,,,
+SYN-017,synthetic,decision_add,Add resilient action with required params + template,compatible_candidate,,,,,,
+SYN-018,synthetic,decision_add,Change action signature; leave published stub,breaking_candidate,,,,,,
+SYN-019,synthetic,module_split,Split hr/brick modules with stable exports,compatible_candidate,,,,,,
+SYN-020,synthetic,module_split,Split modules dropping export used by runtime,breaking_candidate,,,,,,
+SYN-021,synthetic,plural_rename,Equipments→Assets with alias,compatible_candidate,,,,,,
+SYN-022,synthetic,plural_rename,Equipments→Assets; outline still uses equipments,breaking_candidate,,,,,,
+SYN-023,synthetic,fk_cardinality,Point.equipment 1..1 documented already,compatible_candidate,,,,,,
+SYN-024,synthetic,fk_cardinality,Allow null equipment; break join queries,breaking_candidate,,,,,,
+SYN-025,synthetic,kind_enum,Document kind enum as String subset,compatible_candidate,,,,,,
+SYN-026,synthetic,kind_enum,Replace kind strings with opaque codes,breaking_candidate,,,,,,
+SYN-027,synthetic,drop_create_flag,Disable ~create on Point; admin seed only,compatible_candidate,,,,,,
+SYN-028,synthetic,drop_create_flag,Disable ~create while decision still creates Points,breaking_candidate,,,,,,
+SYN-029,synthetic,add_required_iri_pattern,Add soft validation in action guard only,compatible_candidate,,,,,,
+SYN-030,synthetic,add_required_iri_pattern,Hard schema pattern reject existing IRIs,breaking_candidate,,,,,,
+SYN-031,synthetic,staging_policy_expand,Grant reader READ on new Location; unused,compatible_candidate,,,,,,
+SYN-032,synthetic,staging_policy_expand,Expand AGENT WRITE via role (must fail closed),breaking_candidate,,,,,,
+SYN-033,synthetic,release_fingerprint,Touch recipe comment only,compatible_candidate,,,,,,
+SYN-034,synthetic,release_fingerprint,Alter published forest fingerprint without rebuild,breaking_candidate,,,,,,
+SYN-035,synthetic,stream_budget,Lower STREAM_SAFETY_LIMIT in test profile only,compatible_candidate,,,,,,
+SYN-036,synthetic,stream_budget,Remove materialize bound on group_by path,breaking_candidate,,,,,,
+SYN-037,synthetic,host_catalog_alias,Add tool alias keeping old name,compatible_candidate,,,,,,
+SYN-038,synthetic,host_catalog_alias,Rename tool; leave widget binding,breaking_candidate,,,,,,
+SYN-039,synthetic,meta_permission_store,Bind PermissionStore noop→sqlite empty,compatible_candidate,,,,,,
+SYN-040,synthetic,meta_permission_store,Load stale grants from prior release meta,breaking_candidate,,,,,,
+SYN-041,synthetic,entity_delete,Delete unused Location draft never published,compatible_candidate,,,,,,
+SYN-042,synthetic,entity_delete,Delete Point ontology with live rows,breaking_candidate,,,,,,
+SYN-043,synthetic,relationship_rename,equipment→device with dual-read period,compatible_candidate,,,,,,
+SYN-044,synthetic,relationship_rename,Rename relationship; SQL FK column unchanged,breaking_candidate,,,,,,
+SYN-045,synthetic,optional_to_required,site optional→required after backfill,compatible_candidate,,,,,,
+SYN-046,synthetic,optional_to_required,site optional→required with nulls remaining,breaking_candidate,,,,,,
+SYN-047,synthetic,add_global_action,Register global report action sideEffect=false,compatible_candidate,,,,,,
+SYN-048,synthetic,add_global_action,Global action mutates without WRITE check,breaking_candidate,,,,,,
+SYN-049,synthetic,decision_trigger_tighten,Narrow trigger; no pending suspensions,compatible_candidate,,,,,,
+SYN-050,synthetic,decision_trigger_tighten,Narrow trigger; invalidate waiting suspensions,breaking_candidate,,,,,,
+SYN-051,synthetic,compat_bridge_module,Add domain bridge module re-exporting symbols,compatible_candidate,,,,,,
+SYN-052,synthetic,compat_bridge_module,Remove bridge while domains still import it,breaking_candidate,,,,,,
+SYN-053,synthetic,sqlite_to_pg_scope,Document scope string change only in test harness,compatible_candidate,,,,,,
+SYN-054,synthetic,sqlite_to_pg_scope,Reuse production scope string across envs,breaking_candidate,,,,,,
+SYN-055,synthetic,audit_field_add,Add audit column unused by queries,compatible_candidate,,,,,,
+SYN-056,synthetic,audit_field_add,Reorder required constructor args breaking create,breaking_candidate,,,,,,
+SYN-057,synthetic,point_equipment_inverse,Declare inverse isPointOf consistently,compatible_candidate,,,,,,
+SYN-058,synthetic,point_equipment_inverse,Invert ownership; unique-owner invariant breaks,breaking_candidate,,,,,,
+SYN-059,synthetic,deprecate_kind_alias,Keep kind; add alias display_kind,compatible_candidate,,,,,,
+SYN-060,synthetic,deprecate_kind_alias,Remove kind after adding alias only in JSON,breaking_candidate,,,,,,

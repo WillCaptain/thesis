@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d2631199d601320be9f38e56ffa94df67c9c0e010b01a9e207196fab14a92cc1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 39960,
+  "input_tokens" : 1966,
+  "output_tokens" : 343,
+  "timestamp_utc" : "2026-11-24T08:31:46.391046Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Unable to determine: no verified supporting passages were found for the performer's birthplace or the related battle's start date.\"}"
+}

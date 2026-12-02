@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "acce960bfb5325f53c333335ce33bf088f9fffa143ebc4d261cd6a25424833a5",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6898,
+  "input_tokens" : 841,
+  "output_tokens" : 278,
+  "timestamp_utc" : "2026-11-24T08:23:55.817735Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"National Security Agency\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"National Security Agency\\\") && c.content.contains(\\\"Director\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

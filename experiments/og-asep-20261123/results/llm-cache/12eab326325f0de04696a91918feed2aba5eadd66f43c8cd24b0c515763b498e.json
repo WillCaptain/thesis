@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "12eab326325f0de04696a91918feed2aba5eadd66f43c8cd24b0c515763b498e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4316,
+  "input_tokens" : 14792,
+  "output_tokens" : 661,
+  "timestamp_utc" : "2026-11-24T11:32:36.472301Z",
+  "text" : "batteryPacks.flatMap(p -> p.fieldReturnCases()).map(r -> r.field_symptom_tag).distinct().to_list()"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d23b0cb90d480eeffa090f0abc4606b5ffda67204a7c8c8325264578f8b3cfa2",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 10049,
+  "input_tokens" : 65,
+  "output_tokens" : 331,
+  "timestamp_utc" : "2026-11-24T11:18:41.640048Z",
+  "text" : "SELECT COUNT(*) FROM packchargeevent"
+}

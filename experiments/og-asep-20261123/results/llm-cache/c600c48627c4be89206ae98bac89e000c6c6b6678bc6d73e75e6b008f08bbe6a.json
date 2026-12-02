@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c600c48627c4be89206ae98bac89e000c6c6b6678bc6d73e75e6b008f08bbe6a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2373,
+  "input_tokens" : 72,
+  "output_tokens" : 25,
+  "timestamp_utc" : "2026-11-24T10:55:03.762949Z",
+  "text" : "SELECT AVG(porosity_pct) FROM separatorquality"
+}

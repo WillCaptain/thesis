@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e73237b6a5c7926ffaa401e71db51a7c54e185c06cc963df55e4f142848510f4",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8432,
+  "input_tokens" : 597,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:46:16.882530Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"World Series\\\") && c.content.contains(\\\"games\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"New York Yankees\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents."
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0134881977b597e61f868f2da6b3c2613e6a89c84c30cdab75f010f62570d222",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10331,
+  "input_tokens" : 1580,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:45:56.740491Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:06380\"],\"answer\":\"Willmar (unverified: KRSU is licensed to Apple"
+}

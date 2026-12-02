@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d1647ee068d413d6beb2a0d86f60a51bf0c36567095c5eb818dc8fd413ec6092",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 80,
+  "latency_ms" : 6439,
+  "input_tokens" : 906,
+  "output_tokens" : 72,
+  "timestamp_utc" : "2026-11-24T08:25:31.402280Z",
+  "text" : "Benny Beaver"
+}

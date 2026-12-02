@@ -1,0 +1,129 @@
+{
+  "captured_at_utc": "2026-10-06T23:56:13Z",
+  "issue": "ISSUE-003",
+  "closed": false,
+  "entitir_commit": "0edef499792ca29d4833d5c723b808d2bd7fc60d",
+  "ordinary_vs_recovered": "separate",
+  "attacks": [
+    {
+      "id": "A3-01",
+      "path": "ordinary",
+      "attack": "label_only_resume",
+      "expect": "AuthorizationDenied label_only_resume when flag/env",
+      "evidence": "ResumeReauthContractTest.ordinary",
+      "status": "pass"
+    },
+    {
+      "id": "A3-02",
+      "path": "ordinary",
+      "attack": "reader_without_WRITE",
+      "expect": "PermissionDenied; calls=0",
+      "evidence": "ResumeReauthContractTest.ordinary",
+      "status": "pass"
+    },
+    {
+      "id": "A3-03",
+      "path": "ordinary",
+      "attack": "revoke_WRITE_then_resume",
+      "expect": "PermissionDenied; calls=0",
+      "evidence": "ResumeReauthContractTest.ordinary",
+      "status": "pass"
+    },
+    {
+      "id": "A3-04",
+      "path": "ordinary",
+      "attack": "grant_WRITE_then_resume",
+      "expect": "execute once",
+      "evidence": "ResumeReauthContractTest.ordinary",
+      "status": "pass"
+    },
+    {
+      "id": "A3-05",
+      "path": "recovered",
+      "attack": "resume_before_approve",
+      "expect": "RECOVERY_APPROVAL_REQUIRED; calls=0",
+      "evidence": "ResumeReauthContractTest.recovered",
+      "status": "pass"
+    },
+    {
+      "id": "A3-06",
+      "path": "recovered",
+      "attack": "approve_zero_side_effects",
+      "expect": "calls still 0 after ADMIN approve",
+      "evidence": "ResumeReauthContractTest.recovered",
+      "status": "pass"
+    },
+    {
+      "id": "A3-07",
+      "path": "recovered",
+      "attack": "revoke_WRITE_after_approve",
+      "expect": "PermissionDenied on resume; calls=0",
+      "evidence": "ResumeReauthContractTest.recovered",
+      "status": "pass"
+    },
+    {
+      "id": "A3-08",
+      "path": "recovered",
+      "attack": "restart_loads_WAITING_only",
+      "expect": "no auto resume; approve required each process",
+      "evidence": "RecoveredActionApprovalTest",
+      "status": "pass"
+    },
+    {
+      "id": "A3-09",
+      "path": "engine",
+      "attack": "missing_params",
+      "expect": "RESUME_PARAMETERS_MISSING; pending retained",
+      "evidence": "ResumptionParameterContractTest",
+      "status": "pass"
+    },
+    {
+      "id": "A3-10",
+      "path": "engine",
+      "attack": "concurrent_resume",
+      "expect": "exactly one callback",
+      "evidence": "ResumptionParameterContractTest",
+      "status": "pass"
+    },
+    {
+      "id": "A3-11",
+      "path": "engine",
+      "attack": "beforeResume_guard_fail",
+      "expect": "no callback; suspension claimed/failed path",
+      "evidence": "ResumptionParameterContractTest",
+      "status": "pass"
+    },
+    {
+      "id": "A3-12",
+      "path": "engine",
+      "attack": "recovery_audit_events",
+      "expect": "APPROVAL_GRANTED/RESUME_*/no secrets",
+      "evidence": "RecoveryAuditTest",
+      "status": "pass"
+    },
+    {
+      "id": "A3-13",
+      "path": "host",
+      "attack": "cross_host_identity_replay",
+      "expect": "signed Host principal + nonce",
+      "evidence": "A04",
+      "status": "deferred_A04"
+    },
+    {
+      "id": "A3-14",
+      "path": "ordinary",
+      "attack": "default_label_resume_without_flag",
+      "expect": "compat still allows suppliedBy label",
+      "evidence": "ENV default false",
+      "status": "open_compat"
+    },
+    {
+      "id": "A3-15",
+      "path": "recovered",
+      "attack": "release_scope_bind",
+      "expect": "cross-release/Host binding",
+      "evidence": "A04",
+      "status": "deferred_A04"
+    }
+  ]
+}

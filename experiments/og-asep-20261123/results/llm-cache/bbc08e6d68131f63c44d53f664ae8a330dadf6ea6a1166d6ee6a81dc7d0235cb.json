@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "bbc08e6d68131f63c44d53f664ae8a330dadf6ea6a1166d6ee6a81dc7d0235cb",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7587,
+  "input_tokens" : 814,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:46:14.981919Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:06662\\\" || c.document().doc_key == \\\"doc:00200\\\" || c.document().doc_key == \\\"doc:00195\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Phommathat\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Portuguese\\\") && c.content.contains(\\\"expelled\\\") && c.content.contains(\\\"Mek"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3ece61e6c39c72c6bc1dadb2969dfa82269671d5fdb008c4fcd58e4a0ca6231a",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 6070,
+  "input_tokens" : 104,
+  "output_tokens" : 56,
+  "timestamp_utc" : "2026-11-24T11:17:24.748423Z",
+  "text" : "SELECT DISTINCT e.equipment_code FROM bakingfillingrecord b JOIN equipment e ON e.id = b.fill_equipment_id"
+}

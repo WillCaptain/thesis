@@ -1,0 +1,73 @@
+{
+  "captured_at_utc": "2026-10-07T00:25:15Z",
+  "task": "T05",
+  "ledger_refs": [
+    "experiments/audits/20261006-t02-claim-boundary-matrix/",
+    "experiments/audits/20261007-t03-proof-review/open-obligations.json",
+    "experiments/audits/20261007-h01-representation-drift/"
+  ],
+  "files": [
+    "chapters/03-outline-oem.md",
+    "chapters/04-gcp.md",
+    "chapters/05-ontology-persistence.md",
+    "chapters/06-virtualset-query.md",
+    "chapters/07-controlled-decisions.md",
+    "chapters/08-world-evolution.md",
+    "appendix/B-grammar.md",
+    "appendix/C-virtualset-cases.md"
+  ],
+  "change_summary": {
+    "03": [
+      "T05 banner",
+      "design goals ≠ verified",
+      "T03/H01 scope note",
+      "BACKFILL RQ1"
+    ],
+    "04": [
+      "T05 banner",
+      "no re-proof of GCP v4"
+    ],
+    "05": [
+      "T05 banner",
+      "D02/A.8.1 mapping boundary",
+      "BACKFILL RQ2"
+    ],
+    "06": [
+      "T05 banner",
+      "A02 plan consumer status table",
+      "A.8.1/Q03 pilot≠formal",
+      "BACKFILL G02/A06"
+    ],
+    "07": [
+      "T05 banner",
+      "A03 resume Principal rewrite §7.6.2",
+      "table 7-1 resume row",
+      "summary gaps",
+      "BACKFILL A06/P03/U"
+    ],
+    "08": [
+      "T05 banner",
+      "R01 shared repo + R03 oracle wording",
+      "design≠theorem",
+      "BACKFILL R02/R04"
+    ],
+    "B": [
+      "stage note",
+      "soften interface-consistency claim"
+    ],
+    "C": [
+      "stage note",
+      "soften isolation/type-safety overclaims"
+    ]
+  },
+  "papers_touched": false,
+  "expanded_proved_set": false,
+  "backfill_hooks": [
+    "BACKFILL:RQ1-H02+",
+    "BACKFILL:RQ2-G02",
+    "BACKFILL:RQ3-A06",
+    "BACKFILL:RQ4-R02 R04",
+    "BACKFILL:RQ5-P03",
+    "BACKFILL:U-stage"
+  ]
+}

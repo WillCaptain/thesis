@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "897f5f06a2ceba7547415936eb779c6be4b371caf3f07e2772641006837e46fa",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 8007,
+  "input_tokens" : 429,
+  "output_tokens" : 64,
+  "timestamp_utc" : "2026-11-24T10:49:33.511976Z",
+  "text" : "packUsageProfiles.filter(u -> u.pack().packRecallCases().exists() && u.pack().packChargeEvents().exists()).avg(u -> u.mileage_km)"
+}

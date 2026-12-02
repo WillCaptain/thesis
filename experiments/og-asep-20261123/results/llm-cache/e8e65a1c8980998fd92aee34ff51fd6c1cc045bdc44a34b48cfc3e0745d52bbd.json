@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e8e65a1c8980998fd92aee34ff51fd6c1cc045bdc44a34b48cfc3e0745d52bbd",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 11092,
+  "input_tokens" : 1622,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:31:03.624039Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Ariane Passenger Payload Experiment\\\") || c.content.contains(\\\"APPLE\\\") && c.content.contains(\\\"INSAT\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:09399\\\" && c.content.contains(\\\"ISRO\\\")).take(8).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"APPLE\\\") || d.title.contains(\\\"Ariane Passenger\\\") || d.title.contains(\\\"Indian National Satellite\\\")).take(8).map(d -> [d.doc_key, d"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "bf24b9761ad2a682d09dd3f860d8892f50a7e1b044cf4507bf57c34c845cd867",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7121,
+  "input_tokens" : 290,
+  "output_tokens" : 341,
+  "timestamp_utc" : "2026-11-24T08:37:26.048312Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:07676\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Battle of the Atlantic\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

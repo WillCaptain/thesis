@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c66bf708269dd005b6505ce1c30ee446a3de7f78ee8d98337e6e074f0887c6bb",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6145,
+  "input_tokens" : 1027,
+  "output_tokens" : 453,
+  "timestamp_utc" : "2026-11-24T08:39:04.580154Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Miami\\\") && c.content.contains(\\\"Golden Palace\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:06963\\\" && c.content.contains(\\\"Germany\\\")).take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Atlantic\\\") || d.title.contains(\\\"Miami\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

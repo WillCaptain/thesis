@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d89b980ca7f5d753c7af1b5469f7f2112acdb96439d9625f89db80f9022018b1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4896,
+  "input_tokens" : 98,
+  "output_tokens" : 237,
+  "timestamp_utc" : "2026-11-24T11:20:59.037391Z",
+  "text" : "SELECT COUNT(*) AS cnt FROM batterycell WHERE assembly_route = 'STACKING' AND grade_code IS NOT 'SCRAP';"
+}

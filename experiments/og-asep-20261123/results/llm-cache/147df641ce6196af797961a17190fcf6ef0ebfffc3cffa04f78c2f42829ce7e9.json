@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "147df641ce6196af797961a17190fcf6ef0ebfffc3cffa04f78c2f42829ce7e9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6553,
+  "input_tokens" : 1441,
+  "output_tokens" : 514,
+  "timestamp_utc" : "2026-11-24T08:26:36.371067Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Thriller\\\") && d.summary.contains(\\\"Fall Out Boy\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:00899\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:00899\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\"]}\n```"
+}

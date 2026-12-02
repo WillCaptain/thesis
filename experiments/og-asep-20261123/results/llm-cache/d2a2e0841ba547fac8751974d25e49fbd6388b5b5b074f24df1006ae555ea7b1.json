@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d2a2e0841ba547fac8751974d25e49fbd6388b5b5b074f24df1006ae555ea7b1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6308,
+  "input_tokens" : 1859,
+  "output_tokens" : 189,
+  "timestamp_utc" : "2026-11-24T08:23:39.051321Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:00897\"],\"answer\":\"Matt Bennett\"}"
+}

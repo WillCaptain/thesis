@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "577071cd267390b08d3884301d624144be1e2988e1fa52a14af5c45a1977a56a",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4814,
+  "input_tokens" : 95,
+  "output_tokens" : 32,
+  "timestamp_utc" : "2026-11-24T11:18:49.616543Z",
+  "text" : "equipments.filter(e -> e.cumulative_run_hours > 10000.0).count()"
+}

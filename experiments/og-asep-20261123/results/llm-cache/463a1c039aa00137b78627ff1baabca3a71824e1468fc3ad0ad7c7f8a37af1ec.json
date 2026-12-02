@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "463a1c039aa00137b78627ff1baabca3a71824e1468fc3ad0ad7c7f8a37af1ec",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 7596,
+  "input_tokens" : 134,
+  "output_tokens" : 259,
+  "timestamp_utc" : "2026-11-24T11:20:07.508996Z",
+  "text" : "bakingFillingRecords.filter(r -> r.bake_equipment().production_line().line_stage == \"OVEN\" && r.fill_equipment().production_line().line_stage == \"FILLER\").count()"
+}

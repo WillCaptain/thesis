@@ -1,0 +1,53 @@
+\begin{tikzpicture}[
+  font=\small,
+  stable/.style={draw, rounded corners=2pt, fill=black!6, align=center, minimum width=39mm, minimum height=12mm},
+  session/.style={draw, rounded corners=2pt, fill=black!10, align=center, minimum width=36mm, minimum height=11mm},
+  body/.style={draw, rounded corners=2pt, fill=black!14, align=center, minimum width=42mm, minimum height=12mm},
+  flow/.style={-{Latex[length=2mm]}, thick},
+  back/.style={-{Latex[length=2mm]}, thick, black!55},
+  copyflow/.style={-{Latex[length=2mm]}, thick, dashed},
+  note/.style={font=\scriptsize, align=center, text=black!70}
+]
+\node[stable] (template) {
+  \textbf{stable definition}\\
+  \texttt{lift(sel)(pred)(entity)}\\
+  $C_{\mathrm{def}}(\mathit{entity})$
+};
+\node[session, right=18mm of template] (entity) {
+  copied $\mathit{entity}'$\\
+  actual: \texttt{alice}\\
+  $\{\mathrm{test}:\{\mathrm{score}:\mathrm{Int}\}\}$
+};
+\draw[copyflow] (template) -- node[above, note] {fresh session\\copy} (entity);
+
+\node[session, right=15mm of entity, yshift=16mm] (sel) {
+  copied $\mathit{sel}'$\\
+  $\mathit{entity}'\to X$
+};
+\node[session, right=15mm of entity, yshift=-16mm] (pred) {
+  copied $\mathit{pred}'$\\
+  $X\to\mathrm{Bool}$
+};
+\node[body, right=18mm of sel, yshift=-16mm] (composition) {
+  body constraint\\
+  $\mathit{pred}'(\mathit{sel}'(\mathit{entity}'))$\\
+  requires \texttt{entity.test.score}
+};
+
+\draw[flow] (entity.north east) -- node[below right, note] {forward actual} (sel.south west);
+\draw[flow] (sel) -- node[above, note] {result $X$} (composition.north west);
+\draw[flow] (pred) -- node[below, note] {expects $X$} (composition.south west);
+
+\draw[back] (composition.south) to[bend left=24]
+  node[below, note]  {backward requirement} (pred.east);
+\draw[back] (composition.north) to[bend right=24]
+  node[above, note] {through selector result} (sel.east);
+\draw[back] (sel.west) to[bend right=24]
+  node[above, note] {refines copied requirement} (entity.north);
+
+\node[note, below=15mm of entity, xshift=20mm] (scope) {
+  all solid flows are session-local;\quad
+  $C_{\mathrm{def}}(\mathit{entity})$ is unchanged
+};
+\draw[dashed, black!45] (scope.west) -- (template.south east);
+\end{tikzpicture}

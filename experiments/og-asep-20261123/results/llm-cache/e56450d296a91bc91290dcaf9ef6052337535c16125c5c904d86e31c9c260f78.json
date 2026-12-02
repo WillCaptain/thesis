@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e56450d296a91bc91290dcaf9ef6052337535c16125c5c904d86e31c9c260f78",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6841,
+  "input_tokens" : 1101,
+  "output_tokens" : 517,
+  "timestamp_utc" : "2026-11-24T08:47:18.599738Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Brantley York\\\") && (c.content.contains(\\\"born\\\") || c.content.contains\\\"birth\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Springfield\\\") && c.content.contains(\\\"capital\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Springfield, Illinois\\\") || d.title.contains(\\\"Illinois\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

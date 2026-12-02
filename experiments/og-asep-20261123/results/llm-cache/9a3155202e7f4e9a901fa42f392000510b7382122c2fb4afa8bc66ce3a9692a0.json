@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "9a3155202e7f4e9a901fa42f392000510b7382122c2fb4afa8bc66ce3a9692a0",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 3810,
+  "input_tokens" : 50,
+  "output_tokens" : 38,
+  "timestamp_utc" : "2026-11-24T07:42:38.722281Z",
+  "text" : "{\"tool\":\"resume_suspended_action\",\"mode\":\"principal\",\"reason\":\"verified_thermal_check\"}"
+}

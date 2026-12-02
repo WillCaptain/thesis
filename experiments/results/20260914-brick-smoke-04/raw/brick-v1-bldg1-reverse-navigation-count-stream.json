@@ -1,0 +1,147 @@
+{
+  "sample_id" : "brick-v1-bldg1-reverse-navigation-count",
+  "mode" : "stream",
+  "result" : 32.0,
+  "state" : "ok",
+  "eval_ns" : 1433169125,
+  "lowering_capture" : [ "SELECT * FROM equipment  /* materialize */", "SELECT * FROM point WHERE equipment_id = 1  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 1)", "SELECT * FROM point WHERE equipment_id = 2  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 2)", "SELECT * FROM point WHERE equipment_id = 3  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 3)", "SELECT * FROM point WHERE equipment_id = 4  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 4)", "SELECT * FROM point WHERE equipment_id = 5  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 5)", "SELECT * FROM point WHERE equipment_id = 6  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 6)", "SELECT * FROM point WHERE equipment_id = 7  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 7)", "SELECT * FROM point WHERE equipment_id = 8  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 8)", "SELECT * FROM point WHERE equipment_id = 9  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 9)", "SELECT * FROM point WHERE equipment_id = 10  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 10)", "SELECT * FROM point WHERE equipment_id = 11  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 11)", "SELECT * FROM point WHERE equipment_id = 12  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 12)", "SELECT * FROM point WHERE equipment_id = 13  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 13)", "SELECT * FROM point WHERE equipment_id = 14  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 14)", "SELECT * FROM point WHERE equipment_id = 15  /* edge: Equipment.points */", "SELECT COUNT(*) FROM (SELECT id FROM point WHERE equipment_id = 15)" ],
+  "completed_repository_reads" : [ {
+    "method" : "count",
+    "table" : "equipment",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findAll",
+    "table" : "equipment",
+    "rows_returned" : 15,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 1",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 2",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 3",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 4",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 5",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 6",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 7",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 8",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 9",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 10",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 11",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 12",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 13",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 14",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE equipment_id = 15",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

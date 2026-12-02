@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0162f1db7ac3fcce7d0971a56edbb1bcd2bd51d542b7b036479a56b6513ac6c4",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8558,
+  "input_tokens" : 627,
+  "output_tokens" : 379,
+  "timestamp_utc" : "2026-11-24T08:27:09.350607Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Ajay Devgan\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Ajay Devgan\\\") && c.content.contains(\\\"Anil Devgan\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

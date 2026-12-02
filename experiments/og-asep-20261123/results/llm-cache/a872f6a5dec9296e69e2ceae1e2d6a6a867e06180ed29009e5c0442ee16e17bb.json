@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "a872f6a5dec9296e69e2ceae1e2d6a6a867e06180ed29009e5c0442ee16e17bb",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 4305,
+  "input_tokens" : 15478,
+  "output_tokens" : 554,
+  "timestamp_utc" : "2026-11-24T11:00:25.528279Z",
+  "text" : "windingProcessRecords.avg(w -> w.pos_slit_coil().calendered_roll().coating_roll().areal_density_a_mg_cm2)"
+}

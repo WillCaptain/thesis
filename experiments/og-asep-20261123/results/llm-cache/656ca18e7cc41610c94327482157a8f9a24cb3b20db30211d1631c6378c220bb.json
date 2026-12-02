@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "656ca18e7cc41610c94327482157a8f9a24cb3b20db30211d1631c6378c220bb",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 2738,
+  "input_tokens" : 13111,
+  "output_tokens" : 34,
+  "timestamp_utc" : "2026-11-24T08:17:27.721956Z",
+  "text" : "gradingEndOfLineRecords.min(g -> g.dcir_50soc_mohm)"
+}

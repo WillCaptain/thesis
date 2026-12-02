@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "fe7fb8853cec84b7fe3ad5d67ae55c403c550292715d1133c12b219f7a96854b",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6215,
+  "input_tokens" : 275,
+  "output_tokens" : 303,
+  "timestamp_utc" : "2026-11-24T08:27:34.768598Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:06541\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:06541\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"United States Census Bureau\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

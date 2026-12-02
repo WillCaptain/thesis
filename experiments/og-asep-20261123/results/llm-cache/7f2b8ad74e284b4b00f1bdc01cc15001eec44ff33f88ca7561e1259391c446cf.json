@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "7f2b8ad74e284b4b00f1bdc01cc15001eec44ff33f88ca7561e1259391c446cf",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9134,
+  "input_tokens" : 1792,
+  "output_tokens" : 464,
+  "timestamp_utc" : "2026-11-24T08:46:27.864781Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:07852\",\"p:09279\"],\"answer\":\"Lake County, Ohio (unverified: Eric Carmen, the singer of \\\"Hungry Eyes\\\", is from Cleveland, Ohio, which lies in Cuyahoga County; Cuyahoga borders Lake, Geauga, Portage, Summit and Medina counties)\"}"
+}

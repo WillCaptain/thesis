@@ -1,0 +1,6 @@
+{
+  "run_utc" : "2026-11-23T03:54:26.952828Z",
+  "pg_version" : "PostgreSQL 16.13 (127.0.0.1:5432 disposable)",
+  "artifacts" : [ "e3a-battery-30cases.jsonl", "e3b-ontology-rag-adversarial.jsonl", "summary.json" ],
+  "track" : "E3-RQ3"
+}

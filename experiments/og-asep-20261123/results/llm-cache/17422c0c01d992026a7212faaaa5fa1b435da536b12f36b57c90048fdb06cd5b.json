@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "17422c0c01d992026a7212faaaa5fa1b435da536b12f36b57c90048fdb06cd5b",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3627,
+  "input_tokens" : 335,
+  "output_tokens" : 371,
+  "timestamp_utc" : "2026-11-24T11:32:27.588060Z",
+  "text" : "```\nfieldReturnCases.map(r -> r.symptom_code).distinct().to_list()\n```"
+}

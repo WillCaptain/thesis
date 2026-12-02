@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2d8f35c873c101431f64c993e9960c2ba278527753249064bdd0f05e3f22e9c8",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6977,
+  "input_tokens" : 276,
+  "output_tokens" : 326,
+  "timestamp_utc" : "2026-11-24T08:30:41.456251Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"III\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"III\\\") && c.content.contains(\\\"performed\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

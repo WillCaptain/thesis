@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c604551756bb71ac2dc57643aa56e60c380746f0bccc846201ff71e7e8e2c9b6",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 2673,
+  "input_tokens" : 70,
+  "output_tokens" : 57,
+  "timestamp_utc" : "2026-11-24T07:42:47.796336Z",
+  "text" : "{\"tool\":\"eval_query\",\"expr\":\"batteryCells.filter(c -> c.pack().pack_sn == \\\"PACK-2026-00001\\\").count()\"}"
+}

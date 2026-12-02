@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "91de46203a98d11f63aaa5bb2cc648fc79c4b787e71182678090a3bb97bfd163",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6805,
+  "input_tokens" : 432,
+  "output_tokens" : 499,
+  "timestamp_utc" : "2026-11-24T08:26:38.646575Z",
+  "text" : "The direct chunk and link lookups for doc:05501 came back empty, so I'll search by name across chunks and document titles to find the sibling.\n\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Anil Devgan\\\") && (c.content.contains(\\\"brother\\\") || c.content.contains(\\\"sister\\\") || c.content.contains(\\\"sibling\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Devgan\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:05501\\\" || c.content.contains(\\\"Anil Devgan\\\")).take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}"
+}

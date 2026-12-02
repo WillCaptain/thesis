@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0c277d58a464ec7ba18f0059f513e18815b34dce4f8474d5f5101bd21cd3645b",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 4190,
+  "input_tokens" : 15475,
+  "output_tokens" : 60,
+  "timestamp_utc" : "2026-11-24T10:56:40.410772Z",
+  "text" : "cellTeardownRecords.filter(t -> t.overhang_audit_state == \"violation\").map(t -> t.cell().pack().pack_sn).distinct().to_list()"
+}

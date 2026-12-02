@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "feab4e7710902fe068e1a958fa00d1f490ed6c3e8ffd0542e8e8583e5203042c",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9757,
+  "input_tokens" : 985,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:37:30.465106Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().title.contains(\\\"United States Navy SEALs\\\")).take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"SEa, Air\\\") || c.content.contains(\\\"Sea, Air and Land\\\") || c.content.contains(\\\"SEAL\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"List of destroyer classes of the United States Navy\\\")).take(8"
+}

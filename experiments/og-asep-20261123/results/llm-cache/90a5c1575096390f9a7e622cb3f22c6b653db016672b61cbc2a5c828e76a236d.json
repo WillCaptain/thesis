@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "90a5c1575096390f9a7e622cb3f22c6b653db016672b61cbc2a5c828e76a236d",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3652,
+  "input_tokens" : 14695,
+  "output_tokens" : 106,
+  "timestamp_utc" : "2026-11-24T11:22:03.191341Z",
+  "text" : "In the updated schema, CoatingRecord no longer has a work_order() edge. It now links to its work order through slurry_batch(), which is a SlurryMixingRecord, and that record has work_order().\n\ncoatingRecords.map(c -> c.slurry_batch().work_order().work_order_no).distinct().to_list()"
+}

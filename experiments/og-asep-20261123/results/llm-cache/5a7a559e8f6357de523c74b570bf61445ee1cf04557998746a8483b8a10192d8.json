@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5a7a559e8f6357de523c74b570bf61445ee1cf04557998746a8483b8a10192d8",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4449,
+  "input_tokens" : 73,
+  "output_tokens" : 83,
+  "timestamp_utc" : "2026-11-24T11:21:30.085176Z",
+  "text" : "SELECT MAX(end_soc_pct) FROM packchargeevent;"
+}

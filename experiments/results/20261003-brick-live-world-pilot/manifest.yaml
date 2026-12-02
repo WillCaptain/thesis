@@ -1,0 +1,35 @@
+run_id: 20261003-brick-live-world-pilot
+status: pilot
+stage: live-world-interactive
+protocol_id: brick-sql-stream-smoke-v1
+formal_eligible: false
+recorded_at_utc: "2026-10-03T03:43:04Z"
+illegal_probes_recorded_at_utc: "2026-10-03T04:57:00Z"
+data_source: experiments/datasets/brick-1.4.4/fixture.json
+execution: Ones Entitir World Designer / VirtualSet eval (operator-reported)
+sample_mode: global-eight-legal-plus-two-illegal
+expected_totals:
+  equipment: 24
+  points: 63
+observed:
+  equipments.count: 24
+  points.count: 63
+  air_flow_sensor.count: 1
+  points.map_iri.cardinality: 63
+  points.map_equipment_iri.cardinality: 63
+  reverse_nav_sum: 63
+  ordered_window.cardinality: 3
+  empty_filter.count: 0
+  illegal_unknown_field: reject_http_400
+  illegal_unknown_nav: reject_http_400
+not_run:
+  - forced_stream_parity
+  - large_illegal_pairing_set
+  - per_building_24_sample_ids
+  - dual_oracle_automation
+  - world_commit_freeze
+limitations:
+  - Operator-reported interactive results; not a sealed four-way audit package
+  - Global world aggregation; not identical to per-building smoke sample_id matrix
+  - Only two illegal probes; not the protocol-scale illegal pairing set
+  - Must not enter abstract or final contribution claims as Experiment-grade evidence

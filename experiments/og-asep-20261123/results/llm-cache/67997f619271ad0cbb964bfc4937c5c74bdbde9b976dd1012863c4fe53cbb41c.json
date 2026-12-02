@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "67997f619271ad0cbb964bfc4937c5c74bdbde9b976dd1012863c4fe53cbb41c",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8312,
+  "input_tokens" : 281,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:39:34.913343Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:06409\\\" || c.document().doc_key == \\\"doc:08787\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"first home run\\\") && c.content.contains(\\\"Globe Life\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:06409\\\").outgoing_doc_links().order_desc_by(l -> l.weight"
+}

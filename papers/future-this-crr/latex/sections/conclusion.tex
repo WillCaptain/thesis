@@ -1,0 +1,11 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+Extending stream and Reactive Streams libraries is easy if one only needs a new stage, and hard if one needs a concrete family of methods that survive \texttt{map} and \texttt{filter}.
+Path~A (\texttt{compose}, Gatherers, extension methods) extends behavior on a base type.
+Path~B keeps a subtype only by rewriting the operator surface.
+Dynamic languages regain fluency without checking the chain.
+
+Future-this in Outline constructs a new value of the concrete receiver family via \texttt{this\{\ldots\}}, yielding Concrete Receiver Retention under typed, annotation-light chains.
+Flowable and AiFlow show that a small core plus application-grown operators is enough to exit the compose-versus-rewrite tradeoff for the motivating pattern---domain method, standard stage, domain method again---without a wrap-all fa\c{c}ade.
+The broader invitation is language-level construction of receiver-typed stream values as a practical alternative to forever choosing between transformers and operator rewrite.

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "958e5803bad8b995acd7386d1eeeb6e7a27e7440285fe947cde0922274de249d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 14208,
+  "input_tokens" : 443,
+  "output_tokens" : 331,
+  "timestamp_utc" : "2026-11-24T08:30:45.843511Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Kapalkundala\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Bankim\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}\n```"
+}

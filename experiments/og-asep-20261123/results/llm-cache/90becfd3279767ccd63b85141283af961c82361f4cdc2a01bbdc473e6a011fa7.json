@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "90becfd3279767ccd63b85141283af961c82361f4cdc2a01bbdc473e6a011fa7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9185,
+  "input_tokens" : 1204,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:48:58.014120Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Atlanta\\\") && c.content.contains(\\\"most populous\\\") && c.content.contains(\\\"Georgia\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Atlanta\\\") ||"
+}

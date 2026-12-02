@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2f19731a0ea8bb2299f33eee3cd8e9ba0577612ac0a4ef1d6b9e7f677a453993",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7816,
+  "input_tokens" : 2447,
+  "output_tokens" : 254,
+  "timestamp_utc" : "2026-11-24T08:23:36.567803Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:00299\",\"p:00313\"],\"answer\":\"Time Warner Cable\"}"
+}

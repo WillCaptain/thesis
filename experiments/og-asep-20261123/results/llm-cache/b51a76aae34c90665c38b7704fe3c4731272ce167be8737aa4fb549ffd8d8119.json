@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b51a76aae34c90665c38b7704fe3c4731272ce167be8737aa4fb549ffd8d8119",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5002,
+  "input_tokens" : 101,
+  "output_tokens" : 322,
+  "timestamp_utc" : "2026-11-24T11:20:46.855111Z",
+  "text" : "SELECT DISTINCT w.workshop_code FROM bakingfillingrecord b JOIN equipment e ON e.id = b.bake_equipment_id JOIN productionline p ON p.id = e.production_line_id JOIN workshop w ON w.id = p.workshop_id WHERE b.bake_temp_c > 90.0;"
+}

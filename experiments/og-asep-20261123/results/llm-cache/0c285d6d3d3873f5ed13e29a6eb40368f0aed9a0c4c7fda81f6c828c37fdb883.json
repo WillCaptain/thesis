@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0c285d6d3d3873f5ed13e29a6eb40368f0aed9a0c4c7fda81f6c828c37fdb883",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7609,
+  "input_tokens" : 2740,
+  "output_tokens" : 454,
+  "timestamp_utc" : "2026-11-24T08:34:20.417145Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:01627\",\"p:01642\",\"p:01973\"],\"answer\":\"About a decade after the 1973 oil crisis (roughly 1981–1983), when Nissan, Toyota (maker of the Scion xD), and Honda opened US assembly plants, after the 1981 voluntary export restraints. The sources give no exact year for each plant.\"}"
+}

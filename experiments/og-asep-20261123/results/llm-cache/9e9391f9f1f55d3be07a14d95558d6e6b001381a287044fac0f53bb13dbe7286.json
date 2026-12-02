@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "9e9391f9f1f55d3be07a14d95558d6e6b001381a287044fac0f53bb13dbe7286",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 12070,
+  "input_tokens" : 2395,
+  "output_tokens" : 427,
+  "timestamp_utc" : "2026-11-24T08:29:39.731603Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Unverified: Jagiellonian University Medical College (Kraków). No supporting chunks were retrieved for the medical-school hop, so this is a low-confidence answer from background knowledge.\"}"
+}

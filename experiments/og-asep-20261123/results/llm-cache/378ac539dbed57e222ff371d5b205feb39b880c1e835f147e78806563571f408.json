@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "378ac539dbed57e222ff371d5b205feb39b880c1e835f147e78806563571f408",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7752,
+  "input_tokens" : 1245,
+  "output_tokens" : 330,
+  "timestamp_utc" : "2026-11-24T08:23:37.350612Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:01228\"],\"answer\":\"Director of the National Security Agency (NSA). The retrieved passages do not name the specific individual; the only verified hop is MYSTIC being an NSA program (p:01228), and doc:01098 lists NSA directors only through 1965.\"}"
+}

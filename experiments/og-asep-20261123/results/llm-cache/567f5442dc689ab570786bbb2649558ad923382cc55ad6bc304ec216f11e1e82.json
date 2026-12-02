@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "567f5442dc689ab570786bbb2649558ad923382cc55ad6bc304ec216f11e1e82",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7493,
+  "input_tokens" : 1363,
+  "output_tokens" : 190,
+  "timestamp_utc" : "2026-11-24T08:25:14.871830Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:02469\",\"p:02472\",\"p:00569\"],\"answer\":\"280 BC to 275 BC\"}"
+}

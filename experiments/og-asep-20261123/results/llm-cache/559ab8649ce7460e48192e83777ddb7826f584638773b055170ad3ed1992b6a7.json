@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "559ab8649ce7460e48192e83777ddb7826f584638773b055170ad3ed1992b6a7",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2917,
+  "input_tokens" : 81,
+  "output_tokens" : 82,
+  "timestamp_utc" : "2026-11-24T07:18:54.400239Z",
+  "text" : "SELECT COUNT(*) FROM workorder wo JOIN productionline pl ON wo.production_line_id = pl.id JOIN workshop w ON pl.workshop_id = w.id WHERE w.is_dry_room = 1"
+}

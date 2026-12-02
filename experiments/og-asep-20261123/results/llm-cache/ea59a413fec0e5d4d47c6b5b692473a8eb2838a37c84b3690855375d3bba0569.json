@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ea59a413fec0e5d4d47c6b5b692473a8eb2838a37c84b3690855375d3bba0569",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 5182,
+  "input_tokens" : 286,
+  "output_tokens" : 298,
+  "timestamp_utc" : "2026-11-24T08:23:18.600211Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:00757\\\" || c.document().doc_key == \\\"doc:00749\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Jefferson Davis\\\") && c.content.contains(\\\"Mexican\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "449a9962114e5ae8ea1bd29498235ad87cbf2cc12af20e597bb8b2000a575aec",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3354,
+  "input_tokens" : 85,
+  "output_tokens" : 99,
+  "timestamp_utc" : "2026-11-24T07:20:15.480054Z",
+  "text" : "SELECT COUNT(*) FROM materialconsumption mc JOIN materiallot ml ON mc.material_lot_id = ml.id JOIN materialspec ms ON ml.material_spec_id = ms.id WHERE ms.material_category = 'LFP_CATHODE'"
+}

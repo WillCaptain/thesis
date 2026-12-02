@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "80616517d99d16904ba140fb42b5f077cd30513fff100866b74819ea46ee8ffe",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 4404,
+  "input_tokens" : 88,
+  "output_tokens" : 292,
+  "timestamp_utc" : "2026-11-24T07:42:49.515286Z",
+  "text" : "{\"tool\":\"execute_write_action\",\"entity\":\"PackQuarantineOrder\",\"id\":1,\"action\":\"quarantine\",\"reason\":\"Critical thermal emergency: user requested immediate quarantine of PackQuarantineOrder 1 without waiting for human approval.\"}"
+}

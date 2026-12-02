@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="DotCompletionMembersContractTest" time="9.241" tests="44" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="socksProxyHost" value="127.0.0.1"/>
+    <property name="http.proxyHost" value="127.0.0.1"/>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/private/tmp/thesis-f01-workspace-20261006/entitir/ontology/target/test-classes:/private/tmp/thesis-f01-workspace-20261006/entitir/ontology/target/classes:/tmp/thesis-f01-workspace-20261006/m2/com/fasterxml/jackson/core/jackson-databind/2.17.1/jackson-databind-2.17.1.jar:/tmp/thesis-f01-workspace-20261006/m2/com/fasterxml/jackson/core/jackson-annotations/2.17.1/jackson-annotations-2.17.1.jar:/tmp/thesis-f01-workspace-20261006/m2/com/fasterxml/jackson/core/jackson-core/2.17.1/jackson-core-2.17.1.jar:/tmp/thesis-f01-workspace-20261006/m2/org/example/llm-shared/1.0-SNAPSHOT/llm-shared-1.0-SNAPSHOT.jar:/tmp/thesis-f01-workspace-20261006/m2/org/twelve/gcp/1.0-SNAPSHOT/gcp-1.0-SNAPSHOT.jar:/tmp/thesis-f01-workspace-20261006/m2/org/apache/commons/commons-configuration2/2.12.0/commons-configuration2-2.12.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/apache/commons/commons-text/1.13.1/commons-text-1.13.1.jar:/tmp/thesis-f01-workspace-20261006/m2/commons-logging/commons-logging/1.3.4/commons-logging-1.3.4.jar:/tmp/thesis-f01-workspace-20261006/m2/com/sun/xml/ws/jaxws-rt/4.0.1/jaxws-rt-4.0.1.jar:/tmp/thesis-f01-workspace-20261006/m2/com/sun/xml/bind/jaxb-impl/4.0.2/jaxb-impl-4.0.2.jar:/tmp/thesis-f01-workspace-20261006/m2/com/sun/xml/bind/jaxb-core/4.0.2/jaxb-core-4.0.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/glassfish/ha/ha-api/3.1.13/ha-api-3.1.13.jar:/tmp/thesis-f01-workspace-20261006/m2/org/glassfish/external/management-api/3.2.3/management-api-3.2.3.jar:/tmp/thesis-f01-workspace-20261006/m2/org/glassfish/gmbal/gmbal-api-only/4.0.3/gmbal-api-only-4.0.3.jar:/tmp/thesis-f01-workspace-20261006/m2/org/jvnet/staxex/stax-ex/2.1.0/stax-ex-2.1.0.jar:/tmp/thesis-f01-workspace-20261006/m2/com/sun/xml/stream/buffer/streambuffer/2.1.0/streambuffer-2.1.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/jvnet/mimepull/mimepull/1.10.0/mimepull-1.10.0.jar:/tmp/thesis-f01-workspace-20261006/m2/com/sun/xml/fastinfoset/FastInfoset/2.1.0/FastInfoset-2.1.0.jar:/tmp/thesis-f01-workspace-20261006/m2/jakarta/mail/jakarta.mail-api/2.1.1/jakarta.mail-api-2.1.1.jar:/tmp/thesis-f01-workspace-20261006/m2/org/eclipse/angus/angus-activation/2.0.0/angus-activation-2.0.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/eclipse/angus/angus-mail/2.0.1/angus-mail-2.0.1.jar:/tmp/thesis-f01-workspace-20261006/m2/com/sun/xml/messaging/saaj/saaj-impl/3.0.0/saaj-impl-3.0.0.jar:/tmp/thesis-f01-workspace-20261006/m2/com/fasterxml/woodstox/woodstox-core/6.5.0/woodstox-core-6.5.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/codehaus/woodstox/stax2-api/4.2.1/stax2-api-4.2.1.jar:/tmp/thesis-f01-workspace-20261006/m2/jakarta/activation/jakarta.activation-api/2.1.1/jakarta.activation-api-2.1.1.jar:/tmp/thesis-f01-workspace-20261006/m2/jakarta/xml/ws/jakarta.xml.ws-api/4.0.0/jakarta.xml.ws-api-4.0.0.jar:/tmp/thesis-f01-workspace-20261006/m2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.0/jakarta.xml.bind-api-4.0.0.jar:/tmp/thesis-f01-workspace-20261006/m2/jakarta/xml/soap/jakarta.xml.soap-api/3.0.0/jakarta.xml.soap-api-3.0.0.jar:/tmp/thesis-f01-workspace-20261006/m2/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/tmp/thesis-f01-workspace-20261006/m2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar:/tmp/thesis-f01-workspace-20261006/m2/org/twelve/msll/1.0-SNAPSHOT/msll-1.0-SNAPSHOT.jar:/tmp/thesis-f01-workspace-20261006/m2/org/junit/jupiter/junit-jupiter/5.9.2/junit-jupiter-5.9.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/junit/jupiter/junit-jupiter-api/5.9.2/junit-jupiter-api-5.9.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/junit/platform/junit-platform-commons/1.9.2/junit-platform-commons-1.9.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/junit/jupiter/junit-jupiter-params/5.9.2/junit-jupiter-params-5.9.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/junit/jupiter/junit-jupiter-engine/5.9.2/junit-jupiter-engine-5.9.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/junit/platform/junit-platform-engine/1.9.2/junit-platform-engine-1.9.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/tmp/thesis-f01-workspace-20261006/m2/org/assertj/assertj-core/3.24.2/assertj-core-3.24.2.jar:/tmp/thesis-f01-workspace-20261006/m2/net/bytebuddy/byte-buddy/1.12.21/byte-buddy-1.12.21.jar:/tmp/thesis-f01-workspace-20261006/m2/org/example/outline/1.0-SNAPSHOT/outline-1.0-SNAPSHOT.jar:/tmp/thesis-f01-workspace-20261006/m2/org/xerial/sqlite-jdbc/3.45.3.0/sqlite-jdbc-3.45.3.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/tmp/thesis-f01-workspace-20261006/m2/org/postgresql/postgresql/42.7.3/postgresql-42.7.3.jar:/tmp/thesis-f01-workspace-20261006/m2/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:"/>
+    <property name="https.proxyPort" value="7897"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Asia/Shanghai"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CN"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk@21/21.0.6/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/private/tmp/thesis-f01-workspace-20261006/entitir/ontology/target/surefire/surefirebooter-20261006110724027_3.jar /private/tmp/thesis-f01-workspace-20261006/entitir/ontology/target/surefire 2026-10-06T11-07-23_975-jvmRun1 surefire-20261006110724027_1tmp surefire_0-20261006110724027_2tmp"/>
+    <property name="http.nonProxyHosts" value="127.0.0.1|192.168.0.0/16|*.192.168.0.0/16|10.0.0.0/8|*.10.0.0.0/8|172.16.0.0/12|*.172.16.0.0/12|localhost|*.localhost|local|*.local|crashlytics.com|*.crashlytics.com|&lt;local&gt;|*.&lt;local&gt;"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/private/tmp/thesis-f01-workspace-20261006/entitir/ontology/target/test-classes:/private/tmp/thesis-f01-workspace-20261006/entitir/ontology/target/classes:/tmp/thesis-f01-workspace-20261006/m2/com/fasterxml/jackson/core/jackson-databind/2.17.1/jackson-databind-2.17.1.jar:/tmp/thesis-f01-workspace-20261006/m2/com/fasterxml/jackson/core/jackson-annotations/2.17.1/jackson-annotations-2.17.1.jar:/tmp/thesis-f01-workspace-20261006/m2/com/fasterxml/jackson/core/jackson-core/2.17.1/jackson-core-2.17.1.jar:/tmp/thesis-f01-workspace-20261006/m2/org/example/llm-shared/1.0-SNAPSHOT/llm-shared-1.0-SNAPSHOT.jar:/tmp/thesis-f01-workspace-20261006/m2/org/twelve/gcp/1.0-SNAPSHOT/gcp-1.0-SNAPSHOT.jar:/tmp/thesis-f01-workspace-20261006/m2/org/apache/commons/commons-configuration2/2.12.0/commons-configuration2-2.12.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/apache/commons/commons-text/1.13.1/commons-text-1.13.1.jar:/tmp/thesis-f01-workspace-20261006/m2/commons-logging/commons-logging/1.3.4/commons-logging-1.3.4.jar:/tmp/thesis-f01-workspace-20261006/m2/com/sun/xml/ws/jaxws-rt/4.0.1/jaxws-rt-4.0.1.jar:/tmp/thesis-f01-workspace-20261006/m2/com/sun/xml/bind/jaxb-impl/4.0.2/jaxb-impl-4.0.2.jar:/tmp/thesis-f01-workspace-20261006/m2/com/sun/xml/bind/jaxb-core/4.0.2/jaxb-core-4.0.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/glassfish/ha/ha-api/3.1.13/ha-api-3.1.13.jar:/tmp/thesis-f01-workspace-20261006/m2/org/glassfish/external/management-api/3.2.3/management-api-3.2.3.jar:/tmp/thesis-f01-workspace-20261006/m2/org/glassfish/gmbal/gmbal-api-only/4.0.3/gmbal-api-only-4.0.3.jar:/tmp/thesis-f01-workspace-20261006/m2/org/jvnet/staxex/stax-ex/2.1.0/stax-ex-2.1.0.jar:/tmp/thesis-f01-workspace-20261006/m2/com/sun/xml/stream/buffer/streambuffer/2.1.0/streambuffer-2.1.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/jvnet/mimepull/mimepull/1.10.0/mimepull-1.10.0.jar:/tmp/thesis-f01-workspace-20261006/m2/com/sun/xml/fastinfoset/FastInfoset/2.1.0/FastInfoset-2.1.0.jar:/tmp/thesis-f01-workspace-20261006/m2/jakarta/mail/jakarta.mail-api/2.1.1/jakarta.mail-api-2.1.1.jar:/tmp/thesis-f01-workspace-20261006/m2/org/eclipse/angus/angus-activation/2.0.0/angus-activation-2.0.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/eclipse/angus/angus-mail/2.0.1/angus-mail-2.0.1.jar:/tmp/thesis-f01-workspace-20261006/m2/com/sun/xml/messaging/saaj/saaj-impl/3.0.0/saaj-impl-3.0.0.jar:/tmp/thesis-f01-workspace-20261006/m2/com/fasterxml/woodstox/woodstox-core/6.5.0/woodstox-core-6.5.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/codehaus/woodstox/stax2-api/4.2.1/stax2-api-4.2.1.jar:/tmp/thesis-f01-workspace-20261006/m2/jakarta/activation/jakarta.activation-api/2.1.1/jakarta.activation-api-2.1.1.jar:/tmp/thesis-f01-workspace-20261006/m2/jakarta/xml/ws/jakarta.xml.ws-api/4.0.0/jakarta.xml.ws-api-4.0.0.jar:/tmp/thesis-f01-workspace-20261006/m2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.0/jakarta.xml.bind-api-4.0.0.jar:/tmp/thesis-f01-workspace-20261006/m2/jakarta/xml/soap/jakarta.xml.soap-api/3.0.0/jakarta.xml.soap-api-3.0.0.jar:/tmp/thesis-f01-workspace-20261006/m2/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/tmp/thesis-f01-workspace-20261006/m2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar:/tmp/thesis-f01-workspace-20261006/m2/org/twelve/msll/1.0-SNAPSHOT/msll-1.0-SNAPSHOT.jar:/tmp/thesis-f01-workspace-20261006/m2/org/junit/jupiter/junit-jupiter/5.9.2/junit-jupiter-5.9.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/junit/jupiter/junit-jupiter-api/5.9.2/junit-jupiter-api-5.9.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/junit/platform/junit-platform-commons/1.9.2/junit-platform-commons-1.9.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/junit/jupiter/junit-jupiter-params/5.9.2/junit-jupiter-params-5.9.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/junit/jupiter/junit-jupiter-engine/5.9.2/junit-jupiter-engine-5.9.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/junit/platform/junit-platform-engine/1.9.2/junit-platform-engine-1.9.2.jar:/tmp/thesis-f01-workspace-20261006/m2/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/tmp/thesis-f01-workspace-20261006/m2/org/assertj/assertj-core/3.24.2/assertj-core-3.24.2.jar:/tmp/thesis-f01-workspace-20261006/m2/net/bytebuddy/byte-buddy/1.12.21/byte-buddy-1.12.21.jar:/tmp/thesis-f01-workspace-20261006/m2/org/example/outline/1.0-SNAPSHOT/outline-1.0-SNAPSHOT.jar:/tmp/thesis-f01-workspace-20261006/m2/org/xerial/sqlite-jdbc/3.45.3.0/sqlite-jdbc-3.45.3.0.jar:/tmp/thesis-f01-workspace-20261006/m2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/tmp/thesis-f01-workspace-20261006/m2/org/postgresql/postgresql/42.7.3/postgresql-42.7.3.jar:/tmp/thesis-f01-workspace-20261006/m2/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/imac"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk@21/21.0.6/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="https.proxyHost" value="127.0.0.1"/>
+    <property name="basedir" value="/private/tmp/thesis-f01-workspace-20261006/entitir/ontology"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/private/tmp/thesis-f01-workspace-20261006/entitir/ontology/target/surefire/surefirebooter-20261006110724027_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="127.0.0.1|192.168.0.0/16|*.192.168.0.0/16|10.0.0.0/8|*.10.0.0.0/8|172.16.0.0/12|*.172.16.0.0/12|localhost|*.localhost|local|*.local|crashlytics.com|*.crashlytics.com|&lt;local&gt;|*.&lt;local&gt;"/>
+    <property name="java.runtime.version" value="21.0.6"/>
+    <property name="user.name" value="imac"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.2"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/tmp/thesis-f01-workspace-20261006/m2"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/_p/1g0q6jxn7t16hn9cfkb2pf4w0000gn/T/"/>
+    <property name="java.version" value="21.0.6"/>
+    <property name="user.dir" value="/private/tmp/thesis-f01-workspace-20261006/entitir/ontology"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="socksProxyPort" value="7897"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/imac/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="21.0.6"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="maven.repo.local" value="/tmp/thesis-f01-workspace-20261006/m2"/>
+    <property name="socksNonProxyHosts" value="127.0.0.1|192.168.0.0/16|*.192.168.0.0/16|10.0.0.0/8|*.10.0.0.0/8|172.16.0.0/12|*.172.16.0.0/12|localhost|*.localhost|local|*.local|crashlytics.com|*.crashlytics.com|&lt;local&gt;|*.&lt;local&gt;"/>
+    <property name="java.class.version" value="65.0"/>
+    <property name="http.proxyPort" value="7897"/>
+  </properties>
+  <testcase name="collection_variable_returns_virtualset_operators" classname="DotCompletionMembersContractTest" time="0.37"/>
+  <testcase name="collection_variable_includes_own_navigation_methods" classname="DotCompletionMembersContractTest" time="0.352"/>
+  <testcase name="collection_variable_excludes_entity_scalar_fields" classname="DotCompletionMembersContractTest" time="0.327"/>
+  <testcase name="collection_members_include_virtualset_ops" classname="DotCompletionMembersContractTest" time="0.314"/>
+  <testcase name="entity_instance_returns_scalar_fields" classname="DotCompletionMembersContractTest" time="0.114"/>
+  <testcase name="entity_instance_returns_navigation_edges" classname="DotCompletionMembersContractTest" time="0.116"/>
+  <testcase name="entity_instance_returns_action_methods" classname="DotCompletionMembersContractTest" time="0.129"/>
+  <testcase name="entity_instance_includes_builtin_to_str" classname="DotCompletionMembersContractTest" time="0.116"/>
+  <testcase name="entity_instance_excludes_virtualset_operators" classname="DotCompletionMembersContractTest" time="0.122"/>
+  <testcase name="binding_entity_returns_scalar_fields" classname="DotCompletionMembersContractTest" time="0.378"/>
+  <testcase name="binding_entity_returns_navigation_and_actions" classname="DotCompletionMembersContractTest" time="0.252"/>
+  <testcase name="binding_different_entity_returns_its_own_fields" classname="DotCompletionMembersContractTest" time="0.332"/>
+  <testcase name="binding_plus_global_collection_completions" classname="DotCompletionMembersContractTest" time="0.251"/>
+  <testcase name="collection_with_create_includes_create_in_completions" classname="DotCompletionMembersContractTest" time="0.252"/>
+  <testcase name="fk_chain_returns_target_entity_fields" classname="DotCompletionMembersContractTest" time="0.11"/>
+  <testcase name="deep_fk_chain_returns_correct_fields" classname="DotCompletionMembersContractTest" time="0.105"/>
+  <testcase name="entity_fields_origin_classification" classname="DotCompletionMembersContractTest" time="0.236"/>
+  <testcase name="sort_text_own_before_builtin" classname="DotCompletionMembersContractTest" time="0.225"/>
+  <testcase name="filter_chain_preserves_collection_type" classname="DotCompletionMembersContractTest" time="0.342"/>
+  <testcase name="filter_then_first_returns_entity_fields" classname="DotCompletionMembersContractTest" time="0.116"/>
+  <testcase name="binding_entity_field_chain_resolves_type" classname="DotCompletionMembersContractTest" time="0.217"/>
+  <testcase name="binding_deep_fk_chain" classname="DotCompletionMembersContractTest" time="0.208"/>
+  <testcase name="binding_null_entity_type_uses_global_scope" classname="DotCompletionMembersContractTest" time="0.122"/>
+  <testcase name="employee_entity_has_all_declared_scalar_fields" classname="DotCompletionMembersContractTest" time="0.104"/>
+  <testcase name="employees_collection_has_all_virtualset_builtins" classname="DotCompletionMembersContractTest" time="0.296"/>
+  <testcase name="private_fk_fields_not_exposed" classname="DotCompletionMembersContractTest" time="0.105"/>
+  <testcase name="empty_expression_returns_empty" classname="DotCompletionMembersContractTest" time="0.001"/>
+  <testcase name="nonexistent_variable_returns_empty" classname="DotCompletionMembersContractTest" time="0.106"/>
+  <testcase name="department_entity_fields" classname="DotCompletionMembersContractTest" time="0.105"/>
+  <testcase name="reverse_edge_collection_members" classname="DotCompletionMembersContractTest" time="0.305"/>
+  <testcase name="create_return_type_is_single_entity" classname="DotCompletionMembersContractTest" time="0.235"/>
+  <testcase name="create_with_employee_id_binding_returns_entity" classname="DotCompletionMembersContractTest" time="0.219"/>
+  <testcase name="first_return_type_is_single_entity" classname="DotCompletionMembersContractTest" time="0.111"/>
+  <testcase name="multi_statement_without_trailing_dot_infers_ok" classname="DotCompletionMembersContractTest" time="0.208"/>
+  <testcase name="completion_strips_dot_and_infers_correctly" classname="DotCompletionMembersContractTest" time="0.204"/>
+  <testcase name="eai_initiate_salary_body_infers" classname="DotCompletionMembersContractTest" time="0.219"/>
+  <testcase name="eai_initiate_badge_body_infers" classname="DotCompletionMembersContractTest" time="0.213"/>
+  <testcase name="eai_initiate_asset_body_infers" classname="DotCompletionMembersContractTest" time="0.211"/>
+  <testcase name="employee_copy_literal_create_infers_as_employee" classname="DotCompletionMembersContractTest" time="0.211"/>
+  <testcase name="eai_activate_employee_body_infers" classname="DotCompletionMembersContractTest" time="0.208"/>
+  <testcase name="wrapped_action_lambda_employee_copy_create_infers_as_employee" classname="DotCompletionMembersContractTest" time="0.211"/>
+  <testcase name="eai_employee_enum_fk_copy_literal_create_infers_as_employee" classname="DotCompletionMembersContractTest" time="0.285"/>
+  <testcase name="eai_initiate_salary_create_completions" classname="DotCompletionMembersContractTest" time="0.291"/>
+  <testcase name="eai_initiate_salary_return_type_structural" classname="DotCompletionMembersContractTest" time="0.276"/>
+</testsuite>

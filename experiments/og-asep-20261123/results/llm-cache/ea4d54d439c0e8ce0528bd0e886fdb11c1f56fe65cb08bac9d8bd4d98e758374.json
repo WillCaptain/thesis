@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ea4d54d439c0e8ce0528bd0e886fdb11c1f56fe65cb08bac9d8bd4d98e758374",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7604,
+  "input_tokens" : 1117,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:25:43.032583Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"George Peppard\\\") && c.content.contains(\\\"Paul\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Peppard\\\") && (c.content.contains(\\\"married\\\") || c.content.contains(\\\"spouse\\\") || c.content.contains(\\\"wife\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc"
+}

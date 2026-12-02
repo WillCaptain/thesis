@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ad1e89f614cf54dc74b269e624f13e2d74463c7466ef0b59ace6d4215a6e032c",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3184,
+  "input_tokens" : 87,
+  "output_tokens" : 69,
+  "timestamp_utc" : "2026-11-24T07:19:03.765950Z",
+  "text" : "SELECT DISTINCT s.supplier_code FROM materiallot ml JOIN supplier s ON ml.supplier_id = s.id WHERE ml.iqc_status = 'PASS'"
+}

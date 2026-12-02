@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "adf5a9b9011fc301f59b0ffe0650a523a5f9b3a80bb57ad67595864785ef3f8a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10114,
+  "input_tokens" : 708,
+  "output_tokens" : 440,
+  "timestamp_utc" : "2026-11-24T08:48:48.763106Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"most populous city\\\") && c.content.contains(\\\"Georgia\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Fulton County\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Fulton County\\\") && c.content.contains(\\\"border\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

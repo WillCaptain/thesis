@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b9c86cdd5c86977349de626941ed9cf378972f705f7f12b5130816b08c5b8eb0",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6969,
+  "input_tokens" : 99,
+  "output_tokens" : 71,
+  "timestamp_utc" : "2026-11-24T10:51:22.392116Z",
+  "text" : "SELECT COUNT(*) FROM equipment WHERE health_status = 'RELEASED' AND (vendor_name IS NULL OR vendor_name <> 'LEGACY_VENDOR')"
+}

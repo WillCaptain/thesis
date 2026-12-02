@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ff55b125365a27e423015730a4866814a32d509a066174280f5784823551ecb6",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9825,
+  "input_tokens" : 970,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:45:03.366086Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Sony Music\\\") || d.title.contains(\\\"Universal Music\\\") || d.title.contains(\\\"Bertelsmann\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Sony Music\\\") && c.content.contains(\\\"largest\\\")).take(10).map(c -> [c.chunk_key, c"
+}

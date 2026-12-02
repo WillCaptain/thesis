@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "a0da0851d0572d888b29b2775c4c99dd158273839c5dc0c6acc8cfffb71267f3",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5939,
+  "input_tokens" : 105,
+  "output_tokens" : 82,
+  "timestamp_utc" : "2026-11-24T11:18:16.912246Z",
+  "text" : "SELECT bp.pack_sn FROM packusageprofile pup JOIN batterypack bp ON bp.id = pup.pack_id ORDER BY pup.max_cell_voltage_spread_mv DESC LIMIT 1"
+}

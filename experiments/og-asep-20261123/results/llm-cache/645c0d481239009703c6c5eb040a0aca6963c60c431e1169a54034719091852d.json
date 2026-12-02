@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "645c0d481239009703c6c5eb040a0aca6963c60c431e1169a54034719091852d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8448,
+  "input_tokens" : 1823,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:25:18.373296Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Dansk Boldspil-Union\\\") || c.content.contains(\\\"DBU\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Denmark national football team\\\") || d.title.contains(\\\"Danish Football\\\") || d.title.cont"
+}

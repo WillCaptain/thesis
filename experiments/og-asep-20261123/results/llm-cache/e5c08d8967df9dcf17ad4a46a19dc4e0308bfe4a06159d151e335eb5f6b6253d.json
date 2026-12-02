@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e5c08d8967df9dcf17ad4a46a19dc4e0308bfe4a06159d151e335eb5f6b6253d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8481,
+  "input_tokens" : 540,
+  "output_tokens" : 319,
+  "timestamp_utc" : "2026-11-24T08:36:49.948526Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Four Strong Winds\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Four Strong Winds\\\") || d.title.contains(\\\"Neil Young\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:06736\\\" || c.document().doc_key == \\\"doc:06737\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}"
+}

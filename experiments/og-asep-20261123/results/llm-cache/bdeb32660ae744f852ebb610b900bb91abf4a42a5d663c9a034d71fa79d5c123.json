@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "bdeb32660ae744f852ebb610b900bb91abf4a42a5d663c9a034d71fa79d5c123",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3450,
+  "input_tokens" : 79,
+  "output_tokens" : 35,
+  "timestamp_utc" : "2026-11-24T07:19:41.049840Z",
+  "text" : "SELECT DISTINCT material_category FROM materialspec WHERE is_critical_material = 1"
+}

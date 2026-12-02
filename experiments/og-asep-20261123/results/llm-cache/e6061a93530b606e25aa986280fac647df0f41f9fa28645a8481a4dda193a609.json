@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e6061a93530b606e25aa986280fac647df0f41f9fa28645a8481a4dda193a609",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 2742,
+  "input_tokens" : 78,
+  "output_tokens" : 42,
+  "timestamp_utc" : "2026-11-24T11:21:38.505901Z",
+  "text" : "SELECT COUNT(*) FROM cellusageprofile WHERE estimated_soh_pct < 90.0;"
+}

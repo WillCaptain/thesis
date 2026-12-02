@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3332b20efd07f558e08b6faa4911c6e3bfc6ff982ad098549bc58e72e3f2a0e6",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8897,
+  "input_tokens" : 2084,
+  "output_tokens" : 407,
+  "timestamp_utc" : "2026-11-24T08:37:11.406817Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:06963\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Battle of the Atlantic\\\") && (c.content.contains(\\\"goal\\\") || c.content.contains(\\\"aim\\\") || c.content.contains(\\\"starve\\\") || c.content.contains(\\\"cut off\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

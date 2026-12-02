@@ -1,0 +1,22 @@
+{
+  "suite" : "S3 (Track E6-B Live Multi-Turn Exploration -> Crystallize -> Unseen Batch Zero-LLM Replay)",
+  "note" : "Evaluates C5 separately from RQ3.",
+  "run_utc" : "2026-11-24T08:21:29.685966Z",
+  "model_for_exploration" : "claude-sonnet-5-5",
+  "topics_total" : 10,
+  "routines_crystallized" : 10,
+  "total_live_raw_steps" : 40,
+  "total_live_failed_probes_pruned" : 10,
+  "total_live_dead_end_probes_pruned" : 20,
+  "total_pruned_routine_steps" : 10,
+  "step_pruning_reduction_pct" : 75.0,
+  "batch1_seed42_equivalence" : "10/10",
+  "batch2_seed99_unseen_exact_matches" : "9/10",
+  "batch2_seed99_accuracy_pct" : 90.0,
+  "batch2_wilson95" : [ 0.5958, 0.9821 ],
+  "llm_calls_on_batch2_replay" : 0,
+  "empty_table_precondition_guard" : "10/10",
+  "avg_live_exploration_ms" : 6660.19,
+  "avg_crystallized_replay_ms" : 106.23,
+  "end_to_end_latency_speedup_x" : 62.7
+}

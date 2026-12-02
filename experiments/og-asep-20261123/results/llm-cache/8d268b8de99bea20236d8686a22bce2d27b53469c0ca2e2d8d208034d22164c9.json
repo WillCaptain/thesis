@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "8d268b8de99bea20236d8686a22bce2d27b53469c0ca2e2d8d208034d22164c9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7601,
+  "input_tokens" : 925,
+  "output_tokens" : 480,
+  "timestamp_utc" : "2026-11-24T08:25:37.615229Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:03732\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Steven Universe\\\") && c.content.contains(\\\"next episode\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:07164\\\").take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

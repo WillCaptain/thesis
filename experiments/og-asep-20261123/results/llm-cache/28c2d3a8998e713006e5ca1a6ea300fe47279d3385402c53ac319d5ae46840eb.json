@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "28c2d3a8998e713006e5ca1a6ea300fe47279d3385402c53ac319d5ae46840eb",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6808,
+  "input_tokens" : 138,
+  "output_tokens" : 272,
+  "timestamp_utc" : "2026-11-24T10:53:24.464394Z",
+  "text" : "stackingProcessRecords.map(s -> s.cathode_notched().calendered_roll().coating_roll().work_order().work_order_no).distinct().to_list()"
+}

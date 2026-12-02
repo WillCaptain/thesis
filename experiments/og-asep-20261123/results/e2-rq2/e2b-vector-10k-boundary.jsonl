@@ -1,0 +1,4 @@
+{"candidate_count":1000,"safety_limit":10000,"returned_rows":5,"overflow_raised":false,"elapsed_ms":125.73,"error":null}
+{"candidate_count":5000,"safety_limit":10000,"returned_rows":5,"overflow_raised":false,"elapsed_ms":272.25,"error":null}
+{"candidate_count":9999,"safety_limit":10000,"returned_rows":5,"overflow_raised":false,"elapsed_ms":687.71,"error":null}
+{"candidate_count":10001,"safety_limit":10000,"returned_rows":-1,"overflow_raised":true,"elapsed_ms":30.54,"error":"StreamingOverflowException: STREAMING_OVERFLOW: streaming candidate set for 'chunk' has 10001 rows, exceeding STREAM_SAFETY_LIMIT=10000; refusing to materialise (no partial result is returned). Add a narrowing filter before the non-translatable operator and retry."}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c21e000948eb877427b932969b23347ab5ef51798acf8d89e99b7f2e92304202",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8523,
+  "input_tokens" : 1407,
+  "output_tokens" : 414,
+  "timestamp_utc" : "2026-11-24T08:44:30.348433Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"gold rush\\\") && c.content.contains(\\\"California\\\") && c.content.contains(\\\"went\\\")).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.summary.contains(\\\"gold rush\\\") && d.summary.contains(\\\"California\\\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:04364\\\").take(3).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}\n```"
+}

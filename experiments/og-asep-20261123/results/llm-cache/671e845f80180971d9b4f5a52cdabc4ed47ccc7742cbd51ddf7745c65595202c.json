@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "671e845f80180971d9b4f5a52cdabc4ed47ccc7742cbd51ddf7745c65595202c",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 8450,
+  "input_tokens" : 142,
+  "output_tokens" : 1024,
+  "timestamp_utc" : "2026-11-24T11:20:23.455866Z",
+  "text" : "SELECT DISTINCT f.factory_code FROM stackingprocessrecord sp JOIN slittingnotchingrecord sn ON sn.id = sp.cathode_notched_id JOIN calenderingrecord cr ON cr.id = sn.calendered_roll_id JOIN coatingrecord co ON co.id = cr.coating_roll_id JOIN slurrymixingrecord sm ON sm.id = co.slurry_batch_id JOIN workorder wo ON wo.id = sm.work_order_id JOIN productionline pl ON pl.id = wo.production_line_id JOIN workshop ws"
+}

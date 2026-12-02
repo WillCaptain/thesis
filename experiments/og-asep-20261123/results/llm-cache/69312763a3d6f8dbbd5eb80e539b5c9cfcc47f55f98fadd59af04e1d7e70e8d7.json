@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "69312763a3d6f8dbbd5eb80e539b5c9cfcc47f55f98fadd59af04e1d7e70e8d7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10383,
+  "input_tokens" : 1405,
+  "output_tokens" : 422,
+  "timestamp_utc" : "2026-11-24T08:38:18.386053Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"CBS. No retrieved chunk confirms the return date for Celebrity Big Brother, so the 'when' part of the question remains unverified.\"}"
+}

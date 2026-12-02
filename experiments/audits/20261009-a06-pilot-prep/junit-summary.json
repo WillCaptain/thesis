@@ -1,0 +1,9 @@
+{
+  "captured_at_utc": "2026-10-09T06:53:01Z",
+  "entitir_commit": "0ab33c3",
+  "tests": [
+    "Rq3AuthActionPilotHarnessTest",
+    "AuthMonitorContractTest"
+  ],
+  "note": "Harness prep only; board task not closed"
+}

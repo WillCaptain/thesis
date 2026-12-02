@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e660c858b77fec624d85aabaf76560a2d29c991cfd9acb4d4d35b10739d16179",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7225,
+  "input_tokens" : 2170,
+  "output_tokens" : 425,
+  "timestamp_utc" : "2026-11-24T08:40:47.723732Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:01304\",\"p:01312\",\"p:01303\"],\"answer\":\"Not found in the retrieved passages. The chain resolves to Nanjing: the Yongle Emperor greeted the Karmapa (Deshin Shekpa) there (p:01304), and the preserved edict addressed to the Karmapa is the Zhengtong Emperor's 1445 edict (p:01312). No passage gives Nanjing's annual tourist count.\"}"
+}

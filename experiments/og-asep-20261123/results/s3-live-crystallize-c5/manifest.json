@@ -1,0 +1,5 @@
+{
+  "suite" : "S3",
+  "artifacts" : [ "e6b-live-crystallized-routines.jsonl", "summary.json" ],
+  "run_utc" : "2026-11-24T08:21:29.685966Z"
+}

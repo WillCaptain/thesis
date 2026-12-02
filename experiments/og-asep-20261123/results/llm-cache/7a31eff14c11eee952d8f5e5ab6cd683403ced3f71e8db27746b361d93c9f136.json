@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "7a31eff14c11eee952d8f5e5ab6cd683403ced3f71e8db27746b361d93c9f136",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7426,
+  "input_tokens" : 573,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:39:10.621503Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"first home run\\\") && (c.content.contains(\\\"Globe Life\\\") || c.content.contains(\\\"Arlington\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains"
+}

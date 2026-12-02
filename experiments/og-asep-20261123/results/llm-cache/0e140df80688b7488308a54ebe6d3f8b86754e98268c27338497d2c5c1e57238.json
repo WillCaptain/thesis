@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0e140df80688b7488308a54ebe6d3f8b86754e98268c27338497d2c5c1e57238",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8246,
+  "input_tokens" : 826,
+  "output_tokens" : 355,
+  "timestamp_utc" : "2026-11-24T08:29:25.848476Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Real World Records\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Charlie Musselwhite\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Delta Hardware\\\") && c.content.contains(\\\"Real World\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

@@ -1,0 +1,241 @@
+{
+  "captured_at_utc": "2026-10-06T09:17:05Z",
+  "issue": "ISSUE-002",
+  "closed": false,
+  "entitir_commit": "41c8f471c92f14f1fc1a5fb11cada1dbeca8358b",
+  "q01_contract": "experiments/audits/20261006-q01-materialization-budget/",
+  "rows": [
+    {
+      "entry": "boundedMaterialize_no_limit",
+      "case": "B_minus_1",
+      "status": "pass",
+      "note": "lazy to_list and forced map.to_list, N=8"
+    },
+    {
+      "entry": "boundedMaterialize_no_limit",
+      "case": "B",
+      "status": "pass"
+    },
+    {
+      "entry": "boundedMaterialize_no_limit",
+      "case": "B_plus_1",
+      "status": "pass",
+      "note": "same full list as B"
+    },
+    {
+      "entry": "boundedMaterialize_no_limit",
+      "case": "B_zero",
+      "status": "pass",
+      "note": "any positive materialize overflows"
+    },
+    {
+      "entry": "boundedMaterialize_no_limit",
+      "case": "small_out_large_in",
+      "status": "pass",
+      "note": "take(3) at B=N allowed; take(1000) at B=N-1 overflows"
+    },
+    {
+      "entry": "boundedMaterialize_explicit_limit",
+      "case": "B_minus_1",
+      "status": "pass",
+      "note": "huge take does not skip COUNT of limited spec; N>B overflows"
+    },
+    {
+      "entry": "boundedMaterialize_explicit_limit",
+      "case": "B",
+      "status": "pass",
+      "note": "take(3) at B=N"
+    },
+    {
+      "entry": "boundedMaterialize_explicit_limit",
+      "case": "B_plus_1",
+      "status": "pass",
+      "note": "covered by B full path"
+    },
+    {
+      "entry": "boundedMaterialize_explicit_limit",
+      "case": "B_zero",
+      "status": "not_separately_tested",
+      "note": "B_zero covered on unlimited map.to_list"
+    },
+    {
+      "entry": "boundedMaterialize_explicit_limit",
+      "case": "small_out_large_in",
+      "status": "pass",
+      "note": "Brick take(3) with STREAM_SAFETY_LIMIT=5"
+    },
+    {
+      "entry": "map_to_list_forced_stream",
+      "case": "B_minus_1",
+      "status": "pass"
+    },
+    {
+      "entry": "map_to_list_forced_stream",
+      "case": "B",
+      "status": "pass"
+    },
+    {
+      "entry": "map_to_list_forced_stream",
+      "case": "B_plus_1",
+      "status": "pass"
+    },
+    {
+      "entry": "map_to_list_forced_stream",
+      "case": "B_zero",
+      "status": "pass"
+    },
+    {
+      "entry": "map_to_list_forced_stream",
+      "case": "small_out_large_in",
+      "status": "pass",
+      "note": "take then map.to_list"
+    },
+    {
+      "entry": "group_by_fallback",
+      "case": "B_minus_1",
+      "status": "pass",
+      "note": "tiny per-key counts do not excuse scanning N"
+    },
+    {
+      "entry": "group_by_fallback",
+      "case": "B",
+      "status": "pass"
+    },
+    {
+      "entry": "group_by_fallback",
+      "case": "B_plus_1",
+      "status": "pass",
+      "note": "same as B for N-row scan"
+    },
+    {
+      "entry": "group_by_fallback",
+      "case": "B_zero",
+      "status": "not_separately_tested",
+      "note": "B_zero covered on map.to_list"
+    },
+    {
+      "entry": "group_by_fallback",
+      "case": "small_out_large_in",
+      "status": "pass",
+      "note": "group_count tiny, input_scan N"
+    },
+    {
+      "entry": "nested_fallback",
+      "case": "B_minus_1",
+      "status": "pass",
+      "note": "employees.map(e -> e.dept().name).to_list"
+    },
+    {
+      "entry": "nested_fallback",
+      "case": "B",
+      "status": "pass"
+    },
+    {
+      "entry": "nested_fallback",
+      "case": "B_plus_1",
+      "status": "pass",
+      "note": "same as B"
+    },
+    {
+      "entry": "nested_fallback",
+      "case": "B_zero",
+      "status": "not_separately_tested"
+    },
+    {
+      "entry": "nested_fallback",
+      "case": "small_out_large_in",
+      "status": "not_run",
+      "note": "nested edge map output size equals N"
+    },
+    {
+      "entry": "sql_only_aggregate",
+      "case": "B_minus_1",
+      "status": "out_of_client_contract",
+      "note": "employees.count() at B=0 still returns 8"
+    },
+    {
+      "entry": "sql_only_aggregate",
+      "case": "B",
+      "status": "out_of_client_contract",
+      "note": "employees.count() at B=0 still returns 8"
+    },
+    {
+      "entry": "sql_only_aggregate",
+      "case": "B_plus_1",
+      "status": "out_of_client_contract",
+      "note": "employees.count() at B=0 still returns 8"
+    },
+    {
+      "entry": "sql_only_aggregate",
+      "case": "B_zero",
+      "status": "out_of_client_contract",
+      "note": "employees.count() at B=0 still returns 8"
+    },
+    {
+      "entry": "sql_only_aggregate",
+      "case": "small_out_large_in",
+      "status": "out_of_client_contract",
+      "note": "employees.count() at B=0 still returns 8"
+    },
+    {
+      "entry": "concurrent_insert_after_count",
+      "case": "B_minus_1",
+      "status": "remaining_boundary",
+      "note": "precheck is not a snapshot"
+    },
+    {
+      "entry": "concurrent_insert_after_count",
+      "case": "B",
+      "status": "remaining_boundary",
+      "note": "precheck is not a snapshot"
+    },
+    {
+      "entry": "concurrent_insert_after_count",
+      "case": "B_plus_1",
+      "status": "remaining_boundary",
+      "note": "precheck is not a snapshot"
+    },
+    {
+      "entry": "concurrent_insert_after_count",
+      "case": "B_zero",
+      "status": "remaining_boundary",
+      "note": "precheck is not a snapshot"
+    },
+    {
+      "entry": "concurrent_insert_after_count",
+      "case": "small_out_large_in",
+      "status": "remaining_boundary",
+      "note": "precheck is not a snapshot"
+    },
+    {
+      "entry": "cancel_timeout",
+      "case": "B_minus_1",
+      "status": "not_run",
+      "note": "out of Q02 acceptance; not claimed"
+    },
+    {
+      "entry": "cancel_timeout",
+      "case": "B",
+      "status": "not_run",
+      "note": "out of Q02 acceptance; not claimed"
+    },
+    {
+      "entry": "cancel_timeout",
+      "case": "B_plus_1",
+      "status": "not_run",
+      "note": "out of Q02 acceptance; not claimed"
+    },
+    {
+      "entry": "cancel_timeout",
+      "case": "B_zero",
+      "status": "not_run",
+      "note": "out of Q02 acceptance; not claimed"
+    },
+    {
+      "entry": "cancel_timeout",
+      "case": "small_out_large_in",
+      "status": "not_run",
+      "note": "out of Q02 acceptance; not claimed"
+    }
+  ]
+}

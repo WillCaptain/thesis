@@ -1,0 +1,41 @@
+failure	AippCapabilityInventoryContractTest#completeToolPlacementSurfaceRemainsCompatible	expected: <109> but was: <138>
+error	org.twelve.entitir.worldapp.ConfigurationSignedWriteTest#sharedMetadataSeparatesReadWriteAndRefresh	Could not find field 'signedEditorApiEnabled' of type [null] on target object [org.twelve.entitir.worldapp.ToolsController@1b384a55] or target class [class org.twelve.entitir.worldapp.ToolsController]
+skipped	org.twelve.entitir.worldapp.DomainOwnershipPostgresTest#failedDraftUpdateRollsBackCatalogAndSuccessfulCommitSurvivesNewStore	Environment variable [ENTITIR_OWNERSHIP_TEST_URL] does not exist
+error	org.twelve.entitir.worldapp.EditorLanguageSignedTest#allMetadataUsesSharedValidatorsAndFullCatalogHasNoCollisions	Could not find field 'signedEditorApiEnabled' of type [null] on target object [org.twelve.entitir.worldapp.ToolsController@55ac291a] or target class [class org.twelve.entitir.worldapp.ToolsController]
+skipped	org.twelve.entitir.worldapp.EventGoalPostgresTest#reenablingDoesNotAdmitHistoricalEventsAndRejectedGoalsStayRejected	Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.EventGoalPostgresTest#expiredWorkerCannotOverwriteExplicitlyReviewedRetry	Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.EventGoalPostgresTest#racingReviewClaimsOnlyOnceAndRetriesNeedFreshAttemptNumber	Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.EventGoalPostgresTest#disabledPoliciesAndChangedReleasesCannotClaimOrAdmit	Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.EventGoalPostgresTest#concurrentDeliveryDeduplicatesAndRetainsSnapshotAcrossStoreRestart	Environment variable [ENTITIR_EVENT_GOAL_TEST_URL] does not exist
+error	org.twelve.entitir.worldapp.ExperiencePlanMutationTest#racingApprovalClaimsOnlyOneMutationExecution	java.lang.IllegalArgumentException: Step plan_write does not type-check: Expression did not type-check
+skipped	org.twelve.entitir.worldapp.ExperiencePostgresTest#authoredPlanRevisionsPersistAndStaleSavesCannotOverwriteHistory	Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.ExperiencePostgresTest#concurrentFirstProposalAndVotesSurviveNewRegistry	Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.ExperiencePostgresTest#planEvidenceReviewSurvivesRestartWithOneConcurrentWinner	Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.ExperiencePostgresTest#automaticOutlineEvidenceSurvivesRestartAndReplay	Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.ExperiencePostgresTest#mutationApprovalAndPartialWriteQuarantineSurviveRestart	Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.ExperiencePostgresTest#capturedPlanSurvivesRestartArchiveAndRestoreWithoutEnteringReuse	Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.ExperiencePostgresTest#durableClaimPreventsConcurrentExecutionAndAllowsNewAttempt	Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.ExperiencePostgresTest#parameterizedDraftRetainsTypedInputsAcrossRestartAndExecutes	Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.ExperiencePostgresTest#verificationAndLearningCommitTogetherAndSurviveRestartWithoutDuplicateEvidence	Environment variable [ENTITIR_EXPERIENCE_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.HrEaiAutonomousExplorationLiveTest#live_willSerialNumber_usesHrEaiOutline	Environment variable [LLM_API_KEY] does not exist
+skipped	org.twelve.entitir.worldapp.InvocationIdentityPostgresConfigTest#enabledContextUsesDurableClaimsAcrossRestart	Environment variable [AIPP_REPLAY_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.InvocationIdentityPostgresConfigTest#enabledContextWithMissingTrustCannotStart	Environment variable [AIPP_REPLAY_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.OntologyEventResolutionStorePostgresTest#resolutionIsDurableAndDeduplicatedByStableEventId	Environment variable [ENTITIR_RUNTIME_JOURNAL_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#worldAndEnvironmentAreIsolatedEvenWithSameSuspensionId	Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#secondOwnerIsRejectedAndClosedOwnerCannotWriteAfterReplacement	Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#auditIsScopedBoundedAndSurvivesJournalDeletionAndReopen	Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#runningClaimCannotBeRepeatedOrResetAndSurvivesRestart	Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#restartRequiresFreshApprovalAndOldEngineCannotExecute	Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.PostgresSuspensionStoreTest#handoffKeepsDatabaseOwnerAndRequiresApprovalInReplacement	Environment variable [ENTITIR_RECOVERY_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.RuntimeExecutionJournalPostgresTest#durableHistoryBackfillsAnEmptyLiveProjectionWithoutDuplicates	Environment variable [ENTITIR_RUNTIME_JOURNAL_TEST_URL] does not exist
+skipped	org.twelve.entitir.worldapp.RuntimeExecutionJournalPostgresTest#executionAndOrderedStepsSurviveStoreRestart	Environment variable [ENTITIR_RUNTIME_JOURNAL_TEST_URL] does not exist
+error	org.twelve.entitir.worldapp.TriggerEditorValidateTest#validatePayload_bool_and_nonBool_both_return_status_and_returnType	world has no definitions
+skipped	org.twelve.entitir.worldapp.WorldDomainPostgresTest#saveReloadUpsertAndRenameUseJdbcCompatibleTimestamps	Environment variable [ENTITIR_DOMAIN_TEST_URL] does not exist
+failure	org.twelve.entitir.worldapp.frontend.AnnaOntologyConsumerContractTest#sceneIsDeterministicSemanticAndScriptFree	
+Expecting actual:
+  "// entity-graph widget — Plan D ESM module (Phase 3.2)
+// 3.2 strategy: own the canvas-area DOM; existing host JS (renderGraph,
+// initGraphInteractions, switchDesignerTab, schem
+failure	org.twelve.entitir.worldapp.frontend.WidgetNoLocalCssTest#widgetsDoNotShipLocalCss	Local CSS violations in widgets:
+  world-widgets.css:1095 — uses a literal stylesheet color (`#74c0fc`); consume a shared var(--aipp-*) token
+  world-widgets.css:1095 — uses a literal stylesheet color

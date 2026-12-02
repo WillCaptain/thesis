@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "30073477ce4713088fa9a587e21dc8d978bbc7f6f01bbd77712983fca877a1dd",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9432,
+  "input_tokens" : 1421,
+  "output_tokens" : 270,
+  "timestamp_utc" : "2026-11-24T08:26:58.596411Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"John Knox\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"John Knox\\\") && (c.content.contains(\\\"died\\\") || c.content.contains(\\\"death\\\") || c.content.contains(\\\"1572\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

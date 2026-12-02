@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3d654ff11c640a8af8cf928cfbd46db752a494e68fd17b1f7aa45dbe19fa200d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8771,
+  "input_tokens" : 841,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:44:35.382514Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Portuguese\\\") && c.content.contains(\\\"expelled\\\")).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Ban Nampo\\\")).take(10).map(c -"
+}

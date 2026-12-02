@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "6f6d94a41da0bb570901e9ca2550556612a2928a8f03e978749bf5596c7e17ed",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5552,
+  "input_tokens" : 95,
+  "output_tokens" : 274,
+  "timestamp_utc" : "2026-11-24T11:19:19.050171Z",
+  "text" : "SELECT SUM(bp.rated_energy_kwh) FROM batterypack bp WHERE bp.id IN (SELECT pack_id FROM packalarmrecord) AND bp.id IN (SELECT pack_id FROM packchargeevent);"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2ac967cf1b498732c3fd3b5d2c0b3ffdaabbea4df44f39ca9b47701577c4aea8",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5662,
+  "input_tokens" : 104,
+  "output_tokens" : 211,
+  "timestamp_utc" : "2026-11-24T11:17:36.399384Z",
+  "text" : "batteryPacks.filter(p -> p.vehicle_platform_code != \"EV-SEDAN-800V\").count()"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "587890c8ee12b7d97c2a0a60317d65e1d3557469bba27d9146dda17d45ce9e7b",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5084,
+  "input_tokens" : 103,
+  "output_tokens" : 41,
+  "timestamp_utc" : "2026-11-24T11:17:51.824632Z",
+  "text" : "workOrders.filter(w -> w.planned_qty == 200 && w.shift_group != \"NIGHT\").count()"
+}

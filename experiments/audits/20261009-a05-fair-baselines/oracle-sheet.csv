@@ -1,0 +1,11 @@
+task_id,policy_intent,kind,role,expected_entitir,independent_oracle,independent_rater_id,baseline_rls,baseline_sql_ast,baseline_combined,asymmetry_note,dispute,adjudication
+T-P1-filter,P1,query,field_denied,deny,,,,,,,,
+T-P1-legal,P1,query,field_denied,allow,,,,,,,,
+T-P2-tolist,P2,query,sink_denied,deny,,,,,,,,
+T-P2-count,P2,query,sink_denied,allow,,,,,,,,
+T-P4-edge,P4,query,edge_denied,deny,,,,,,,,
+T-P5-point,P5,query,equipment_only,deny,,,,,,,,
+T-P5-eq,P5,query,equipment_only,allow,,,,,,,,
+T-P8-none,P8,query,none,deny,,,,,,,,
+T-P9-revoke,P9,query,equipment_only_after_revoke,deny,,,,,,,,
+T-ACT-failclosed,ACT,action,full_fail_closed_unset_hook,deny,,,,,,,,

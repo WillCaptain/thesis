@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c831946518cea09c6729bee4d714e8e881f6de4b791b89743f76ef35ac64ad80",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8466,
+  "input_tokens" : 1778,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:27:26.050745Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Not verified. The searches found no Fall Out Boy 'Thriller' document and no chunks linking its opening speaker to 'Song Cry'. The only related document was doc:00899 (Jay-Z's 'Song Cry'), but its chunks were not"
+}

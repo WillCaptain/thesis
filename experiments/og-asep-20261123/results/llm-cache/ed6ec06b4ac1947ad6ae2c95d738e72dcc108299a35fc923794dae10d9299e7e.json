@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ed6ec06b4ac1947ad6ae2c95d738e72dcc108299a35fc923794dae10d9299e7e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 1946,
+  "input_tokens" : 105,
+  "output_tokens" : 36,
+  "timestamp_utc" : "2026-11-24T07:20:40.712628Z",
+  "text" : "packEndOfLineRecords.filter(r -> r.channel_mapping_pass == 1).count()"
+}

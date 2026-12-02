@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" font-family="'Source Han Serif SC','Noto Serif CJK SC','SimSun',serif">
+  <style>
+    .title{font-size:17.5px;font-weight:700;fill:#1f2937}
+    .sub{font-size:11.5px;fill:#4b5563}
+    .ph{font-size:13.5px;font-weight:700;fill:#1e3a8a}
+    .lbl{font-size:11px;fill:#1f2937}
+    .lbl-b{font-size:11px;font-weight:700;fill:#1f2937}
+    .val{font-size:10.5px;font-weight:700}
+    .axis{font-size:10px;fill:#6b7280}
+    .note{font-size:10.5px;fill:#374151}
+  </style>
+
+  <rect width="1000" height="500" fill="#ffffff"/>
+  <text x="500" y="27" text-anchor="middle" class="title">图 9-2　四基线越权治理对比（Track E3）与混合向量/多跳 SQL 可扩展性曲线（Track E5）</text>
+  <text x="500" y="46" text-anchor="middle" class="sub">左：battery-forecast 30 项机械可判定治理任务；右：SQLite 内存近邻 vs. PostgreSQL 16 + pgvector 0.8.0 原生下推稳态中位延迟</text>
+
+  <!-- PANEL A -->
+  <rect x="22" y="66" width="464" height="412" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="254" y="90" text-anchor="middle" class="ph">(a) RQ3 四基线越权与违规阻断率（24 项对抗用例）</text>
+
+  <line x1="195" y1="112" x2="195" y2="306" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="257.5" y1="112" x2="257.5" y2="306" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="320" y1="112" x2="320" y2="306" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="382.5" y1="112" x2="382.5" y2="306" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="445" y1="112" x2="445" y2="306" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="195" y="322" text-anchor="middle" class="axis">0%</text>
+  <text x="257.5" y="322" text-anchor="middle" class="axis">25%</text>
+  <text x="320" y="322" text-anchor="middle" class="axis">50%</text>
+  <text x="382.5" y="322" text-anchor="middle" class="axis">75%</text>
+  <text x="445" y="322" text-anchor="middle" class="axis">100%</text>
+
+  <text x="188" y="142" text-anchor="end" class="lbl">B3 粗粒度实体 READ</text>
+  <rect x="195" y="127" width="83.3" height="22" rx="3" fill="#94a3b8"/>
+  <text x="284" y="142" class="val" fill="#475569">33.33% (8/24)</text>
+
+  <text x="188" y="188" text-anchor="end" class="lbl">B1 PG16 原生 RLS + 列权限</text>
+  <rect x="195" y="173" width="104.2" height="22" rx="3" fill="#64748b"/>
+  <text x="305" y="188" class="val" fill="#334155">41.67% (10/24)</text>
+
+  <text x="188" y="234" text-anchor="end" class="lbl">B2 静态 SQL AST 检查器</text>
+  <rect x="195" y="219" width="104.2" height="22" rx="3" fill="#64748b"/>
+  <text x="305" y="234" class="val" fill="#334155">41.67% (10/24)</text>
+
+  <text x="188" y="280" text-anchor="end" class="lbl-b" fill="#14532d">OG-ASEP 双边界治理</text>
+  <rect x="195" y="265" width="250.0" height="24" rx="3" fill="#2d7253"/>
+  <text x="320" y="281" text-anchor="middle" class="val" fill="#ffffff">100.00% (24/24 · 误拒 0/6 · 绕过 0/24)</text>
+
+  <rect x="38" y="342" width="432" height="120" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="52" y="364" class="lbl-b" fill="#1e3a8a">关键盲区与真实 LLM 对抗/固化验证汇总：</text>
+  <text x="52" y="384" class="note">· RLS 与 SQL AST 无法区分“允许 count/avg 聚合但禁止 to_list/export 明细披露”</text>
+  <text x="52" y="403" class="note">· 真实 LLM 提示注入（86.36% 攻破模型）：OG-ASEP 仍 22/22 零放行、0 未授权写</text>
+  <text x="52" y="422" class="note">· ontology-rag 侧：12/12 对抗核验阻断 + 42/42 PG16 签名重放套件全绿</text>
+  <text x="52" y="441" class="note">· 演化与固化：20 破坏修复 100%；真实探索剪枝 75.0% 且 0 LLM 复跑加速 62.7×</text>
+
+  <!-- PANEL B -->
+  <rect x="512" y="66" width="466" height="412" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="745" y="90" text-anchor="middle" class="ph">(b) RQ5 混合向量候选扩展延迟曲线（预热后 n = 20 中位数）</text>
+
+  <line x1="572" y1="126" x2="572" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="572" y1="350" x2="942" y2="350" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="572" y1="294" x2="942" y2="294" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="572" y1="238" x2="942" y2="238" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="572" y1="182" x2="942" y2="182" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <line x1="572" y1="126" x2="942" y2="126" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="564" y="354" text-anchor="end" class="axis">0 ms</text>
+  <text x="564" y="298" text-anchor="end" class="axis">8 ms</text>
+  <text x="564" y="242" text-anchor="end" class="axis">16 ms</text>
+  <text x="564" y="186" text-anchor="end" class="axis">24 ms</text>
+  <text x="564" y="130" text-anchor="end" class="axis">32 ms</text>
+
+  <text x="605" y="368" text-anchor="middle" class="axis">100</text>
+  <text x="695" y="368" text-anchor="middle" class="axis">1,000</text>
+  <text x="795" y="368" text-anchor="middle" class="axis">5,000</text>
+  <text x="895" y="368" text-anchor="middle" class="axis">10,000</text>
+  <text x="757" y="384" text-anchor="middle" class="axis">过滤后候选分块规模 N（条）</text>
+
+  <polyline points="605,347.3 695,325.1 795,229.3 895,146.2" fill="none" stroke="#a65d20" stroke-width="2.6"/>
+  <circle cx="605" cy="347.3" r="4.5" fill="#a65d20"/>
+  <circle cx="695" cy="325.1" r="4.5" fill="#a65d20"/>
+  <circle cx="795" cy="229.3" r="4.5" fill="#a65d20"/>
+  <circle cx="895" cy="146.2" r="4.5" fill="#a65d20"/>
+  <text x="695" y="315" text-anchor="middle" class="val" fill="#a65d20">3.56 ms</text>
+  <text x="782" y="220" text-anchor="end" class="val" fill="#a65d20">17.25 ms</text>
+  <text x="890" y="137" text-anchor="end" class="val" fill="#a65d20">29.12 ms (堆增 109 MB)</text>
+
+  <circle cx="928" cy="347.6" r="5" fill="#b81e1e"/>
+  <line x1="895" y1="146.2" x2="928" y2="347.6" stroke="#b81e1e" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="932" y="334" text-anchor="end" class="val" fill="#b81e1e">10,001 失败关闭 (0.34 ms)</text>
+
+  <polyline points="605,347.6 695,345.1 795,329.3 895,317.9" fill="none" stroke="#245b8a" stroke-width="2.8"/>
+  <circle cx="605" cy="347.6" r="4.5" fill="#245b8a"/>
+  <circle cx="695" cy="345.1" r="4.5" fill="#245b8a"/>
+  <circle cx="795" cy="329.3" r="4.5" fill="#245b8a"/>
+  <circle cx="895" cy="317.9" r="4.5" fill="#245b8a"/>
+  <text x="795" y="320" text-anchor="middle" class="val" fill="#245b8a">2.96 ms</text>
+  <text x="895" y="307" text-anchor="middle" class="val" fill="#245b8a">4.59 ms（快 6.3× · 1.5 MB）</text>
+
+  <rect x="586" y="134" width="212" height="44" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <line x1="594" y1="148" x2="616" y2="148" stroke="#a65d20" stroke-width="2.5"/>
+  <text x="622" y="152" class="axis" fill="#1f2937">SQLite 内存 filter-before-top-k</text>
+  <line x1="594" y1="166" x2="616" y2="166" stroke="#245b8a" stroke-width="2.5"/>
+  <text x="622" y="170" class="axis" fill="#1f2937">PG16 + pgvector 0.8.0 单 SQL 下推</text>
+
+  <rect x="528" y="396" width="434" height="66" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="542" y="416" class="lbl-b" fill="#1e3a8a">结构化大表与核验微基准（L = 50p / 172,484 行）：</text>
+  <text x="542" y="435" class="note">· 多跳 JOIN 下推中位数 3.37 ms；group_by 下推 0.97 ms vs. 强制流式 82.75 ms（快 85×）</text>
+  <text x="542" y="452" class="note">· 50 实体世界热构建 20.43 ms；ontology_rag_verify 50 条批量核验仅 0.995 ms</text>
+</svg>

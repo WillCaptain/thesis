@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5e99277ed2a5ef038a1f598d4718d867fa60ddf2024f1cb7ffdb8ed2248c3c9e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8141,
+  "input_tokens" : 1158,
+  "output_tokens" : 540,
+  "timestamp_utc" : "2026-11-24T08:42:08.583153Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:00123\\\" && (c.content.contains(\\\"headquarter\\\") || c.content.contains(\\\"largest\\\") || c.content.contains(\\\"larger\\\"))).take(10).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"music company\\\") || d.summary.contains(\\\"largest music\\\") || d.summary.contains(\\\"largest music company\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:00123\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\"]}\n```"
+}

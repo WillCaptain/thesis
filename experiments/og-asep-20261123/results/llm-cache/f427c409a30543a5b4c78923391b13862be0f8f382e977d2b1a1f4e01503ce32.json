@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f427c409a30543a5b4c78923391b13862be0f8f382e977d2b1a1f4e01503ce32",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7793,
+  "input_tokens" : 1423,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:47:09.377879Z",
+  "text" : "```json\n{\"action\":\"answer\",\"top_chunks\":[\"p:09015\"],\"answer\":\"Paco Godia was born in Barcelona, a coastal Mediterranean city in Catalonia, while Real Madrid is based in Madrid, an inland city and Spain's capital. Only the Paco Godia chunk (p"
+}

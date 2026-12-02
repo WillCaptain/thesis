@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4a3b08f0778a031f87f966eed51b7d04f5b7c21c2cbbe89b14175f906040a633",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4706,
+  "input_tokens" : 103,
+  "output_tokens" : 41,
+  "timestamp_utc" : "2026-11-24T11:20:55.886155Z",
+  "text" : "workOrders.filter(w -> w.planned_qty == 200 && w.shift_group != \"NIGHT\").count()"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "67776fbd697b194099e2f7d19df7255edff8863bb307e2aff3a27804aa27d99f",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8925,
+  "input_tokens" : 2045,
+  "output_tokens" : 458,
+  "timestamp_utc" : "2026-11-24T08:48:08.828800Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Appleton\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:08436\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Appleton\\\") && c.content.contains(\\\"County\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

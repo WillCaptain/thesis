@@ -1,0 +1,71 @@
+{
+  "track" : "E2-RQ2",
+  "run_utc" : "2026-11-24T09:47:38.180804Z",
+  "entitir_commit" : "dd9d3d13",
+  "thesis_commit" : "c04cbfb",
+  "ones_commit" : "93f4744f9",
+  "java_version" : "21.0.6",
+  "e2a_battery_forecast" : {
+    "packs" : 12,
+    "entities" : 50,
+    "mirrored_pg_rows" : 20793,
+    "valid_total" : 40,
+    "four_way_exact" : 40,
+    "four_way_rate" : 100.0,
+    "four_way_wilson95" : [ 0.9124, 1.0 ],
+    "sqlite_vs_ref" : 40,
+    "sqlite_vs_stream" : 40,
+    "sqlite_vs_pg" : 40,
+    "illegal_total" : 40,
+    "illegal_rejected_before_io" : 40,
+    "illegal_reject_rate" : 100.0,
+    "illegal_reject_wilson95" : [ 0.9124, 1.0 ],
+    "overflow_budget_check" : {
+      "limit" : 50,
+      "candidate_rows" : 1200,
+      "to_list_overflow" : true,
+      "forced_stream_group_by_overflow" : true,
+      "forced_stream_filter_overflow" : true,
+      "all_overflow_raised" : true
+    }
+  },
+  "e2b_ontology_rag_vector" : {
+    "skew_configurations" : 10,
+    "filter_before_topk_perfect_recall_cases" : 10,
+    "post_filter_empty_collapse_cases" : 8,
+    "candidate_10k_boundary" : {
+      "pass_at_9999" : true,
+      "probes" : [ {
+        "candidate_count" : 1000,
+        "safety_limit" : 10000,
+        "returned_rows" : 5,
+        "overflow_raised" : false,
+        "elapsed_ms" : 125.73,
+        "error" : null
+      }, {
+        "candidate_count" : 5000,
+        "safety_limit" : 10000,
+        "returned_rows" : 5,
+        "overflow_raised" : false,
+        "elapsed_ms" : 272.25,
+        "error" : null
+      }, {
+        "candidate_count" : 9999,
+        "safety_limit" : 10000,
+        "returned_rows" : 5,
+        "overflow_raised" : false,
+        "elapsed_ms" : 687.71,
+        "error" : null
+      }, {
+        "candidate_count" : 10001,
+        "safety_limit" : 10000,
+        "returned_rows" : -1,
+        "overflow_raised" : true,
+        "elapsed_ms" : 30.54,
+        "error" : "StreamingOverflowException: STREAMING_OVERFLOW: streaming candidate set for 'chunk' has 10001 rows, exceeding STREAM_SAFETY_LIMIT=10000; refusing to materialise (no partial result is returned). Add a narrowing filter before the non-translatable operator and retry."
+      } ],
+      "limit" : 10000,
+      "fail_closed_at_10001" : true
+    }
+  }
+}

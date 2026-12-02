@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg2-empty-filter",
+  "mode" : "normal",
+  "result" : 0,
+  "state" : "ok",
+  "eval_ns" : 4030402459,
+  "lowering_capture" : [ "SELECT COUNT(*) FROM (SELECT id FROM point WHERE id < 0)" ],
+  "completed_repository_reads" : [ {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE id < 0",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

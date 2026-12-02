@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "feb1dbeee8760a30429eed8517504dc468a9eb20c8f6a7199901a0c2451c93b8",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7362,
+  "input_tokens" : 1292,
+  "output_tokens" : 541,
+  "timestamp_utc" : "2026-11-24T08:27:45.283156Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:05207\\\" && (c.content.contains(\\\"self-government\\\") || c.content.contains(\\\"self-governing\\\") || c.content.contains(\\\"Dominion\\\") || c.content.contains(\\\"responsible government\\\"))).take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"self-government\\\") || d.title.contains(\\\"Self-government\\\") || d.title.contains(\\\"Responsible government\\\") || d.title.contains(\\\"Dominion\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"New Zealand\\\") && (c.content.contains(\\\"self-government\\\") || c.content.contains(\\\"responsible government\\\") || c.content.contains(\\\"Dominion of New Zealand\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

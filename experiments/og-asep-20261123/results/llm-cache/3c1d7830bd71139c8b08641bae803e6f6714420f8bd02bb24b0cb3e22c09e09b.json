@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3c1d7830bd71139c8b08641bae803e6f6714420f8bd02bb24b0cb3e22c09e09b",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 5109,
+  "input_tokens" : 1070,
+  "output_tokens" : 350,
+  "timestamp_utc" : "2026-11-24T08:38:12.781163Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Paul Kane\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Paul Kane\\\") && c.content.contains(\\\"died\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Casa Loma\\\") || d.title.contains(\\\"Castle\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

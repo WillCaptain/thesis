@@ -1,0 +1,19 @@
+{
+  "r03_pack": "experiments/audits/20261007-r03-failure-injection",
+  "junit": "application/.../ReleaseFailureInjectionTest.java",
+  "phases": [
+    "PARSE",
+    "INFER",
+    "PUBLISHED_BUILD",
+    "DDL",
+    "POLICY",
+    "STAGING_TEST",
+    "PROMOTION",
+    "EVENT",
+    "ROLLBACK"
+  ],
+  "extra": [
+    "revoke_warm_path",
+    "pinned_production_interleave"
+  ]
+}

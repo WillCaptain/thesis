@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg2-reverse-navigation-count",
+  "mode" : "normal",
+  "result" : 23.0,
+  "state" : "ok",
+  "eval_ns" : 4673794125,
+  "lowering_capture" : [ "SELECT (SELECT COUNT(*) FROM point WHERE equipment_id = equipment.id) FROM equipment WHERE ((SELECT COUNT(*) FROM point WHERE equipment_id = equipment.id)) IS NOT NULL" ],
+  "completed_repository_reads" : [ {
+    "method" : "selectProjectedScalars",
+    "table" : "equipment",
+    "rows_returned" : 7,
+    "where" : " WHERE ((SELECT COUNT(*) FROM point WHERE equipment_id = equipment.id)) IS NOT NULL",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

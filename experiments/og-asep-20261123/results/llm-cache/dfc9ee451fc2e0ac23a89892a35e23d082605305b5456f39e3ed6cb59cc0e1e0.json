@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "dfc9ee451fc2e0ac23a89892a35e23d082605305b5456f39e3ed6cb59cc0e1e0",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 2482,
+  "input_tokens" : 13299,
+  "output_tokens" : 33,
+  "timestamp_utc" : "2026-11-24T08:13:51.635065Z",
+  "text" : "batteryPacks.map(p -> p.bms_fw_tag).distinct().to_list()"
+}

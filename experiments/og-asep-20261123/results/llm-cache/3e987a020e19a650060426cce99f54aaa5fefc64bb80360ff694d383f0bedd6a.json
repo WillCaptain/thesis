@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3e987a020e19a650060426cce99f54aaa5fefc64bb80360ff694d383f0bedd6a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9796,
+  "input_tokens" : 1230,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:43:40.777967Z",
+  "text" : "<parameter\n<parameter name=\"action\">eval</parameter>\n<parameter name=\"expressions\">[\"chunks.filter(c -> c"
+}

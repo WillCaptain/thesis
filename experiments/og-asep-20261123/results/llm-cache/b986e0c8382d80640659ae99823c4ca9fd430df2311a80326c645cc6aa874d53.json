@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b986e0c8382d80640659ae99823c4ca9fd430df2311a80326c645cc6aa874d53",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6501,
+  "input_tokens" : 133,
+  "output_tokens" : 139,
+  "timestamp_utc" : "2026-11-24T10:52:59.913491Z",
+  "text" : "bakingFillingRecords.map(r -> r.fill_equipment().equipment_code).distinct().to_list()"
+}

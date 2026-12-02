@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0197e0eec702d1dacd74f42b77532733fa507a0a148cd0187c42d409ec0e67e7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9089,
+  "input_tokens" : 2820,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:45:16.988193Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Unverified (low confidence): Nevada. I could not retrieve chunk-level evidence for the gold-rush-era person or their employer, so the chain is unconfirmed. California (the state with the most"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "41b60b210e227e941bb7756c6972dca25afbbfdcf21ae3bc10a073896eb00690",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 3225,
+  "input_tokens" : 13323,
+  "output_tokens" : 203,
+  "timestamp_utc" : "2026-11-24T08:19:58.838186Z",
+  "text" : "tabAndCaseWeldRecords.avg(w -> w.laser_penetration_mm)"
+}

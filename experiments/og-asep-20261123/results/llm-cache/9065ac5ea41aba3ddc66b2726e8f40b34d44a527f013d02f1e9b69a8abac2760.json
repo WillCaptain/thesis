@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "9065ac5ea41aba3ddc66b2726e8f40b34d44a527f013d02f1e9b69a8abac2760",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9285,
+  "input_tokens" : 680,
+  "output_tokens" : 449,
+  "timestamp_utc" : "2026-11-24T08:41:33.863484Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Not determined: no supporting chunks were retrieved, so the creation date could not be verified.\"}"
+}

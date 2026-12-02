@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "499d4d622f19a5e0164264c1ee71079667698900b96cf10a5bffab9a68719b9c",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6282,
+  "input_tokens" : 1379,
+  "output_tokens" : 469,
+  "timestamp_utc" : "2026-11-24T08:28:39.711169Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Not found in the retrieved passages. The Forest Warrior (1996) summary names Chuck Norris as star and Aaron Norris as director, but no producer is identified, and no chunk verified the producer.\"}"
+}

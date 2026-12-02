@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "006e86f3d05465d3332260ce35d1d3ae36096889cf8b6ad98f361d3ea8c55802",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9661,
+  "input_tokens" : 1412,
+  "output_tokens" : 508,
+  "timestamp_utc" : "2026-11-24T08:34:12.809220Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:05459\"],\"answer\":\"Warner Bros. Records\"}"
+}

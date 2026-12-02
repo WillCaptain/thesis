@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "7c9d2d55e1d3ec946e1b511973fe7d5c50ac0055ef902e029154db055ec02a1f",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 300,
+  "latency_ms" : 5089,
+  "input_tokens" : 749,
+  "output_tokens" : 55,
+  "timestamp_utc" : "2026-11-24T08:20:24.360212Z",
+  "text" : "[\"batteryPacks.count()\", \"packCellBindings.count()\", \"batteryCells.filter(c => c.dcirGrowthPct > 20).count()\"]"
+}

@@ -1,0 +1,30 @@
+{
+  "protocol_id": "watdiv-0.6-basic-v1",
+  "role": "auxiliary query-shape pressure benchmark (not Brick primary world)",
+  "generator": "WatDiv v0.6",
+  "tarball": "datasets/watdiv-0.6/raw/watdiv_v06.tar",
+  "advertised_md5": "9eac247dfdec044d7fa0141ea3ad361f",
+  "md5_verified": true,
+  "model": "watdiv/model/wsdbm-data-model.txt",
+  "basic_templates": 20,
+  "template_categories": {
+    "L": 5,
+    "S": 7,
+    "F": 5,
+    "C": 3
+  },
+  "scale_factor_d03": 1,
+  "scale_factor_planned_rq5": [
+    1,
+    10
+  ],
+  "official_seed_flag": false,
+  "rng": "model.cpp srand(time(NULL)); bit-identical regenerate is NOT a native capability",
+  "run_cwd": "bin/Release (../../files/{firstnames,lastnames}.txt)",
+  "build_notes": [
+    "Makefile uses -std=c++0x; Boost 1.92 on this host required -std=c++17",
+    "statistics.cpp random_shuffle removed in C++17; one-line std::shuffle patch used only to compile on this host; patch is NOT in the locked tarball"
+  ],
+  "do_not_commit_generated_nt": true,
+  "license": "NOASSERTION; citation required (Alu\u00e7 et al. ISWC 2014); software as-is"
+}

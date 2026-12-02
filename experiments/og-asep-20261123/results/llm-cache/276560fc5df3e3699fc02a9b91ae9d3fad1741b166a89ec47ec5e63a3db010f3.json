@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "276560fc5df3e3699fc02a9b91ae9d3fad1741b166a89ec47ec5e63a3db010f3",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4091,
+  "input_tokens" : 92,
+  "output_tokens" : 29,
+  "timestamp_utc" : "2026-11-24T11:20:37.533043Z",
+  "text" : "productionLines.filter(p -> p.assembly_route != \"WINDING\").count()"
+}

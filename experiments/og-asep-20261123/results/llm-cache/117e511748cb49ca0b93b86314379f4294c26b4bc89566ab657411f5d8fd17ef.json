@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "117e511748cb49ca0b93b86314379f4294c26b4bc89566ab657411f5d8fd17ef",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5475,
+  "input_tokens" : 99,
+  "output_tokens" : 125,
+  "timestamp_utc" : "2026-11-24T11:20:53.475311Z",
+  "text" : "packRecallCases.filter(c -> c.recall_batch_code != \"BATCH-X\").count()"
+}

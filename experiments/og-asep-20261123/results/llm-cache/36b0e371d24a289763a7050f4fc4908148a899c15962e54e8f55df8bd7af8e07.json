@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "36b0e371d24a289763a7050f4fc4908148a899c15962e54e8f55df8bd7af8e07",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6695,
+  "input_tokens" : 75,
+  "output_tokens" : 29,
+  "timestamp_utc" : "2026-11-24T10:54:36.624192Z",
+  "text" : "SELECT DISTINCT alarm_code FROM bmsalarmrecord"
+}

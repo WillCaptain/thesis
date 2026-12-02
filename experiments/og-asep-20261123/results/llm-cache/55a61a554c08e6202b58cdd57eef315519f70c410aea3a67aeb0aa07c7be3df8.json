@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "55a61a554c08e6202b58cdd57eef315519f70c410aea3a67aeb0aa07c7be3df8",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4940,
+  "input_tokens" : 89,
+  "output_tokens" : 301,
+  "timestamp_utc" : "2026-11-24T11:20:45.811511Z",
+  "text" : "SELECT COUNT(*) AS cnt FROM batterypack WHERE vehicle_platform_code <> 'EV-SEDAN-800V';"
+}

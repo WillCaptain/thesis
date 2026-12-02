@@ -1,0 +1,127 @@
+\section{Future-This and Concrete Receiver Retention}
+\label{sec:mechanism}
+
+\subsection{Surface syntax}
+\label{sec:mech-surface}
+
+In Outline member bodies, \texttt{this} denotes the concrete receiver family---the type of the value on which the member was invoked, including members introduced by entity extension.
+The form
+\begin{verbatim}
+this{ m = e, ... }
+\end{verbatim}
+constructs a \emph{new} entity of that family in which selected members are replaced or extended.
+It is not \texttt{return this}: the object identity and the subscription graph may change, as they must for stream operators that allocate a new publisher.
+
+Applications extend \emph{factory results}, for example \texttt{from\_array(xs)\{ \ldots \}}, rather than forking the stdlib module.
+That is the surface programmers write; we call it \emph{future-this}.
+
+\subsection{Concrete Receiver Retention}
+\label{sec:mech-crr}
+
+\begin{quote}
+\textbf{Concrete Receiver Retention (CRR).}
+After an in-family operator, the result remains a value of the concrete receiver family, so members introduced by entity extension remain applicable at later chain positions.
+\end{quote}
+
+CRR is the property Listing~\ref{lst:outline-tag} needs: after \texttt{filter}, \texttt{tag} is still a member.
+Path~A violates CRR by returning a base type.
+Path~B restores CRR only by ensuring every allocating operator's \emph{implementation} returns the subtype---usually via a wrap fa\c{c}ade.
+Future-this restores CRR by construction: operators allocate with \texttt{this\{\ldots\}}, so the family is the receiver family, not a hardcoded base.
+
+\subsection{Why \texttt{map} must construct}
+\label{sec:mech-map}
+
+Listing~\ref{lst:flowable-map} shows the essence of Flowable's \texttt{map} (simplified from the engine stdlib).
+The upstream receiver is captured; \texttt{this\{\ldots\}} builds a new family value whose \texttt{subscribe} applies \texttt{f} on \texttt{onNext}.
+Inherited members that are not overridden remain those of the concrete family---including application-added \texttt{tag}.
+
+\begin{lstlisting}[
+  float=t,
+  caption={Flowable \texttt{map} constructs a new family value (simplified from stdlib).},
+  label={lst:flowable-map},
+  language={},
+  basicstyle=\footnotesize\ttfamily,
+  frame=single,
+  columns=fullflexible,
+  keepspaces=true
+]
+map = (f) -> {
+    let upstream = this;
+    this{   // NEW family value --- CRR hinges on this
+        subscribe = (downstream) ->
+            upstream.subscribe({
+                onSubscribe = (s) -> downstream.onSubscribe(s),
+                onNext = (x) -> downstream.onNext(f(x)),
+                onError = (e) -> downstream.onError(e),
+                onComplete = () -> downstream.onComplete()
+            })
+    }
+}
+\end{lstlisting}
+
+Builder-style polymorphic \texttt{this} that returns the same object cannot model a new subscription graph.
+Self-type \emph{parameters} can write the signature ``returns \texttt{This}''; without a construction form, implementors still hardcode \texttt{new Base(\ldots)} or \texttt{wrap}.
+
+\subsection{Light rules}
+\label{sec:mech-rules}
+
+Informally, entity extension preserves the family:
+\[
+\frac{
+  \Gamma \vdash e : \tau
+  \qquad
+  \{m_i = e_i\}\ \text{valid extension of}\ \tau
+}{
+  \Gamma \vdash e\{m_i = e_i\} : \tau
+}
+\]
+In-family operators such as \texttt{map} have schema $(A \rightarrow B) \rightarrow \mathit{This}$ and allocate via \texttt{this\{\ldots\}}, preserving family $\mathit{This}$.
+Merge behavior for overlapping members (\emph{new is old}, override, overload) follows Outline's entity-extension rules; for this paper it suffices that application members such as \texttt{tag} remain on the extended family after construction.
+
+\subsection{Role of GCP inference}
+\label{sec:mech-gcp}
+
+Construction alone is not enough for the practice claim: Listing~\ref{lst:outline-tag} must also be \emph{checked} without forcing Java-/TypeScript-grade annotations.
+That checking is performed by \emph{Generic Constraints Projection} (GCP)~\cite{gcp2026}, Outline's zero-annotation inference substrate.
+We summarize only what a Stream/RS reader needs; the metatheory---including the future-this typing rule (T-ThisExtend), pointwise preservation, and the chain-wide corollary---is established in the GCP companion and is not re-proved here.
+
+\paragraph{Four-dimensional templates.}
+GCP keeps unlike evidence about a parameter in four monotone slots on a stable definition-time template: value coverage (\texttt{extendToBe}), optional programmer declarations (\texttt{declaredToBe}), contextual requirements (\texttt{hasToBe}), and structural operations (\texttt{definedToBe}).
+Each call is checked in a fresh projection session, so repeated uses do not contaminate the template.
+Collapsing those slots into one equality set is what forces redundant annotations in gradual systems; keeping them separate is why Outline programs such as Listing~\ref{lst:outline-tag} need no type ascriptions.
+
+\paragraph{OEM.}
+\emph{Outline Equational Matching} (OEM) is GCP's structural compatibility preorder (width subtyping, function variance, open extension via bidirectional delegation).
+Member access along a fluent chain---including application-added \texttt{tag}---is validated against that relation, not against a nominal class table.
+
+\paragraph{Future-this as projection extension.}
+In GCP, future-this is the fluent-chain extension that distinguishes the concrete \emph{receiver} from the \emph{definer} of an inherited operator and combines them through \texttt{this\{f = v\}} copy-construction~\cite{gcp2026}.
+That is exactly the inference-side counterpart of Listing~\ref{lst:flowable-map}: the runtime (and denotation) allocates a new family value; projection retains the concrete family so later members remain well-typed.
+Runtime receiver retention on the Outline$_0$ fragment is also proved in the companion; our regression tests (Section~\ref{sec:eval}) are the engineering witness on Flowable and AiFlow.
+
+\paragraph{Division of labor.}
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}p{3.4cm}p{5.4cm}@{}}
+\toprule
+GCP companion~\cite{gcp2026} & This paper \\
+\midrule
+Four-slot inference, OEM, T-ThisExtend, preservation theorems
+  & Path~A/B framing for Stream/RS; Flowable/AiFlow artifacts; ceremony vs wrap-all \\
+``Future-this retains concrete receivers under projection''
+  & ``Applications grow RS family methods without rewrite, under that substrate'' \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Three properties together}
+\label{sec:mech-claim}
+
+The practice claim is the conjunction of:
+\begin{enumerate}
+\item \textbf{JavaScript-like fluency} at the use site---factory wrap plus methods, without \texttt{B extends Foo<B>} noise;
+\item \textbf{Annotation-light} programming---GCP's four-slot projection synthesizes types from use~\cite{gcp2026};
+\item \textbf{Checked chains}---illegal members fail under OEM/projection (unlike open objects in JS/Python).
+\end{enumerate}
+Path~A in Java/Reactor needs transformers or loses family methods; dynamic languages need no types and get no checking.
+Future-this on Outline targets both sides of that split: construction in the stdlib, retention under GCP projection.

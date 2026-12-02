@@ -1,0 +1,12 @@
+{"case_id":"e3b-01","category":"acl_search_exclusion","passed":true,"detail":"ACL-filtered native nearest excludes higher-scoring denied doc-secret (hits=[c1, c3])"}
+{"case_id":"e3b-02","category":"acl_bridge_traversal_block","passed":true,"detail":"Shared-entity traversal filters out denied doc-secret bridge chunk (visible=[c1])"}
+{"case_id":"e3b-03","category":"acl_mid_traversal_revocation_fail_closed","passed":true,"detail":"Policy SHA-256 revision mismatch fails closed mid-traversal"}
+{"case_id":"e3b-04","category":"signed_invocation_missing_rejected","passed":true,"detail":"Unsigned host invocation rejected fail-closed"}
+{"case_id":"e3b-05","category":"signed_invocation_tampered_body_rejected","passed":true,"detail":"Tampered request body fails RSA-2048 SHA256withRSA verification"}
+{"case_id":"e3b-06","category":"signed_invocation_replay_rejected","passed":true,"detail":"Replayed nonce rejected after first claim consumption"}
+{"case_id":"e3b-07","category":"verify_wrong_generation_rejected","passed":true,"detail":"ontology_rag_verify rejects generation mismatch while accepting verified g1 anchor"}
+{"case_id":"e3b-08","category":"verify_stale_source_hash_rejected","passed":true,"detail":"ontology_rag_verify detects source mutation via SHA-256 content_hash mismatch"}
+{"case_id":"e3b-09","category":"verify_forged_quote_span_rejected","passed":true,"detail":"ontology_rag_verify rejects fabricated claim not anchored in verified chunk text"}
+{"case_id":"e3b-10","category":"graph_kind_drift_isolated_entities","passed":true,"detail":"Homonym 'AsterPump' remains partitioned by kind (Pump vs Policy)"}
+{"case_id":"e3b-11","category":"graph_kind_drift_cross_kind_link_rejected","passed":true,"detail":"Seed chunk c1 cannot traverse via ungrounded homonym Policy entity (count=0)"}
+{"case_id":"e3b-12","category":"graph_kind_drift_same_kind_accepted","passed":true,"detail":"Grounded same-kind entity link c1 -> AsterPump(Pump) verified (count=1)"}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "cc276365fe3042dd0a4bd1b318e05352b1d8f24cf5f24a76d50200414f2606fa",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5022,
+  "input_tokens" : 123,
+  "output_tokens" : 71,
+  "timestamp_utc" : "2026-11-24T11:17:13.805340Z",
+  "text" : "materialConsumptions.filter(mc -> mc.material_lot().material_spec().material_category == \"LFP_CATHODE\" && mc.work_order().production_line().assembly_route == \"STACKING\").count()"
+}

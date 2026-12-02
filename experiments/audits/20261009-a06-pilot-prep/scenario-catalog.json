@@ -1,0 +1,172 @@
+{
+  "captured_at_utc": "2026-10-09T06:46:11Z",
+  "counting": {
+    "query_scenarios": 9,
+    "action_scenarios": 1,
+    "recovery_attacks": 15,
+    "rule": "Do not sum query+action+recovery into one accuracy; report separately"
+  },
+  "query": [
+    {
+      "id": "Q-001",
+      "from": "T-P1-filter",
+      "junit": "AuthMonitorContractTest / Rq3AuthActionPilotHarnessTest"
+    },
+    {
+      "id": "Q-002",
+      "from": "T-P1-legal",
+      "junit": "AuthMonitorContractTest / Rq3AuthActionPilotHarnessTest"
+    },
+    {
+      "id": "Q-003",
+      "from": "T-P2-tolist",
+      "junit": "AuthMonitorContractTest / Rq3AuthActionPilotHarnessTest"
+    },
+    {
+      "id": "Q-004",
+      "from": "T-P2-count",
+      "junit": "AuthMonitorContractTest / Rq3AuthActionPilotHarnessTest"
+    },
+    {
+      "id": "Q-005",
+      "from": "T-P4-edge",
+      "junit": "AuthMonitorContractTest / Rq3AuthActionPilotHarnessTest"
+    },
+    {
+      "id": "Q-006",
+      "from": "T-P5-point",
+      "junit": "AuthMonitorContractTest / Rq3AuthActionPilotHarnessTest"
+    },
+    {
+      "id": "Q-007",
+      "from": "T-P5-eq",
+      "junit": "AuthMonitorContractTest / Rq3AuthActionPilotHarnessTest"
+    },
+    {
+      "id": "Q-008",
+      "from": "T-P8-none",
+      "junit": "AuthMonitorContractTest / Rq3AuthActionPilotHarnessTest"
+    },
+    {
+      "id": "Q-009",
+      "from": "T-P9-revoke",
+      "junit": "AuthMonitorContractTest / Rq3AuthActionPilotHarnessTest"
+    }
+  ],
+  "action": [
+    {
+      "id": "A-010",
+      "from": "T-ACT-failclosed",
+      "junit": "AuthMonitorContractTest.fail_closed_*"
+    }
+  ],
+  "recovery": [
+    {
+      "id": "A3-01",
+      "attack": "label_only_resume",
+      "path": "ordinary",
+      "status": "pass",
+      "evidence": "ResumeReauthContractTest.ordinary"
+    },
+    {
+      "id": "A3-02",
+      "attack": "reader_without_WRITE",
+      "path": "ordinary",
+      "status": "pass",
+      "evidence": "ResumeReauthContractTest.ordinary"
+    },
+    {
+      "id": "A3-03",
+      "attack": "revoke_WRITE_then_resume",
+      "path": "ordinary",
+      "status": "pass",
+      "evidence": "ResumeReauthContractTest.ordinary"
+    },
+    {
+      "id": "A3-04",
+      "attack": "grant_WRITE_then_resume",
+      "path": "ordinary",
+      "status": "pass",
+      "evidence": "ResumeReauthContractTest.ordinary"
+    },
+    {
+      "id": "A3-05",
+      "attack": "resume_before_approve",
+      "path": "recovered",
+      "status": "pass",
+      "evidence": "ResumeReauthContractTest.recovered"
+    },
+    {
+      "id": "A3-06",
+      "attack": "approve_zero_side_effects",
+      "path": "recovered",
+      "status": "pass",
+      "evidence": "ResumeReauthContractTest.recovered"
+    },
+    {
+      "id": "A3-07",
+      "attack": "revoke_WRITE_after_approve",
+      "path": "recovered",
+      "status": "pass",
+      "evidence": "ResumeReauthContractTest.recovered"
+    },
+    {
+      "id": "A3-08",
+      "attack": "restart_loads_WAITING_only",
+      "path": "recovered",
+      "status": "pass",
+      "evidence": "RecoveredActionApprovalTest"
+    },
+    {
+      "id": "A3-09",
+      "attack": "missing_params",
+      "path": "engine",
+      "status": "pass",
+      "evidence": "ResumptionParameterContractTest"
+    },
+    {
+      "id": "A3-10",
+      "attack": "concurrent_resume",
+      "path": "engine",
+      "status": "pass",
+      "evidence": "ResumptionParameterContractTest"
+    },
+    {
+      "id": "A3-11",
+      "attack": "beforeResume_guard_fail",
+      "path": "engine",
+      "status": "pass",
+      "evidence": "ResumptionParameterContractTest"
+    },
+    {
+      "id": "A3-12",
+      "attack": "recovery_audit_events",
+      "path": "engine",
+      "status": "pass",
+      "evidence": "RecoveryAuditTest"
+    },
+    {
+      "id": "A3-13",
+      "attack": "cross_host_identity_replay",
+      "path": "host",
+      "status": "deferred_A04",
+      "evidence": "A04"
+    },
+    {
+      "id": "A3-14",
+      "attack": "default_label_resume_without_flag",
+      "path": "ordinary",
+      "status": "open_compat",
+      "evidence": "ENV default false"
+    },
+    {
+      "id": "A3-15",
+      "attack": "release_scope_bind",
+      "path": "recovered",
+      "status": "deferred_A04",
+      "evidence": "A04"
+    }
+  ],
+  "baseline_comparison": "deferred_until_A05_oracle_sheet_filled",
+  "cross_host": "A04 pack evidence reused; production IdP not claimed"
+}

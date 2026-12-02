@@ -1,0 +1,32 @@
+{
+  "track" : "E4-RQ4",
+  "run_utc" : "2026-11-23T03:05:41.274321Z",
+  "entitir_commit" : "9ee38678",
+  "thesis_commit" : "8dc1645",
+  "ones_commit" : "aa59478ea",
+  "e4a_battery_tbox_evolution" : {
+    "mutations_total" : 40,
+    "use_sites_queries" : 10,
+    "use_sites_routines" : 5,
+    "tp" : 25,
+    "fp" : 0,
+    "tn" : 15,
+    "fn" : 0,
+    "precision" : 1.0,
+    "recall" : 1.0,
+    "f1" : 1.0,
+    "accuracy" : 100.0,
+    "accuracy_wilson95" : [ 0.9124, 1.0 ],
+    "gate_failure_injection" : {
+      "stages_tested" : 6,
+      "non_activation_passed" : 6
+    }
+  },
+  "e4b_ontology_rag_atomic_generation" : {
+    "non_activation_rate" : 100.0,
+    "mixed_model_vectors_visible" : 0,
+    "fault_modes_non_activated" : 6,
+    "fault_modes_tested" : 6,
+    "clean_control_flipped_to_g2" : true
+  }
+}

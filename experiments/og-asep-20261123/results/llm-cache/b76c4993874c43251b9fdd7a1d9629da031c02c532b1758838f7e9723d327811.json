@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b76c4993874c43251b9fdd7a1d9629da031c02c532b1758838f7e9723d327811",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5507,
+  "input_tokens" : 115,
+  "output_tokens" : 396,
+  "timestamp_utc" : "2026-11-24T11:19:19.014417Z",
+  "text" : "SELECT SUM(w.planned_qty) FROM workorder w WHERE EXISTS (SELECT 1 FROM coatingrecord c WHERE c.work_order_id = w.id AND c.polarity = 'CATHODE') AND EXISTS (SELECT 1 FROM slurrymixingrecord s WHERE s.work_order_id = w.id AND s.solid_content_pct > 60.0);"
+}

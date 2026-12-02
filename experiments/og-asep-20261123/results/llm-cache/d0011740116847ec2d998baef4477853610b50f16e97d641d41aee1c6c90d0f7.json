@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d0011740116847ec2d998baef4477853610b50f16e97d641d41aee1c6c90d0f7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6601,
+  "input_tokens" : 292,
+  "output_tokens" : 332,
+  "timestamp_utc" : "2026-11-24T08:49:11.445852Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Demarcus Sears\\\") || c.content.contains(\\\"DeMarcus Sears\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:00071\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\"]}"
+}

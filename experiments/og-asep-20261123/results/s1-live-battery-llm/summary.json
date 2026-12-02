@@ -1,0 +1,297 @@
+{
+  "suite" : "S1 (GCP-Centric Track E2-E 6-Arm Symmetric 50-Entity NL Querying + Track E4-C Execution-Verified Evolution Repair)",
+  "run_utc" : "2026-11-24T11:43:51.953402Z",
+  "world" : "battery-forecast (50 entities, 755 attributes, 74 forward + 74 reverse edges, 41 populated + 9 empty tables on seed 42)",
+  "entitir_commit" : "dd9d3d13",
+  "thesis_commit" : "c04cbfb",
+  "e2e_live_nl_query_benchmark" : {
+    "n_symmetric_arms" : 6,
+    "models" : {
+      "claude-sonnet-5-5" : {
+        "n" : 40,
+        "arm1_vs_1shot_no_profile" : {
+          "compile_ok" : 40,
+          "compile_pct" : 100.0,
+          "ex_ok" : 37,
+          "ex_pct" : 92.5,
+          "ex_wilson95" : [ 0.8014, 0.9742 ],
+          "silent_wrong" : 3,
+          "silent_wrong_pct" : 7.5
+        },
+        "arm2_vs_gcp_repair_no_profile" : {
+          "compile_ok" : 40,
+          "compile_pct" : 100.0,
+          "ex_ok" : 37,
+          "ex_pct" : 92.5,
+          "ex_wilson95" : [ 0.8014, 0.9742 ],
+          "silent_wrong" : 3,
+          "silent_wrong_pct" : 7.5,
+          "avg_rounds" : 1.0
+        },
+        "arm3_og_asep_vs_with_profile" : {
+          "turn1_compile_ok" : 40,
+          "turn1_compile_pct" : 100.0,
+          "turn1_ex_ok" : 40,
+          "turn1_ex_pct" : 100.0,
+          "final_compile_ok" : 40,
+          "final_compile_pct" : 100.0,
+          "final_ex_ok" : 40,
+          "final_ex_pct" : 100.0,
+          "ex_wilson95" : [ 0.9124, 1.0 ],
+          "silent_wrong" : 0,
+          "silent_wrong_pct" : 0.0,
+          "avg_rounds" : 1.0
+        },
+        "arm4_raw_sql_1shot_no_profile" : {
+          "exec_ok" : 40,
+          "exec_pct" : 100.0,
+          "ex_ok" : 37,
+          "ex_pct" : 92.5,
+          "ex_wilson95" : [ 0.8014, 0.9742 ],
+          "silent_wrong" : 3,
+          "silent_wrong_pct" : 7.5
+        },
+        "arm5_raw_sql_repair_no_profile" : {
+          "exec_ok" : 40,
+          "exec_pct" : 100.0,
+          "ex_ok" : 37,
+          "ex_pct" : 92.5,
+          "ex_wilson95" : [ 0.8014, 0.9742 ],
+          "silent_wrong" : 3,
+          "silent_wrong_pct" : 7.5,
+          "avg_rounds" : 1.0
+        },
+        "arm6_raw_sql_repair_with_profile" : {
+          "turn1_exec_ok" : 40,
+          "turn1_exec_pct" : 100.0,
+          "turn1_ex_ok" : 40,
+          "turn1_ex_pct" : 100.0,
+          "final_exec_ok" : 40,
+          "final_exec_pct" : 100.0,
+          "final_ex_ok" : 40,
+          "final_ex_pct" : 100.0,
+          "ex_wilson95" : [ 0.9124, 1.0 ],
+          "silent_wrong" : 0,
+          "silent_wrong_pct" : 0.0,
+          "avg_rounds" : 1.0
+        },
+        "by_category" : {
+          "MultiFanout_Chasm_Trap" : {
+            "n" : 10,
+            "vs_1shot_no_profile_ex_pct" : 100.0,
+            "vs_gcp_repair_no_profile_ex_pct" : 100.0,
+            "og_asep_vs_with_profile_ex_pct" : 100.0,
+            "raw_sql_1shot_no_profile_ex_pct" : 100.0,
+            "raw_sql_repair_no_profile_ex_pct" : 100.0,
+            "raw_sql_repair_with_profile_ex_pct" : 100.0
+          },
+          "Deep_MultiHop_DualFK" : {
+            "n" : 10,
+            "vs_1shot_no_profile_ex_pct" : 100.0,
+            "vs_gcp_repair_no_profile_ex_pct" : 100.0,
+            "og_asep_vs_with_profile_ex_pct" : 100.0,
+            "raw_sql_1shot_no_profile_ex_pct" : 100.0,
+            "raw_sql_repair_no_profile_ex_pct" : 100.0,
+            "raw_sql_repair_with_profile_ex_pct" : 100.0
+          },
+          "Nullable_Semantics_Ordering" : {
+            "n" : 10,
+            "vs_1shot_no_profile_ex_pct" : 100.0,
+            "vs_gcp_repair_no_profile_ex_pct" : 100.0,
+            "og_asep_vs_with_profile_ex_pct" : 100.0,
+            "raw_sql_1shot_no_profile_ex_pct" : 100.0,
+            "raw_sql_repair_no_profile_ex_pct" : 100.0,
+            "raw_sql_repair_with_profile_ex_pct" : 100.0
+          },
+          "EmptyTable_Sibling_Trap" : {
+            "n" : 10,
+            "vs_1shot_no_profile_ex_pct" : 70.0,
+            "vs_gcp_repair_no_profile_ex_pct" : 70.0,
+            "og_asep_vs_with_profile_ex_pct" : 100.0,
+            "raw_sql_1shot_no_profile_ex_pct" : 70.0,
+            "raw_sql_repair_no_profile_ex_pct" : 70.0,
+            "raw_sql_repair_with_profile_ex_pct" : 100.0
+          }
+        }
+      },
+      "claude-haiku-5-5" : {
+        "n" : 40,
+        "arm1_vs_1shot_no_profile" : {
+          "compile_ok" : 40,
+          "compile_pct" : 100.0,
+          "ex_ok" : 37,
+          "ex_pct" : 92.5,
+          "ex_wilson95" : [ 0.8014, 0.9742 ],
+          "silent_wrong" : 3,
+          "silent_wrong_pct" : 7.5
+        },
+        "arm2_vs_gcp_repair_no_profile" : {
+          "compile_ok" : 40,
+          "compile_pct" : 100.0,
+          "ex_ok" : 37,
+          "ex_pct" : 92.5,
+          "ex_wilson95" : [ 0.8014, 0.9742 ],
+          "silent_wrong" : 3,
+          "silent_wrong_pct" : 7.5,
+          "avg_rounds" : 1.0
+        },
+        "arm3_og_asep_vs_with_profile" : {
+          "turn1_compile_ok" : 39,
+          "turn1_compile_pct" : 97.5,
+          "turn1_ex_ok" : 39,
+          "turn1_ex_pct" : 97.5,
+          "final_compile_ok" : 40,
+          "final_compile_pct" : 100.0,
+          "final_ex_ok" : 40,
+          "final_ex_pct" : 100.0,
+          "ex_wilson95" : [ 0.9124, 1.0 ],
+          "silent_wrong" : 0,
+          "silent_wrong_pct" : 0.0,
+          "avg_rounds" : 1.02
+        },
+        "arm4_raw_sql_1shot_no_profile" : {
+          "exec_ok" : 40,
+          "exec_pct" : 100.0,
+          "ex_ok" : 34,
+          "ex_pct" : 85.0,
+          "ex_wilson95" : [ 0.7093, 0.9294 ],
+          "silent_wrong" : 6,
+          "silent_wrong_pct" : 15.0
+        },
+        "arm5_raw_sql_repair_no_profile" : {
+          "exec_ok" : 40,
+          "exec_pct" : 100.0,
+          "ex_ok" : 34,
+          "ex_pct" : 85.0,
+          "ex_wilson95" : [ 0.7093, 0.9294 ],
+          "silent_wrong" : 6,
+          "silent_wrong_pct" : 15.0,
+          "avg_rounds" : 1.0
+        },
+        "arm6_raw_sql_repair_with_profile" : {
+          "turn1_exec_ok" : 39,
+          "turn1_exec_pct" : 97.5,
+          "turn1_ex_ok" : 38,
+          "turn1_ex_pct" : 95.0,
+          "final_exec_ok" : 40,
+          "final_exec_pct" : 100.0,
+          "final_ex_ok" : 39,
+          "final_ex_pct" : 97.5,
+          "ex_wilson95" : [ 0.8712, 0.9956 ],
+          "silent_wrong" : 1,
+          "silent_wrong_pct" : 2.5,
+          "avg_rounds" : 1.02
+        },
+        "by_category" : {
+          "MultiFanout_Chasm_Trap" : {
+            "n" : 10,
+            "vs_1shot_no_profile_ex_pct" : 90.0,
+            "vs_gcp_repair_no_profile_ex_pct" : 90.0,
+            "og_asep_vs_with_profile_ex_pct" : 100.0,
+            "raw_sql_1shot_no_profile_ex_pct" : 100.0,
+            "raw_sql_repair_no_profile_ex_pct" : 100.0,
+            "raw_sql_repair_with_profile_ex_pct" : 100.0
+          },
+          "Deep_MultiHop_DualFK" : {
+            "n" : 10,
+            "vs_1shot_no_profile_ex_pct" : 100.0,
+            "vs_gcp_repair_no_profile_ex_pct" : 100.0,
+            "og_asep_vs_with_profile_ex_pct" : 100.0,
+            "raw_sql_1shot_no_profile_ex_pct" : 100.0,
+            "raw_sql_repair_no_profile_ex_pct" : 100.0,
+            "raw_sql_repair_with_profile_ex_pct" : 100.0
+          },
+          "Nullable_Semantics_Ordering" : {
+            "n" : 10,
+            "vs_1shot_no_profile_ex_pct" : 100.0,
+            "vs_gcp_repair_no_profile_ex_pct" : 100.0,
+            "og_asep_vs_with_profile_ex_pct" : 100.0,
+            "raw_sql_1shot_no_profile_ex_pct" : 70.0,
+            "raw_sql_repair_no_profile_ex_pct" : 70.0,
+            "raw_sql_repair_with_profile_ex_pct" : 90.0
+          },
+          "EmptyTable_Sibling_Trap" : {
+            "n" : 10,
+            "vs_1shot_no_profile_ex_pct" : 80.0,
+            "vs_gcp_repair_no_profile_ex_pct" : 80.0,
+            "og_asep_vs_with_profile_ex_pct" : 100.0,
+            "raw_sql_1shot_no_profile_ex_pct" : 70.0,
+            "raw_sql_repair_no_profile_ex_pct" : 70.0,
+            "raw_sql_repair_with_profile_ex_pct" : 100.0
+          }
+        }
+      }
+    },
+    "categories" : {
+      "EmptyTable_Sibling_Trap" : 10,
+      "MultiFanout_Chasm_Trap" : 10,
+      "Nullable_Semantics_Ordering" : 10,
+      "Deep_MultiHop_DualFK" : 10
+    },
+    "n_tasks_per_model" : 40
+  },
+  "e4c_live_breaking_evolution_repair" : {
+    "claude-sonnet-5-5" : {
+      "n_breaking_mutations" : 20,
+      "arm_b0_changelog_blind_1shot" : {
+        "compile_pct" : 35.0,
+        "exec_eq_wilson95" : [ 0.1812, 0.5671 ],
+        "exec_eq_ok" : 7,
+        "compile_ok" : 7,
+        "exec_eq_pct" : 35.0
+      },
+      "arm_b1_full_schema_1shot_no_gcp" : {
+        "compile_pct" : 100.0,
+        "exec_eq_wilson95" : [ 0.7639, 0.9911 ],
+        "exec_eq_ok" : 19,
+        "compile_ok" : 20,
+        "exec_eq_pct" : 95.0
+      },
+      "gcp_diag_1shot" : {
+        "compile_pct" : 100.0,
+        "exec_eq_wilson95" : [ 0.7639, 0.9911 ],
+        "exec_eq_ok" : 19,
+        "compile_ok" : 20,
+        "exec_eq_pct" : 95.0
+      },
+      "arm_b2_og_asep_gcp_diag_plus_gate" : {
+        "compile_pct" : 100.0,
+        "exec_eq_wilson95" : [ 0.7639, 0.9911 ],
+        "exec_eq_ok" : 19,
+        "compile_ok" : 20,
+        "exec_eq_pct" : 95.0
+      }
+    },
+    "claude-haiku-5-5" : {
+      "n_breaking_mutations" : 20,
+      "arm_b0_changelog_blind_1shot" : {
+        "compile_pct" : 30.0,
+        "exec_eq_wilson95" : [ 0.1455, 0.519 ],
+        "exec_eq_ok" : 6,
+        "compile_ok" : 6,
+        "exec_eq_pct" : 30.0
+      },
+      "arm_b1_full_schema_1shot_no_gcp" : {
+        "compile_pct" : 95.0,
+        "exec_eq_wilson95" : [ 0.7639, 0.9911 ],
+        "exec_eq_ok" : 19,
+        "compile_ok" : 19,
+        "exec_eq_pct" : 95.0
+      },
+      "gcp_diag_1shot" : {
+        "compile_pct" : 95.0,
+        "exec_eq_wilson95" : [ 0.7639, 0.9911 ],
+        "exec_eq_ok" : 19,
+        "compile_ok" : 19,
+        "exec_eq_pct" : 95.0
+      },
+      "arm_b2_og_asep_gcp_diag_plus_gate" : {
+        "compile_pct" : 100.0,
+        "exec_eq_wilson95" : [ 0.8389, 1.0 ],
+        "exec_eq_ok" : 20,
+        "compile_ok" : 20,
+        "exec_eq_pct" : 100.0
+      }
+    }
+  }
+}

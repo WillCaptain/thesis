@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b3ec9d538f0ccd48246594d93b080c56ae0ed05455ee0aa57eb0043b04318296",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4338,
+  "input_tokens" : 91,
+  "output_tokens" : 48,
+  "timestamp_utc" : "2026-11-24T11:21:09.164654Z",
+  "text" : "SELECT line_code FROM productionline ORDER BY (assembly_route IS NULL), assembly_route ASC LIMIT 2"
+}

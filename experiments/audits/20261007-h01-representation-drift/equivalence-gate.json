@@ -1,0 +1,11 @@
+{
+  "captured_at_utc": "2026-10-07T00:16:11Z",
+  "purpose": "Functional equivalence gate before drift tasks",
+  "procedure": [
+    "Materialise seed-world under C_multi, C_schema, C_outline using same Entitir commit",
+    "Run behavioral_probes",
+    "Diff probe outcomes; any mismatch blocks H02"
+  ],
+  "status": "defined_not_executed",
+  "blocker_if_failed": "Do not start 60 drift executions"
+}

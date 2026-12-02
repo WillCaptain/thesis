@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "565f7709c10baebe9a4d2fbc392c95ee0470cd5dc3afc7e91b4aaf9422a9d99f",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6652,
+  "input_tokens" : 112,
+  "output_tokens" : 65,
+  "timestamp_utc" : "2026-11-24T10:49:43.429012Z",
+  "text" : "productionLines.filter(l -> l.equipments().any(e -> e.health_status == \"RELEASED\") && l.workOrders().any(w -> w.planned_qty >= 100)).count()"
+}

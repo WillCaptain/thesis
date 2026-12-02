@@ -1,0 +1,47 @@
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=12mm,landscape]{geometry}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\pagestyle{empty}
+
+\newcommand{\previewfigure}[3]{%
+  \begin{center}
+    {\large\bfseries #1}\par
+    \vspace{4mm}
+    \resizebox{\textwidth}{!}{\input{#2}}
+    \par\vspace{3mm}
+    \begin{minipage}{0.9\textwidth}\small #3\end{minipage}
+  \end{center}
+  \newpage
+}
+
+\begin{document}
+\previewfigure
+  {Paper Fig.~1 (file fig-02): Four-slot constraint geometry}
+  {fig-02-constraint-geometry.tex}
+  {Definition constraints chain and projection verification for $f(x)$.}
+
+\previewfigure
+  {Paper Fig.~2 (file fig-01): Stable template and fresh projection}
+  {fig-01-two-phase.tex}
+  {Definition-time evidence converges once; ordinary calls discard the session; a partial call
+   yields a residual function that re-enters definition-time evidence.}
+
+\previewfigure
+  {Paper Fig.~3 (file fig-03): Higher-order projection flow}
+  {fig-03-bidirectional.tex}
+  {Forward and backward flows occur inside a copied session for the \texttt{lift} example.}
+
+\previewfigure
+  {Paper Fig.~4 (file fig-04): Receiver preservation}
+  {fig-04-receiver-preserving-this.tex}
+  {Running example \texttt{me.walk().talk().name}: conventional erasure vs.\ GCP receiver-preserving \texttt{this} retention yielding \texttt{"Will"}.}
+
+\previewfigure
+  {Paper Fig.~5 (file fig-05): Per-category exact-match rates}
+  {fig-05-category-exact.tex}
+  {GCP vs Codestral Q\&A exact-match rates on transferable TypeEvalPy fact IDs.}
+\end{document}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "cd47bb04737c223e7909b94f05420e48ce4804f26dc09ef1f177856b6624e13e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6024,
+  "input_tokens" : 3150,
+  "output_tokens" : 327,
+  "timestamp_utc" : "2026-11-24T08:37:54.509104Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:09037\",\"p:04186\",\"p:05684\",\"p:08203\",\"p:04693\"],\"answer\":\"To stem the flow of Allied merchant shipping (the tonnage war) that supplied Britain, cutting off its imported goods.\"}"
+}

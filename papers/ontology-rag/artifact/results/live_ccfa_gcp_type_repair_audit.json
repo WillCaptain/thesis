@@ -1,0 +1,12 @@
+{
+  "n_wiki_queries": 150,
+  "total_synthesized_expressions": 606,
+  "first_attempt_compile_ok": 475,
+  "first_attempt_compile_pass_pct": 78.38,
+  "natural_gcp_errors_caught": 131,
+  "paired_repair_trials": 40,
+  "with_gcp_repair_notes_ok": 38,
+  "with_gcp_repair_notes_pct": 95.0,
+  "without_repair_notes_ok": 33,
+  "without_repair_notes_pct": 82.5
+}

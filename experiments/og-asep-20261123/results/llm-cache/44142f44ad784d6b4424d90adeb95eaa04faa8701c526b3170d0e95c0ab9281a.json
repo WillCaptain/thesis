@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "44142f44ad784d6b4424d90adeb95eaa04faa8701c526b3170d0e95c0ab9281a",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2354,
+  "input_tokens" : 108,
+  "output_tokens" : 124,
+  "timestamp_utc" : "2026-11-24T07:18:57.549456Z",
+  "text" : "SELECT DISTINCT bp.pack_sn FROM cellusageprofile cup JOIN batterycell bc ON bc.id = cup.cell_id JOIN batterypack bp ON bp.id = bc.pack_id WHERE cup.estimated_dcir_growth_pct > 20.0 AND bp.pack_sn IS NOT NULL"
+}

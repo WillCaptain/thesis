@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "47999ff6a929837ccd4885d86d167f520917e97152e14d47e34959864b35358e",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3466,
+  "input_tokens" : 72,
+  "output_tokens" : 27,
+  "timestamp_utc" : "2026-11-24T07:19:25.127742Z",
+  "text" : "SELECT AVG(first_pass_yield_pct) FROM workorder"
+}

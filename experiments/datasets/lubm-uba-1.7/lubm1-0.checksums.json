@@ -1,0 +1,96 @@
+{
+  "protocol": "LUBM(1,0)",
+  "generator": "UBA 1.7 + GeneratorLinuxFix",
+  "args": [
+    "-univ",
+    "1",
+    "-index",
+    "0",
+    "-seed",
+    "0",
+    "-onto",
+    "https://swat.cse.lehigh.edu/onto/univ-bench.owl"
+  ],
+  "repeat_runs_owl_match": true,
+  "log_txt_excluded": true,
+  "class_instances": 20659,
+  "property_instances": 82415,
+  "files": [
+    {
+      "name": "University0_0.owl",
+      "bytes": 684905,
+      "sha256": "b6ab9be23fec3ef6097eaa19324c36a83088156739ab7cfb3acf199c59b973f2"
+    },
+    {
+      "name": "University0_1.owl",
+      "bytes": 535423,
+      "sha256": "243751673bc1eb1e4cd4e0d75a79f6076854d76e305131e5e3e0945d0f6d5e50"
+    },
+    {
+      "name": "University0_2.owl",
+      "bytes": 509592,
+      "sha256": "8ac025f990f69f72c1999cec629face4d53d7647e9e89d5fd9d20ff88186c47e"
+    },
+    {
+      "name": "University0_3.owl",
+      "bytes": 521650,
+      "sha256": "f5869f4e7a8125d243839f54135dca4b6e1544eded9bfe372a6165b1281650e4"
+    },
+    {
+      "name": "University0_4.owl",
+      "bytes": 552895,
+      "sha256": "b2b5db2b1a1037ad23f250aad9df1d7a3c8f35cf9b783fa154dc81438358bce0"
+    },
+    {
+      "name": "University0_5.owl",
+      "bytes": 569245,
+      "sha256": "08e8f3c14362390be0eb14b5503b900bbf2fd94ec2e39b22f892019fa102b20d"
+    },
+    {
+      "name": "University0_6.owl",
+      "bytes": 463748,
+      "sha256": "a76f66409c267ce3ee6e862eacfb658ae1c23e6aab2238b307528a1e638b41c4"
+    },
+    {
+      "name": "University0_7.owl",
+      "bytes": 599549,
+      "sha256": "5d29a1a56fa349f0040ed0821a2c0cb52954fde99e4b4e61d16b6c1ef1bbf834"
+    },
+    {
+      "name": "University0_8.owl",
+      "bytes": 605229,
+      "sha256": "5cf49a9cf9d3fc09fcc46ab32fad97cd18c4539aaf252a7cd6f17d18edb76356"
+    },
+    {
+      "name": "University0_9.owl",
+      "bytes": 476429,
+      "sha256": "79bd2e026a15b165ae7f2627eecedb86ea5126cc8da394355aa260bd5b2adac1"
+    },
+    {
+      "name": "University0_10.owl",
+      "bytes": 577964,
+      "sha256": "a7bc349d4bc498506a18488ba1ee96d17498ec9a1e706303ce15927bbd393f01"
+    },
+    {
+      "name": "University0_11.owl",
+      "bytes": 584655,
+      "sha256": "0009376551705754d59d5091a9fb21319e30d53b70988c189c031f59c8a7e4e3"
+    },
+    {
+      "name": "University0_12.owl",
+      "bytes": 520665,
+      "sha256": "d40c47c28f02ce5154856a5597554520a0d31206b4edebeb2ef6341f26312f81"
+    },
+    {
+      "name": "University0_13.owl",
+      "bytes": 636092,
+      "sha256": "e1f15f8bef3a3127a2e05d5097d037223558d9aea13e3ba8c314cb288072d667"
+    },
+    {
+      "name": "University0_14.owl",
+      "bytes": 442198,
+      "sha256": "7e8110229aeef2aba922f136293d6f6351654e2bc1a8df23e5f9d33adf972396"
+    }
+  ],
+  "total_bytes": 8280239
+}

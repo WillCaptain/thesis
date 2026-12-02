@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c69d5088aaf74d67f00c4720dadee88e9e24214e6893894379978cea0debd054",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 7740,
+  "input_tokens" : 358,
+  "output_tokens" : 252,
+  "timestamp_utc" : "2026-11-24T10:49:04.760235Z",
+  "text" : "The previous expression failed because `batteryPacks` has no `packMaterialConsumptions()` reverse edge. Its reverse edges include `packIdentityLinks()` and `packChargeEvents()`, and `packMaterialConsumptions()` is only listed on `packComponentLots`. The schema does list `packMaterialConsumptions()` in `batteryPacks`' reverse edges, so the likelier cause is the `.count() > 0` pattern. I'm switching to `.exists()`, which the syntax rules show for existence checks.\n\nbatteryPacks.filter(p -> p.packMaterialConsumptions().exists() && p.packIdentityLinks().exists()).map(p -> p.packChargeEvents().count()).sum(n -> n)"
+}

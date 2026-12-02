@@ -1,0 +1,15 @@
+{
+  "legal_formal": "not frozen",
+  "illegal_formal": "not frozen",
+  "pilot_legal": 24,
+  "pilot_illegal": 5,
+  "must_add_or_mark_unsupported": [
+    "union",
+    "intersect",
+    "except",
+    "group_by",
+    "exists"
+  ],
+  "reason": "D04 composition_in_legal_pilot; padding duplicate counts is forbidden",
+  "protocol_id_for_g02": "new id after this bias report; do not overwrite brick-sql-stream-smoke-v1 as formal"
+}

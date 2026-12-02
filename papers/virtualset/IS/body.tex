@@ -1,0 +1,511 @@
+\section{Introduction}
+
+Large language models are increasingly placed between users and structured enterprise data. The
+same interaction pattern now extends beyond question answering: a model reads the operational
+world, forms a decision, and may trigger an action. The two directions fail differently. On the
+read side, a hallucinated field, relation, or join can still parse and execute as SQL, returning
+a plausible number with no warning label. On the write side, the problem is stricter: a wrong
+\texttt{UPDATE} cannot be evaluated by executing it, because the execution is already the harm.
+Execution-based grading, the foundation of text-to-SQL benchmarks, is unavailable exactly where
+the stakes are highest.
+
+\input{generated/fig-01-failure-modes.tex}
+
+This paper studies a different LLM-facing target. We present \emph{VirtualSet}, the data
+interface of the Entitir ontology world platform, in which the model emits a typed,
+navigation-oriented expression rather than a SQL string. A query such as
+\texttt{orders.filter(o -> o.customer().city == "Paris").count()} is checked against the live
+entity-edge world before execution. A hallucinated field, edge, receiver, or action becomes a
+token-anchored type error with the legal receiver closure attached, so the model can repair the
+expression before any database effect occurs.
+
+The core design point is that VirtualSet is both \emph{live} and \emph{receiver-typed}. Static
+generated clients are typed but become stale when tenant schemas evolve after build time.
+Dynamic dictionary or reflection access is live but untyped. VirtualSet occupies the harder
+cell: tenant ontologies are loaded and extended at runtime, while Generic Constraints Projection
+(GCP) still projects the current chain prefix against the live receiver type and rejects symbols
+outside that receiver's closure. The future-\texttt{this} rule preserves the concrete entity
+dimension through inherited collection operators, so after
+\texttt{employees.filter(...)} the chain is still an employee collection with employee fields,
+edges, and actions, not a generic stream that must be accessed through strings.
+
+The LLM context is deliberately layered. A shared \emph{System Outline} declares the
+VirtualSet algebra, including grouping and aggregate operators; a live \emph{World Outline}
+declares one ontology world's collections, fields, typed edges, and actions. A shared
+\emph{Global Recipe} and a per-world \emph{World Recipe} provide non-authoritative guidance for
+expression form, evidence use, and local conventions. The request adds the question, evidence,
+and values. GCP checks a completed expression against the live World Outline, not against a
+recipe: guidance can help select a legal expression but cannot make a hallucinated member legal.
+SQL is therefore an execution strategy for translatable reads, not the stage after an ontology
+world or the language of decisions.
+Because the LLM emits VirtualSet rather than dialect SQL, the same expression surface can be
+lowered by different GCP2SQL plugins without rewriting prompt exemplars --- an architectural
+consequence of dual-mode execution, not a multi-engine evaluation claim.
+
+The empirical question is deliberately scoped. We do not claim state-of-the-art text-to-SQL
+accuracy, nor do we claim that types solve semantic misunderstanding. Instead, we ask whether a
+typed, navigation-oriented world target remains competitive against direct SQL generation when
+the model, question, evidence, value dictionary, zero-shot condition, timeout envelope, official
+glossary source, repair/voting machinery, and execution grader are controlled as far as the
+target permits. BIRD is SQL's home turf: relational schemas, SQL-shaped questions, and gold SQL.
+We mechanically lift BIRD databases into typed worlds and compare the full VirtualSet target
+system against glossary-matched direct SQL with SQL-side repair and denotation voting. On the
+1,072-question evaluation split, VirtualSet answers 724 questions (67.5\%) versus 681 (63.5\%)
+for direct SQL, a +4.0 point paired margin with McNemar exact $p=0.00117$.
+
+The result matters because the read chain is only the measurable half of the system. Reads can
+be graded after execution; writes cannot. The same expression substrate therefore also carries
+actions. At the persistence boundary, VirtualSet writes reduce to three standard actions:
+\texttt{collection.create(...)}, \texttt{entity.update(...)}, and \texttt{entity.delete()}.
+They are opt-in schema capabilities (enabled by \texttt{\~{}create}, \texttt{update}, and
+\texttt{delete}). Higher-level domain actions are Outline code that composes these primitives
+under the current receiver binding. The action body is type-checked before it
+executes, then runs in the simulated ontology world through the stream interpreter. World
+mutations emit typed events that external listeners approve or veto before any real-world
+actualization. In a 30-body guard sanity corpus, the pre-execution guard intercepts 20/20
+hallucinated action bodies with 0/10 false positives. This is not an action benchmark; it is
+evidence for the guard at the reported scale, paired with a deployed event-gated architecture.
+
+The paper makes three contributions.
+
+\begin{itemize}
+\item A live, receiver-typed VirtualSet abstraction over runtime ontology worlds, with lazy
+set expressions, future-\texttt{this} chain preservation, and dual execution by SQL pushdown or
+bounded stream interpretation.
+\item A controlled BIRD comparison against glossary-matched direct SQL generation with repair
+and voting, plus an execution-substrate audit that finds no engine mis-computation of a
+type-clean expression in the exercised corpus.
+\item A guarded write chain in which persistent effects are factored through three primitive
+VirtualSet writes, while domain actions are typed Outline bodies checked before execution, run
+first in a simulated world, and reach external systems only through event-gated actualization.
+\end{itemize}
+
+\input{generated/fig-02-architecture.tex}
+
+\section{Motivating Example}
+
+Consider a finance director asking:
+
+\begin{quote}
+How many employees who became eligible for retirement this year are still holding company
+laptops they have not returned? What is the replacement value at risk?
+\end{quote}
+
+The answer drives a budget decision. If the true count is 89 and the exposure is 750K, but the
+agent silently reports 47 and 382K, the budget is wrong by half and the discrepancy may not
+surface until audit. A direct query generator may emit a plausible graph or SQL query that uses
+\texttt{returned = false} even though the schema contains \texttt{returnDate}, or that treats
+eligibility as \texttt{age > 65} when the rule is inclusive. These are different errors.
+The invented field is structural and should be blocked before execution; the boundary rule is
+semantic and must come from domain evidence or metadata.
+
+With VirtualSet, the model emits an expression over the typed world:
+
+\begin{verbatim}
+employees
+  .filter(e -> e.age >= 65)
+  .filter(e -> e.assignedLaptop().returnDate == null)
+\end{verbatim}
+
+If the model first writes \texttt{e.retirementEligible}, GCP rejects it as a member absent from
+the \texttt{Employee} receiver and returns the legal closure, including \texttt{age},
+\texttt{status}, \texttt{hireDate}, and \texttt{assignedLaptop}. If it then writes
+\texttt{e.devices()}, the receiver-level closure again rejects the hop and names the declared
+edge. The third expression is type-clean and can execute. The type system does not infer the
+inclusive retirement boundary; in the benchmark that knowledge is supplied as evidence to both
+arms, and in native worlds it is represented as schema-attached metadata. The key separation is
+that structure is enforced by the target, while semantics remain a grounding problem.
+
+The next instruction may be:
+
+\begin{quote}
+Initiate laptop recovery for those employees and release the provision.
+\end{quote}
+
+At that point the question has become a decision. A wrong read can be compared against a gold
+answer after execution; a wrong write cannot. VirtualSet handles the instruction as the same
+kind of typed expression, ending in an action:
+
+\begin{verbatim}
+employees
+  .filter(e -> e.age >= 65)
+  .filter(e -> e.assignedLaptop().returnDate == null)
+  .initiate_recovery()
+\end{verbatim}
+
+The action body is checked before execution, the mutation occurs first only in the simulated
+world, and external listeners decide whether the real world executes. The LLM's causal reach
+ends at the world boundary.
+
+\section{Substrate and Abstraction}
+
+VirtualSet is implemented on Outline, an expression-oriented dynamic language whose type
+inference substrate is described in a companion technical report \cite{dli-paper}. This paper
+uses three substrate properties without re-proving them.
+
+\textbf{OEM structural matching.} Outline Equational Matching is the structural subtyping
+relation over outlines: one type satisfies another by member shape, not nominal class identity.
+For VirtualSet, this lets entity collections inherit the shared collection algebra while adding
+entity-specific fields and edges.
+
+\textbf{GCP projection.} Generic Constraints Projection accumulates constraints on unresolved
+generic values and projects them against actual receiver types. For a chain prefix, the runtime
+surface is \texttt{can\_chain(prefix)}: the closure of fields, edges, actions, and collection
+operators legal on the current receiver. A hallucinated member becomes a failed inference
+obligation rather than a database event.
+The same receiver-scoped surface is where principal-aware authorization can attach:
+intersecting the type-legal closure with authorized members turns access control into a
+pre-execution projection rather than a post-hoc check on generated SQL.
+
+\textbf{Future \texttt{this}.} Generic collection operators must not erase the entity
+dimension. If \texttt{filter} returned a generic \texttt{VirtualSet<a>}, then
+\texttt{employees.filter(...).assignedLaptop()} would lose access to the employee edge. Future
+\texttt{this} preserves the concrete receiver type through inherited operators, keeping the
+chain receiver-typed at every step.
+
+The VirtualSet base type is a parametric outline shared by every entity collection:
+
+\begin{verbatim}
+outline VirtualSet<a> = {
+  filter: (a -> Bool) -> this,
+  map: <b> (a -> b) -> VirtualSet<b>,
+  group_by: <k> (a -> k) -> Grouped<k, a>,
+  order_by: <k> (a -> k) -> this,
+  take: Int -> this,
+  count: () -> Int,
+  sum: (a -> Decimal) -> Decimal,
+  first: () -> a,
+  to_list: () -> [a]
+};
+\end{verbatim}
+
+Entity outlines extend this algebra with fields and typed edges:
+
+\begin{verbatim}
+outline Employee = VirtualSet {
+  age: Int,
+  status: String,
+  hireDate: Date,
+  assignedLaptop: Laptop
+};
+\end{verbatim}
+
+VirtualSet expressions are lazy. Chain operators accumulate a symbolic tree; terminal
+operators such as \texttt{count}, \texttt{sum}, \texttt{first}, and \texttt{to\_list} commit the
+chain to execution. Laziness is load-bearing for three reasons. The loop can check and repair a
+chain before I/O; the SQL compiler can lower the accumulated tree into one set-oriented
+statement where possible; and the runtime can choose between SQL pushdown and stream
+interpretation at terminal time.
+
+Metadata is attached to schema declarations but is not part of type validity. Native worlds may
+add synonyms, descriptions, and hints to collections, fields, edges, and actions. These help the
+model choose the right member or convention, while GCP still decides legality from the receiver
+type. In the BIRD evaluation, lifted worlds use BIRD's official column glossaries but no
+hand-authored native hints, and the final SQL comparator receives the same official glossary
+source rendered in SQL-native form.
+
+\section{Dual-Mode Execution}
+
+A type-clean read chain executes by one of two paths. GCP2SQL compiles the translatable
+majority into set-oriented SQL. GCP2Stream interprets the complex tail in bounded in-memory
+execution over world entities. The same stream interpreter is the primary engine for action
+bodies, because action execution needs per-entity binding, effect hooks, and event emission.
+
+\input{generated/fig-03-dual-mode.tex}
+
+The SQL path has three translation tiers. First, simple predicates, projections, sort keys, and
+aggregates translate directly. A predicate such as \texttt{e -> e.age >= 65} becomes a SQL
+\texttt{WHERE} fragment, while \texttt{sum(e -> e.salary)} becomes a terminal aggregate. Second,
+consecutive filters fuse into one conjunctive \texttt{WHERE}. The compiler does not reorder
+filters or implement a relational optimizer; it emits set-oriented SQL and leaves index and
+plan choices to the database. Third, schema-aware edge navigation translates through the
+recorded foreign-key mapping into membership or correlated subqueries. The example chain can
+compile to a single statement of the following shape:
+
+\begin{verbatim}
+SELECT COUNT(*) FROM employee
+WHERE age >= 65
+  AND assigned_laptop_id IN (
+    SELECT id FROM laptop WHERE return_date IS NULL
+  )
+\end{verbatim}
+
+The stream path begins when a lambda exceeds the SQL translation tiers, for example because it
+contains a user-defined function, captured host variable, or nested per-entity computation. The
+runtime materializes the SQL-translatable prefix within a configured safety limit and evaluates
+the remaining operators row by row. If no explicit row limit is present, a pre-flight count
+checks the candidate-set size. When the set exceeds the default 10,000-row safety limit, the
+interpreter raises a structured \texttt{STREAMING\_OVERFLOW} and materializes nothing. There is
+no silent truncation state.
+
+The paper's execution claim is empirical and scoped. For type-clean chains within the
+translatable tiers, GCP2SQL and GCP2Stream produce identical result multisets over the
+operator-composition space exercised by the evaluation corpora. A parity oracle re-executes
+compositions against in-memory reference semantics and compiled SQL. During development it
+found and pinned primitive-semantics divergences, including null-excluding aggregates, extrema
+over text-like domains, and null propagation in arithmetic. Two divergence classes remain
+outside the claim scope: locale-sensitive string collation and three-valued predicate truthiness
+for non-boolean predicate expressions. The BIRD failure sweep later confirms the same property
+at corpus scale: no residual failure is an engine mis-computation of a type-clean expression.
+
+Mode transparency has a further consequence for the LLM-facing surface.
+VirtualSet is the generation IR: the model emits a typed navigation expression,
+not a dialect SQL string. GCP2SQL is then a \emph{pluggable lowering} from that
+IR to a concrete database engine. The evaluation artifact uses one such plugin
+(SQLite, matching BIRD's grader); other engines are reached by swapping the
+lowering, not by re-authoring the expression language or the exemplars that
+teach it. Prompt exemplars --- recipe guidance, one-shot demos, or few-shot
+VirtualSet traces --- remain dialect-agnostic because they never encode
+engine-specific SQL. This is an architectural consequence of the IR/plugin
+split, not a multi-dialect accuracy claim: the measured comparison stays on a
+single engine. It is also orthogonal to the prompt-lever ablations, which ask
+whether few-shot gains transfer across BIRD worlds, not whether exemplars must
+be rewritten when the backend dialect changes.
+
+\section{Generation and Repair Loop}
+
+The LLM-facing loop is intentionally simple. The prompt assembles the shared System Outline and
+Global Recipe, the live World Outline and World Recipe, then the per-request question, evidence,
+and value samples. The two Outline layers are type authority; recipes are guidance only. The
+model emits a complete VirtualSet expression in one round. GCP checks the whole expression
+against the live World Outline. Any error-severity finding triggers bounded regeneration seeded
+with the token-anchored error and the receiver's legal-member closure. The repair budget is two
+regenerations.
+
+The accepted type-clean expression executes once through GCP2SQL or GCP2Stream. Lazy voting is
+used only when the first result is suspicious: empty, errored, type-rejected, or repaired. Up
+to two further samples are drawn, and agreement of two executed denotations accepts. Finally, a
+result-blind verifier re-derives the query intent from the question and compares it to the
+emitted expression, gating one seeded retry and surfacing confidence to the caller. The verifier
+does not see the executed number, because plausible numbers are exactly the failure class the
+system is designed to avoid.
+
+This loop is not claimed as orchestration novelty. Its value is that the target supplies an
+objective pre-execution error signal. On the 1,072-question evaluation split in the instrumented
+chat machinery audit, 904 questions (84.3\%) produced a type-clean executable expression on the
+first generation, 41 used one repair round, and 127 used the two-round budget. More than 99\%
+of questions surfaced an executable expression overall. The paired advantage in that audit did
+not come from the repair/voting tail: on the clean-first-generation subset, VirtualSet scored
+623/890 versus 572/890 for SQL; on the repair/voting tail, the two arms were essentially tied
+at 88/182 versus 89/182. Repair and voting prevent typed-target forfeits; they do not by
+themselves explain the paired margin in the instrumented checkpoint.
+
+\input{generated/fig-04-generation-loop.tex}
+
+\section{Evaluation Design}
+
+The evaluation answers one question: with the construct model, natural-language question, BIRD
+evidence, value dictionary, zero-shot condition, timeout envelope, official glossary source,
+repair/voting machinery, and execution grader held constant where possible, does the
+VirtualSet target system outperform direct SQL generation?
+
+\input{generated/fig-06-evaluation-protocol.tex}
+
+BIRD dev contains 1,534 questions over 11 relational databases, each paired with an
+external-knowledge evidence string \cite{li-bird-2023}. We partition it into a 462-question
+development slice and a 1,072-question evaluation split. Final prompt composition, repair
+budget, voting policy, convention recipes, and few-shot exclusion were frozen on the
+development slice. The paper discloses two qualifications. First, the evaluation split was not
+virgin to the project: earlier superseded development campaigns had touched overlapping BIRD
+questions, but no per-question artifact survives into the final system. Second, three generic
+engine or lift fixes were diagnosed during an earlier chat-pair evaluation campaign and the
+affected databases were rerun whole. The claim-of-record reasoner VirtualSet run was executed
+once after those fixes with no post-run modification.
+
+BIRD schemas are mechanically lifted into typed ontology worlds. Primary keys are pinned to
+source values; declared foreign keys become typed edges, including non-primary-key target
+references with value remapping; conventional undeclared foreign keys are inferred from naming;
+multi-FK columns retain raw names so many edges to the same target remain navigable; and raw
+\texttt{\_ref} fields preserve SQL's ability to filter dangling keys. This lift is an
+evaluation-enabling contribution because several BIRD databases contain missing or misleading
+schema declarations.
+
+The substrate prompt separates its authority and guidance layers. The System Outline is shared
+across worlds; the lifted World Outline is database-specific and includes the official glossary
+metadata and value samples. The Global and World Recipes are shared and database-specific
+guidance respectively; they are frozen on the development split and ablated, but do not
+participate in GCP legality. The SQL arm receives the matched official glossary source and value
+dictionary. Thus a recipe cannot be mistaken for a hidden type channel.
+
+Both arms use execution accuracy: denotation multiset comparison against the gold SQL result.
+STRICT counts every question against gold as-is and is the headline paired-test metric.
+WELL-POSED removes only DB-decidable clear gold defects under a shared mask applied before arm
+outcomes are considered; it is diagnostic rather than the statistical headline. McNemar's exact
+test is computed on STRICT paired per-question outcomes.
+
+The final SQL comparator is not a strawman single-shot SQL baseline. It receives the textual
+schema plus the same official BIRD glossary source rendered as compact SQL-native
+\texttt{table.column} descriptions, the same value dictionary, the same evidence, and SQL-side
+machinery available without a type substrate: three generations, two repair rounds from SQLite
+execution feedback, and denotation voting. The remaining difference is the target's error
+signal. VirtualSet repairs from pre-execution typed diagnostics; SQL repairs only from
+post-execution database feedback.
+
+\section{Results}
+
+Table~\ref{tab:bird-main} reports the claim-of-record BIRD result. VirtualSet answers
+724/1,072 questions (67.5\%) and glossary-matched direct SQL with repair/voting answers
+681/1,072 (63.5\%). The paired STRICT discordants are 106 VirtualSet-only correct versus 63
+SQL-only correct, giving McNemar exact two-sided $p=0.00117$. Per database, VirtualSet has
+seven wins, zero ties, and four losses.
+
+\input{generated/fig-07-bird-margins.tex}
+
+\begin{table}[t]
+\centering
+\caption{BIRD evaluation split, deepseek-reasoner, STRICT execution accuracy. The SQL arm receives the official BIRD glossary source and SQL-side repair/voting.}
+\label{tab:bird-main}
+\begin{tabular}{lrrrr}
+\toprule
+Database & $n$ & VirtualSet & SQL & Margin \\
+\midrule
+financial & 72 & 52 & 37 & +15 \\
+student\_club & 110 & 87 & 73 & +14 \\
+debit\_card\_specializing & 41 & 28 & 23 & +5 \\
+formula\_1 & 117 & 82 & 74 & +8 \\
+card\_games & 136 & 86 & 80 & +6 \\
+codebase\_community & 136 & 96 & 91 & +5 \\
+european\_football\_2 & 91 & 62 & 59 & +3 \\
+thrombosis\_prediction & 116 & 51 & 52 & -1 \\
+superhero & 83 & 73 & 74 & -1 \\
+toxicology & 103 & 69 & 75 & -6 \\
+california\_schools & 67 & 38 & 43 & -5 \\
+\midrule
+Total & 1072 & 724 (67.5\%) & 681 (63.5\%) & +43 (+4.0 pt) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The WELL-POSED diagnostic tier removes 82 clear gold defects under a shared mask. The reasoner
+comparison remains +4.0 points: 691/990 (69.8\%) for VirtualSet versus 651/990 (65.8\%) for
+direct SQL. Thus the STRICT result is not being propped up by mechanically clear benchmark
+defects.
+
+An earlier deepseek-chat checkpoint on the same evaluation split gives the same direction:
+711/1,072 (66.3\%) for VirtualSet versus 661/1,072 (61.7\%) for direct SQL, with McNemar exact
+$p=9.6\times 10^{-4}$. This is a checkpoint replication, not a vendor-level replication,
+because both construct models are from the same vendor family.
+
+The execution-substrate audit separates model accuracy from engine reliability. A full failure
+sweep across all 11 databases compares the generated expression, pushed-down SQL, and gold SQL,
+with database ground-truth probes for every engine suspect. It finds zero cases where the
+engine mis-computed a type-clean expression. Residual failures are model semantic errors, such
+as wrong aggregation grain, wrong table or edge choice, and projection shape, or gold defects.
+The result is therefore not that the type system solves semantics; it is that the substrate does
+not silently corrupt a type-clean expression in the exercised corpus.
+
+Prompt-side levers were tested and excluded from the headline where they did not generalize.
+Per-database convention recipes stayed below the per-world noise floor except for one durable
+correction, and few-shot exemplars were fragile and did not generalize across databases. Both
+final arms are zero-shot. Spider dev provides a robustness check rather than the headline:
+VirtualSet scores 840/1,034 (81.2\%) against 792/1,034 (76.6\%) for direct SQL under the same
+reasoner model, a +4.6 point directionally consistent result on a different benchmark family
+\cite{yu-spider-2018}.
+
+\section{Guarded Decisions and Deployment}
+
+VirtualSet exposes three standard persistent write operations. For insertion,
+\texttt{collection.create(...)} creates a new entity in a typed collection. For an existing
+entity, \texttt{entity.update(...)} changes fields and \texttt{entity.delete()} removes the
+entity. These actions are opt-in in the entity schema: \texttt{\~{}create} is collection-level,
+while \texttt{update} and \texttt{delete} are entity-level. All other write-like operations are
+domain actions: Outline code declared on an entity outline, using the three primitives above
+plus the ordinary VirtualSet read/navigation operators.
+
+Before execution, a domain action body is inferred by GCP with the receiver bound to its
+declared entity type. A body that touches a non-existent field, hops a non-existent relation,
+chains past a terminal operator, invokes an action on the wrong receiver type, or calls a write
+primitive with an ill-typed payload is rejected before any mutation.
+
+\input{generated/fig-05-write-chain.tex}
+
+The guard sanity corpus contains 30 action bodies on an HR-onboarding-style world: six entity
+types, four declared domain actions, and the standard write primitives. Twenty hallucinated
+bodies cover four classes (field, relation, chain, receiver; five each), and ten legitimate
+bodies come from production onboarding flows such as status updates and salary-record creation.
+The deterministic check yields TP=20, FN=0, FP=0, TN=10, with 2.4 s mean and 2.2 s median per
+check excluding LLM round trips. We report this at its actual scale. The negatives are
+author-constructed against a taxonomy rather than sampled from a model in the wild, and the
+legitimate set is production-realistic rather than adversarially near-miss.
+
+The deployed architecture adds two boundaries after the guard. First, the action executes in
+the simulated ontology world through GCP2Stream. The mutation is real inside the world
+repository and nowhere else. Second, every world mutation publishes a typed event consumed by
+external listeners, such as policy engines, approval queues, or downstream services. These
+listeners decide whether the real-world system executes the simulated decision. From the
+world's perspective, they are all actualization gates the LLM cannot reach around.
+
+This section claims pre-execution interception at the measured corpus scale and reports the
+event-gated architecture as deployed. It does not claim an action benchmark, end-to-end
+decision accuracy, or listener-policy quality. The gate's decision is intentionally outside the
+LLM-facing target.
+
+\section{Related Work}
+
+Text-to-SQL systems treat the problem as translation to SQL. Classic and recent work adds
+grammar-aware decoding, decomposed prompting, schema linking, retrieval, candidate selection,
+repair, and self-consistency \cite{scholak-picard-2021,pourreza-2023-dinsql,gao-dailsql-2024,wang-mac-sql,gao-xiyansql-2024}. This paper is orthogonal: the manipulated variable is the target. The pipeline machinery used by SQL generators could also drive a VirtualSet generator; the question here is what becomes possible when the emitted object has pre-execution receiver-level semantics.
+
+Type-guarded emission systems such as TypeChat validate LLM-emitted structured objects against
+schemas. Constrained decoding systems such as LMQL and Outlines constrain token generation
+against precomputable languages \cite{beurerkellner-2023-lmql,willard-2023}. VirtualSet's
+legal vocabulary is not fixed by a grammar alone: after each chain hop, the legal members
+depend on the current receiver type loaded from the runtime ontology. The natural checkpoint is
+therefore member access and whole-expression checking before execution, not token-level
+grammar acceptance alone.
+
+Typed code-generation clients and ORMs are the strongest static peer. Over a fixed schema,
+GraphQL clients, Prisma-like ORMs, and LINQ-style APIs track receiver-level type flow, and this
+paper claims no advantage there. The target regime is dynamic enterprise ontology worlds:
+tenant schemas are loaded, versioned, and extended while the system runs. Regenerating and
+redeploying clients on every tenant schema change is operationally different from maintaining
+inference over the live world.
+
+Semantic layers such as LookML, Malloy, Cube, and dbt define curated interfaces over relational
+data. They share the conviction that a query surface should follow semantic structure rather
+than raw relational algebra. VirtualSet differs by checking arbitrary composed expressions,
+including lambda-valued operators and action bodies, against receiver-level type flow; by
+supporting writes through guarded actions; and by reporting a controlled model-held-constant
+comparison against direct SQL.
+
+Commercial ontology platforms with action layers, especially Palantir AIP, are close
+architectural peers. AIP demonstrates the industrial relevance of typed ontology objects and
+governed actions. The contribution here is not the architecture's existence at industrial
+scale, but a published substrate with defined inference semantics, a reproducible held-out
+comparison against direct SQL, and a measured pre-execution action guard.
+
+\section{Limitations}
+
+Five limitations bound the claim. First, the construct-model replication uses two DeepSeek
+models, so it does not eliminate vendor-family effects. A non-DeepSeek paired run is the most
+valuable remaining robustness check. Second, BIRD is one headline benchmark, and the worlds are
+mechanically lifted from relational schemas rather than designed natively as ontologies. Spider
+provides a same-direction corpus, not a native-world measurement. Third, the guard is
+identifier-level, not semantic. Wrong aggregation grain, edge choice, or projection remains the
+dominant residual model failure class. Fourth, the write-chain evidence is corpus-scale, not
+benchmark-scale. Fifth, BIRD contains gold defects; STRICT is therefore the common-denominator
+headline, with WELL-POSED reported only as a diagnostic tier.
+
+\section{Conclusion}
+
+VirtualSet is a live, receiver-typed world interface for LLM data access and guarded decisions.
+On SQL's own benchmark family, the typed-world target system remains competitive and
+statistically ahead of glossary-matched direct SQL with repair and voting under the controlled
+BIRD comparison reported here. The +4.0 point read-side margin is modest and should not be read
+as a text-to-SQL leaderboard claim. Its importance is that the same target also supplies a
+pre-execution error signal, which SQL text lacks.
+The generation IR stays VirtualSet; dialect choice lives behind a pluggable GCP2SQL
+lowering, so prompt exemplars need not encode engine-specific SQL.
+Because each chain step names a receiver, authorization can attach to the same
+\texttt{can\_chain} surface: on
+\texttt{employees.filter(e -> e.age > 30).salary()}, a principal without salary access can be
+denied before GCP2SQL emits SQL, with a distinct \texttt{ACCESS\_DENIED} diagnostic rather than a
+collapsed missing-member error. We state this as an architectural consequence for NL2SQL
+capability control, not as a measured security evaluation; row-level policies, aggregate
+leakage, and database RLS/\texttt{GRANT} remain necessary defense in depth.
+
+The durable point is the read/write asymmetry. A wrong read can be audited after execution; a
+wrong write cannot, because execution is the harm. A generation target for decisions must
+therefore carry semantics before execution. VirtualSet makes a question, its answer, and the
+decision that follows one typed expression: measured where reads can be graded, guarded where
+writes would be harm.

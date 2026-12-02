@@ -1,0 +1,27 @@
+{
+  "sample_id" : "brick-v1-bldg2-empty-filter",
+  "mode" : "stream",
+  "result" : 0,
+  "state" : "ok",
+  "eval_ns" : 1790112583,
+  "lowering_capture" : [ "SELECT * FROM point  /* materialize */" ],
+  "completed_repository_reads" : [ {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  }, {
+    "method" : "findAll",
+    "table" : "point",
+    "rows_returned" : 23,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

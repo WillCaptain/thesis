@@ -1,0 +1,168 @@
+{
+  "gcp": {
+    "artifactId": "gcp",
+    "artifactIds_mentioned": [
+      "asm",
+      "assertj-core",
+      "commons-configuration2",
+      "commons-logging",
+      "gcp",
+      "jaxws-rt",
+      "junit-jupiter",
+      "lombok",
+      "maven-compiler-plugin"
+    ]
+  },
+  "msll": {
+    "artifactId": "msll",
+    "artifactIds_mentioned": [
+      "assertj-core",
+      "junit-jupiter",
+      "lombok",
+      "maven-compiler-plugin",
+      "msll"
+    ]
+  },
+  "outline/outline": {
+    "artifactId": "outline",
+    "artifactIds_mentioned": [
+      "assertj-core",
+      "ext-builder-test",
+      "gcp",
+      "junit-jupiter",
+      "lombok",
+      "maven-compiler-plugin",
+      "maven-dependency-plugin",
+      "maven-surefire-plugin",
+      "msll",
+      "outline"
+    ]
+  },
+  "outline/outline-runtime": {
+    "artifactId": "outline-runtime",
+    "artifactIds_mentioned": [
+      "assertj-core",
+      "jackson-databind",
+      "junit-jupiter",
+      "maven-compiler-plugin",
+      "maven-surefire-plugin",
+      "outline",
+      "outline-ai-plugin",
+      "outline-runtime",
+      "spring-boot-maven-plugin",
+      "spring-boot-starter-test",
+      "spring-boot-starter-web"
+    ]
+  },
+  "shared/llm-shared": {
+    "artifactId": "llm-shared",
+    "artifactIds_mentioned": [
+      "assertj-core",
+      "jackson-databind",
+      "junit-jupiter",
+      "llm-shared",
+      "maven-surefire-plugin"
+    ]
+  },
+  "shared/db-ops": {
+    "artifactId": "db-ops",
+    "artifactIds_mentioned": [
+      "db-ops",
+      "junit-jupiter",
+      "maven-surefire-plugin",
+      "slf4j-api",
+      "spring-jdbc",
+      "spring-tx"
+    ]
+  },
+  "shared/aipp-protocol": {
+    "artifactId": "aipp-protocol",
+    "artifactIds_mentioned": [
+      "aipp-protocol",
+      "assertj-core",
+      "jackson-databind",
+      "jackson-datatype-jsr310",
+      "junit-jupiter",
+      "maven-surefire-plugin"
+    ]
+  },
+  "shared/aipp-protocol-spring": {
+    "artifactId": "aipp-protocol-spring",
+    "artifactIds_mentioned": [
+      "aipp-protocol",
+      "aipp-protocol-spring",
+      "maven-surefire-plugin",
+      "slf4j-api",
+      "spring-boot-autoconfigure",
+      "spring-boot-starter-test",
+      "spring-web"
+    ]
+  },
+  "shared/outline-editor": {
+    "artifactId": "outline-editor",
+    "artifactIds_mentioned": [
+      "gcp",
+      "junit-jupiter",
+      "maven-compiler-plugin",
+      "maven-surefire-plugin",
+      "outline",
+      "outline-editor"
+    ]
+  },
+  "entitir/ontology": {
+    "artifactId": "ontology",
+    "artifactIds_mentioned": [
+      "assertj-core",
+      "gcp",
+      "jackson-databind",
+      "junit-jupiter",
+      "llm-shared",
+      "lombok",
+      "msll",
+      "ontology",
+      "outline",
+      "postgresql",
+      "sqlite-jdbc"
+    ]
+  },
+  "entitir/aip": {
+    "artifactId": "aip",
+    "artifactIds_mentioned": [
+      "aip",
+      "assertj-core",
+      "jackson-databind",
+      "junit-jupiter",
+      "llm-shared",
+      "maven-surefire-plugin",
+      "ontology",
+      "outline-runtime",
+      "sqlite-jdbc"
+    ]
+  },
+  "entitir/world-entitir": {
+    "artifactId": "world-entitir",
+    "artifactIds_mentioned": [
+      "aip",
+      "aipp-invocation-java",
+      "aipp-protocol",
+      "aipp-protocol-spring",
+      "db-ops",
+      "entitir-client",
+      "entitir-persistence",
+      "jackson-databind",
+      "junit-jupiter",
+      "llm-shared",
+      "maven-surefire-plugin",
+      "outline-editor",
+      "outline-runtime",
+      "postgresql",
+      "slf4j-api",
+      "spring-boot-maven-plugin",
+      "spring-boot-starter-jdbc",
+      "spring-boot-starter-web",
+      "spring-test",
+      "sqlite-jdbc",
+      "world-entitir"
+    ]
+  }
+}

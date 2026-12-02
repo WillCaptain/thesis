@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "1950a2425e93fb9647fe1334dc40edd35f5417ebfd50b8950c74bd23e74e1028",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 300,
+  "latency_ms" : 2383,
+  "input_tokens" : 14197,
+  "output_tokens" : 37,
+  "timestamp_utc" : "2026-11-24T08:21:23.366548Z",
+  "text" : "cellUsageProfiles.filter(p -> p.estimated_soh_pct < 90.0).count()"
+}

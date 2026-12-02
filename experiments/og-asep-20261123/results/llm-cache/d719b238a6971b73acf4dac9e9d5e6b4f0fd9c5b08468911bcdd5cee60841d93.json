@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d719b238a6971b73acf4dac9e9d5e6b4f0fd9c5b08468911bcdd5cee60841d93",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 2487,
+  "input_tokens" : 391,
+  "output_tokens" : 198,
+  "timestamp_utc" : "2026-11-24T11:30:33.400057Z",
+  "text" : "cellTeardownRecords.filter(t -> t.overhang_audit_state == OverhangAuditState.VIOLATION).map(t -> t.cell().pack().pack_sn).distinct().to_list()"
+}

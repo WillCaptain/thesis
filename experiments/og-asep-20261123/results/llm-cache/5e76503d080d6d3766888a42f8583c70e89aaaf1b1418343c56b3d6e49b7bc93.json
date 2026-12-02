@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5e76503d080d6d3766888a42f8583c70e89aaaf1b1418343c56b3d6e49b7bc93",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 2335,
+  "input_tokens" : 116,
+  "output_tokens" : 51,
+  "timestamp_utc" : "2026-11-24T07:19:00.454668Z",
+  "text" : "materialLots.filter(l -> l.iqc_status == \"PASS\").map(l -> l.supplier().supplier_code).distinct().to_list()"
+}

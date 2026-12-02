@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "70770fe597305304ecd5ff279ba6998932b92462017e7a56a8dd490335a0ac4b",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 2669,
+  "input_tokens" : 13288,
+  "output_tokens" : 23,
+  "timestamp_utc" : "2026-11-24T08:15:42.687612Z",
+  "text" : "materialLots.max(m -> m.air_exposure_hours)"
+}

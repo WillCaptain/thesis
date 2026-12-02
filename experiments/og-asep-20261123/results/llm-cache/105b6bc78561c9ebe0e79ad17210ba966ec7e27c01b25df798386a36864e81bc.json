@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "105b6bc78561c9ebe0e79ad17210ba966ec7e27c01b25df798386a36864e81bc",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6609,
+  "input_tokens" : 833,
+  "output_tokens" : 367,
+  "timestamp_utc" : "2026-11-24T08:27:32.434944Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Kimberly Buffington (unverified: no supporting chunks were retrieved; based on background knowledge that Dennis Quaid plays the father in I Can Only Imagine and has been married to Kimberly Buffington since 2004)\"}"
+}

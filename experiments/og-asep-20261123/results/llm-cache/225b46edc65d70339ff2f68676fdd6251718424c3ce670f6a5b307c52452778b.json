@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "225b46edc65d70339ff2f68676fdd6251718424c3ce670f6a5b307c52452778b",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7706,
+  "input_tokens" : 1052,
+  "output_tokens" : 434,
+  "timestamp_utc" : "2026-11-24T08:30:20.618898Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Sanjib Chandra Chattopadhyay (unverified; from background knowledge, no supporting chunks retrieved)\"}"
+}

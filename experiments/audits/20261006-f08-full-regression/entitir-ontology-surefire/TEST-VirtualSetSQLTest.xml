@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="VirtualSetSQLTest" time="67.322" tests="116" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="socksProxyHost" value="127.0.0.1"/>
+    <property name="http.proxyHost" value="127.0.0.1"/>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/private/tmp/thesis-f08-workspace-20261006/entitir/ontology/target/test-classes:/private/tmp/thesis-f08-workspace-20261006/entitir/ontology/target/classes:/tmp/thesis-f08-workspace-20261006/m2/com/fasterxml/jackson/core/jackson-databind/2.17.1/jackson-databind-2.17.1.jar:/tmp/thesis-f08-workspace-20261006/m2/com/fasterxml/jackson/core/jackson-annotations/2.17.1/jackson-annotations-2.17.1.jar:/tmp/thesis-f08-workspace-20261006/m2/com/fasterxml/jackson/core/jackson-core/2.17.1/jackson-core-2.17.1.jar:/tmp/thesis-f08-workspace-20261006/m2/org/example/llm-shared/1.0-SNAPSHOT/llm-shared-1.0-SNAPSHOT.jar:/tmp/thesis-f08-workspace-20261006/m2/org/twelve/gcp/1.0-SNAPSHOT/gcp-1.0-SNAPSHOT.jar:/tmp/thesis-f08-workspace-20261006/m2/org/apache/commons/commons-configuration2/2.12.0/commons-configuration2-2.12.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/apache/commons/commons-text/1.13.1/commons-text-1.13.1.jar:/tmp/thesis-f08-workspace-20261006/m2/commons-logging/commons-logging/1.3.4/commons-logging-1.3.4.jar:/tmp/thesis-f08-workspace-20261006/m2/com/sun/xml/ws/jaxws-rt/4.0.1/jaxws-rt-4.0.1.jar:/tmp/thesis-f08-workspace-20261006/m2/com/sun/xml/bind/jaxb-impl/4.0.2/jaxb-impl-4.0.2.jar:/tmp/thesis-f08-workspace-20261006/m2/com/sun/xml/bind/jaxb-core/4.0.2/jaxb-core-4.0.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/glassfish/ha/ha-api/3.1.13/ha-api-3.1.13.jar:/tmp/thesis-f08-workspace-20261006/m2/org/glassfish/external/management-api/3.2.3/management-api-3.2.3.jar:/tmp/thesis-f08-workspace-20261006/m2/org/glassfish/gmbal/gmbal-api-only/4.0.3/gmbal-api-only-4.0.3.jar:/tmp/thesis-f08-workspace-20261006/m2/org/jvnet/staxex/stax-ex/2.1.0/stax-ex-2.1.0.jar:/tmp/thesis-f08-workspace-20261006/m2/com/sun/xml/stream/buffer/streambuffer/2.1.0/streambuffer-2.1.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/jvnet/mimepull/mimepull/1.10.0/mimepull-1.10.0.jar:/tmp/thesis-f08-workspace-20261006/m2/com/sun/xml/fastinfoset/FastInfoset/2.1.0/FastInfoset-2.1.0.jar:/tmp/thesis-f08-workspace-20261006/m2/jakarta/mail/jakarta.mail-api/2.1.1/jakarta.mail-api-2.1.1.jar:/tmp/thesis-f08-workspace-20261006/m2/org/eclipse/angus/angus-activation/2.0.0/angus-activation-2.0.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/eclipse/angus/angus-mail/2.0.1/angus-mail-2.0.1.jar:/tmp/thesis-f08-workspace-20261006/m2/com/sun/xml/messaging/saaj/saaj-impl/3.0.0/saaj-impl-3.0.0.jar:/tmp/thesis-f08-workspace-20261006/m2/com/fasterxml/woodstox/woodstox-core/6.5.0/woodstox-core-6.5.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/codehaus/woodstox/stax2-api/4.2.1/stax2-api-4.2.1.jar:/tmp/thesis-f08-workspace-20261006/m2/jakarta/activation/jakarta.activation-api/2.1.1/jakarta.activation-api-2.1.1.jar:/tmp/thesis-f08-workspace-20261006/m2/jakarta/xml/ws/jakarta.xml.ws-api/4.0.0/jakarta.xml.ws-api-4.0.0.jar:/tmp/thesis-f08-workspace-20261006/m2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.0/jakarta.xml.bind-api-4.0.0.jar:/tmp/thesis-f08-workspace-20261006/m2/jakarta/xml/soap/jakarta.xml.soap-api/3.0.0/jakarta.xml.soap-api-3.0.0.jar:/tmp/thesis-f08-workspace-20261006/m2/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/tmp/thesis-f08-workspace-20261006/m2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar:/tmp/thesis-f08-workspace-20261006/m2/org/twelve/msll/1.0-SNAPSHOT/msll-1.0-SNAPSHOT.jar:/tmp/thesis-f08-workspace-20261006/m2/org/junit/jupiter/junit-jupiter/5.9.2/junit-jupiter-5.9.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/junit/jupiter/junit-jupiter-api/5.9.2/junit-jupiter-api-5.9.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/junit/platform/junit-platform-commons/1.9.2/junit-platform-commons-1.9.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/junit/jupiter/junit-jupiter-params/5.9.2/junit-jupiter-params-5.9.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/junit/jupiter/junit-jupiter-engine/5.9.2/junit-jupiter-engine-5.9.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/junit/platform/junit-platform-engine/1.9.2/junit-platform-engine-1.9.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/tmp/thesis-f08-workspace-20261006/m2/org/assertj/assertj-core/3.24.2/assertj-core-3.24.2.jar:/tmp/thesis-f08-workspace-20261006/m2/net/bytebuddy/byte-buddy/1.12.21/byte-buddy-1.12.21.jar:/tmp/thesis-f08-workspace-20261006/m2/org/example/outline/1.0-SNAPSHOT/outline-1.0-SNAPSHOT.jar:/tmp/thesis-f08-workspace-20261006/m2/org/xerial/sqlite-jdbc/3.45.3.0/sqlite-jdbc-3.45.3.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/tmp/thesis-f08-workspace-20261006/m2/org/postgresql/postgresql/42.7.3/postgresql-42.7.3.jar:/tmp/thesis-f08-workspace-20261006/m2/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:"/>
+    <property name="https.proxyPort" value="7897"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Asia/Shanghai"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CN"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk@21/21.0.6/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/private/tmp/thesis-f08-workspace-20261006/entitir/ontology/target/surefire/surefirebooter-20261006114519264_3.jar /private/tmp/thesis-f08-workspace-20261006/entitir/ontology/target/surefire 2026-10-06T11-45-19_219-jvmRun1 surefire-20261006114519264_1tmp surefire_0-20261006114519264_2tmp"/>
+    <property name="http.nonProxyHosts" value="127.0.0.1|192.168.0.0/16|*.192.168.0.0/16|10.0.0.0/8|*.10.0.0.0/8|172.16.0.0/12|*.172.16.0.0/12|localhost|*.localhost|local|*.local|crashlytics.com|*.crashlytics.com|&lt;local&gt;|*.&lt;local&gt;"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/private/tmp/thesis-f08-workspace-20261006/entitir/ontology/target/test-classes:/private/tmp/thesis-f08-workspace-20261006/entitir/ontology/target/classes:/tmp/thesis-f08-workspace-20261006/m2/com/fasterxml/jackson/core/jackson-databind/2.17.1/jackson-databind-2.17.1.jar:/tmp/thesis-f08-workspace-20261006/m2/com/fasterxml/jackson/core/jackson-annotations/2.17.1/jackson-annotations-2.17.1.jar:/tmp/thesis-f08-workspace-20261006/m2/com/fasterxml/jackson/core/jackson-core/2.17.1/jackson-core-2.17.1.jar:/tmp/thesis-f08-workspace-20261006/m2/org/example/llm-shared/1.0-SNAPSHOT/llm-shared-1.0-SNAPSHOT.jar:/tmp/thesis-f08-workspace-20261006/m2/org/twelve/gcp/1.0-SNAPSHOT/gcp-1.0-SNAPSHOT.jar:/tmp/thesis-f08-workspace-20261006/m2/org/apache/commons/commons-configuration2/2.12.0/commons-configuration2-2.12.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/apache/commons/commons-text/1.13.1/commons-text-1.13.1.jar:/tmp/thesis-f08-workspace-20261006/m2/commons-logging/commons-logging/1.3.4/commons-logging-1.3.4.jar:/tmp/thesis-f08-workspace-20261006/m2/com/sun/xml/ws/jaxws-rt/4.0.1/jaxws-rt-4.0.1.jar:/tmp/thesis-f08-workspace-20261006/m2/com/sun/xml/bind/jaxb-impl/4.0.2/jaxb-impl-4.0.2.jar:/tmp/thesis-f08-workspace-20261006/m2/com/sun/xml/bind/jaxb-core/4.0.2/jaxb-core-4.0.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/glassfish/ha/ha-api/3.1.13/ha-api-3.1.13.jar:/tmp/thesis-f08-workspace-20261006/m2/org/glassfish/external/management-api/3.2.3/management-api-3.2.3.jar:/tmp/thesis-f08-workspace-20261006/m2/org/glassfish/gmbal/gmbal-api-only/4.0.3/gmbal-api-only-4.0.3.jar:/tmp/thesis-f08-workspace-20261006/m2/org/jvnet/staxex/stax-ex/2.1.0/stax-ex-2.1.0.jar:/tmp/thesis-f08-workspace-20261006/m2/com/sun/xml/stream/buffer/streambuffer/2.1.0/streambuffer-2.1.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/jvnet/mimepull/mimepull/1.10.0/mimepull-1.10.0.jar:/tmp/thesis-f08-workspace-20261006/m2/com/sun/xml/fastinfoset/FastInfoset/2.1.0/FastInfoset-2.1.0.jar:/tmp/thesis-f08-workspace-20261006/m2/jakarta/mail/jakarta.mail-api/2.1.1/jakarta.mail-api-2.1.1.jar:/tmp/thesis-f08-workspace-20261006/m2/org/eclipse/angus/angus-activation/2.0.0/angus-activation-2.0.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/eclipse/angus/angus-mail/2.0.1/angus-mail-2.0.1.jar:/tmp/thesis-f08-workspace-20261006/m2/com/sun/xml/messaging/saaj/saaj-impl/3.0.0/saaj-impl-3.0.0.jar:/tmp/thesis-f08-workspace-20261006/m2/com/fasterxml/woodstox/woodstox-core/6.5.0/woodstox-core-6.5.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/codehaus/woodstox/stax2-api/4.2.1/stax2-api-4.2.1.jar:/tmp/thesis-f08-workspace-20261006/m2/jakarta/activation/jakarta.activation-api/2.1.1/jakarta.activation-api-2.1.1.jar:/tmp/thesis-f08-workspace-20261006/m2/jakarta/xml/ws/jakarta.xml.ws-api/4.0.0/jakarta.xml.ws-api-4.0.0.jar:/tmp/thesis-f08-workspace-20261006/m2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.0/jakarta.xml.bind-api-4.0.0.jar:/tmp/thesis-f08-workspace-20261006/m2/jakarta/xml/soap/jakarta.xml.soap-api/3.0.0/jakarta.xml.soap-api-3.0.0.jar:/tmp/thesis-f08-workspace-20261006/m2/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/tmp/thesis-f08-workspace-20261006/m2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar:/tmp/thesis-f08-workspace-20261006/m2/org/twelve/msll/1.0-SNAPSHOT/msll-1.0-SNAPSHOT.jar:/tmp/thesis-f08-workspace-20261006/m2/org/junit/jupiter/junit-jupiter/5.9.2/junit-jupiter-5.9.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/junit/jupiter/junit-jupiter-api/5.9.2/junit-jupiter-api-5.9.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/junit/platform/junit-platform-commons/1.9.2/junit-platform-commons-1.9.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/junit/jupiter/junit-jupiter-params/5.9.2/junit-jupiter-params-5.9.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/junit/jupiter/junit-jupiter-engine/5.9.2/junit-jupiter-engine-5.9.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/junit/platform/junit-platform-engine/1.9.2/junit-platform-engine-1.9.2.jar:/tmp/thesis-f08-workspace-20261006/m2/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/tmp/thesis-f08-workspace-20261006/m2/org/assertj/assertj-core/3.24.2/assertj-core-3.24.2.jar:/tmp/thesis-f08-workspace-20261006/m2/net/bytebuddy/byte-buddy/1.12.21/byte-buddy-1.12.21.jar:/tmp/thesis-f08-workspace-20261006/m2/org/example/outline/1.0-SNAPSHOT/outline-1.0-SNAPSHOT.jar:/tmp/thesis-f08-workspace-20261006/m2/org/xerial/sqlite-jdbc/3.45.3.0/sqlite-jdbc-3.45.3.0.jar:/tmp/thesis-f08-workspace-20261006/m2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/tmp/thesis-f08-workspace-20261006/m2/org/postgresql/postgresql/42.7.3/postgresql-42.7.3.jar:/tmp/thesis-f08-workspace-20261006/m2/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/imac"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk@21/21.0.6/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="https.proxyHost" value="127.0.0.1"/>
+    <property name="basedir" value="/private/tmp/thesis-f08-workspace-20261006/entitir/ontology"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/private/tmp/thesis-f08-workspace-20261006/entitir/ontology/target/surefire/surefirebooter-20261006114519264_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="127.0.0.1|192.168.0.0/16|*.192.168.0.0/16|10.0.0.0/8|*.10.0.0.0/8|172.16.0.0/12|*.172.16.0.0/12|localhost|*.localhost|local|*.local|crashlytics.com|*.crashlytics.com|&lt;local&gt;|*.&lt;local&gt;"/>
+    <property name="java.runtime.version" value="21.0.6"/>
+    <property name="user.name" value="imac"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.2"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/tmp/thesis-f08-workspace-20261006/m2"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/_p/1g0q6jxn7t16hn9cfkb2pf4w0000gn/T/"/>
+    <property name="java.version" value="21.0.6"/>
+    <property name="user.dir" value="/private/tmp/thesis-f08-workspace-20261006/entitir/ontology"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="socksProxyPort" value="7897"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/imac/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="21.0.6"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="maven.repo.local" value="/tmp/thesis-f08-workspace-20261006/m2"/>
+    <property name="socksNonProxyHosts" value="127.0.0.1|192.168.0.0/16|*.192.168.0.0/16|10.0.0.0/8|*.10.0.0.0/8|172.16.0.0/12|*.172.16.0.0/12|localhost|*.localhost|local|*.local|crashlytics.com|*.crashlytics.com|&lt;local&gt;|*.&lt;local&gt;"/>
+    <property name="java.class.version" value="65.0"/>
+    <property name="http.proxyPort" value="7897"/>
+  </properties>
+  <testcase name="test_base_set_schema" classname="VirtualSetSQLTest" time="0.582"/>
+  <testcase name="test_base_set_find_sql" classname="VirtualSetSQLTest" time="0.001"/>
+  <testcase name="test_base_set_count_sql" classname="VirtualSetSQLTest" time="0.0"/>
+  <testcase name="test_filter_condition_fragment" classname="VirtualSetSQLTest" time="0.58"/>
+  <testcase name="test_filter_find_sql" classname="VirtualSetSQLTest" time="0.0"/>
+  <testcase name="test_filter_count_sql" classname="VirtualSetSQLTest" time="0.0"/>
+  <testcase name="test_double_filter_chains_with_and" classname="VirtualSetSQLTest" time="0.579"/>
+  <testcase name="test_filter_equality_string" classname="VirtualSetSQLTest" time="0.656"/>
+  <testcase name="test_filter_not_equal" classname="VirtualSetSQLTest" time="0.657"/>
+  <testcase name="test_filter_or_group_under_and_keeps_parens" classname="VirtualSetSQLTest" time="0.646"/>
+  <testcase name="test_filter_or_group_under_and_right_side" classname="VirtualSetSQLTest" time="0.844"/>
+  <testcase name="test_filter_and_group_under_or_no_extra_parens" classname="VirtualSetSQLTest" time="0.631"/>
+  <testcase name="test_order_by_sql" classname="VirtualSetSQLTest" time="0.579"/>
+  <testcase name="test_filter_then_order_by" classname="VirtualSetSQLTest" time="0.598"/>
+  <testcase name="test_take_adds_limit" classname="VirtualSetSQLTest" time="1.066"/>
+  <testcase name="test_take_find_sql" classname="VirtualSetSQLTest" time="0.002"/>
+  <testcase name="test_take_count_sql_wraps_in_subquery" classname="VirtualSetSQLTest" time="0.001"/>
+  <testcase name="test_reverse_edge_single_hop_schema" classname="VirtualSetSQLTest" time="0.847"/>
+  <testcase name="test_reverse_edge_single_hop_condition" classname="VirtualSetSQLTest" time="0.001"/>
+  <testcase name="test_reverse_edge_with_filter_before" classname="VirtualSetSQLTest" time="1.143"/>
+  <testcase name="test_reverse_edge_with_filter_after" classname="VirtualSetSQLTest" time="1.101"/>
+  <testcase name="test_reverse_edge_inherits_take_limit_scope" classname="VirtualSetSQLTest" time="0.7"/>
+  <testcase name="test_reverse_edge_after_take_count_scoped" classname="VirtualSetSQLTest" time="0.0"/>
+  <testcase name="test_forward_fk_edge_inherits_take_limit_scope" classname="VirtualSetSQLTest" time="0.654"/>
+  <testcase name="test_reverse_edge_without_limit_unchanged" classname="VirtualSetSQLTest" time="0.598"/>
+  <testcase name="test_deep_chain_schema_evolution" classname="VirtualSetSQLTest" time="3.326"/>
+  <testcase name="test_deep_chain_each_step_find_sql" classname="VirtualSetSQLTest" time="0.004"/>
+  <testcase name="test_deep_chain_filtered_count_sql" classname="VirtualSetSQLTest" time="0.56"/>
+  <testcase name="test_sum_agg_sql" classname="VirtualSetSQLTest" time="0.001"/>
+  <testcase name="test_avg_with_filter_agg_sql" classname="VirtualSetSQLTest" time="0.0"/>
+  <testcase name="test_deep_chain_agg_sql" classname="VirtualSetSQLTest" time="0.565"/>
+  <testcase name="test_person_children_sql" classname="VirtualSetSQLTest" time="0.567"/>
+  <testcase name="test_person_nested_children_sql" classname="VirtualSetSQLTest" time="1.34"/>
+  <testcase name="test_chain_accumulates_without_db_access" classname="VirtualSetSQLTest" time="0.009"/>
+  <testcase name="test_spec_conditions_not_empty_after_chain" classname="VirtualSetSQLTest" time="1.025"/>
+  <testcase name="test_l3_pattern_a_single_fk_field_comparison_sql" classname="VirtualSetSQLTest" time="0.563"/>
+  <testcase name="test_l3_pattern_a_single_fk_field_equality_sql" classname="VirtualSetSQLTest" time="0.572"/>
+  <testcase name="test_l3_pattern_b_reverse_edge_exists_sql" classname="VirtualSetSQLTest" time="0.545"/>
+  <testcase name="test_l3_pattern_c_reverse_edge_filter_exists_sql" classname="VirtualSetSQLTest" time="0.545"/>
+  <testcase name="test_l3_pattern_d_reverse_edge_count_comparison_sql" classname="VirtualSetSQLTest" time="0.559"/>
+  <testcase name="test_l3_pattern_e_reverse_edge_filter_count_sql" classname="VirtualSetSQLTest" time="0.598"/>
+  <testcase name="test_l3_pattern_f_single_fk_filter_exists_sql" classname="VirtualSetSQLTest" time="0.628"/>
+  <testcase name="test_l3_mixed_l1_and_l3_sql" classname="VirtualSetSQLTest" time="0.599"/>
+  <testcase name="test_l3_nested_3layer_exists_sql" classname="VirtualSetSQLTest" time="0.598"/>
+  <testcase name="test_l2_not_condition_sql" classname="VirtualSetSQLTest" time="0.544"/>
+  <testcase name="test_l3_multihop_2hop_fk_chain_sql" classname="VirtualSetSQLTest" time="0.551"/>
+  <testcase name="test_l3_multihop_3hop_fk_chain_sql" classname="VirtualSetSQLTest" time="0.531"/>
+  <testcase name="test_l3_multihop_studentschool_idcity_id_sql" classname="VirtualSetSQLTest" time="1.322"/>
+  <testcase name="test_l3_multihop_mixed_l1_and_2hop_sql" classname="VirtualSetSQLTest" time="0.611"/>
+  <testcase name="test_l3_1hop_still_works_via_multihop_path" classname="VirtualSetSQLTest" time="0.001"/>
+  <testcase name="test_order_by_reverse_edge_count_sql" classname="VirtualSetSQLTest" time="0.547"/>
+  <testcase name="test_order_by_filter_and_count_sql" classname="VirtualSetSQLTest" time="0.555"/>
+  <testcase name="test_order_by_with_count_and_take_sql" classname="VirtualSetSQLTest" time="0.585"/>
+  <testcase name="test_order_by_single_fk_field_scalar_subquery_sql" classname="VirtualSetSQLTest" time="0.557"/>
+  <testcase name="test_order_by_2hop_fk_field_scalar_subquery_sql" classname="VirtualSetSQLTest" time="0.551"/>
+  <testcase name="test_filter_plus_order_by_fk_field_sql" classname="VirtualSetSQLTest" time="0.554"/>
+  <testcase name="test_order_desc_by_simple_field_sql" classname="VirtualSetSQLTest" time="0.558"/>
+  <testcase name="test_order_desc_by_reverse_edge_count_sql" classname="VirtualSetSQLTest" time="0.564"/>
+  <testcase name="test_order_desc_by_fk_field_sql" classname="VirtualSetSQLTest" time="0.604"/>
+  <testcase name="test_filter_plus_order_desc_by_sql" classname="VirtualSetSQLTest" time="0.684"/>
+  <testcase name="test_filter_reverse_edge_sum_sql" classname="VirtualSetSQLTest" time="0.653"/>
+  <testcase name="test_filter_reverse_edge_avg_sql" classname="VirtualSetSQLTest" time="0.602"/>
+  <testcase name="test_filter_reverse_edge_min_sql" classname="VirtualSetSQLTest" time="0.54"/>
+  <testcase name="test_filter_reverse_edge_max_sql" classname="VirtualSetSQLTest" time="1.207"/>
+  <testcase name="test_filter_agg_combined_with_l1_sql" classname="VirtualSetSQLTest" time="0.62"/>
+  <testcase name="test_order_desc_by_agg_with_filter_stays_lazy" classname="VirtualSetSQLTest" time="0.563"/>
+  <testcase name="test_order_by_rev_edge_avg_sql" classname="VirtualSetSQLTest" time="0.546"/>
+  <testcase name="test_order_by_rev_edge_sum_sql" classname="VirtualSetSQLTest" time="0.566"/>
+  <testcase name="test_order_by_rev_edge_min_and_order_desc_by_max_sql" classname="VirtualSetSQLTest" time="1.093"/>
+  <testcase name="test_order_by_rev_edge_filter_avg_sql" classname="VirtualSetSQLTest" time="0.555"/>
+  <testcase name="test_filter_and_order_by_rev_agg_combined_sql" classname="VirtualSetSQLTest" time="0.559"/>
+  <testcase name="test_terminal_agg_fk_chain_field_sql_via_tofind" classname="VirtualSetSQLTest" time="0.556"/>
+  <testcase name="test_filter_fk_chain_field_vs_own_field_uses_scalar_subquery" classname="VirtualSetSQLTest" time="0.604"/>
+  <testcase name="test_filter_fk_chain_field_vs_literal_still_uses_in_subquery" classname="VirtualSetSQLTest" time="0.001"/>
+  <testcase name="test_filter_contains_sql" classname="VirtualSetSQLTest" time="0.701"/>
+  <testcase name="test_filter_starts_with_sql" classname="VirtualSetSQLTest" time="0.618"/>
+  <testcase name="test_filter_ends_with_sql" classname="VirtualSetSQLTest" time="0.594"/>
+  <testcase name="test_filter_not_contains_sql" classname="VirtualSetSQLTest" time="0.644"/>
+  <testcase name="test_filter_contains_escapes_like_wildcards" classname="VirtualSetSQLTest" time="0.555"/>
+  <testcase name="test_filter_fk_chain_contains_sql" classname="VirtualSetSQLTest" time="0.541"/>
+  <testcase name="test_filter_multihop_fk_chain_starts_with_sql" classname="VirtualSetSQLTest" time="0.566"/>
+  <testcase name="test_filter_reverse_edge_inner_contains_exists_sql" classname="VirtualSetSQLTest" time="0.548"/>
+  <testcase name="test_filter_contains_and_l1_field_sql" classname="VirtualSetSQLTest" time="0.557"/>
+  <testcase name="test_filter_null_is_null_sql" classname="VirtualSetSQLTest" time="0.548"/>
+  <testcase name="test_filter_not_null_sql" classname="VirtualSetSQLTest" time="0.565"/>
+  <testcase name="test_filter_arithmetic_add_sql" classname="VirtualSetSQLTest" time="0.616"/>
+  <testcase name="test_filter_arithmetic_field_minus_sql" classname="VirtualSetSQLTest" time="0.545"/>
+  <testcase name="test_filter_enum_equality_sql" classname="VirtualSetSQLTest" time="0.559"/>
+  <testcase name="test_filter_list_contains_grade_sql" classname="VirtualSetSQLTest" time="0.559"/>
+  <testcase name="test_filter_enum_list_contains_sql" classname="VirtualSetSQLTest" time="0.55"/>
+  <testcase name="test_filter_to_lower_equals_sql" classname="VirtualSetSQLTest" time="0.563"/>
+  <testcase name="test_filter_trim_equals_sql" classname="VirtualSetSQLTest" time="0.553"/>
+  <testcase name="test_filter_list_contains_fk_chain_sql" classname="VirtualSetSQLTest" time="0.568"/>
+  <testcase name="test_filter_list_contains_and_arithmetic_sql" classname="VirtualSetSQLTest" time="0.641"/>
+  <testcase name="test_filter_normalized_fk_chain_sql" classname="VirtualSetSQLTest" time="1.387"/>
+  <testcase name="test_skip_sets_offset_on_spec" classname="VirtualSetSQLTest" time="0.666"/>
+  <testcase name="test_skip_find_sql" classname="VirtualSetSQLTest" time="0.001"/>
+  <testcase name="test_skip_take_find_sql" classname="VirtualSetSQLTest" time="0.575"/>
+  <testcase name="test_skip_with_filter_find_sql" classname="VirtualSetSQLTest" time="0.545"/>
+  <testcase name="test_skip_count_sql_wraps_in_subquery" classname="VirtualSetSQLTest" time="0.001"/>
+  <testcase name="test_map_simple_field_sql" classname="VirtualSetSQLTest" time="0.537"/>
+  <testcase name="test_map_after_filter_sql" classname="VirtualSetSQLTest" time="0.56"/>
+  <testcase name="test_map_fk_chain_sql" classname="VirtualSetSQLTest" time="0.544"/>
+  <testcase name="test_map_with_lazy_order_skip_take_sql" classname="VirtualSetSQLTest" time="0.549"/>
+  <testcase name="test_map_distinct_sql" classname="VirtualSetSQLTest" time="0.557"/>
+  <testcase name="test_map_distinct_count_sql" classname="VirtualSetSQLTest" time="0.0"/>
+  <testcase name="test_map_distinct_take_sql" classname="VirtualSetSQLTest" time="0.55"/>
+  <testcase name="test_map_dict_literal_struct_sql" classname="VirtualSetSQLTest" time="0.544"/>
+  <testcase name="test_map_entity_literal_struct_sql" classname="VirtualSetSQLTest" time="0.558"/>
+  <testcase name="test_map_arithmetic_scalar_sql" classname="VirtualSetSQLTest" time="0.55"/>
+  <testcase name="test_map_modulo_scalar_sql" classname="VirtualSetSQLTest" time="0.553"/>
+  <testcase name="test_map_division_scalar_sql" classname="VirtualSetSQLTest" time="0.605"/>
+  <testcase name="test_filter_modulo_sql" classname="VirtualSetSQLTest" time="0.791"/>
+  <testcase name="test_map_dict_struct_modulo_sql" classname="VirtualSetSQLTest" time="0.875"/>
+  <testcase name="test_reverse_edge_any_pushdown_sql" classname="VirtualSetSQLTest" time="0.859"/>
+  <testcase name="test_scalar_or_reverse_edge_any_emits_or_exists_sql" classname="VirtualSetSQLTest" time="0.788"/>
+</testsuite>

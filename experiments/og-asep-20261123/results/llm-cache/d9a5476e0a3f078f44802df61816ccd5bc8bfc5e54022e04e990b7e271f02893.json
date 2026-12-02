@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "d9a5476e0a3f078f44802df61816ccd5bc8bfc5e54022e04e990b7e271f02893",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 12222,
+  "input_tokens" : 1413,
+  "output_tokens" : 137,
+  "timestamp_utc" : "2026-11-24T08:31:49.798194Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:01214\"],\"answer\":\"Latin\"}"
+}

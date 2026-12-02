@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "6d9e12a330e47c7ed1d81391f52d87d2026059d019e63e455ba860d1c4e304d9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7111,
+  "input_tokens" : 3087,
+  "output_tokens" : 295,
+  "timestamp_utc" : "2026-11-24T08:42:15.724802Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:02081\",\"p:02083\",\"p:06721\"],\"answer\":\"Pete Rose\"}"
+}

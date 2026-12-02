@@ -1,0 +1,55 @@
+\begin{tikzpicture}[
+  font=\small,
+  slot/.style={draw, rounded corners=2pt, align=center, minimum width=31mm, minimum height=9mm},
+  value/.style={slot, fill=black!6},
+  req/.style={slot, fill=black!12},
+  call/.style={slot, fill=black!8, minimum width=40mm},
+  fence/.style={slot, fill=black!16, minimum width=36mm},
+  flow/.style={-{Latex[length=2mm]}, thick},
+  bound/.style={-{Latex[length=2mm]}, very thick, black!65},
+  note/.style={font=\scriptsize, align=center, text=black!70}
+]
+\node[value, font=\small\bfseries] (title) {func def: $f(x)$};
+
+\node[value, below=8mm of title] (extend) {
+  $\tau_e$\\[-1mm]\scriptsize join from \texttt{NOTHING}
+};
+
+\node[call, below=8mm of extend] (actual) {actual type $\tau_v$};
+
+\node[call, right=24mm of extend, yshift=0mm, minimum width=44mm] (projected) {
+  $\tau_x'=\mathrm{norm}(\tau_e\sqcup\tau_v)$\\[-1mm]
+  \scriptsize canonical session-local coverage
+};
+
+% Direct definition-time coverage into the session copy (no vertical write-back).
+\draw[flow] (title) -- node[right, note] {function definition (constraints built)} (extend);
+\draw[flow] (extend.east) -- node[above, note] {$\preceq$} (projected.west);
+\draw[flow] (actual.east) -| node[pos=.25, below, note] {function call (projection)} (projected.south);
+
+\node[fence, right=12mm of projected] (declared) {
+declaration fence $\tau_d$
+};
+\draw[bound] (projected) -- node[above, note] {$\preceq$} (declared);
+
+% requiredShape construction moved to the right end of the chain.
+\node[req, right=14mm of declared, minimum width=44mm] (shape) {
+  $\mathrm{requiredShape}(x)=\tau_h\sqcap\tau_f$
+};
+\draw[bound] (declared) -- node[above, note] {$\preceq$} (shape);
+
+\node[req, above=8mm of shape, minimum width=30mm] (context) {
+  $\tau_h$\\[-1mm]\scriptsize contextual requirement
+};
+\node[req, below=8mm of shape, minimum width=30mm] (structure) {
+  $\tau_f$\\[-1mm]\scriptsize structural requirement
+};
+\draw[flow] (context) -- node[right, note] {$\sqcap$} (shape);
+\draw[flow] (structure) -- node[right, note] {$\sqcap$} (shape);
+
+\node[note, below=6mm of actual.south |- structure.south, anchor=north, xshift=88mm] {
+  definition constraints chain: $\tau_e \preceq \tau_d \preceq \tau_h\sqcap\tau_f$
+  \\projection verification: $\tau_e \preceq \tau_x' \preceq \tau_d \preceq \tau_h\sqcap\tau_f$
+
+};
+\end{tikzpicture}

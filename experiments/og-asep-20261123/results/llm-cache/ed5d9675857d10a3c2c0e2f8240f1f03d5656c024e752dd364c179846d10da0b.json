@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ed5d9675857d10a3c2c0e2f8240f1f03d5656c024e752dd364c179846d10da0b",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8239,
+  "input_tokens" : 1448,
+  "output_tokens" : 380,
+  "timestamp_utc" : "2026-11-24T08:38:44.971100Z",
+  "text" : "<invoke:\"eval\" expressions\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Robodemons\\\") && c.content.contains(\\\"Nintendo Entertainment System\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Robodemons\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

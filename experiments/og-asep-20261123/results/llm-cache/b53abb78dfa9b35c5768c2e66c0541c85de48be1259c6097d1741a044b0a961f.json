@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b53abb78dfa9b35c5768c2e66c0541c85de48be1259c6097d1741a044b0a961f",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9491,
+  "input_tokens" : 2888,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:28:57.993396Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Medical University of Warsaw\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Medical University of Warsaw\\\")).take(5).map(d -> [d.doc_key, d.title, d.summary]).to_list()"
+}

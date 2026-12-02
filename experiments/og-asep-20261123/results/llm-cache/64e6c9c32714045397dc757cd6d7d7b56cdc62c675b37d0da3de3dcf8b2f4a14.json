@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "64e6c9c32714045397dc757cd6d7d7b56cdc62c675b37d0da3de3dcf8b2f4a14",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6295,
+  "input_tokens" : 288,
+  "output_tokens" : 365,
+  "timestamp_utc" : "2026-11-24T10:53:28.733321Z",
+  "text" : "SELECT AVG(co.areal_density_a_mg_cm2) FROM windingprocessrecord w JOIN slittingnotchingrecord s ON w.anode_slit_id = s.id JOIN calenderingrecord c ON s.calendered_roll_id = c.id JOIN coatingrecord co ON c.coating_roll_id = co.id"
+}

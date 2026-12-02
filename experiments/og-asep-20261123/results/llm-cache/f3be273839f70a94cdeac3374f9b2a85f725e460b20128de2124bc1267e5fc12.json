@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f3be273839f70a94cdeac3374f9b2a85f725e460b20128de2124bc1267e5fc12",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 4879,
+  "input_tokens" : 498,
+  "output_tokens" : 332,
+  "timestamp_utc" : "2026-11-24T08:27:42.667864Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:00804\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"One Last Time\\\") && c.content.contains(\\\"music video\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"One Last Time\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5b269fdc11b1349c9f18d4b2ef0dab8cc846e9635e7fc81c3a81ed5616b45d5a",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3663,
+  "input_tokens" : 99,
+  "output_tokens" : 103,
+  "timestamp_utc" : "2026-11-24T07:18:56.638809Z",
+  "text" : "SELECT DISTINCT bp.pack_sn FROM cellteardownrecord ct JOIN batterycell bc ON bc.id = ct.cell_id JOIN batterypack bp ON bp.id = bc.pack_id WHERE ct.is_teardown_overhang_violation = 1"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b76cdb351d0048aa1f5839bc8eb4d35b3e94ffbe1ebc79e66cb2b5e81adb92ad",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 4419,
+  "input_tokens" : 15652,
+  "output_tokens" : 152,
+  "timestamp_utc" : "2026-11-24T10:56:13.019363Z",
+  "text" : "Workshop no longer has `is_dry_room`. It now has `room_humidity_mode:TEXT`, which looks like the replacement. The note says migrated enum/status columns compare with string literals as named in the schema, but the schema doesn't list the enum values. The most plausible literal for a dry room is \"dry\", so I'm assuming that value.\n\nworkOrders.filter(wo -> wo.production_line().workshop().room_humidity_mode == \"dry\").count()"
+}

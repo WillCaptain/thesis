@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c15d8e75e9857f2216620540e0d0bff17c723ecf84ff05cfea6a28bb25428dc1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6262,
+  "input_tokens" : 130,
+  "output_tokens" : 293,
+  "timestamp_utc" : "2026-11-24T10:53:34.999990Z",
+  "text" : "bakingFillingRecords.filter(r -> r.bake_temp_c > 90.0).map(r -> r.bake_equipment().production_line().workshop().workshop_code).distinct().to_list()"
+}

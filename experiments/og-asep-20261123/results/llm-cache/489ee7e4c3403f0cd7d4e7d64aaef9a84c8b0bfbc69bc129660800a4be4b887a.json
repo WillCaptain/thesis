@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "489ee7e4c3403f0cd7d4e7d64aaef9a84c8b0bfbc69bc129660800a4be4b887a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 12498,
+  "input_tokens" : 696,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:43:06.438792Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Golitzen\\\") && c.content.contains\\\"died\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Papa Roach\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:03340\\\").take("
+}

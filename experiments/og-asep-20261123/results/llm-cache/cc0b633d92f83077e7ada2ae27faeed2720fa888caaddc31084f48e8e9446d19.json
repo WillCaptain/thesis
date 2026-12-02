@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "cc0b633d92f83077e7ada2ae27faeed2720fa888caaddc31084f48e8e9446d19",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5088,
+  "input_tokens" : 14818,
+  "output_tokens" : 198,
+  "timestamp_utc" : "2026-11-24T11:22:51.392502Z",
+  "text" : "The legacy chain is stacking -> cathode_notched -> calendered_roll -> coating_roll -> work_order. In the updated schema, CoatingRecord has `slurry_batch()` (a SlurryMixingRecord) and `equipment()`, but no `work_order()`. SlurryMixingRecord does have `work_order()`, so the chain needs an extra `slurry_batch()` hop.\n\nstackingProcessRecords.map(s -> s.cathode_notched().calendered_roll().coating_roll().slurry_batch().work_order().work_order_no).distinct().to_list()"
+}

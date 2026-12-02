@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b8eef5cb7ff07bf648f7f17a1d1eeca1e8590b7e636c43af62f385c4575008eb",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3798,
+  "input_tokens" : 14928,
+  "output_tokens" : 51,
+  "timestamp_utc" : "2026-11-24T11:27:36.505167Z",
+  "text" : "materialConsumptions.filter(mc -> mc.material_lot().spec_definition().chemistry_family == \"LFP_CATHODE\").count()"
+}

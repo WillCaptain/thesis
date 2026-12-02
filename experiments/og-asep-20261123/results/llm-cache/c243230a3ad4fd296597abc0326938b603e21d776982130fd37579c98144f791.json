@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c243230a3ad4fd296597abc0326938b603e21d776982130fd37579c98144f791",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3734,
+  "input_tokens" : 120,
+  "output_tokens" : 142,
+  "timestamp_utc" : "2026-11-24T11:20:59.809368Z",
+  "text" : "productionLines.order_by(l -> l.assembly_route).take(2).map(l -> l.line_code).to_list()"
+}

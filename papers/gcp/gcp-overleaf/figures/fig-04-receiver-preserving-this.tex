@@ -1,0 +1,66 @@
+\begin{tikzpicture}[
+  font=\small,
+  type/.style={draw, rounded corners=4pt, align=center, minimum width=30mm, minimum height=11mm},
+  concrete/.style={type, fill=black!6},
+  erased/.style={type, fill=black!18},
+  preserved/.style={type, fill=black!10},
+  method/.style={draw, rounded corners=2pt, fill=black!8, align=center, minimum width=24mm, minimum height=9mm},
+  field/.style={draw, rounded corners=2pt, fill=black!8, align=center, minimum width=18mm, minimum height=9mm},
+  flow/.style={-{Latex[length=2mm]}, thick},
+  bad/.style={-{Latex[length=2mm]}, thick, black!55},
+  good/.style={-{Latex[length=2mm]}, thick, black},
+  note/.style={font=\scriptsize, align=center, text=black!70}
+]
+% --- conventional ---
+\node[note, font=\small\bfseries] (oldtitle)
+  {conventional base return};
+\node[note, below=1.5mm of oldtitle] (oldcode)
+  {\texttt{me.walk().talk().name}};
+\node[concrete, below=5mm of oldcode] (oldrecv) {
+  \texttt{me}\\
+  \scriptsize \texttt{animal}+\texttt{talk}/\texttt{name}
+};
+\node[method, right=10mm of oldrecv] (oldwalk) {\texttt{walk()}};
+\node[erased, right=10mm of oldwalk] (oldresult) {
+  \texttt{animal}\\
+  \scriptsize concrete extension erased
+};
+\node[method, right=14mm of oldresult] (oldtalk) {\texttt{talk()}};
+\node[field, right=10mm of oldtalk] (oldname) {\texttt{.name}};
+\draw[flow] (oldrecv) -- (oldwalk);
+\draw[flow] (oldwalk) -- node[above, note] {declared\\definer\\type} (oldresult);
+\draw[bad] (oldresult) -- node[above, note] {member\\unavailable} (oldtalk);
+\draw[bad, dashed] (oldtalk) -- (oldname);
+\node[black!70, font=\Large] at ($(oldtalk.east)+(5mm,0)$) {$\times$};
+
+% --- GCP receiver-preserving this ---
+\node[note, font=\small\bfseries, below=26mm of oldtitle] (newtitle)
+  {GCP receiver-preserving \texttt{this}};
+\node[note, below=1.5mm of newtitle] (newcode)
+  {\texttt{me.walk().talk().name} $\Rightarrow$ \texttt{"Will"}};
+\node[concrete, below=5mm of newcode] (newrecv) {
+  $\tau_{\mathrm{recv}}=\texttt{me}$\\
+  \scriptsize concrete receiver
+};
+\node[method, right=10mm of newrecv] (newwalk) {
+  \texttt{walk()}\\[-1mm]
+  \scriptsize returns \texttt{this}
+};
+\node[preserved, right=12mm of newwalk] (newmid) {
+  $\tau_{\mathrm{recv}}'$\\
+  \scriptsize $\tau_{\mathrm{recv}}'\preceq\tau_{\mathrm{recv}}$
+};
+\node[method, right=12mm of newmid] (newtalk) {
+  \texttt{talk()}\\[-1mm]
+  \scriptsize returns \texttt{this}
+};
+\node[field, right=10mm of newtalk] (newname) {\texttt{.name}};
+\draw[flow] (newrecv) -- (newwalk);
+\draw[good] (newwalk) -- node[above, note] {project actual\\receiver} (newmid);
+\draw[good] (newmid) -- node[above, note] {closure\\retained} (newtalk);
+\draw[good] (newtalk) -- (newname);
+\node[black, font=\Large] at ($(newname.east)+(5mm,0)$) {$\surd$};
+
+\draw[dashed, black!40] ($(oldrecv.south west)+(-4mm,-10mm)$) --
+  ($(oldname.south east)+(12mm,-10mm)$);
+\end{tikzpicture}

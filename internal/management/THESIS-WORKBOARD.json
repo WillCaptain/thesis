@@ -1,0 +1,1754 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-10-09",
+  "title": "博士论文完成任务板",
+  "scope": "论文、Entitir 验证与独立实验；未知事件 benchmark 最后执行",
+  "source_of_truth": "internal/management/THESIS-COMPLETION-PLAN.md",
+  "verification_plan": "experiments/ENTITIR-VERIFICATION-PLAN.md",
+  "scheduling": {
+    "calendar_deadline": null,
+    "active_work_days_estimate": [
+      63,
+      99
+    ],
+    "estimate_review_after": [
+      "F09",
+      "Q03"
+    ],
+    "note": "活跃工作量估计，不含外部等待；当前没有自动调度。"
+  },
+  "status_contract": {
+    "todo": "尚未完成；依赖已关闭时可开始",
+    "in_progress": "正在执行；必须保留当前记录",
+    "done": "任务交付和验收完成且有证据；不自动提升主张",
+    "deferred_last": "未知事件阶段；前置主实验审计完成前不得启动"
+  },
+  "completion_rule": "done 必须有实际 evidence；发现方法反例可以完成研究任务，但需收窄主张或保留问题开放，不能写成性质通过。",
+  "tasks": [
+    {
+      "id": "BASE01",
+      "stage": "既有证据",
+      "title": "完成首轮实验就绪性审计与账本更新",
+      "status": "done",
+      "depends_on": [],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "旧快照、默认回归、失败与并发变化已归档；不代表最新工作树通过"
+      ],
+      "planned_artifacts": [],
+      "evidence": [
+        "internal/management/EXPERIMENT-READINESS-AUDIT-20260914.md",
+        "internal/management/CLAIMS-EVIDENCE-LEDGER.md",
+        "experiments/audits/20260914-readiness/REGRESSION-REPORT.md"
+      ]
+    },
+    {
+      "id": "BASE02",
+      "stage": "既有证据",
+      "title": "完成 Brick 最小可复现 smoke",
+      "status": "done",
+      "depends_on": [
+        "BASE01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2"
+      ],
+      "research_questions": [
+        "RQ2"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "两次各 24/24 四路一致；七种损坏检测；只适用于冻结映射片段"
+      ],
+      "planned_artifacts": [],
+      "evidence": [
+        "experiments/results/20260914-brick-smoke-03/analysis.md",
+        "experiments/results/20260914-brick-smoke-04/analysis.md",
+        "experiments/audits/20260914-readiness/smoke-verification.json"
+      ]
+    },
+    {
+      "id": "F01",
+      "stage": "S0",
+      "title": "捕获最新源码与并发变化",
+      "status": "done",
+      "depends_on": [
+        "BASE01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C0",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "登记所有实际输入、diff 和变更归属；捕获前后无未解释变化；保护目录哈希一致"
+      ],
+      "planned_artifacts": [
+        "新审计 source observation、snapshot、repositories manifest"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-f01-source-capture/observation.md",
+        "experiments/audits/20261006-f01-source-capture/repositories.json",
+        "experiments/audits/20261006-f01-source-capture/stability-check.json",
+        "experiments/audits/20261006-f01-source-capture/source-diff.json",
+        "experiments/audits/20261006-f01-source-capture/source-snapshot.tar.gz",
+        "experiments/audits/20261006-f01-source-capture/build-inputs.json",
+        "experiments/audits/20261003-f01-source-capture/observation.md"
+      ]
+    },
+    {
+      "id": "F02",
+      "stage": "S0",
+      "title": "重建完整依赖与资源闭包",
+      "status": "done",
+      "depends_on": [
+        "F01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "从登记源码重建全部实际依赖，说明循环 bootstrap；消除不明旧 SNAPSHOT、缺资源与空 classpath"
+      ],
+      "planned_artifacts": [
+        "构建依赖图、独立 cache 构建日志、源码/制品清单"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-f02-dependency-closure/analysis.md",
+        "experiments/audits/20261006-f02-dependency-closure/closure.json",
+        "experiments/audits/20261006-f02-dependency-closure/installed-snapshots.json",
+        "experiments/audits/20261006-f02-dependency-closure/module-dependency-mentions.json"
+      ]
+    },
+    {
+      "id": "F03",
+      "stage": "S0",
+      "title": "新快照重现并归因旧失败",
+      "status": "done",
+      "depends_on": [
+        "F01",
+        "F02"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "可提前整理旧失败；新快照重跑须使用 F02 的可审计构建。每个非通过用例映射根因、影响、责任仓库和最小复现；旧失败已消失须有新运行证明"
+      ],
+      "planned_artifacts": [
+        "failure-triage、root_cause_id 与测试索引"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-f03-failure-triage/analysis.md",
+        "experiments/audits/20261006-f03-failure-triage/baseline.json",
+        "experiments/audits/20261006-f03-failure-triage/failure-triage.json"
+      ]
+    },
+    {
+      "id": "F04",
+      "stage": "S0",
+      "title": "修复阻塞查询的递归推导根因",
+      "status": "done",
+      "depends_on": [
+        "F03"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2"
+      ],
+      "research_questions": [
+        "RQ2"
+      ],
+      "issues": [],
+      "chapters": [
+        "chapters/04-gcp.md",
+        "chapters/06-virtualset-query.md"
+      ],
+      "acceptance": [
+        "修复前最小复现、修复后合法与非法对照及受影响推导/parity 回归通过；不改历史材料"
+      ],
+      "planned_artifacts": [
+        "必要通用修复 diff、最小反例与回归日志"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-f04-recursive-inference-closure/analysis.md",
+        "experiments/audits/20261006-f03-failure-triage/baseline.json",
+        "experiments/audits/20261006-f03-failure-triage/failure-triage.json"
+      ]
+    },
+    {
+      "id": "F05",
+      "stage": "S0",
+      "title": "收敛 hosting 与业务 E2E 级联失败",
+      "status": "done",
+      "depends_on": [
+        "F03"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C0",
+        "C3"
+      ],
+      "research_questions": [
+        "RQ3"
+      ],
+      "issues": [],
+      "chapters": [
+        "chapters/05-ontology-persistence.md",
+        "chapters/07-controlled-decisions.md"
+      ],
+      "acceptance": [
+        "找到首个 schema/enum/state/event 根因；分开夹具与实现问题；恢复链回归无未解释错误"
+      ],
+      "planned_artifacts": [
+        "根因修复记录、E2E 全链 trace"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-f05-hosting-e2e-closure/analysis.md",
+        "experiments/audits/20261006-f03-failure-triage/baseline.json",
+        "experiments/audits/20261006-f03-failure-triage/failure-triage.json"
+      ]
+    },
+    {
+      "id": "F06",
+      "stage": "S0",
+      "title": "处理 SQL/事件/诊断断言并分离外部环境",
+      "status": "done",
+      "depends_on": [
+        "F03"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2"
+      ],
+      "research_questions": [
+        "RQ2"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "独立语义 oracle 支持断言修订；socket、资源、Spider/BIRD 和 live suite 明确分类，未运行不算 pass"
+      ],
+      "planned_artifacts": [
+        "断言契约、外部 profile 配置与清单"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-f06-external-profiles/analysis.md",
+        "experiments/audits/20261006-f06-external-profiles/external-profiles.json"
+      ]
+    },
+    {
+      "id": "F07",
+      "stage": "S0",
+      "title": "验证专用 PostgreSQL 与持久化",
+      "status": "done",
+      "depends_on": [
+        "F01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "research_questions": [
+        "RQ2",
+        "RQ3",
+        "RQ4"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "端口参数化；随机端口和一次性数据库身份验证；只清理本次资源；实际持久化/恢复及适用查询测试通过"
+      ],
+      "planned_artifacts": [
+        "本次集群 runner、环境身份、PG 报告"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-f07-postgres-local/analysis.md",
+        "experiments/audits/20261006-f07-postgres-local/surefire-summary.json",
+        "experiments/audits/20261006-f07-postgres-local/server-identity.txt",
+        "experiments/audits/20261006-f07-postgres-local/created-databases.txt"
+      ]
+    },
+    {
+      "id": "F08",
+      "stage": "S0",
+      "title": "运行集成后的完整回归",
+      "status": "done",
+      "depends_on": [
+        "F02",
+        "F04",
+        "F05",
+        "F06",
+        "F07"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "ontology/aip/world-entitir 与受影响上游实际发现清单齐全；所有失败有处置；实验关键路径没有未关闭错误"
+      ],
+      "planned_artifacts": [
+        "完整 regression manifest、逐用例结果及 gate verdict"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-f08-full-regression/analysis.md",
+        "experiments/audits/20261006-f08-full-regression/regression-manifest.json",
+        "experiments/audits/20261006-f08-full-regression/baseline.json"
+      ]
+    },
+    {
+      "id": "F09",
+      "stage": "S0",
+      "title": "封存可开始 pilot 的 candidate",
+      "status": "done",
+      "depends_on": [
+        "F08"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "固定源码、依赖和运行时；明确未验收外部范围；不能冒充 S4 正式共同冻结"
+      ],
+      "planned_artifacts": [
+        "candidate manifest、重建步骤与已知限制"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-f09-pilot-candidate/analysis.md",
+        "experiments/audits/20261006-f09-pilot-candidate/candidate-manifest.json"
+      ]
+    },
+    {
+      "id": "T01",
+      "stage": "贯穿",
+      "title": "核验在线已发表基础与引用归属",
+      "status": "done",
+      "depends_on": [],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C0",
+        "C2"
+      ],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [
+        "chapters/02-related-work.md",
+        "chapters/04-gcp.md",
+        "chapters/06-virtualset-query.md"
+      ],
+      "acceptance": [
+        "读取用户指定 GCP/VirtualSet 在线现行版本，保存版本/日期及主张来源映射；不修改 papers/"
+      ],
+      "planned_artifacts": [
+        "理论来源表、refs/refs.bib 核验记录"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-t01-published-theory-provenance/analysis.md",
+        "experiments/audits/20261006-t01-published-theory-provenance/arxiv-metadata.json",
+        "experiments/audits/20261006-t01-published-theory-provenance/citation-map.json"
+      ]
+    },
+    {
+      "id": "T02",
+      "stage": "贯穿",
+      "title": "固定 C0–C5 的定义、前提与新贡献边界",
+      "status": "done",
+      "depends_on": [
+        "T01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [
+        "chapters/01-introduction.md",
+        "chapters/03-outline-oem.md"
+      ],
+      "acceptance": [
+        "逐性质列出形式定义、实现片段、反例、证明义务、RQ 和章节；已发表与新增贡献分开"
+      ],
+      "planned_artifacts": [
+        "性质/前提矩阵、更新的主张账本"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-t02-claim-boundary-matrix/analysis.md",
+        "experiments/audits/20261006-t02-claim-boundary-matrix/property-premise-matrix.json",
+        "internal/management/CLAIMS-EVIDENCE-LEDGER.md"
+      ]
+    },
+    {
+      "id": "T03",
+      "stage": "贯穿",
+      "title": "审查证明与 lowering/授权/演化契约",
+      "status": "done",
+      "depends_on": [
+        "T02"
+      ],
+      "owner": "本任务；作者/导师审阅",
+      "human_input_required": false,
+      "claims": [
+        "C0",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [
+        "appendix/A-proofs.md",
+        "chapters/03-outline-oem.md",
+        "chapters/06-virtualset-query.md",
+        "chapters/08-world-evolution.md"
+      ],
+      "acceptance": [
+        "类型保持、映射、查询与治理证明与支持域一致；未证明性质收窄；审阅意见和未决义务可查"
+      ],
+      "planned_artifacts": [
+        "证明审查记录、附录 A 与相关形式定义"
+      ],
+      "evidence": [
+        "experiments/audits/20261007-t03-proof-review/analysis.md",
+        "experiments/audits/20261007-t03-proof-review/implementation.md",
+        "experiments/audits/20261007-t03-proof-review/proof-review.json",
+        "experiments/audits/20261007-t03-proof-review/open-obligations.json",
+        "experiments/audits/20261007-t03-proof-review/formal-definitions.json",
+        "appendix/A-proofs.md"
+      ]
+    },
+    {
+      "id": "T04",
+      "stage": "贯穿",
+      "title": "提前核验 SJTU 模板并试编译",
+      "status": "todo",
+      "depends_on": [],
+      "owner": "本任务；作者提供学院/模板",
+      "human_input_required": true,
+      "claims": [],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "核验学院/学位模板和引用要求；代表性公式/图/表/引用试编译并检查；缺输入时先列出准确缺口"
+      ],
+      "planned_artifacts": [
+        "模板来源记录、试编译 PDF/Word 与问题清单"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "T05",
+      "stage": "贯穿",
+      "title": "同步重写方法章与实现边界",
+      "status": "done",
+      "depends_on": [
+        "T02"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C0",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [
+        "chapters/03-outline-oem.md",
+        "chapters/04-gcp.md",
+        "chapters/05-ontology-persistence.md",
+        "chapters/06-virtualset-query.md",
+        "chapters/07-controlled-decisions.md",
+        "chapters/08-world-evolution.md",
+        "appendix/B-grammar.md",
+        "appendix/C-virtualset-cases.md"
+      ],
+      "acceptance": [
+        "第 3–8 章、文法和案例解释以账本为准；设计目标不写成已验证性质；保存待实验回填位置"
+      ],
+      "planned_artifacts": [
+        "chapters/03—08、appendix/B/C 的阶段稿"
+      ],
+      "evidence": [
+        "experiments/audits/20261007-t05-chapter-sync/analysis.md",
+        "experiments/audits/20261007-t05-chapter-sync/implementation.md",
+        "experiments/audits/20261007-t05-chapter-sync/chapter-sync.json",
+        "chapters/03-outline-oem.md",
+        "chapters/06-virtualset-query.md",
+        "chapters/07-controlled-decisions.md",
+        "chapters/08-world-evolution.md",
+        "appendix/B-grammar.md",
+        "appendix/C-virtualset-cases.md"
+      ]
+    },
+    {
+      "id": "D01",
+      "stage": "S1",
+      "title": "冻结数据来源、许可与再分发方式",
+      "status": "done",
+      "depends_on": [],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2",
+        "C4"
+      ],
+      "research_questions": [
+        "RQ2",
+        "RQ4"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "逐一核验 schema、实例、历史 release 和辅助基准来源/许可；公开复现方式明确，禁止事后换楼"
+      ],
+      "planned_artifacts": [
+        "source/license inventory 与获取清单"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-d01-source-license-inventory/analysis.md",
+        "experiments/audits/20261006-d01-source-license-inventory/inventory.json",
+        "experiments/audits/20261006-d01-source-license-inventory/checksum-verify.json"
+      ]
+    },
+    {
+      "id": "D02",
+      "stage": "S1",
+      "title": "逐项审计三栋 Brick 映射损失",
+      "status": "done",
+      "depends_on": [
+        "D01",
+        "F01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2",
+        "C4"
+      ],
+      "research_questions": [
+        "RQ2",
+        "RQ4"
+      ],
+      "issues": [],
+      "chapters": [
+        "chapters/05-ontology-persistence.md"
+      ],
+      "acceptance": [
+        "解释 53/3 片段外关系及截取损失；定义 supported/unsupported，区分原始/推理/映射/overlay"
+      ],
+      "planned_artifacts": [
+        "mapping loss report、映射版本与完整输入分层"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-d02-brick-mapping-loss/analysis.md",
+        "experiments/audits/20261006-d02-brick-mapping-loss/mapping-loss.json"
+      ]
+    },
+    {
+      "id": "D03",
+      "stage": "S1",
+      "title": "接入 LUBM 与 WatDiv 的冻结输入",
+      "status": "done",
+      "depends_on": [
+        "D01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2"
+      ],
+      "research_questions": [
+        "RQ2",
+        "RQ5"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "固定 generator/version/seed、参考查询及支持映射；验证可重复生成与输入校验，限制公开"
+      ],
+      "planned_artifacts": [
+        "辅助基准 manifest、生成脚本与支持域"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-d03-lubm-watdiv-freeze/analysis.md",
+        "experiments/datasets/lubm-uba-1.7/sources.lock.json",
+        "experiments/datasets/lubm-uba-1.7/lubm1-0.checksums.json",
+        "experiments/datasets/watdiv-0.6/sources.lock.json",
+        "experiments/datasets/watdiv-0.6/basic-templates.checksums.json"
+      ]
+    },
+    {
+      "id": "D04",
+      "stage": "S1",
+      "title": "冻结查询标签、oracle 与 pilot/formal 分离",
+      "status": "done",
+      "depends_on": [
+        "D02",
+        "D03",
+        "T02",
+        "F04"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2"
+      ],
+      "research_questions": [
+        "RQ2"
+      ],
+      "issues": [],
+      "chapters": [
+        "chapters/06-virtualset-query.md",
+        "chapters/09-experiments.md"
+      ],
+      "acceptance": [
+        "合法/非法目标数量和组合覆盖可查；独立 SQL/解释器，非法预期不来自被测推导；冻结精确 formal 列表前完成 pilot 规则"
+      ],
+      "planned_artifacts": [
+        "查询协议、双 oracle、独立预期与样本清单"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-d04-query-protocol/analysis.md",
+        "experiments/audits/20261006-d04-query-protocol/query-protocol.md",
+        "experiments/audits/20261006-d04-query-protocol/sample-inventory.json",
+        "experiments/audits/20261006-d04-query-protocol/oracle-rules.md"
+      ]
+    },
+    {
+      "id": "Q01",
+      "stage": "S1",
+      "title": "定义统一物化预算契约",
+      "status": "done",
+      "depends_on": [
+        "F03",
+        "T02"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2"
+      ],
+      "research_questions": [
+        "RQ2"
+      ],
+      "issues": [
+        "ISSUE-002"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "规定单位、作用域、组合规则、超限状态及部分结果策略；覆盖输入/保留/输出和并发变化"
+      ],
+      "planned_artifacts": [
+        "budget spec 与覆盖矩阵"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-q01-materialization-budget/analysis.md",
+        "experiments/audits/20261006-q01-materialization-budget/budget-spec.md",
+        "experiments/audits/20261006-q01-materialization-budget/coverage-matrix.json"
+      ]
+    },
+    {
+      "id": "Q02",
+      "stage": "S1",
+      "title": "实现并验证必要预算约束",
+      "status": "done",
+      "depends_on": [
+        "Q01",
+        "F04"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2"
+      ],
+      "research_questions": [
+        "RQ2"
+      ],
+      "issues": [
+        "ISSUE-002"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "所有物化入口 B−1/B/B+1、显式大 limit、嵌套/小输出大输入测试；无静默截断；记录支持边界"
+      ],
+      "planned_artifacts": [
+        "通用实现 diff、边界回归与轨迹"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-q02-materialization-budget/analysis.md",
+        "experiments/audits/20261006-q02-materialization-budget/implementation.md",
+        "experiments/audits/20261006-q02-materialization-budget/coverage-matrix.json",
+        "experiments/audits/20261006-q02-materialization-budget/remaining-boundaries.md",
+        "experiments/audits/20261006-q02-materialization-budget/junit-summary.json"
+      ]
+    },
+    {
+      "id": "Q03",
+      "stage": "S1",
+      "title": "执行 RQ2 pilot 并解释偏差",
+      "status": "done",
+      "depends_on": [
+        "F09",
+        "D04",
+        "Q02"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2"
+      ],
+      "research_questions": [
+        "RQ2"
+      ],
+      "issues": [
+        "ISSUE-002"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "四路 oracle 与实际执行路径可追溯；所有偏差归因，预算反例有效；不能将 pilot 写为 formal"
+      ],
+      "planned_artifacts": [
+        "RQ2 pilot run、差异报告与正式协议候选"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-q03-rq2-pilot/analysis.md",
+        "experiments/audits/20261006-q03-rq2-pilot/deviations.md",
+        "experiments/audits/20261006-q03-rq2-pilot/path-trace.json",
+        "experiments/results/20261006-rq2-pilot-q03/analysis.md",
+        "experiments/results/20261006-rq2-pilot-q03/samples.jsonl"
+      ]
+    },
+    {
+      "id": "A01",
+      "stage": "S2",
+      "title": "定义授权政策与完整入口义务",
+      "status": "done",
+      "depends_on": [
+        "T02",
+        "Q03"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C3"
+      ],
+      "research_questions": [
+        "RQ3"
+      ],
+      "issues": [
+        "ISSUE-001"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "field/edge/operator/sink/scope 与 effect 契约明确；列出 query/direct eval/action/decision/resume/Host 入口"
+      ],
+      "planned_artifacts": [
+        "policy spec、entry/obligation matrix"
+      ],
+      "evidence": [
+        "experiments/audits/20261007-a01-auth-policy/analysis.md",
+        "experiments/audits/20261007-a01-auth-policy/policy-spec.md",
+        "experiments/audits/20261007-a01-auth-policy/entry-obligation-matrix.json",
+        "experiments/audits/20261007-a01-auth-policy/a02-handoff.md"
+      ]
+    },
+    {
+      "id": "A02",
+      "stage": "S2",
+      "title": "验证并补全统一授权 monitor",
+      "status": "done",
+      "depends_on": [
+        "A01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C3"
+      ],
+      "research_questions": [
+        "RQ3"
+      ],
+      "issues": [
+        "ISSUE-001"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "SQL/Stream 消费同一授权计划；I/O/mutation 前判定；默认 hook、旁路及合法对照均有测试"
+      ],
+      "planned_artifacts": [
+        "必要实现 diff、入口矩阵回归"
+      ],
+      "evidence": [
+        "experiments/audits/20261007-a02-auth-monitor/analysis.md",
+        "experiments/audits/20261007-a02-auth-monitor/implementation.md",
+        "experiments/audits/20261007-a02-auth-monitor/entry-obligation-matrix.json",
+        "experiments/audits/20261007-a02-auth-monitor/junit-summary.json"
+      ]
+    },
+    {
+      "id": "A03",
+      "stage": "S2",
+      "title": "验证当前定义审批与恢复再授权",
+      "status": "done",
+      "depends_on": [
+        "F09",
+        "A01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C3"
+      ],
+      "research_questions": [
+        "RQ3"
+      ],
+      "issues": [
+        "ISSUE-003"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "普通/重启恢复分开；撤权、scope/release、有效期、重复、并发与审计失败测试；批准零执行副作用"
+      ],
+      "planned_artifacts": [
+        "恢复攻击矩阵、最新恢复回归与必要修复"
+      ],
+      "evidence": [
+        "experiments/audits/20261007-a03-resume-reauth/analysis.md",
+        "experiments/audits/20261007-a03-resume-reauth/implementation.md",
+        "experiments/audits/20261007-a03-resume-reauth/recovery-attack-matrix.json",
+        "experiments/audits/20261007-a03-resume-reauth/entry-obligation-matrix.json",
+        "experiments/audits/20261007-a03-resume-reauth/junit-summary.json"
+      ]
+    },
+    {
+      "id": "A04",
+      "stage": "S2",
+      "title": "验收跨 Host 可信身份与防重放",
+      "status": "done",
+      "depends_on": [
+        "A03"
+      ],
+      "owner": "本任务；与相关仓库现有工作协调",
+      "human_input_required": false,
+      "claims": [
+        "C3"
+      ],
+      "research_questions": [
+        "RQ3"
+      ],
+      "issues": [
+        "ISSUE-003"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "跟踪 shared/Ones/Entitir 实际共同契约；验证请求/目标/时间/principal 绑定与持久化 replay；名称测试不算通过"
+      ],
+      "planned_artifacts": [
+        "跨库接口版本表、本地集成/攻击报告"
+      ],
+      "evidence": [
+        "experiments/audits/20261007-a04-cross-host-identity/analysis.md",
+        "experiments/audits/20261007-a04-cross-host-identity/implementation.md",
+        "experiments/audits/20261007-a04-cross-host-identity/interface-version-table.json",
+        "experiments/audits/20261007-a04-cross-host-identity/local-attack-report.json",
+        "experiments/audits/20261007-a04-cross-host-identity/junit-summary.json"
+      ]
+    },
+    {
+      "id": "A05",
+      "stage": "S2",
+      "title": "构建 RLS/SQL AST/组合公平基线",
+      "status": "in_progress",
+      "depends_on": [
+        "A01"
+      ],
+      "owner": "本任务；独立标签复核",
+      "human_input_required": true,
+      "claims": [
+        "C3"
+      ],
+      "research_questions": [
+        "RQ3"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "相同政策意图与数据；支持不对称、额外配置、误拒绝及 oracle 公开"
+      ],
+      "planned_artifacts": [
+        "三基线配置、等价任务与独立标签"
+      ],
+      "evidence": [
+        "experiments/audits/20261009-a05-fair-baselines/analysis.md",
+        "experiments/audits/20261009-a05-fair-baselines/implementation.md",
+        "experiments/audits/20261009-a05-fair-baselines/asymmetry.md",
+        "experiments/audits/20261009-a05-fair-baselines/shared-policy-intent.json",
+        "experiments/audits/20261009-a05-fair-baselines/task-catalog.json",
+        "experiments/audits/20261009-a05-fair-baselines/oracle-sheet.csv",
+        "experiments/audits/20261009-a05-fair-baselines/baseline-rls/postgres-policies.sql",
+        "experiments/audits/20261009-a05-fair-baselines/baseline-sql-ast/checker.py",
+        "experiments/audits/20261009-a05-fair-baselines/baseline-combined/run_combined.py",
+        "experiments/scripts/validate_a05_pack.py"
+      ]
+    },
+    {
+      "id": "A06",
+      "stage": "S2",
+      "title": "执行授权与预定义行动 pilot",
+      "status": "in_progress",
+      "depends_on": [
+        "A02",
+        "A03",
+        "A04",
+        "A05"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C3"
+      ],
+      "research_questions": [
+        "RQ3"
+      ],
+      "issues": [
+        "ISSUE-001",
+        "ISSUE-003"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "查询/行动场景与恢复攻击分开计数；覆盖拒绝、撤权、失败原子性；明确多 action/外部副作用保证边界"
+      ],
+      "planned_artifacts": [
+        "基础 RQ3 pilot、完整 trace 与偏差报告"
+      ],
+      "evidence": [
+        "experiments/audits/20261009-a06-pilot-prep/analysis.md",
+        "experiments/audits/20261009-a06-pilot-prep/implementation.md",
+        "experiments/audits/20261009-a06-pilot-prep/scenario-catalog.json",
+        "experiments/audits/20261009-a06-pilot-prep/junit-suite.json",
+        "experiments/audits/20261009-a06-pilot-prep/counting-rules.md",
+        "experiments/audits/20261009-a06-pilot-prep/baseline-comparison-deferred.md",
+        "experiments/audits/20261009-a06-pilot-prep/junit-summary.json",
+        "experiments/audits/20261009-a06-pilot-prep/Rq3AuthActionPilotHarnessTest.txt",
+        "experiments/audits/20261009-a06-pilot-prep/AuthMonitorContractTest.txt"
+      ]
+    },
+    {
+      "id": "R01",
+      "stage": "S3",
+      "title": "定义 release 与环境/存储边界",
+      "status": "done",
+      "depends_on": [
+        "F09",
+        "T02"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C4"
+      ],
+      "research_questions": [
+        "RQ4"
+      ],
+      "issues": [
+        "ISSUE-005"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "schema/data/policy/action/decision/runtime 所有权和版本明确；核验真实 repository 隔离"
+      ],
+      "planned_artifacts": [
+        "release contract、依赖与存储所有权表"
+      ],
+      "evidence": [
+        "experiments/audits/20261006-r01-release-ownership/analysis.md",
+        "experiments/audits/20261006-r01-release-ownership/release-contract.md",
+        "experiments/audits/20261006-r01-release-ownership/ownership-table.json"
+      ]
+    },
+    {
+      "id": "R02",
+      "stage": "S3",
+      "title": "生成真实 diff 和独立兼容标签",
+      "status": "in_progress",
+      "depends_on": [
+        "D02",
+        "R01"
+      ],
+      "owner": "本任务；独立标签复核",
+      "human_input_required": true,
+      "claims": [
+        "C4"
+      ],
+      "research_questions": [
+        "RQ4"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "真实与合成分别编号；不重复 diff 凑数；独立预期/分歧裁决；formal 前冻结精确分母"
+      ],
+      "planned_artifacts": [
+        "Brick 历史变化集、controlled mutations、标签包"
+      ],
+      "evidence": [
+        "experiments/audits/20261007-r02-compat-labels/analysis.md",
+        "experiments/audits/20261007-r02-compat-labels/implementation.md",
+        "experiments/audits/20261007-r02-compat-labels/denominator-proposal.json",
+        "experiments/audits/20261007-r02-compat-labels/labeling-protocol.md",
+        "experiments/audits/20261007-r02-compat-labels/label-sheet.csv",
+        "experiments/audits/20261007-r02-compat-labels/real-changes.jsonl",
+        "experiments/audits/20261007-r02-compat-labels/synthetic-mutations.jsonl",
+        "experiments/scripts/validate_r02_labels.py",
+        "experiments/scripts/freeze_r02_denominator.py",
+        "experiments/scripts/score_r04_system_vs_independent.py"
+      ]
+    },
+    {
+      "id": "R03",
+      "stage": "S3",
+      "title": "构建九阶段失败与并发注入",
+      "status": "done",
+      "depends_on": [
+        "R01",
+        "A03"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C4"
+      ],
+      "research_questions": [
+        "RQ4"
+      ],
+      "issues": [
+        "ISSUE-005"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "逐阶段注入，覆盖长请求/promotion/撤权缓存；schema/data/decision/event 分别观察恢复"
+      ],
+      "planned_artifacts": [
+        "故障 runner、独立状态 oracle 与最小修复"
+      ],
+      "evidence": [
+        "experiments/audits/20261007-r03-failure-injection/analysis.md",
+        "experiments/audits/20261007-r03-failure-injection/implementation.md",
+        "experiments/audits/20261007-r03-failure-injection/failure-phase-matrix.json",
+        "experiments/audits/20261007-r03-failure-injection/state-oracle.json",
+        "experiments/audits/20261007-r03-failure-injection/junit-summary.json"
+      ]
+    },
+    {
+      "id": "R04",
+      "stage": "S3",
+      "title": "执行发布与兼容性 pilot",
+      "status": "in_progress",
+      "depends_on": [
+        "R02",
+        "R03"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C4"
+      ],
+      "research_questions": [
+        "RQ4"
+      ],
+      "issues": [
+        "ISSUE-005"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "失败不激活/单请求单版本/隔离/恢复各自出判定；有效反例保留并收窄主张"
+      ],
+      "planned_artifacts": [
+        "RQ4 pilot、失败与恢复报告"
+      ],
+      "evidence": [
+        "experiments/audits/20261009-r04-pilot-prep/analysis.md",
+        "experiments/audits/20261009-r04-pilot-prep/implementation.md",
+        "experiments/audits/20261009-r04-pilot-prep/protocol-draft.md",
+        "experiments/audits/20261009-r04-pilot-prep/system-outcome-sheet.csv",
+        "experiments/audits/20261009-r04-pilot-prep/executable-syn-subset.json",
+        "experiments/audits/20261009-r04-pilot-prep/engine-verdict-schema.json",
+        "experiments/audits/20261009-r04-pilot-prep/failure-matrix-link.json",
+        "experiments/audits/20261009-r04-pilot-prep/junit-summary.json",
+        "experiments/audits/20261009-r04-pilot-prep/org.twelve.entitir.application.world.Rq4DefinitionDiffVerdictHarnessTest.txt"
+      ]
+    },
+    {
+      "id": "G01",
+      "stage": "S4",
+      "title": "冻结统一实现及全部确定性正式协议",
+      "status": "todo",
+      "depends_on": [
+        "Q03",
+        "A06",
+        "R04",
+        "T03"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "共同实现可重建；输入/策略/oracle/精确样本/统计/timeout/retry 均冻结；无 mutable runtime"
+      ],
+      "planned_artifacts": [
+        "shared implementation manifest、RQ2/RQ3/RQ4 formal protocols"
+      ],
+      "evidence": [
+        "experiments/audits/20261009-g01-protocol-draft/analysis.md",
+        "experiments/audits/20261009-g01-protocol-draft/implementation.md",
+        "experiments/audits/20261009-g01-protocol-draft/shared-implementation-manifest.draft.json",
+        "experiments/audits/20261009-g01-protocol-draft/rq2-formal-protocol.draft.md",
+        "experiments/audits/20261009-g01-protocol-draft/rq3-formal-protocol.draft.md",
+        "experiments/audits/20261009-g01-protocol-draft/rq4-formal-protocol.draft.md"
+      ]
+    },
+    {
+      "id": "G02",
+      "stage": "S4",
+      "title": "运行 RQ2 formal",
+      "status": "todo",
+      "depends_on": [
+        "G01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2"
+      ],
+      "research_questions": [
+        "RQ2"
+      ],
+      "issues": [
+        "ISSUE-002"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "按冻结列表执行；不删失败/拒绝/unsupported；源/路径/预算与四路结果完整"
+      ],
+      "planned_artifacts": [
+        "RQ2 formal run"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "G03",
+      "stage": "S4",
+      "title": "运行基础 RQ3 formal",
+      "status": "todo",
+      "depends_on": [
+        "G02"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C3"
+      ],
+      "research_questions": [
+        "RQ3"
+      ],
+      "issues": [
+        "ISSUE-001",
+        "ISSUE-003"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "按冻结策略和攻击集运行全部入口/基线；重放/撤权/误拒绝与副作用证据完整"
+      ],
+      "planned_artifacts": [
+        "基础 RQ3 formal run"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "G04",
+      "stage": "S4",
+      "title": "运行 RQ4 formal",
+      "status": "todo",
+      "depends_on": [
+        "G03"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C4"
+      ],
+      "research_questions": [
+        "RQ4"
+      ],
+      "issues": [
+        "ISSUE-005"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "真实/合成变化及故障矩阵完整；并发/隔离/恢复分项结果，负面结果保留"
+      ],
+      "planned_artifacts": [
+        "RQ4 formal run"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "G05",
+      "stage": "S4",
+      "title": "审计三个确定性 formal 及账本",
+      "status": "todo",
+      "depends_on": [
+        "G02",
+        "G03",
+        "G04"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "验证完整性、独立标签、分母和因果解释；新 bug 的 run 标记及重冻结清楚；仅接受结果回填"
+      ],
+      "planned_artifacts": [
+        "formal acceptance report、账本/问题更新"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "H01",
+      "stage": "S5",
+      "title": "准备功能等价表示与漂移任务",
+      "status": "done",
+      "depends_on": [
+        "D02",
+        "T02",
+        "A01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C1"
+      ],
+      "research_questions": [
+        "RQ1"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "三条件行为等价，10 类×2 兼容类型任务；隐藏验收、允许编辑面和计时定义冻结"
+      ],
+      "planned_artifacts": [
+        "多表示/schema-first/Outline 基线与漂移任务包"
+      ],
+      "evidence": [
+        "experiments/audits/20261007-h01-representation-drift/analysis.md",
+        "experiments/audits/20261007-h01-representation-drift/implementation.md",
+        "experiments/audits/20261007-h01-representation-drift/baselines.json",
+        "experiments/audits/20261007-h01-representation-drift/task-catalog.json",
+        "experiments/audits/20261007-h01-representation-drift/protocol-freeze.json",
+        "experiments/audits/20261007-h01-representation-drift/junit-summary.json"
+      ]
+    },
+    {
+      "id": "H02",
+      "stage": "S5",
+      "title": "独立复核任务并落实参与者设计",
+      "status": "todo",
+      "depends_on": [
+        "H01"
+      ],
+      "owner": "作者协调；独立研究者复核",
+      "human_input_required": true,
+      "claims": [
+        "C1"
+      ],
+      "research_questions": [
+        "RQ1"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "独立标签/评分与参与者安排可追溯；缺人员时说明作者研究限制，不能伪造人工记录"
+      ],
+      "planned_artifacts": [
+        "匿名 reviewer/rater 记录、条件顺序与研究协议"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "H03",
+      "stage": "S5",
+      "title": "执行 RQ1 漂移正式任务",
+      "status": "todo",
+      "depends_on": [
+        "G05",
+        "H02"
+      ],
+      "owner": "研究参与者；本任务采集/分析",
+      "human_input_required": true,
+      "claims": [
+        "C1"
+      ],
+      "research_questions": [
+        "RQ1"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "按冻结顺序完成任务，保存 patch/时间/残留漂移；三条件执行不算 60 个独立逻辑任务"
+      ],
+      "planned_artifacts": [
+        "RQ1 task runs 与评分"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "H04",
+      "stage": "S5",
+      "title": "审计漂移结论及有效性",
+      "status": "todo",
+      "depends_on": [
+        "H03"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C1"
+      ],
+      "research_questions": [
+        "RQ1"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "配对任务/参与者为统计单位；残留差异和外推范围公开；标签与结果可复核"
+      ],
+      "planned_artifacts": [
+        "RQ1 acceptance、表图及第 9 章回填"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "P01",
+      "stage": "S6",
+      "title": "冻结性能/规模测量协议",
+      "status": "todo",
+      "depends_on": [
+        "G01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C0",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "research_questions": [
+        "RQ5"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "预热/forks/测量次数、冷/热、规模、并发、timeout、CI 单位和稳定环境明确"
+      ],
+      "planned_artifacts": [
+        "RQ5 performance protocol 与测量 runner"
+      ],
+      "evidence": [
+        "experiments/audits/20261009-p01-perf-protocol-draft/analysis.md",
+        "experiments/audits/20261009-p01-perf-protocol-draft/implementation.md",
+        "experiments/audits/20261009-p01-perf-protocol-draft/rq5-performance-protocol.draft.json"
+      ]
+    },
+    {
+      "id": "P02",
+      "stage": "S6",
+      "title": "执行 RQ5 性能与规模正式测量",
+      "status": "todo",
+      "depends_on": [
+        "G05",
+        "P01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [],
+      "research_questions": [
+        "RQ5"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "至少三个未饱和点及饱和记录；执行路径/资源/分布完整，模型延迟单列"
+      ],
+      "planned_artifacts": [
+        "RQ5 raw measurement runs"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "P03",
+      "stage": "S6",
+      "title": "验证 Brick/LUBM 预定义决策案例",
+      "status": "todo",
+      "depends_on": [
+        "G05",
+        "A04"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C0",
+        "C3"
+      ],
+      "research_questions": [
+        "RQ5"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "读取/模拟/审批/执行/回流均有 trace；外部执行身份可查，模拟不冒充真实设备；不运行未知事件"
+      ],
+      "planned_artifacts": [
+        "两个端到端案例及编辑 Agent 可用性边界"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "P04",
+      "stage": "S6",
+      "title": "审计成本和预定义案例",
+      "status": "todo",
+      "depends_on": [
+        "P02",
+        "P03"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [],
+      "research_questions": [
+        "RQ5"
+      ],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "复核统计单位、资源因果与目标判断；与冻结实现一致；限制/负面结果公开"
+      ],
+      "planned_artifacts": [
+        "RQ5 acceptance、表图和案例文本"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "U01",
+      "stage": "S7 最后",
+      "title": "冻结未知事件标签与消融协议",
+      "status": "deferred_last",
+      "depends_on": [
+        "G05",
+        "H04",
+        "P04"
+      ],
+      "owner": "本任务；独立标签复核",
+      "human_input_required": true,
+      "claims": [
+        "C5"
+      ],
+      "research_questions": [
+        "RQ3"
+      ],
+      "issues": [
+        "ISSUE-004"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "先验证前面主实验全部已审计；冻结类别、action envelope、目标 oracle、模型/提示与具体样本数；危险消融限一次性模拟环境"
+      ],
+      "planned_artifacts": [
+        "未知事件 protocol、独立标签与环境 manifest"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "U02",
+      "stage": "S7 最后",
+      "title": "贯通未知事件完整 pilot",
+      "status": "deferred_last",
+      "depends_on": [
+        "U01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C5"
+      ],
+      "research_questions": [
+        "RQ3"
+      ],
+      "issues": [
+        "ISSUE-004"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "同一 sample_id 贯穿检索/候选/模拟/审批/执行/目标/经验/固化；执行成功不等于学习成功"
+      ],
+      "planned_artifacts": [
+        "未知事件 pilot trace 与差异报告"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "U03",
+      "stage": "S7 最后",
+      "title": "执行未知事件 formal、消融与污染测试",
+      "status": "deferred_last",
+      "depends_on": [
+        "U02"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C5"
+      ],
+      "research_questions": [
+        "RQ3"
+      ],
+      "issues": [
+        "ISSUE-004"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "冻结后执行 A0–A4，含拒绝/失败/旧 release/错误效果；引擎修复先重跑受影响前序实验再回此最后阶段"
+      ],
+      "planned_artifacts": [
+        "未知事件 formal、目标/污染/复用与成本结果"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "U04",
+      "stage": "S7 最后",
+      "title": "审计 C5 证据和固化边界",
+      "status": "deferred_last",
+      "depends_on": [
+        "U03"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C5"
+      ],
+      "research_questions": [
+        "RQ3"
+      ],
+      "issues": [
+        "ISSUE-004"
+      ],
+      "chapters": [],
+      "acceptance": [
+        "独立目标与标签复核；matched/explored/approved/executed/goal_verified/learned/promoted 分开；关闭或收窄 C5"
+      ],
+      "planned_artifacts": [
+        "C5 acceptance、账本/第 7–9 章更新"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "W01",
+      "stage": "S8",
+      "title": "从已审计结果持续生成表图",
+      "status": "todo",
+      "depends_on": [
+        "G05"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [
+        "chapters/09-experiments.md",
+        "appendix/D-reproducibility.md"
+      ],
+      "acceptance": [
+        "表图只消费接受 run；数字可由 samples 重建；阶段写作不等待全部实验结束"
+      ],
+      "planned_artifacts": [
+        "第 9 章初版实证文本、自动表图及附录 D"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "W02",
+      "stage": "S8",
+      "title": "统合全部章节、摘要与结论",
+      "status": "todo",
+      "depends_on": [
+        "U04",
+        "H04",
+        "P04",
+        "T03",
+        "T05",
+        "W01"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [
+        "chapters/01-introduction.md",
+        "chapters/09-experiments.md",
+        "chapters/10-conclusion.md",
+        "abstract-zh.md",
+        "abstract-en.md"
+      ],
+      "acceptance": [
+        "第 1/9/10 章及双语摘要逐项对应最终证据；方法/证明/实现限制一致；引用/图表/编号完整"
+      ],
+      "planned_artifacts": [
+        "十章定稿、摘要、附录及最终主张账本"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "W03",
+      "stage": "S8",
+      "title": "补齐作者成果、贡献、声明及致谢材料",
+      "status": "todo",
+      "depends_on": [],
+      "owner": "作者提供；本任务整理",
+      "human_input_required": true,
+      "claims": [],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [
+        "publications.md",
+        "acknowledgement.md"
+      ],
+      "acceptance": [
+        "真实成果与个人贡献可核验；作者确认姓名、学校/学院材料及声明；不虚构内容"
+      ],
+      "planned_artifacts": [
+        "publications.md、acknowledgement.md、封面/声明输入"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "W04",
+      "stage": "S8",
+      "title": "完整排版、编译与逐页检查",
+      "status": "todo",
+      "depends_on": [
+        "W02",
+        "W03",
+        "T04"
+      ],
+      "owner": "本任务",
+      "human_input_required": false,
+      "claims": [],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "学校认可模板产生完整 PDF/Word；公式、图表、中文字体、分页、目录/引用全部视觉核验"
+      ],
+      "planned_artifacts": [
+        "导师可审阅 PDF/Word、版式检查记录"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "W05",
+      "stage": "S8",
+      "title": "独立复现与导师审阅后收口",
+      "status": "todo",
+      "depends_on": [
+        "W04"
+      ],
+      "owner": "本任务；作者/导师/独立复核者",
+      "human_input_required": true,
+      "claims": [],
+      "research_questions": [],
+      "issues": [],
+      "chapters": [],
+      "acceptance": [
+        "复现包和逐主张证据经复核；导师反馈闭合；提交材料/保护哈希通过；无未解释 TODO 或预期数值"
+      ],
+      "planned_artifacts": [
+        "最终归档、repro review、导师意见处理表与交付清单"
+      ],
+      "evidence": []
+    }
+  ]
+}

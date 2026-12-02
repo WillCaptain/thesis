@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b2d44e562e018cdfbc0468f3da86cc8ccfae422a0581a40b9e9c2eb300e94e5b",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7717,
+  "input_tokens" : 1477,
+  "output_tokens" : 507,
+  "timestamp_utc" : "2026-11-24T08:26:52.859033Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:06427\",\"p:06420\"],\"answer\":\"Raju Chacha and Blackmail (2005 film)\"}"
+}

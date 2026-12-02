@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "8b6829d1e0bd3b5b6657a882568f62b5e3ef95ea5154610bc6994b9dfc2f5de9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8528,
+  "input_tokens" : 3858,
+  "output_tokens" : 370,
+  "timestamp_utc" : "2026-11-24T08:47:51.485167Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:02972\"],\"answer\":\"NES\"}"
+}

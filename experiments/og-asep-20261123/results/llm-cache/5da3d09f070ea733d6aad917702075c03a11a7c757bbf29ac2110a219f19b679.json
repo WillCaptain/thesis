@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5da3d09f070ea733d6aad917702075c03a11a7c757bbf29ac2110a219f19b679",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3348,
+  "input_tokens" : 359,
+  "output_tokens" : 330,
+  "timestamp_utc" : "2026-11-24T11:30:10.544832Z",
+  "text" : "materialConsumptions.filter(mc -> mc.material_lot().material_spec().criticality_level == CriticalityLevel.CRITICAL).count()"
+}

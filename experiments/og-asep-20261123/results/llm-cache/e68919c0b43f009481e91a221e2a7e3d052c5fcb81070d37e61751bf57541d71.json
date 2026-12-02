@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e68919c0b43f009481e91a221e2a7e3d052c5fcb81070d37e61751bf57541d71",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4304,
+  "input_tokens" : 96,
+  "output_tokens" : 124,
+  "timestamp_utc" : "2026-11-24T11:16:52.438365Z",
+  "text" : "SELECT AVG(pu.mileage_km) FROM packusageprofile pu WHERE EXISTS (SELECT 1 FROM packrecallcase rc WHERE rc.pack_id = pu.pack_id) AND EXISTS (SELECT 1 FROM packchargeevent ce WHERE ce.pack_id = pu.pack_id)"
+}

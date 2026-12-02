@@ -1,0 +1,10 @@
+{
+  "captured_at_utc": "2026-10-07T00:12:31Z",
+  "dimensions": {
+    "pointer": "productionVersion==1 and productionWorld identity unchanged; wentLive unchanged",
+    "schema": "schemas keySet unchanged; Location absent",
+    "data": "equipments.count() and inserted row retained on production repo",
+    "decision": "decisionTemplates().all().size() unchanged",
+    "event": "wentLive unchanged; EVENT fails before wireCount increments"
+  }
+}

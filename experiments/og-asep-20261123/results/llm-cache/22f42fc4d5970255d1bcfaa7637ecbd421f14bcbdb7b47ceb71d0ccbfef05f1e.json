@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "22f42fc4d5970255d1bcfaa7637ecbd421f14bcbdb7b47ceb71d0ccbfef05f1e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 16199,
+  "input_tokens" : 917,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:36:32.904722Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"The Chisholms\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:03674\\\" && (c.content.contains(\\\"NBC\\\") || c.content.contains(\\\"CBS\\\") || c.content.contains(\\\"network\\\"))).take(10).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.do"
+}

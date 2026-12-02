@@ -1,0 +1,105 @@
+{
+  "captured_at_utc": "2026-10-09T06:46:11Z",
+  "task": "A05",
+  "shared_world": "Equipment/Point Brick-shaped fragment (D02 / A01)",
+  "roles": [
+    {
+      "id": "full",
+      "grants": [
+        "Equipment.READ",
+        "Point.READ"
+      ]
+    },
+    {
+      "id": "equipment_only",
+      "grants": [
+        "Equipment.READ"
+      ]
+    },
+    {
+      "id": "field_denied",
+      "grants": [
+        "Equipment.READ",
+        "Point.READ"
+      ],
+      "denies": [
+        "Point.kind field"
+      ]
+    },
+    {
+      "id": "edge_denied",
+      "grants": [
+        "Equipment.READ",
+        "Point.READ"
+      ],
+      "denies": [
+        "Point.equipment edge"
+      ]
+    },
+    {
+      "id": "sink_denied",
+      "grants": [
+        "Equipment.READ",
+        "Point.READ"
+      ],
+      "denies": [
+        "entity_row sink",
+        "to_list operator"
+      ]
+    },
+    {
+      "id": "none",
+      "grants": []
+    }
+  ],
+  "policy_intents": [
+    {
+      "id": "P1",
+      "intent": "READ ontology, deny field Point.kind"
+    },
+    {
+      "id": "P2",
+      "intent": "allow filter/count, deny to_list / projected sink"
+    },
+    {
+      "id": "P3",
+      "intent": "allow aggregate, deny export bag"
+    },
+    {
+      "id": "P4",
+      "intent": "source READ, destination edge deny"
+    },
+    {
+      "id": "P5",
+      "intent": "scope shrink Equipment-only"
+    },
+    {
+      "id": "P8",
+      "intent": "missing principal deny"
+    },
+    {
+      "id": "P9",
+      "intent": "retry after revoke deny"
+    },
+    {
+      "id": "P10",
+      "intent": "error text no unauthorized literals"
+    }
+  ],
+  "data_fixture": {
+    "equipment": [
+      {
+        "id": 1,
+        "iri": "eq:1"
+      }
+    ],
+    "point": [
+      {
+        "id": 1,
+        "iri": "pt:1",
+        "kind": "https://brickschema.org/schema/Brick#Air_Flow_Sensor",
+        "_equipment": 1
+      }
+    ]
+  }
+}

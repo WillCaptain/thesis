@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b5df67b2867cf7b12139684ba8c86d4c254997b09def181f94519f13914f5500",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 4720,
+  "input_tokens" : 15438,
+  "output_tokens" : 273,
+  "timestamp_utc" : "2026-11-24T10:55:43.394570Z",
+  "text" : "Checking the schema path: StackingProcessRecord has edges cell, cathode_notched, anode_notched, equipment, dry_room_env. cathode_notched -> SlittingNotchingRecord, whose edge is calendered_roll -> CalenderingRecord. CalenderingRecord has coating_roll -> CoatingRecord. CoatingRecord has slurry_batch -> SlurryMixingRecord, and equipment. It has no work_order edge, so the legacy `.work_order()` must go through slurry_batch(). SlurryMixingRecord has work_order -> WorkOrder, which has work_order_no.\n\nstackingProcessRecords.map(s -> s.cathode_notched().calendered_roll().coating_roll().slurry_batch().work_order().work_order_no).distinct().to_list()"
+}

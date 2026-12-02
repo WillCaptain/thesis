@@ -1,0 +1,105 @@
+[
+  {
+    "model": "bldg1",
+    "input_triples": 532,
+    "input_predicates": {
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 135,
+      "http://www.w3.org/2000/01/rdf-schema#label": 94,
+      "http://www.w3.org/2002/07/owl#imports": 1,
+      "https://brickschema.org/schema/Brick#area": 1,
+      "https://brickschema.org/schema/Brick#feeds": 16,
+      "https://brickschema.org/schema/Brick#hasPart": 16,
+      "https://brickschema.org/schema/Brick#hasPoint": 93,
+      "https://brickschema.org/schema/Brick#hasUnits": 1,
+      "https://brickschema.org/schema/Brick#isFedBy": 2,
+      "https://brickschema.org/schema/Brick#isPartOf": 8,
+      "https://brickschema.org/schema/Brick#value": 1,
+      "https://brickschema.org/schema/Brick/ref#hasExternalReference": 82,
+      "https://brickschema.org/schema/Brick/ref#hasTimeseriesId": 82
+    },
+    "explicit_relation_pairs": 93,
+    "eligible_pairs": 93,
+    "exclusions": {},
+    "selected_pairs": 32,
+    "omitted_by_smoke_cap": 61,
+    "retained_iri_nodes": 47,
+    "multi_typed_selected_nodes": 3,
+    "type_projection": "Lexicographically first supported type in kind; all original types retained as source_types provenance.",
+    "unmapped": [
+      "Other RDF predicates",
+      "blank nodes/literal values/external references",
+      "OWL equivalence/restrictions/import reasoning",
+      "SHACL",
+      "units/timeseries/actuation"
+    ]
+  },
+  {
+    "model": "bldg2",
+    "input_triples": 604,
+    "input_predicates": {
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 168,
+      "http://www.w3.org/2000/01/rdf-schema#label": 78,
+      "http://www.w3.org/2002/07/owl#imports": 1,
+      "https://brickschema.org/schema/Brick#area": 1,
+      "https://brickschema.org/schema/Brick#feeds": 50,
+      "https://brickschema.org/schema/Brick#hasPart": 50,
+      "https://brickschema.org/schema/Brick#hasPoint": 75,
+      "https://brickschema.org/schema/Brick#hasUnits": 1,
+      "https://brickschema.org/schema/Brick#isFedBy": 6,
+      "https://brickschema.org/schema/Brick#isPointOf": 1,
+      "https://brickschema.org/schema/Brick#value": 1,
+      "https://brickschema.org/schema/Brick/ref#hasExternalReference": 86,
+      "https://brickschema.org/schema/Brick/ref#hasTimeseriesId": 86
+    },
+    "explicit_relation_pairs": 76,
+    "eligible_pairs": 23,
+    "exclusions": {
+      "outside_named_subclass_fragment": 53
+    },
+    "selected_pairs": 23,
+    "omitted_by_smoke_cap": 0,
+    "retained_iri_nodes": 30,
+    "multi_typed_selected_nodes": 3,
+    "type_projection": "Lexicographically first supported type in kind; all original types retained as source_types provenance.",
+    "unmapped": [
+      "Other RDF predicates",
+      "blank nodes/literal values/external references",
+      "OWL equivalence/restrictions/import reasoning",
+      "SHACL",
+      "units/timeseries/actuation"
+    ]
+  },
+  {
+    "model": "bldg3",
+    "input_triples": 64,
+    "input_predicates": {
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 16,
+      "http://www.w3.org/2000/01/rdf-schema#label": 12,
+      "http://www.w3.org/2002/07/owl#imports": 1,
+      "https://brickschema.org/schema/Brick#area": 1,
+      "https://brickschema.org/schema/Brick#hasPoint": 11,
+      "https://brickschema.org/schema/Brick#hasUnits": 1,
+      "https://brickschema.org/schema/Brick#isFedBy": 1,
+      "https://brickschema.org/schema/Brick#value": 1,
+      "https://brickschema.org/schema/Brick/ref#hasExternalReference": 10,
+      "https://brickschema.org/schema/Brick/ref#hasTimeseriesId": 10
+    },
+    "explicit_relation_pairs": 11,
+    "eligible_pairs": 8,
+    "exclusions": {
+      "outside_named_subclass_fragment": 3
+    },
+    "selected_pairs": 8,
+    "omitted_by_smoke_cap": 0,
+    "retained_iri_nodes": 10,
+    "multi_typed_selected_nodes": 1,
+    "type_projection": "Lexicographically first supported type in kind; all original types retained as source_types provenance.",
+    "unmapped": [
+      "Other RDF predicates",
+      "blank nodes/literal values/external references",
+      "OWL equivalence/restrictions/import reasoning",
+      "SHACL",
+      "units/timeseries/actuation"
+    ]
+  }
+]

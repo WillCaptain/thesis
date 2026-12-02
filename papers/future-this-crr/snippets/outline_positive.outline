@@ -1,0 +1,14 @@
+// C6/C7 — mirror of examples/future-this-compare (verified by FlowableExtendTest)
+module paper.crr.positive
+import from_array from outline.flowable;
+
+let my_flow = (xs) -> from_array(xs){
+    tag = (t) -> this.map(x -> "[" + t + "] " + x)
+};
+
+my_flow([1, 2, 3])
+  .tag("a")
+  .filter(x -> true)
+  .tag("b")
+  .take(3)
+  .to_list()

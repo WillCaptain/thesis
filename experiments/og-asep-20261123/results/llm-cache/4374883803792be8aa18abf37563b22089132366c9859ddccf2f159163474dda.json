@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4374883803792be8aa18abf37563b22089132366c9859ddccf2f159163474dda",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5918,
+  "input_tokens" : 116,
+  "output_tokens" : 183,
+  "timestamp_utc" : "2026-11-24T11:16:36.008884Z",
+  "text" : "SELECT COUNT(*) FROM batterycell bc JOIN batterypack bp ON bc.pack_id = bp.id WHERE bp.pack_sn = 'PACK-2026-00001' AND EXISTS (SELECT 1 FROM materialconsumption mc WHERE mc.cell_id = bc.id AND mc.consumption_stage = 'ELECTRODE_ASSEMBLY') AND EXISTS (SELECT 1 FROM identitylink il WHERE il.cell_id = bc.id)"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b392cb7a537a74ccc5e8de93789ee5b5f8d44c77d0ba966922f234b1847ae3be",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7540,
+  "input_tokens" : 687,
+  "output_tokens" : 494,
+  "timestamp_utc" : "2026-11-24T08:44:13.011927Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().title.contains(\\\"Charles Mingus\\\")).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:03371\\\").outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\"]}\n```"
+}

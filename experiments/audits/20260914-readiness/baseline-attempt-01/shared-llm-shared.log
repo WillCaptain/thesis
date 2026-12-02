@@ -1,0 +1,37 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< org.example:llm-shared >-----------------------
+[INFO] Building llm-shared ? Shared LLM, agent, and host protocol types 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ llm-shared ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ llm-shared ---
+[INFO] skip non existing resourceDirectory /private/tmp/thesis-readiness-20260914/shared/llm-shared/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ llm-shared ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 16 source files with javac [debug target 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ llm-shared ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ llm-shared ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ llm-shared ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ llm-shared ---
+[INFO] Building jar: /private/tmp/thesis-readiness-20260914/shared/llm-shared/target/llm-shared-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ llm-shared ---
+[INFO] Installing /private/tmp/thesis-readiness-20260914/shared/llm-shared/pom.xml to /tmp/thesis-readiness-20260914/m2/org/example/llm-shared/1.0-SNAPSHOT/llm-shared-1.0-SNAPSHOT.pom
+[INFO] Installing /private/tmp/thesis-readiness-20260914/shared/llm-shared/target/llm-shared-1.0-SNAPSHOT.jar to /tmp/thesis-readiness-20260914/m2/org/example/llm-shared/1.0-SNAPSHOT/llm-shared-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.064 s
+[INFO] Finished at: 2026-09-14T10:32:44+08:00
+[INFO] ------------------------------------------------------------------------

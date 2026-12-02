@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c33d5d4825204a2d7bc7744ca0e6e4569a583e713b791c55233e6986b2900140",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 7024,
+  "input_tokens" : 75,
+  "output_tokens" : 271,
+  "timestamp_utc" : "2026-11-24T10:54:43.658915Z",
+  "text" : "SELECT DISTINCT alarm_code FROM packalarmrecord;"
+}

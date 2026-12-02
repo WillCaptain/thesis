@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "6dc08508e1a720a0204e9767636ce7cea542f67cc6a38e5e746bc10c18456f67",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 3900,
+  "input_tokens" : 72,
+  "output_tokens" : 25,
+  "timestamp_utc" : "2026-11-24T07:20:00.446289Z",
+  "text" : "SELECT AVG(porosity_pct) FROM separatorquality"
+}

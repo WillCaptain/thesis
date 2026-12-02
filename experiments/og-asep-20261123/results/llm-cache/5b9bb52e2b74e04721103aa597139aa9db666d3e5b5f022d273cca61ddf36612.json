@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5b9bb52e2b74e04721103aa597139aa9db666d3e5b5f022d273cca61ddf36612",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7147,
+  "input_tokens" : 1322,
+  "output_tokens" : 453,
+  "timestamp_utc" : "2026-11-24T08:25:44.833102Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:04318\"],\"answer\":\"Not determinable from the retrieved passages. The only verified evidence says \\\"Steven the Sword Fighter\\\" is the sixteenth episode of season 1 of \\\"Steven Universe\\\"; no retrieved chunk gives the release date of the next episode.\"}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "7f0a63c503d699c3c9b5ff614f758e84c5b5436c18effd1b698bb82fb1fb427b",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 12221,
+  "input_tokens" : 1701,
+  "output_tokens" : 472,
+  "timestamp_utc" : "2026-11-24T08:32:56.646781Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Nissan\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Nissan\\\") && c.content.contains(\\\"assembly\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().title.contains(\\\"Acura Legend\\\") || c.document().title.contains(\\\"Scion Fuse\\\")).take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}\n```"
+}

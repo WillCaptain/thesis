@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "97ef7cb51f8cdb4451b45431f82fc12f86c3cec98ad7d715edeaad272732e323",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 2935,
+  "input_tokens" : 14971,
+  "output_tokens" : 47,
+  "timestamp_utc" : "2026-11-24T11:25:05.440610Z",
+  "text" : "bakingFillingRecords.map(b -> b.electrolyte_injector_unit().production_line().line_code).distinct().to_list()"
+}

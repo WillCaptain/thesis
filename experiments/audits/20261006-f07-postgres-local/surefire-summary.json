@@ -1,0 +1,63 @@
+{
+  "totals": {
+    "passed": 27
+  },
+  "suites": [
+    {
+      "suite": "org.twelve.entitir.worldapp.DomainOwnershipPostgresTest",
+      "counts": {
+        "passed": 1
+      },
+      "nonpass": []
+    },
+    {
+      "suite": "org.twelve.entitir.worldapp.EventGoalPostgresTest",
+      "counts": {
+        "passed": 5
+      },
+      "nonpass": []
+    },
+    {
+      "suite": "org.twelve.entitir.worldapp.ExperiencePostgresTest",
+      "counts": {
+        "passed": 9
+      },
+      "nonpass": []
+    },
+    {
+      "suite": "org.twelve.entitir.worldapp.InvocationIdentityPostgresConfigTest",
+      "counts": {
+        "passed": 2
+      },
+      "nonpass": []
+    },
+    {
+      "suite": "org.twelve.entitir.worldapp.OntologyEventResolutionStorePostgresTest",
+      "counts": {
+        "passed": 1
+      },
+      "nonpass": []
+    },
+    {
+      "suite": "org.twelve.entitir.worldapp.PostgresSuspensionStoreTest",
+      "counts": {
+        "passed": 6
+      },
+      "nonpass": []
+    },
+    {
+      "suite": "org.twelve.entitir.worldapp.RuntimeExecutionJournalPostgresTest",
+      "counts": {
+        "passed": 2
+      },
+      "nonpass": []
+    },
+    {
+      "suite": "org.twelve.entitir.worldapp.WorldDomainPostgresTest",
+      "counts": {
+        "passed": 1
+      },
+      "nonpass": []
+    }
+  ]
+}

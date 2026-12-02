@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "5d6f4caddaad8e82e11fa3fbc0541978a9d76eb0ae3b9d71e090ac44f387cc17",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7900,
+  "input_tokens" : 299,
+  "output_tokens" : 490,
+  "timestamp_utc" : "2026-11-24T08:27:02.455136Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Thriller\\\") && d.title.contains(\\\"Fall Out Boy\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Thriller\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Song Cry\\\") || d.title.contains(\\\"Cry\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

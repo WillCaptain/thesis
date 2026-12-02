@@ -1,0 +1,921 @@
+% =============================================================================
+% References for PhD Dissertation
+% "Outline: A Type-Inferred Language and the GCP Engine for LLM-Driven Ontology
+%  Data Retrieval"
+%
+% All entries verified via web search against original publication venues.
+% Last verified: May 2026.
+% =============================================================================
+
+% -----------------------------------------------------------------------------
+% Part I. Type Theory and Type Inference — Classical Foundations
+% -----------------------------------------------------------------------------
+
+@article{milner1978theory,
+  author    = {Milner, Robin},
+  title     = {A Theory of Type Polymorphism in Programming},
+  journal   = {Journal of Computer and System Sciences},
+  volume    = {17},
+  number    = {3},
+  pages     = {348--375},
+  year      = {1978},
+  month     = dec,
+  publisher = {Elsevier},
+  doi       = {10.1016/0022-0000(78)90014-4}
+}
+
+@inproceedings{damas1982principal,
+  author    = {Damas, Lu{\'\i}s and Milner, Robin},
+  title     = {Principal Type-Schemes for Functional Programs},
+  booktitle = {Proceedings of the 9th ACM SIGPLAN-SIGACT Symposium on
+               Principles of Programming Languages (POPL '82)},
+  pages     = {207--212},
+  year      = {1982},
+  publisher = {ACM},
+  doi       = {10.1145/582153.582176}
+}
+
+@inproceedings{mycroft1984polymorphic,
+  author    = {Mycroft, Alan},
+  title     = {Polymorphic Type Schemes and Recursive Definitions},
+  booktitle = {Proceedings of the International Symposium on Programming},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {167},
+  pages     = {217--228},
+  year      = {1984},
+  publisher = {Springer},
+  doi       = {10.1007/3-540-12925-1_41}
+}
+
+@article{cardelli1985understanding,
+  author    = {Cardelli, Luca and Wegner, Peter},
+  title     = {On Understanding Types, Data Abstraction, and Polymorphism},
+  journal   = {ACM Computing Surveys},
+  volume    = {17},
+  number    = {4},
+  pages     = {471--523},
+  year      = {1985},
+  month     = dec,
+  publisher = {ACM},
+  doi       = {10.1145/6041.6042}
+}
+
+@inproceedings{lucassen1988polymorphic,
+  author    = {Lucassen, John M. and Gifford, David K.},
+  title     = {Polymorphic Effect Systems},
+  booktitle = {Proceedings of the 15th ACM SIGPLAN-SIGACT Symposium on
+               Principles of Programming Languages (POPL '88)},
+  pages     = {47--57},
+  year      = {1988},
+  publisher = {ACM},
+  doi       = {10.1145/73560.73564}
+}
+
+@inproceedings{aiken1993type,
+  author    = {Aiken, Alexander and Wimmers, Edward L.},
+  title     = {Type Inclusion Constraints and Type Inference},
+  booktitle = {Proceedings of the Conference on Functional Programming
+               Languages and Computer Architecture (FPCA '93)},
+  pages     = {31--41},
+  year      = {1993},
+  publisher = {ACM},
+  doi       = {10.1145/165180.165188}
+}
+
+@inproceedings{wells1994typability,
+  author    = {Wells, J. B.},
+  title     = {Typability and Type Checking in the Second-Order
+               Lambda-Calculus Are Equivalent and Undecidable},
+  booktitle = {Proceedings of the Ninth Annual IEEE Symposium on Logic
+               in Computer Science (LICS '94)},
+  pages     = {176--185},
+  year      = {1994},
+  publisher = {IEEE Computer Society},
+  doi       = {10.1109/LICS.1994.316068}
+}
+
+@article{liskov1994behavioral,
+  author    = {Liskov, Barbara H. and Wing, Jeannette M.},
+  title     = {A Behavioral Notion of Subtyping},
+  journal   = {ACM Transactions on Programming Languages and Systems},
+  volume    = {16},
+  number    = {6},
+  pages     = {1811--1841},
+  year      = {1994},
+  month     = nov,
+  publisher = {ACM},
+  doi       = {10.1145/197320.197383}
+}
+
+@article{pierce2000local,
+  author    = {Pierce, Benjamin C. and Turner, David N.},
+  title     = {Local Type Inference},
+  journal   = {ACM Transactions on Programming Languages and Systems},
+  volume    = {22},
+  number    = {1},
+  pages     = {1--44},
+  year      = {2000},
+  month     = jan,
+  publisher = {ACM},
+  doi       = {10.1145/345099.345100}
+}
+
+@book{pierce2002types,
+  author    = {Pierce, Benjamin C.},
+  title     = {Types and Programming Languages},
+  year      = {2002},
+  publisher = {MIT Press},
+  address   = {Cambridge, MA, USA},
+  isbn      = {978-0-262-16209-8}
+}
+
+@incollection{pottier2005essence,
+  author    = {Pottier, Fran{\c{c}}ois and R{\'e}my, Didier},
+  title     = {The Essence of {ML} Type Inference},
+  booktitle = {Advanced Topics in Types and Programming Languages},
+  editor    = {Pierce, Benjamin C.},
+  pages     = {389--489},
+  year      = {2005},
+  publisher = {MIT Press},
+  address   = {Cambridge, MA, USA}
+}
+
+@inproceedings{leijen2005extensible,
+  author    = {Leijen, Daan},
+  title     = {Extensible Records with Scoped Labels},
+  booktitle = {Trends in Functional Programming},
+  pages     = {297--312},
+  year      = {2005}
+}
+
+@inproceedings{siek2006gradual,
+  author    = {Siek, Jeremy G. and Taha, Walid},
+  title     = {Gradual Typing for Functional Languages},
+  booktitle = {Proceedings of the Scheme and Functional Programming Workshop},
+  pages     = {81--92},
+  year      = {2006}
+}
+
+% -----------------------------------------------------------------------------
+% Part II. Type Theory and Type Inference — Modern Industrial Systems
+% -----------------------------------------------------------------------------
+
+@inproceedings{rondon2008liquid,
+  author    = {Rondon, Patrick M. and Kawaguchi, Ming and Jhala, Ranjit},
+  title     = {Liquid Types},
+  booktitle = {Proceedings of the 29th ACM SIGPLAN Conference on Programming
+               Language Design and Implementation (PLDI '08)},
+  pages     = {159--169},
+  year      = {2008},
+  publisher = {ACM},
+  doi       = {10.1145/1375581.1375602}
+}
+
+@inproceedings{tobinhochstadt2008design,
+  author    = {Tobin-Hochstadt, Sam and Felleisen, Matthias},
+  title     = {The Design and Implementation of Typed Scheme},
+  booktitle = {Proceedings of the 35th Annual ACM SIGPLAN-SIGACT Symposium on
+               Principles of Programming Languages (POPL '08)},
+  pages     = {395--406},
+  year      = {2008},
+  publisher = {ACM},
+  doi       = {10.1145/1328438.1328486}
+}
+
+@inproceedings{bierman2014understanding,
+  author    = {Bierman, Gavin and Abadi, Mart{\'\i}n and Torgersen, Mads},
+  title     = {Understanding {TypeScript}},
+  booktitle = {ECOOP 2014 -- Object-Oriented Programming},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {8586},
+  pages     = {257--281},
+  year      = {2014},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-662-44202-9_11}
+}
+
+@inproceedings{garcia2016abstracting,
+  author    = {Garcia, Ronald and Clark, Alison M. and Tanter, {\'E}ric},
+  title     = {Abstracting Gradual Typing},
+  booktitle = {Proceedings of the 43rd Annual ACM SIGPLAN-SIGACT Symposium on
+               Principles of Programming Languages (POPL '16)},
+  pages     = {429--442},
+  year      = {2016},
+  publisher = {ACM},
+  doi       = {10.1145/2837614.2837670}
+}
+
+@article{chaudhuri2017fast,
+  author    = {Chaudhuri, Avik and Vekris, Panagiotis and Goldman, Sam and
+               Roch, Marshall and Levi, Gabriel},
+  title     = {Fast and Precise Type Checking for {JavaScript}},
+  journal   = {Proceedings of the ACM on Programming Languages},
+  volume    = {1},
+  number    = {OOPSLA},
+  articleno = {48},
+  year      = {2017},
+  publisher = {ACM},
+  doi       = {10.1145/3133872}
+}
+
+@article{mundler2025type,
+  author    = {M{\"u}ndler, Niels and Mueller, Mark Niklas and He, Jingxuan and
+               Vechev, Martin},
+  title     = {Type-Constrained Code Generation with Language Models},
+  journal   = {Proceedings of the ACM on Programming Languages},
+  number    = {PLDI},
+  year      = {2025},
+  publisher = {ACM},
+  eprint    = {2504.09246},
+  archivePrefix = {arXiv},
+  doi       = {10.1145/3729274}
+}
+
+% -----------------------------------------------------------------------------
+% Part III. Compilation Infrastructure & Python AOT
+% -----------------------------------------------------------------------------
+
+@inproceedings{lattner2004llvm,
+  author    = {Lattner, Chris and Adve, Vikram},
+  title     = {{LLVM}: A Compilation Framework for Lifelong Program Analysis
+               \& Transformation},
+  booktitle = {Proceedings of the International Symposium on Code Generation
+               and Optimization: Feedback-Directed and Runtime Optimization
+               (CGO '04)},
+  pages     = {75--86},
+  year      = {2004},
+  publisher = {IEEE Computer Society},
+  doi       = {10.1109/CGO.2004.1281665}
+}
+
+@article{behnel2011cython,
+  author    = {Behnel, Stefan and Bradshaw, Robert and Citro, Craig and
+               Dalcin, Lisandro and Seljebotn, Dag Sverre and Smith, Kurt},
+  title     = {{Cython}: The Best of Both Worlds},
+  journal   = {Computing in Science \& Engineering},
+  volume    = {13},
+  number    = {2},
+  pages     = {31--39},
+  year      = {2011},
+  publisher = {IEEE},
+  doi       = {10.1109/MCSE.2010.118}
+}
+
+@inproceedings{lam2015numba,
+  author    = {Lam, Siu Kwan and Pitrou, Antoine and Seibert, Stanley},
+  title     = {{Numba}: A {LLVM}-based {Python JIT} Compiler},
+  booktitle = {Proceedings of the Second Workshop on the LLVM Compiler
+               Infrastructure in HPC (LLVM-HPC '15)},
+  articleno = {7},
+  year      = {2015},
+  publisher = {ACM},
+  doi       = {10.1145/2833157.2833162}
+}
+
+@misc{pep484,
+  author = {van Rossum, Guido and Lehtosalo, Jukka and Langa, {\L}ukasz},
+  title  = {{PEP} 484 -- Type Hints},
+  year   = {2014},
+  howpublished = {Python Enhancement Proposal 484},
+  url    = {https://peps.python.org/pep-0484/}
+}
+
+@misc{pep544,
+  author       = {Levkivskyi, Ivan and Lehtosalo, Jukka and Langa, {\L}ukasz},
+  title        = {{PEP} 544 -- Protocols: Structural subtyping (static duck typing)},
+  year         = {2017},
+  howpublished = {Python Enhancement Proposal 544},
+  url          = {https://peps.python.org/pep-0544/}
+}
+
+@misc{mypyc,
+  author       = {{mypyc Contributors}},
+  title        = {mypyc: Compile Python to {C} Extensions},
+  year         = {2019},
+  howpublished = {Documentation},
+  url          = {https://mypyc.readthedocs.io}
+}
+
+@misc{pyright,
+  author       = {{Microsoft}},
+  title        = {Pyright: Static Type Checker for {Python}},
+  year         = {2019},
+  howpublished = {Software},
+  url          = {https://github.com/microsoft/pyright}
+}
+
+@misc{pytype,
+  author       = {{Google}},
+  title        = {pytype: A static type analyzer for {Python} code},
+  year         = {2017},
+  howpublished = {Software},
+  url          = {https://github.com/google/pytype}
+}
+
+@misc{nuitka,
+  author       = {Hayen, Kay},
+  title        = {Nuitka: {Python} Compiler Written in {Python}},
+  year         = {2012},
+  howpublished = {Software},
+  url          = {https://nuitka.net}
+}
+
+@inproceedings{rigo2006pypy,
+  author    = {Rigo, Armin and Pedroni, Samuele},
+  title     = {{PyPy}'s Approach to Virtual Machine Construction},
+  booktitle = {Companion to the 21st ACM SIGPLAN Symposium on Object-Oriented
+               Programming Systems, Languages, and Applications (OOPSLA '06)},
+  pages     = {944--953},
+  year      = {2006},
+  publisher = {ACM},
+  doi       = {10.1145/1176617.1176753}
+}
+
+@misc{thealgorithms,
+  author       = {{TheAlgorithms Contributors}},
+  title        = {{TheAlgorithms/Python}: All Algorithms Implemented in
+                  {Python}},
+  year         = {2024},
+  howpublished = {GitHub Repository},
+  url          = {https://github.com/TheAlgorithms/Python}
+}
+
+% -----------------------------------------------------------------------------
+% Part IV. LLM Foundations and Code Generation
+% -----------------------------------------------------------------------------
+
+@misc{chen2021codex,
+  author        = {Chen, Mark and Tworek, Jerry and Jun, Heewoo and Yuan,
+                   Qiming and Pinto, Henrique Ponde de Oliveira and Kaplan,
+                   Jared and Edwards, Harri and Burda, Yuri and Joseph,
+                   Nicholas and Brockman, Greg and others},
+  title         = {Evaluating Large Language Models Trained on Code},
+  year          = {2021},
+  eprint        = {2107.03374},
+  archivePrefix = {arXiv}
+}
+
+@misc{grattafiori2024llama,
+  author        = {Grattafiori, Aaron and Dubey, Abhimanyu and Jauhri, Abhinav
+                   and Pandey, Abhinav and {Llama Team, AI @ Meta} and others},
+  title         = {The {Llama} 3 Herd of Models},
+  year          = {2024},
+  eprint        = {2407.21783},
+  archivePrefix = {arXiv}
+}
+
+% -----------------------------------------------------------------------------
+% Part V. LLM Agent Frameworks and Tool Use
+% -----------------------------------------------------------------------------
+
+@inproceedings{yao2023react,
+  author    = {Yao, Shunyu and Zhao, Jeffrey and Yu, Dian and Du, Nan and
+               Shafran, Izhak and Narasimhan, Karthik and Cao, Yuan},
+  title     = {{ReAct}: Synergizing Reasoning and Acting in Language Models},
+  booktitle = {The Eleventh International Conference on Learning
+               Representations (ICLR 2023)},
+  year      = {2023},
+  url       = {https://openreview.net/forum?id=WE_vluYUL-X}
+}
+
+@inproceedings{schick2023toolformer,
+  author    = {Schick, Timo and Dwivedi-Yu, Jane and Dess{\`\i}, Roberto and
+               Raileanu, Roberta and Lomeli, Maria and Zettlemoyer, Luke and
+               Cancedda, Nicola and Scialom, Thomas},
+  title     = {{Toolformer}: Language Models Can Teach Themselves to Use Tools},
+  booktitle = {Advances in Neural Information Processing Systems 36 (NeurIPS
+               2023)},
+  year      = {2023},
+  url       = {https://openreview.net/forum?id=Yacmpz84TH}
+}
+
+@inproceedings{khattab2024dspy,
+  author    = {Khattab, Omar and Singhvi, Arnav and Maheshwari, Paridhi and
+               Zhang, Zhiyuan and Santhanam, Keshav and Vardhamanan, Sri and
+               Haq, Saiful and Sharma, Ashutosh and Joshi, Thomas T. and Moazam,
+               Hanna and Miller, Heather and Zaharia, Matei and Potts,
+               Christopher},
+  title     = {{DSPy}: Compiling Declarative Language Model Calls into
+               Self-Improving Pipelines},
+  booktitle = {The Twelfth International Conference on Learning
+               Representations (ICLR 2024)},
+  year      = {2024}
+}
+
+@inproceedings{patil2025bfcl,
+  author    = {Patil, Shishir G. and Mao, Huanzhi and Cheng-Jie Ji, Charlie and
+               Yan, Fanjia and Suresh, Vishnu and Stoica, Ion and Gonzalez,
+               Joseph E.},
+  title     = {The Berkeley Function Calling Leaderboard ({BFCL}): From Tool
+               Use to Agentic Evaluation of Large Language Models},
+  booktitle = {Proceedings of the 42nd International Conference on Machine
+               Learning (ICML 2025)},
+  year      = {2025}
+}
+
+% -----------------------------------------------------------------------------
+% Part VI. Constrained Decoding and Grammar-Guided Generation
+% -----------------------------------------------------------------------------
+
+@inproceedings{geng2023grammar,
+  author    = {Geng, Saibo and Josifoski, Martin and Peyrard, Maxime and
+               West, Robert},
+  title     = {Grammar-Constrained Decoding for Structured {NLP} Tasks without
+               Finetuning},
+  booktitle = {Proceedings of the 2023 Conference on Empirical Methods in
+               Natural Language Processing (EMNLP 2023)},
+  year      = {2023},
+  eprint    = {2305.13971},
+  archivePrefix = {arXiv}
+}
+
+@misc{beurerkellner2024domino,
+  author        = {Beurer-Kellner, Luca and Fischer, Marc and Vechev, Martin},
+  title         = {Guiding {LLMs} The Right Way: Fast, Non-Invasive Constrained
+                   Generation},
+  year          = {2024},
+  eprint        = {2403.06988},
+  archivePrefix = {arXiv}
+}
+
+% -----------------------------------------------------------------------------
+% Part VII. Text-to-SQL: Benchmarks and Methods
+% -----------------------------------------------------------------------------
+
+@inproceedings{yu2018spider,
+  author    = {Yu, Tao and Zhang, Rui and Yang, Kai and Yasunaga, Michihiro and
+               Wang, Dongxu and Li, Zifan and Ma, James and Li, Irene and Yao,
+               Qingning and Roman, Shanelle and Zhang, Zilin and Radev,
+               Dragomir},
+  title     = {{Spider}: A Large-Scale Human-Labeled Dataset for Complex and
+               Cross-Domain Semantic Parsing and Text-to-{SQL} Task},
+  booktitle = {Proceedings of the 2018 Conference on Empirical Methods in
+               Natural Language Processing (EMNLP 2018)},
+  pages     = {3911--3921},
+  year      = {2018},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/D18-1425}
+}
+
+@inproceedings{li2023bird,
+  author    = {Li, Jinyang and Hui, Binyuan and Qu, Ge and Yang, Jiaxi and Li,
+               Binhua and Li, Bowen and Wang, Bailin and Qin, Bowen and Geng,
+               Ruiying and Huo, Nan and Zhou, Xuanhe and Ma, Chenhao and Li,
+               Guoliang and Chang, Kevin C.-C. and Huang, Fei and Cheng,
+               Reynold and Li, Yongbin},
+  title     = {Can {LLM} Already Serve as a Database Interface? {A} {BIg
+               Bench} for Large-Scale Database Grounded Text-to-{SQLs}},
+  booktitle = {Advances in Neural Information Processing Systems 36 (NeurIPS
+               2023)},
+  year      = {2023},
+  eprint    = {2305.03111},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{lei2025spider2,
+  author    = {Lei, Fangyu and Chen, Jixuan and Ye, Yuxiao and Cao, Ruisheng
+               and Shin, Dongchan and Su, Hongjin and Suo, Zhaoqing and Gao,
+               Hongcheng and Hu, Wenjing and Yin, Pengcheng and Zhong, Victor
+               and Xiong, Caiming and Sun, Ruoxi and Liu, Qian and Wang, Sida
+               and Yu, Tao},
+  title     = {{Spider} 2.0: Evaluating Language Models on Real-World
+               Enterprise Text-to-{SQL} Workflows},
+  booktitle = {The Thirteenth International Conference on Learning
+               Representations (ICLR 2025), Oral},
+  year      = {2025},
+  eprint    = {2411.07763},
+  archivePrefix = {arXiv}
+}
+
+@misc{hou2024survey,
+  author        = {Hong, Zijin and Yuan, Zheng and Zhang, Qinggang and Chen,
+                   Hao and Dong, Junnan and Huang, Feiran and Huang, Xiao},
+  title         = {Next-Generation Database Interfaces: A Survey of {LLM}-based
+                   Text-to-{SQL}},
+  year          = {2024},
+  eprint        = {2408.05109},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{pourreza2025chasesql,
+  author    = {Pourreza, Mohammadreza and Li, Hailong and Sun, Ruoxi and
+               Chung, Yeounoh and Talaei, Shayan and Kakkar, Gaurav Tarlok and
+               Gan, Yu and Saberi, Amin and Ozcan, Fatma and Arik, Sercan O.},
+  title     = {{CHASE-SQL}: Multi-Path Reasoning and Preference Optimized
+               Candidate Selection in Text-to-{SQL}},
+  booktitle = {The Thirteenth International Conference on Learning
+               Representations (ICLR 2025)},
+  year      = {2025},
+  eprint    = {2410.01943},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{gao2024dailsql,
+  author    = {Gao, Dawei and Wang, Haibin and Li, Yaliang and Sun, Xiuyu and
+               Qian, Yichen and Ding, Bolin and Zhou, Jingren},
+  title     = {Text-to-{SQL} Empowered by Large Language Models: A Benchmark
+               Evaluation},
+  booktitle = {Proceedings of the VLDB Endowment},
+  volume    = {17},
+  number    = {5},
+  pages     = {1132--1145},
+  year      = {2024},
+  eprint    = {2308.15363},
+  archivePrefix = {arXiv}
+}
+
+% -----------------------------------------------------------------------------
+% Part VIII. Text-to-Cypher and KGQA
+% -----------------------------------------------------------------------------
+
+@misc{feng2024cypherbench,
+  author        = {Feng, Yanlin and Du, Simone and Cipriani, Carmelo and
+                   Singh, Saachi},
+  title         = {{CypherBench}: Towards Precise Retrieval over Full-scale
+                   Modern Knowledge Graphs in the {LLM} Era},
+  year          = {2024},
+  eprint        = {2412.18702},
+  archivePrefix = {arXiv}
+}
+
+@misc{ozsoy2024text2cypher,
+  author = {Ozsoy, Makbule Gulcin and Messallem, Leila and Besga, Jon and
+            Minneci, Gianandrea},
+  title  = {Text2{Cypher}: Bridging Natural Language and Graph Databases},
+  year   = {2024},
+  eprint = {2412.10064},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{talmor2018web,
+  author    = {Talmor, Alon and Berant, Jonathan},
+  title     = {The Web as a Knowledge-Base for Answering Complex Questions},
+  booktitle = {Proceedings of the 2018 Conference of the North American
+               Chapter of the Association for Computational Linguistics:
+               Human Language Technologies (NAACL-HLT 2018)},
+  pages     = {641--651},
+  year      = {2018},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/N18-1059}
+}
+
+@inproceedings{cao2022kqapro,
+  author    = {Cao, Shulin and Shi, Jiaxin and Pan, Liangming and Nie,
+               Lunyiu and Xiang, Yutong and Hou, Lei and Li, Juanzi and He,
+               Bin and Zhang, Hanwang},
+  title     = {{KQA Pro}: A Dataset with Explicit Compositional Programs for
+               Complex Question Answering over Knowledge Base},
+  booktitle = {Proceedings of the 60th Annual Meeting of the Association for
+               Computational Linguistics (ACL 2022)},
+  pages     = {6101--6119},
+  year      = {2022},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2022.acl-long.422}
+}
+
+% -----------------------------------------------------------------------------
+% Part IX. KG-augmented LLM and Hallucination Mitigation
+% -----------------------------------------------------------------------------
+
+@inproceedings{agrawal2024kgsurvey,
+  author    = {Agrawal, Garima and Kumarage, Tharindu and Alghamdi, Zeyad and
+               Liu, Huan},
+  title     = {Can Knowledge Graphs Reduce Hallucinations in {LLMs}? {A}
+               Survey},
+  booktitle = {Proceedings of the 2024 Conference of the North American
+               Chapter of the Association for Computational Linguistics:
+               Human Language Technologies (NAACL 2024)},
+  pages     = {3947--3960},
+  year      = {2024},
+  publisher = {Association for Computational Linguistics}
+}
+
+@article{peng2025graphrag,
+  author  = {Peng, Boci and Zhu, Yun and Liu, Yongchao and Bo, Xiaohe and
+             Shi, Haizhou and Hong, Chuntao and Zhang, Yan and Tang, Siliang},
+  title   = {Graph Retrieval-Augmented Generation: A Survey},
+  journal = {ACM Transactions on Information Systems},
+  year    = {2025},
+  doi     = {10.1145/3777378}
+}
+
+% -----------------------------------------------------------------------------
+% Part X. Graph Query Languages and Ontology Platforms
+% -----------------------------------------------------------------------------
+
+@inproceedings{francis2018cypher,
+  author    = {Francis, Nadime and Green, Alastair and Guagliardo, Paolo and
+               Libkin, Leonid and Lindaaker, Tobias and Marsault, Victor and
+               Plantikow, Stefan and Rydberg, Mats and Selmer, Petra and
+               Taylor, Andr{\'e}s},
+  title     = {{Cypher}: An Evolving Query Language for Property Graphs},
+  booktitle = {Proceedings of the 2018 International Conference on Management
+               of Data (SIGMOD '18)},
+  pages     = {1433--1445},
+  year      = {2018},
+  publisher = {ACM},
+  doi       = {10.1145/3183713.3190657}
+}
+
+@inproceedings{rodriguez2015gremlin,
+  author    = {Rodriguez, Marko A.},
+  title     = {The {Gremlin} Graph Traversal Machine and Language (Invited
+               Talk)},
+  booktitle = {Proceedings of the 15th Symposium on Database Programming
+               Languages (DBPL 2015)},
+  pages     = {1--10},
+  year      = {2015},
+  publisher = {ACM},
+  doi       = {10.1145/2815072.2815073}
+}
+
+@misc{w3c2013sparql,
+  author       = {{W3C SPARQL Working Group}},
+  title        = {{SPARQL} 1.1 Query Language},
+  year         = {2013},
+  month        = mar,
+  howpublished = {W3C Recommendation, 21 March 2013},
+  url          = {https://www.w3.org/TR/sparql11-query/}
+}
+
+@misc{graphqlspec,
+  author       = {{GraphQL Foundation}},
+  title        = {{GraphQL} Specification},
+  year         = {2018},
+  howpublished = {June 2018 Edition},
+  url          = {https://spec.graphql.org/June2018/}
+}
+
+@misc{palantirfoundry,
+  author       = {{Palantir Technologies}},
+  title        = {Palantir Foundry: Ontology Architecture Overview},
+  year         = {2024},
+  howpublished = {Technical Documentation},
+  url          = {https://www.palantir.com/docs/foundry/ontology/overview}
+}
+
+% -----------------------------------------------------------------------------
+% Part XI. Author's Own Companion Work
+% -----------------------------------------------------------------------------
+
+@misc{zhang2026virtualset,
+  author       = {Zhang, Qunhui and Yao, Jianguo and Zhang, Yifan},
+  title        = {{VirtualSet}: Receiver-Indexed Authority Compilation for
+                  Query-to-Action Continuity in Executable Ontologies},
+  year         = {2026},
+  eprint       = {2607.18821},
+  archivePrefix = {arXiv},
+  doi          = {10.48550/arXiv.2607.18821},
+  url          = {https://arxiv.org/abs/2607.18821},
+  note         = {Data \& Knowledge Engineering manuscript (revised edition, artifact 2026-11-22.r32)}
+}
+
+@misc{zhang2026gcp,
+  author       = {Zhang, Qunhui},
+  title        = {Generic Constraints Projection: Four-Dimensional Type
+                  Inference for Dynamic Languages},
+  year         = {2026},
+  eprint       = {2607.19693},
+  archivePrefix = {arXiv},
+  doi          = {10.48550/arXiv.2607.19693},
+  url          = {https://arxiv.org/abs/2607.19693},
+  note         = {Version 4, 17 August 2026}
+}
+
+@article{sandhu1996rbac,
+  author  = {Sandhu, Ravi S. and Coyne, Edward J. and Feinstein, Hal L. and
+             Youman, Charles E.},
+  title   = {Role-Based Access Control Models},
+  journal = {Computer},
+  volume  = {29},
+  number  = {2},
+  pages   = {38--47},
+  year    = {1996},
+  doi     = {10.1109/2.485845}
+}
+
+@techreport{oasis2013xacml,
+  author      = {{OASIS}},
+  title       = {{eXtensible Access Control Markup Language (XACML) Version 3.0}},
+  institution = {OASIS},
+  year        = {2013},
+  url         = {https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html}
+}
+
+@article{noy2004ontology,
+  author  = {Noy, Natalya F. and Klein, Michel},
+  title   = {Ontology Evolution: Not the Same as Schema Evolution},
+  journal = {Knowledge and Information Systems},
+  volume  = {6},
+  number  = {4},
+  pages   = {428--440},
+  year    = {2004},
+  doi     = {10.1007/s10115-003-0137-2}
+}
+
+@article{rahm2001schema,
+  author  = {Rahm, Erhard and Bernstein, Philip A.},
+  title   = {A Survey of Approaches to Automatic Schema Matching},
+  journal = {The VLDB Journal},
+  volume  = {10},
+  number  = {4},
+  pages   = {334--350},
+  year    = {2001},
+  doi     = {10.1007/s007780100057}
+}
+
+@inproceedings{rizvi2004access,
+  author    = {Rizvi, Shariq and Mendelzon, Alberto and Sudarshan, S. and
+               Roy, Prasan},
+  title     = {Extending Query Rewriting Techniques for Fine-Grained Access
+               Control},
+  booktitle = {Proceedings of the 2004 ACM SIGMOD International Conference on
+               Management of Data},
+  pages     = {551--562},
+  year      = {2004},
+  publisher = {ACM},
+  doi       = {10.1145/1007568.1007631}
+}
+
+@incollection{poggi2008linking,
+  author    = {Poggi, Antonella and Lembo, Domenico and Calvanese, Diego and
+               De Giacomo, Giuseppe and Lenzerini, Maurizio and Rosati, Riccardo},
+  title     = {Linking Data to Ontologies},
+  booktitle = {Journal on Data Semantics X},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {4900},
+  pages     = {133--173},
+  year      = {2008},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-540-77688-8_5}
+}
+
+@inproceedings{lewis2020rag,
+  author    = {Lewis, Patrick and Perez, Ethan and Piktus, Aleksandra and
+               Petroni, Fabio and Karpukhin, Vladimir and Goyal, Naman and
+               K{\"u}ttler, Heinrich and Lewis, Mike and Yih, Wen-tau and
+               Rockt{\"a}schel, Tim and Riedel, Sebastian and Kiela, Douwe},
+  title     = {Retrieval-Augmented Generation for Knowledge-Intensive {NLP}
+               Tasks},
+  booktitle = {Advances in Neural Information Processing Systems 33 (NeurIPS
+               2020)},
+  pages     = {9459--9474},
+  year      = {2020},
+  eprint    = {2005.11401},
+  archivePrefix = {arXiv}
+}
+
+@misc{postgresqlRLS,
+  author       = {{PostgreSQL Global Development Group}},
+  title        = {PostgreSQL Documentation: Row Security Policies},
+  year         = {2026},
+  howpublished = {Official documentation},
+  url          = {https://www.postgresql.org/docs/current/ddl-rowsecurity.html}
+}
+
+@misc{outline-gcp-jos,
+  author       = {{Author Anonymized}},
+  title        = {泛化约束投影：一种四维类型推导方法及其在 {Python} 零标注
+                  {AOT} 编译中的应用},
+  year         = {2025},
+  note         = {投稿中，软件学报 / Journal of Software}
+}
+
+@misc{msll,
+  author       = {{Author Anonymized}},
+  title        = {{MSLL}: A Runtime Grammar Engine for Online Language
+                  Evolution},
+  year         = {2025},
+  note         = {投稿中}
+}
+
+@misc{outlineproject,
+  author       = {{Author Anonymized}},
+  title        = {{Outline}: A Type-Inferred Language for {LLM}-Driven
+                  Ontology Retrieval},
+  year         = {2024--2026},
+  howpublished = {Open-source software},
+  url          = {https://github.com/WillCaptain/outline}
+}
+
+@misc{gcpproject,
+  author       = {{Author Anonymized}},
+  title        = {{GCP}: Generic Constraints Projection for Zero-Annotation
+                  Type Inference in Dynamic Languages},
+  year         = {2024--2026},
+  howpublished = {Open-source software},
+  url          = {https://github.com/WillCaptain/gcp}
+}
+
+@inproceedings{typeevalpy,
+  author    = {Shivarpatna Venkatesh, Ashwin Prasad and Sabu, Samkutty and
+               Wang, Jiawei and Mir, Amir M. and Li, Li and Bodden, Eric},
+  title     = {{TypeEvalPy}: A Micro-benchmarking Framework for {Python}
+               Type Inference Tools},
+  booktitle = {Proceedings of the 2024 IEEE/ACM 46th International Conference
+               on Software Engineering: Companion Proceedings},
+  year      = {2024},
+  pages     = {49--53},
+  publisher = {ACM},
+  doi       = {10.1145/3639478.3640033}
+}
+
+@misc{codestral-2024,
+  author       = {{Mistral AI}},
+  title        = {Codestral},
+  year         = {2024},
+  howpublished = {https://mistral.ai/news/codestral},
+  note         = {Codestral-v0.1-22b; TypeEvalPy Q\&A baseline in the soaps artifact}
+}
+
+@misc{entitir,
+  author       = {{Author Anonymized}},
+  title        = {{Entitir}: A Deterministic Ontology Interpreter},
+  year         = {2024--2026},
+  howpublished = {Open-source software}
+}
+
+@article{guo2005lubm,
+  author  = {Guo, Yuanbo and Pan, Zhengxiang and Heflin, Jeff},
+  title   = {{LUBM}: A Benchmark for {OWL} Knowledge Base Systems},
+  journal = {Journal of Web Semantics},
+  volume  = {3},
+  number  = {2},
+  pages   = {158--182},
+  year    = {2005},
+  doi     = {10.1016/j.websem.2005.06.005}
+}
+
+@inproceedings{aluc2014watdiv,
+  author    = {Aluc, Gunes and Hartig, Olaf and Ozsu, M. Tamer and Daudjee, Khuzaima},
+  title     = {Diversified Stress Testing of {RDF} Data Management Systems},
+  booktitle = {The Semantic Web -- {ISWC} 2014},
+  pages     = {197--212},
+  year      = {2014},
+  doi       = {10.1007/978-3-319-11964-9_13},
+  note      = {WatDiv v0.6, http://dsg.uwaterloo.ca/watdiv/}
+}
+
+@inproceedings{tang2024multihoprag,
+  author    = {Tang, Yixuan and Yang, Yi},
+  title     = {{MultiHop-RAG}: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries},
+  booktitle = {First Conference on Language Modeling ({COLM} 2024)},
+  year      = {2024},
+  eprint    = {2401.15391},
+  archivePrefix = {arXiv}
+}
+
+@article{trivedi2022musique,
+  author  = {Trivedi, Harsh and Balasubramanian, Niranjan and Khot, Tushar and Sabharwal, Ashish},
+  title   = {{MuSiQue}: Multihop Questions via Single-hop Question Composition},
+  journal = {Transactions of the Association for Computational Linguistics},
+  volume  = {10},
+  pages   = {539--554},
+  year    = {2022},
+  doi     = {10.1162/tacl_a_00475}
+}
+
+@inproceedings{trivedi2023ircot,
+  author    = {Trivedi, Harsh and Balasubramanian, Niranjan and Khot, Tushar and Sabharwal, Ashish},
+  title     = {Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions},
+  booktitle = {Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics ({ACL} 2023)},
+  pages     = {10014--10037},
+  year      = {2023},
+  doi       = {10.18653/v1/2023.acl-long.557}
+}
+
+@inproceedings{gutierrez2024hipporag,
+  author    = {Jim{\'e}nez Guti{\'e}rrez, Bernal and Shu, Yiheng and Gu, Yu and Yasunaga, Michihiro and Su, Yu},
+  title     = {{HippoRAG}: Neurobiologically Inspired Long-Term Memory for Large Language Models},
+  booktitle = {Advances in Neural Information Processing Systems 37 ({NeurIPS} 2024)},
+  year      = {2024},
+  eprint    = {2405.14831},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{gutierrez2025hipporag2,
+  author    = {Jim{\'e}nez Guti{\'e}rrez, Bernal and Shu, Yiheng and Qi, Weijie and Zhou, Sizhe and Su, Yu},
+  title     = {From {RAG} to Memory: Non-Parametric Continual Learning for Large Language Models},
+  booktitle = {Proceedings of the 42nd International Conference on Machine Learning ({ICML} 2025)},
+  year      = {2025},
+  eprint    = {2502.14802},
+  archivePrefix = {arXiv}
+}
+
+@misc{edge2024graphrag,
+  author        = {Edge, Darren and Trinh, Ha and Cheng, Newman and Bradley, Joshua and Chao, Alex and Mody, Apurva and Truitt, Steven and Larson, Jonathan},
+  title         = {From Local to Global: A Graph {RAG} Approach to Query-Focused Summarization},
+  year          = {2024},
+  eprint        = {2404.16130},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{qin2026semflowrag,
+  author    = {Qin, Houyuan and Wu, Rong and Qin, Qinyuan and Shi, Botian and Qu, Jingjing and Sun, Yang and Cai, Pinlong},
+  title     = {{SemFlowRAG}: Directed Semantic Flow from Abstraction to Evidence for Complex Reasoning},
+  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing ({EMNLP} 2026)},
+  pages     = {7094--7109},
+  year      = {2026},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2026.emnlp-main.308/}
+}

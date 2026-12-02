@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "dacd81ad20be4795d20fb7776692b9e04b3f739f617fd375a500d7bd46557917",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 2201,
+  "input_tokens" : 13105,
+  "output_tokens" : 112,
+  "timestamp_utc" : "2026-11-24T08:19:12.797458Z",
+  "text" : "materialConsumptions.group_by(c -> c.bind_process_step).count()"
+}

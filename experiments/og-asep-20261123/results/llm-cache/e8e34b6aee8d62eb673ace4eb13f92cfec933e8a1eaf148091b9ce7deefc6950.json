@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e8e34b6aee8d62eb673ace4eb13f92cfec933e8a1eaf148091b9ce7deefc6950",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6541,
+  "input_tokens" : 451,
+  "output_tokens" : 230,
+  "timestamp_utc" : "2026-11-24T08:40:28.368471Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Days of Our Lives\\\") && c.content.contains(\\\"James Otto\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"James Otto\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

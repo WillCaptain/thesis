@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "30b14fe706b8da6fed7e4f548a783b7441a2fc5aaf3b89b094c8f49b32301f99",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3385,
+  "input_tokens" : 14792,
+  "output_tokens" : 35,
+  "timestamp_utc" : "2026-11-24T11:26:44.134797Z",
+  "text" : "fieldReturnCases.map(r -> r.field_symptom_tag).distinct().to_list()"
+}

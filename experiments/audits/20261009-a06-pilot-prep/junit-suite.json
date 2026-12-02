@@ -1,0 +1,12 @@
+{
+  "module_tests": [
+    "ontology/src/test/java/AuthMonitorContractTest.java",
+    "ontology/src/test/java/ResumeReauthContractTest.java",
+    "ontology/src/test/java/ResumptionParameterContractTest.java",
+    "ontology/src/test/java/BrickAuthEntityLevelPilotTest.java",
+    "ontology/src/test/java/Rq3AuthActionPilotHarnessTest.java",
+    "application/src/test/java/org/twelve/entitir/application/world/ReleaseFailureInjectionTest.java"
+  ],
+  "suggested_command": "mvn -pl ontology,application -am -Dtest=AuthMonitorContractTest,ResumeReauthContractTest,Rq3AuthActionPilotHarnessTest,Rq4DefinitionDiffVerdictHarnessTest,ReleaseFailureInjectionTest test",
+  "live_worlds": "forbidden for this pilot prep"
+}

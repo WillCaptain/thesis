@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0bffa55f7c383432267bcf1b57def14ca17a2e7c45a1aa042eaf23de0be8a8a7",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7898,
+  "input_tokens" : 1200,
+  "output_tokens" : 543,
+  "timestamp_utc" : "2026-11-24T08:36:21.632735Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:05921\\\" || c.document().doc_key == \\\"doc:04634\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Sơn La\\\") && c.content.contains(\\\"Northwest\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Da Nang\\\") && c.content.contains(\\\"South Central Coast\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}\n```"
+}

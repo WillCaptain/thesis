@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b4faabf37a8c4a62b4485f4dfb7c29548a3d040b26b62680d53178d0791a976e",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8384,
+  "input_tokens" : 1368,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:44:16.917994Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Papa Roach\\\") && c.content.contains(\\\"Vacaville\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"urban area\\\") && d.title.contains(\\\"California\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"San Diego\\\") && c.content.contains(\\\"urban area\\"
+}

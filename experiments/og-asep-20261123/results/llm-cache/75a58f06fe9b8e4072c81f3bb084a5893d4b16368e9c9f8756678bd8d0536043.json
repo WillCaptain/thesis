@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "75a58f06fe9b8e4072c81f3bb084a5893d4b16368e9c9f8756678bd8d0536043",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 7148,
+  "input_tokens" : 182,
+  "output_tokens" : 400,
+  "timestamp_utc" : "2026-11-24T10:52:46.826960Z",
+  "text" : "SELECT COUNT(*) FROM batterycell c WHERE c.pack_id = (SELECT id FROM batterypack WHERE pack_sn = 'PACK-2026-00001') AND EXISTS (SELECT 1 FROM materialcon"
+}

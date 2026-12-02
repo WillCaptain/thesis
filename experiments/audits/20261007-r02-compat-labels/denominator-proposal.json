@@ -1,0 +1,27 @@
+{
+  "captured_at_utc": "2026-10-07T00:29:17Z",
+  "task": "R02",
+  "status": "pack_ready_labels_pending",
+  "human_input_required": true,
+  "brick_sources": {
+    "1.4.2": "experiments/datasets/brick-1.4.4/raw/Brick-1.4.2.ttl",
+    "1.4.3": "experiments/datasets/brick-1.4.4/raw/Brick-1.4.3.ttl",
+    "1.4.4": "experiments/datasets/brick-1.4.4/raw/Brick-1.4.4.ttl",
+    "lock": "experiments/datasets/brick-1.4.4/sources.lock.json"
+  },
+  "counts": {
+    "real": 72,
+    "synthetic": 60,
+    "total_change_units": 132,
+    "real_fraction": 0.545,
+    "real_mapped_fragment_relevant": 9
+  },
+  "denominator_policy": "Formal R04 must freeze exact N after independent labels; do not duplicate REAL rows to hit 120. Current total is descriptive, not yet frozen.",
+  "label_vocab": [
+    "compatible",
+    "breaking",
+    "unsupported",
+    "needs_discussion"
+  ],
+  "forbidden_oracle": "WorldCompileService / promote success must not author independent labels"
+}

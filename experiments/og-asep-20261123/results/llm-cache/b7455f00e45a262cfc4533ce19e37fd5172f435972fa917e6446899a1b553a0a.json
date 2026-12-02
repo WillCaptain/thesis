@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b7455f00e45a262cfc4533ce19e37fd5172f435972fa917e6446899a1b553a0a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2657,
+  "input_tokens" : 79,
+  "output_tokens" : 36,
+  "timestamp_utc" : "2026-11-24T07:20:54.438096Z",
+  "text" : "SELECT DISTINCT material_category FROM materialspec WHERE is_critical_material = 1;"
+}

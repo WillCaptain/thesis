@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "01a11d661bcc0e5ac5a397eb59da942ca94ef2d83bb7ddc631466c3091392a58",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5537,
+  "input_tokens" : 99,
+  "output_tokens" : 35,
+  "timestamp_utc" : "2026-11-24T11:17:59.663291Z",
+  "text" : "packRecallCases.filter(r -> r.recall_batch_code != \"BATCH-X\").count()"
+}

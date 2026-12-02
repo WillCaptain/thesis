@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "339089859a95e28771c0bc9369685fb06b2859c410b269f71fa5c9557da20215",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 6465,
+  "input_tokens" : 82,
+  "output_tokens" : 49,
+  "timestamp_utc" : "2026-11-24T11:18:52.829941Z",
+  "text" : "SELECT DISTINCT failure_symptom_code FROM packrecallcase WHERE failure_symptom_code IS NOT NULL"
+}

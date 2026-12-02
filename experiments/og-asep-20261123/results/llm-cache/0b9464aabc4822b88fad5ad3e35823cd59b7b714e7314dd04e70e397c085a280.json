@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0b9464aabc4822b88fad5ad3e35823cd59b7b714e7314dd04e70e397c085a280",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5030,
+  "input_tokens" : 97,
+  "output_tokens" : 34,
+  "timestamp_utc" : "2026-11-24T11:20:48.076074Z",
+  "text" : "materialLots.filter(m -> m.warehouse_zone != \"QUARANTINE\").count()"
+}

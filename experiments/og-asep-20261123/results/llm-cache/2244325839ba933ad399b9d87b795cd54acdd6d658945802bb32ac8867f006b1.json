@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2244325839ba933ad399b9d87b795cd54acdd6d658945802bb32ac8867f006b1",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 7810,
+  "input_tokens" : 355,
+  "output_tokens" : 199,
+  "timestamp_utc" : "2026-11-24T10:48:44.889527Z",
+  "text" : "The schema lists `packMaterialConsumptions()` as a reverse edge on `batteryPacks`, but the compiler failed on it, so I'm routing through the child collection instead. `packMaterialConsumptions` has a forward edge `pack()`, so I can filter that collection and check each pack's own charge events.\n\nbatteryPacks.filter(p -> p.packChargeEvents().any(e -> e.peak_current_a >= 100.0) && packMaterialConsumptions.any(m -> m.component_role == \"BMS\" && m.pack().pack_sn == p.pack_sn)).count()"
+}

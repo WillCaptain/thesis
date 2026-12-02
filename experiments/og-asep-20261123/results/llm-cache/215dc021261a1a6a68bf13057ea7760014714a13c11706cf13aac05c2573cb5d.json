@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "215dc021261a1a6a68bf13057ea7760014714a13c11706cf13aac05c2573cb5d",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 2378,
+  "input_tokens" : 131,
+  "output_tokens" : 61,
+  "timestamp_utc" : "2026-11-24T07:19:11.088764Z",
+  "text" : "tabAndCaseWeldRecords.filter(w -> w.mylar_wrap_intact_flag == 1).avg(w -> w.oct_weld_depth_mm)"
+}

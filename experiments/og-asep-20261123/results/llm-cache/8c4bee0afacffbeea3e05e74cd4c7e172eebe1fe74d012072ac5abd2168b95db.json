@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "8c4bee0afacffbeea3e05e74cd4c7e172eebe1fe74d012072ac5abd2168b95db",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8825,
+  "input_tokens" : 938,
+  "output_tokens" : 446,
+  "timestamp_utc" : "2026-11-24T08:41:54.352040Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:00426\\\" || c.document().doc_key == \\\"doc:00431\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"son of John Cabot\\\") || (c.content.contains(\\\"Sebastian Cabot\\\") && c.content.contains(\\\"eastern coast\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

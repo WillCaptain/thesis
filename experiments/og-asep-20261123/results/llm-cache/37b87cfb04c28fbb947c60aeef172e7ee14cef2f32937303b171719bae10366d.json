@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "37b87cfb04c28fbb947c60aeef172e7ee14cef2f32937303b171719bae10366d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8369,
+  "input_tokens" : 1071,
+  "output_tokens" : 201,
+  "timestamp_utc" : "2026-11-24T08:26:14.398742Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:04318\"],\"answer\":\"The retrieved passages do not state when the next episode of Steven Universe is released. They only establish that \\\"Steven the Sword Fighter\\\" is the sixteenth episode of Season 1 of Steven Universe.\"}"
+}

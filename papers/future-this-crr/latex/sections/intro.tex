@@ -1,0 +1,133 @@
+\section{Introduction}
+\label{sec:intro}
+
+\subsection{A small example that should be easy}
+\label{sec:motivating}
+
+Suppose an application wants a domain operator \texttt{tag(label)} on a cold stream: each element is prefixed with a label.
+The operator must be callable \emph{before and after} ordinary stages such as \texttt{filter} and \texttt{take}---exactly as library methods are:
+\begin{verbatim}
+source.tag("a").filter(p).tag("b").take(3)   // desired shape
+\end{verbatim}
+This is not an exotic API.
+Logging, tracing, tenancy stamps, and AI session adornments all want the same shape: \emph{my} method, then a standard operator, then \emph{my} method again.
+What the developer wants is a \emph{concrete stream family}---a type that carries both the inherited operators and the new domain ones---so that every position in the chain still exposes \texttt{tag}.
+
+Listing~\ref{lst:outline-tag} shows the desired Outline program (verified by our regression tests).
+Figure~\ref{fig:tradeoff} summarizes why the same listing is awkward or expensive in mainstream typed Stream and Reactive Streams stacks.
+
+\begin{lstlisting}[
+  float=t,
+  caption={Desired program: user-grown \texttt{tag} before and after \texttt{filter}/\texttt{take}.},
+  label={lst:outline-tag},
+  language={},
+  basicstyle=\footnotesize\ttfamily,
+  frame=single,
+  columns=fullflexible,
+  keepspaces=true
+]
+import from_array from outline.flowable;
+
+let my_flow = (xs) -> from_array(xs){
+    tag = (t) -> this.map(x -> "[" + t + "] " + x)
+};
+
+my_flow([1, 2, 3])
+  .tag("a")
+  .filter(x -> true)
+  .tag("b")          // family survived filter
+  .take(3)
+  .to_list()
+// => [[b] [a] 1, [b] [a] 2, [b] [a] 3]
+\end{lstlisting}
+
+\begin{figure*}[t]
+\centering
+\input{figures/fig1-tradeoff}
+\caption{The compose-versus-rewrite tradeoff for extending stream and Reactive Streams APIs.
+Path~A adds stages but leaves a base type; Path~B retains a concrete family only by rewriting the operator surface; future-this constructs a new family value so application operators remain available under typed chains.}
+\label{fig:tradeoff}
+\end{figure*}
+
+\subsection{Path~A --- the stage can be added; the family cannot}
+\label{sec:intro-patha}
+
+Industrial guidance for Reactive Streams and Java Stream is clear: do not wait for a core release; inject a custom stage through an extension point.
+On Reactor or RxJava, that point is \texttt{compose}/\texttt{transform}/\texttt{lift} (or a host extension method in Kotlin).
+The second \texttt{tag} in Listing~\ref{lst:outline-tag} becomes another \texttt{map} or transformer---not a method on a retained application type:
+\begin{verbatim}
+src.transform(f -> f.map(x -> "[a] " + x))
+   .filter(p)
+   .map(x -> "[b] " + x)    // still Flux, not MyFlow.tag
+   .take(3);
+\end{verbatim}
+On Java Stream, Gatherers (\texttt{gather}) finally supply an intermediate extension point
+that the Stream designers long wanted~\cite{jep485}; the return type remains \texttt{Stream}.
+On LINQ and Kotlin \texttt{Flow}, extension methods make Path~A \emph{syntactically} pleasant,
+yet \texttt{Where}/\texttt{map} still return base types.
+
+Path~A ships product code.
+It does \emph{not} deliver Listing~\ref{lst:outline-tag}'s type story: after every inherited operator, application methods remain first-class on the concrete family.
+
+\subsection{Path~B --- keep the family by rewriting the operators}
+\label{sec:intro-pathb}
+
+To type Listing~\ref{lst:outline-tag} as \texttt{MyFlow}, every operator that allocates a new publisher must return \texttt{MyFlow}.
+Adding \texttt{tag} is the easy part; the cost is a fa\c{c}ade that re-wraps \texttt{map}, \texttt{filter}, \texttt{take}, \texttt{flatMap}, and the rest:
+\begin{verbatim}
+MyFlow<R> map(Function<T,R> f) {
+    return wrap(inner.map(f));   // again for filter, take, ...
+}
+\end{verbatim}
+This is the ``custom reactive base type'' path documented by Karnok~\cite{karnok2016} and rediscovered in RxJava discussions~\cite{rxjava3572,rxjava5862}: the family lives only after the fluent surface is rewritten.
+Self-type \emph{parameters} (F-bounds, polymorphic \texttt{this}, Java \texttt{BaseStream}'s \texttt{S}) \emph{name} a future receiver; stream \texttt{map} must \emph{construct} a new publisher of that type.
+Naming without construction is why Path~B collapses into wrap-every-operator.
+
+\subsection{Dynamic fluency and static self types both miss the conjunction}
+\label{sec:intro-dynamic}
+
+In JavaScript or Python, a factory can attach \texttt{tag} so that Listing~\ref{lst:outline-tag}'s \emph{call shape} runs; nothing checks \texttt{.no\_such(1)} until runtime.
+That is not the only failed alternative.
+TypeScript-style polymorphic \texttt{this} can type builders that return the same object, but stream \texttt{map} allocates a new publisher: naming \texttt{this} does not construct a subclass instance, and casting \texttt{new Base()} as \texttt{this} is unsound.
+Dynamic languages show the ergonomic target; typed Stream/RS stacks show the safety target; self-type naming without construction fails both for allocating operators.
+The gap is fluency \emph{and} checked CRR without a wrap-all fa\c{c}ade.
+
+\subsection{Thesis}
+\label{sec:thesis}
+
+\begin{quote}
+Path~A extends \emph{behavior} but drops concrete family methods.
+Path~B keeps the family only by \emph{rewriting the operator surface}.
+Dynamic fluency drops chain checking; self-type naming without construction fails for allocating operators.
+\emph{Future-this} constructs a new value of the concrete stream family so applications grow operators without that rewrite---under typed chains and a JavaScript-like, annotation-light surface.
+\end{quote}
+
+We call the retained-family property \emph{Concrete Receiver Retention} (CRR).
+Outline's \texttt{this\{\ldots\}} is the construction form: stdlib \texttt{map} builds a fresh value of the receiver family rather than returning the same object or a base \texttt{Flux}.
+Applications extend that family (Listing~\ref{lst:outline-tag}) without forking the core operator list.
+We treat synchronous Stream APIs and Reactive Streams as one extensibility problem class: backpressure does not remove the family-construction gap~\cite{reactivestreams}.
+
+\subsection{Contributions}
+\label{sec:contrib}
+
+\begin{enumerate}
+\item \textbf{Problem framing} for practice: compose/gather versus rewrite, with Stream and Reactive Streams in the same class, and a clear cut between \emph{naming} a self type and \emph{constructing} a family value.
+\item \textbf{Mechanism:} future-this (\texttt{this\{\ldots\}}) and CRR in Outline, with an annotation-light surface and structural checking along the chain (GCP inference cited, not re-proved~\cite{gcp2026}).
+\item \textbf{Artifacts:} a small Reactive Streams core (Flowable) and a second family (AiFlow), each grown with application operators.
+\item \textbf{Evidence:} side-by-side ceremony against Path~A, Path~B, and unchecked dynamic extension, including a negative test that rejects ill-typed chains.
+\end{enumerate}
+
+\subsection{Non-goals and roadmap}
+\label{sec:nongoals}
+
+We do not claim Path~A cannot implement custom \emph{stages}, nor that JavaScript cannot add methods at runtime (it can---unchecked).
+We do not re-prove GCP, replace Scala collection factories, or claim priority over F-bounds as a naming device.
+We do not cover full Reactor/Rx operator matrices.
+
+Section~\ref{sec:related} situates Path~A/B, self types, and construction-related work.
+Section~\ref{sec:background} recalls the Stream/Reactive surface we extend.
+Section~\ref{sec:mechanism} presents future-this and CRR.
+Sections~\ref{sec:flowable}--\ref{sec:aiflow} show Flowable and AiFlow.
+Section~\ref{sec:eval} reports the comparison.
+Sections~\ref{sec:discussion}--\ref{sec:conclusion} discuss and conclude.
+Appendix~\ref{sec:appendix} lists the ceremony artifacts counted in the evaluation.

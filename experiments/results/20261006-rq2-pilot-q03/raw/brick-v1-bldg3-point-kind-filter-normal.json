@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg3-point-kind-filter",
+  "mode" : "normal",
+  "result" : 1,
+  "state" : "ok",
+  "eval_ns" : 1356106000,
+  "lowering_capture" : [ "SELECT COUNT(*) FROM (SELECT id FROM point WHERE kind = 'https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor')" ],
+  "completed_repository_reads" : [ {
+    "method" : "count",
+    "table" : "point",
+    "rows_returned" : 1,
+    "where" : " WHERE kind = 'https://brickschema.org/schema/Brick#Chilled_Water_Return_Temperature_Sensor'",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

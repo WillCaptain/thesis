@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0385b8e46ef529ea1d077469b1b475218254ce505dc170b0a83b7c18c19fce2b",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 10738,
+  "input_tokens" : 582,
+  "output_tokens" : 351,
+  "timestamp_utc" : "2026-11-24T08:35:21.707832Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Yaxing Coach\\\") && c.content.contains(\\\"headquarter\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Anhua Gao\\\") && c.content.contains(\\\"born\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Yaxing\\\") || d.title.contains(\\\"Anhua\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

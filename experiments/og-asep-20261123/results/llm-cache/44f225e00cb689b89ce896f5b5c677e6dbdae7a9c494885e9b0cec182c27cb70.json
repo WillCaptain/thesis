@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "44f225e00cb689b89ce896f5b5c677e6dbdae7a9c494885e9b0cec182c27cb70",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 3373,
+  "input_tokens" : 15482,
+  "output_tokens" : 194,
+  "timestamp_utc" : "2026-11-24T10:57:00.504960Z",
+  "text" : "In the updated schema, StackingProcessRecord has the edges neg_electrode_notched() and pos_electrode_notched(). The legacy anode_notched() therefore maps to neg_electrode_notched(), since the anode is the negative electrode. The rest of the chain (calendered_roll, coating_roll, slurry_batch) still exists, and solid_content_pct is still on SlurryMixingRecord.\n\nstackingProcessRecords.avg(s -> s.neg_electrode_notched().calendered_roll().coating_roll().slurry_batch().solid_content_pct)"
+}

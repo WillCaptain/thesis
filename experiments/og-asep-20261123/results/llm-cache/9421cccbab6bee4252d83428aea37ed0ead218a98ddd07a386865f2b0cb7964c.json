@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "9421cccbab6bee4252d83428aea37ed0ead218a98ddd07a386865f2b0cb7964c",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3286,
+  "input_tokens" : 14861,
+  "output_tokens" : 286,
+  "timestamp_utc" : "2026-11-24T11:32:08.099483Z",
+  "text" : "equipments.map(e -> e.production_line().host_workshop().factory().plant_site_code).distinct().to_list()"
+}

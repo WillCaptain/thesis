@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "02ba4ce9de5edc7753740861e8ecdbcc2421b093a3e656baa2015be155e95290",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 2866,
+  "input_tokens" : 13100,
+  "output_tokens" : 91,
+  "timestamp_utc" : "2026-11-24T08:19:07.382905Z",
+  "text" : "materialLots.max(m -> m.air_exposure_hours)"
+}

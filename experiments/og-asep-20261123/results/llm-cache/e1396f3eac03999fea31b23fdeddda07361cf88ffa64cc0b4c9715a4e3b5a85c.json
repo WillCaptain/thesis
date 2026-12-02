@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e1396f3eac03999fea31b23fdeddda07361cf88ffa64cc0b4c9715a4e3b5a85c",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 11207,
+  "input_tokens" : 951,
+  "output_tokens" : 400,
+  "timestamp_utc" : "2026-11-24T08:37:34.058026Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:00293\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Broken Social Scene\\\") && c.content.contains(\\\"formed\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Broken Social Scene\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

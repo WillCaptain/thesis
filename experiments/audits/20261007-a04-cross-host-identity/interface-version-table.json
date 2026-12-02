@@ -1,0 +1,81 @@
+{
+  "captured_at_utc": "2026-10-07T00:03:47Z",
+  "issue": "ISSUE-003",
+  "closed": false,
+  "profile": "verified-request-v1",
+  "repos": {
+    "shared": {
+      "commit": "251476a77102b7e4e999016e74a40cf8ae4e0c42",
+      "modules": [
+        "aipp-protocol",
+        "aipp-invocation-java"
+      ]
+    },
+    "ones": {
+      "commit": "be69c968d09b3da36c43960e5a28f9cc6f2f9b19",
+      "modules": [
+        "world-one"
+      ]
+    },
+    "entitir": {
+      "commit": "0edef499792ca29d4833d5c723b808d2bd7fc60d",
+      "modules": [
+        "world-entitir",
+        "integration-tests/recovery-boundary"
+      ]
+    }
+  },
+  "contract_versions": [
+    {
+      "layer": "protocol_names",
+      "artifact": "org.twelve.aipp.identity.AippInvocationIdentityContract",
+      "version_token": "verified-request-v1",
+      "header": "X-Aipp-Invocation-Identity",
+      "requirement_field": "invocation_identity",
+      "logical_fields": [
+        "version",
+        "issuer",
+        "subject",
+        "organization",
+        "audience",
+        "invocation_id",
+        "issued_at",
+        "expires_at",
+        "operation",
+        "method",
+        "request_target",
+        "body_sha256"
+      ],
+      "status": "stable_names"
+    },
+    {
+      "layer": "evidence_sdk",
+      "artifact": "aipp-invocation-java InvocationEvidence / InvocationTransport / PostgresInvocationReplayStore",
+      "encoding": "compact JWS RS256 (Nimbus)",
+      "lifetime_max_seconds": 60,
+      "clock_skew_issue_ahead_seconds": 5,
+      "replay": "atomic issuer+audience+invocation_id claim via PostgresInvocationReplayStore",
+      "status": "implemented_local"
+    },
+    {
+      "layer": "host_issuer",
+      "artifact": "world-one VerifiedInvocationAdapter / InvocationSignerConfig / ToolProxyController",
+      "enable_property": "world-one.invocation.enabled=true",
+      "status": "opt_in_local; production not activated"
+    },
+    {
+      "layer": "app_verifier",
+      "artifact": "world-entitir EntitirInvocationIdentity / InvocationIdentityConfig / Recovery* controllers",
+      "enable_property": "entitir.invocation.enabled=true",
+      "audience": "world (configured)",
+      "status": "opt_in_local; defaults off"
+    }
+  ],
+  "dependency_direction": "world-one -> shared <- world-entitir; integration-tests may depend on both (test-only)",
+  "not_claimed": [
+    "production key provisioning",
+    "real identity-provider / function-authority",
+    "deployed reverse-proxy byte preservation",
+    "multi-replica review routing"
+  ]
+}

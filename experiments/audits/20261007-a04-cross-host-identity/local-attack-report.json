@@ -1,0 +1,96 @@
+{
+  "captured_at_utc": "2026-10-07T00:03:47Z",
+  "issue": "ISSUE-003",
+  "replay_db": "jdbc:postgresql://localhost:5432/entitir_recovery_verify_20261007",
+  "live_worlds": "not_written",
+  "attacks": [
+    {
+      "id": "A4-01",
+      "layer": "sdk",
+      "attack": "wrong_audience_or_operation_or_body",
+      "expect": "verify fails before claim",
+      "suite": "InvocationEvidenceTest",
+      "status": "pass"
+    },
+    {
+      "id": "A4-02",
+      "layer": "sdk",
+      "attack": "expiry_future_issue_unknown_kid",
+      "expect": "fail closed",
+      "suite": "InvocationEvidenceTest",
+      "status": "pass"
+    },
+    {
+      "id": "A4-03",
+      "layer": "sdk",
+      "attack": "replay_same_token",
+      "expect": "IDENTITY_REPLAYED / SecurityException",
+      "suite": "InvocationEvidenceTest",
+      "status": "pass"
+    },
+    {
+      "id": "A4-04",
+      "layer": "sdk_http",
+      "attack": "two_apps_raw_bytes_replay",
+      "expect": "HTTP preserve + replay reject",
+      "suite": "InvocationHttpRequestTest",
+      "status": "pass"
+    },
+    {
+      "id": "A4-05",
+      "layer": "postgres",
+      "attack": "concurrent_claim_one_winner",
+      "expect": "exactly one claim; reopen rejects",
+      "suite": "PostgresInvocationReplayStoreTest",
+      "status": "pass"
+    },
+    {
+      "id": "A4-06",
+      "layer": "postgres",
+      "attack": "signed_evidence_one_use_across_verifiers",
+      "expect": "second verify fails",
+      "suite": "PostgresInvocationReplayStoreTest",
+      "status": "pass"
+    },
+    {
+      "id": "A4-07",
+      "layer": "host",
+      "attack": "protected_tool_without_issuer",
+      "expect": "IDENTITY_UNAVAILABLE",
+      "suite": "InvocationIdentityDispatchGateTest",
+      "status": "pass"
+    },
+    {
+      "id": "A4-08",
+      "layer": "host",
+      "attack": "verified_adapter_binding",
+      "expect": "issues evidence for registered requirement",
+      "suite": "VerifiedInvocationAdapterTest",
+      "status": "pass"
+    },
+    {
+      "id": "A4-09",
+      "layer": "entitir_mvc",
+      "attack": "signed_recovery_routes",
+      "expect": "evidence required; no bearer fallback on recovery",
+      "suite": "RecoverySignedMvcTest",
+      "status": "pass"
+    },
+    {
+      "id": "A4-10",
+      "layer": "e2e_local",
+      "attack": "host_http_entitir_approve",
+      "expect": "review+ADMIN; revoke 403; approve zero exec; stale review 409; function deny blocks",
+      "suite": "HostRecoveryBoundaryTest",
+      "status": "pass"
+    },
+    {
+      "id": "A4-11",
+      "layer": "deploy",
+      "attack": "production_idp_proxy_replicas",
+      "expect": "operational acceptance",
+      "suite": "n/a",
+      "status": "not_run"
+    }
+  ]
+}

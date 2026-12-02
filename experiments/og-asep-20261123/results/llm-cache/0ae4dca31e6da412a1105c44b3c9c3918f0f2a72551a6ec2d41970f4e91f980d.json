@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0ae4dca31e6da412a1105c44b3c9c3918f0f2a72551a6ec2d41970f4e91f980d",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 2742,
+  "input_tokens" : 15790,
+  "output_tokens" : 45,
+  "timestamp_utc" : "2026-11-24T10:55:29.706021Z",
+  "text" : "packAssemblyRecords.filter(r -> r.cell().pack().pack_sn == \"PACK-2026-00001\").count()"
+}

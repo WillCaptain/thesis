@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3bc1466bd7c2de487fa765e7d29916b3b39a9e10a68707d7bab6a74950c1ffdb",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2548,
+  "input_tokens" : 75,
+  "output_tokens" : 75,
+  "timestamp_utc" : "2026-11-24T07:19:39.103133Z",
+  "text" : "SELECT COUNT(*) FROM packcellbinding pcb JOIN batterypack bp ON pcb.pack_id = bp.id WHERE bp.pack_sn = 'PACK-2026-00001'"
+}

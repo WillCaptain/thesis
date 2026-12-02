@@ -1,0 +1,49 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< org.example:world-entitir >----------------------
+[INFO] Building world.entitir — AI-Native Application (OntologyWorld Designer) 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ world-entitir ---
+[INFO] Deleting /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ world-entitir ---
+[INFO] Copying 30 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ world-entitir ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 114 source files with javac [debug target 21] to target/classes
+[WARNING] /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/CompletionsController.java:[2288,28] deprecated item is not annotated with @Deprecated
+[WARNING] /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/DecisionDraftSync.java:[58,32] deprecated item is not annotated with @Deprecated
+[WARNING] /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WidgetsController.java:[231,31] deprecated item is not annotated with @Deprecated
+[INFO] /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WorldSessionStore.java: Some input files use or override a deprecated API.
+[INFO] /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/WorldSessionStore.java: Recompile with -Xlint:deprecation for details.
+[INFO] /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/PublishedDecisionActivationBridge.java: Some input files use unchecked or unsafe operations.
+[INFO] /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/src/main/java/org/twelve/entitir/worldapp/PublishedDecisionActivationBridge.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ world-entitir ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ world-entitir ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ world-entitir ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ world-entitir ---
+[INFO] Building jar: /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/target/world-entitir-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:3.4.0:repackage (default) @ world-entitir ---
+[INFO] Replacing main artifact /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/target/world-entitir-1.0-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/target/world-entitir-1.0-SNAPSHOT.jar.original
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ world-entitir ---
+[INFO] Installing /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/pom.xml to /tmp/thesis-f01-workspace-20261006/m2/org/example/world-entitir/1.0-SNAPSHOT/world-entitir-1.0-SNAPSHOT.pom
+[INFO] Installing /private/tmp/thesis-f01-workspace-20261006/entitir/world-entitir/target/world-entitir-1.0-SNAPSHOT.jar to /tmp/thesis-f01-workspace-20261006/m2/org/example/world-entitir/1.0-SNAPSHOT/world-entitir-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.682 s
+[INFO] Finished at: 2026-10-06T11:14:38+08:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "354fd3da364f24359d8b4103c62a102dca52e5a93b73d4d6b01dc73c50b67f2f",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 2296,
+  "input_tokens" : 108,
+  "output_tokens" : 46,
+  "timestamp_utc" : "2026-11-24T07:19:37.491941Z",
+  "text" : "materialSpecs.filter(m -> m.is_critical_material == 1).map(m -> m.material_category).distinct().to_list()"
+}

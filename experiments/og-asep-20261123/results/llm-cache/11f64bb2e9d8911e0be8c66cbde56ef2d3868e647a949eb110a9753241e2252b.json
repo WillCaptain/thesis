@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "11f64bb2e9d8911e0be8c66cbde56ef2d3868e647a949eb110a9753241e2252b",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 3134,
+  "input_tokens" : 15421,
+  "output_tokens" : 112,
+  "timestamp_utc" : "2026-11-24T10:55:35.790273Z",
+  "text" : "In the updated schema, PackCellBinding has only a `cell()` edge, so the `pack()` edge no longer exists on it. The pack is reached through the cell: `b.cell().pack().pack_sn`.\n\npackCellBindings.filter(b -> b.cell().pack().pack_sn == \"PACK-2026-00001\").count()"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "122a6d6e345025b1285f04ef2a7df0a0a29318768aafb2d2f621291f7a10191a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 3154,
+  "input_tokens" : 14766,
+  "output_tokens" : 303,
+  "timestamp_utc" : "2026-11-24T11:32:17.791913Z",
+  "text" : "cellUsageProfiles.filter(u -> u.dcir_growth_ratio_pct > 20.0).map(u -> u.cell().parent_pack().pack_sn).distinct().to_list()"
+}

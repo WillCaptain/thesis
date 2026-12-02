@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "f6a4234a6f806bc810974089f41b74119f57ebdbf823608bf45e17970e54b19b",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5300,
+  "input_tokens" : 84,
+  "output_tokens" : 47,
+  "timestamp_utc" : "2026-11-24T10:51:05.860241Z",
+  "text" : "SELECT COUNT(*) FROM packrecallcase WHERE recall_batch_code IS NOT 'BATCH-X'"
+}

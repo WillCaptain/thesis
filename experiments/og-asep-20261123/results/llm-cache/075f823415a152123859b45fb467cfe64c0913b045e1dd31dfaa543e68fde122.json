@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "075f823415a152123859b45fb467cfe64c0913b045e1dd31dfaa543e68fde122",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5978,
+  "input_tokens" : 418,
+  "output_tokens" : 386,
+  "timestamp_utc" : "2026-11-24T10:54:02.399149Z",
+  "text" : "batteryPacks.count() - batteryPacks.filter(p -> p.vehicle_platform_code == \"EV-SEDAN-800V\").count()"
+}

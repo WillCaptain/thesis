@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b3400bbb91f340cc66af5739fc3c804067a848ae196d71e86a264e6c63c6ac9a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8625,
+  "input_tokens" : 2254,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:23:39.031998Z",
+  "text" : "```json\n{\"action\":\"answer\",\"top_chunks\":[\"p:00239\"],\"answer\":\"Bethlehem (traditional attribution for Saint Joseph; not confirm"
+}

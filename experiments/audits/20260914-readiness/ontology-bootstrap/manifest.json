@@ -1,0 +1,15 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-B",
+    "-ntp",
+    "-s",
+    "/tmp/thesis-readiness-20260914/settings.xml",
+    "-Dmaven.repo.local=/tmp/thesis-readiness-20260914/m2",
+    "install",
+    "-Dmaven.test.skip=true"
+  ],
+  "exit_code": 0,
+  "meaning": "production build only, ontology suite failed and is retained in baseline-attempt-01"
+}

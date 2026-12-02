@@ -1,0 +1,55 @@
+==============================================================
+§2.3 expected trace — diff target for regression.
+Source of truth: thesis/paper-virtualset/02-motivation.md §2.3
+Reproducer:      outline/examples/retirement-laptop/
+                 RetirementLaptopTraceTest.java
+Last reconciled: 2026-05-15
+==============================================================
+
+# Attempt 1 — single shot.
+employees.filter(e -> e.retirementEligible)
+                       ^^^^^^^^^^^^^^^^^^^^
+GCPErrCode      = FIELD_NOT_FOUND
+on              = Employee.retirementEligible
+available_fields= [age, status, hireDate]
+hint            = retirement eligibility is derivable: age >= 65
+
+# Attempt 2 — repair guided by the candidate list.
+employees.filter(e -> e.age >= 65).filter(e -> e.devices()...
+                                                ^^^^^^^^^
+GCPErrCode      = FIELD_NOT_FOUND   (paper-taxonomy: RELATION_NOT_FOUND;
+                                     see §4.2 mapping table)
+on              = Employee.devices
+available_edges = [assignedLaptop : Employee -> Laptop]
+hint            = the edge is named after the relation, not the target
+
+# Attempt 3 — passes the type engine; terminal operators fire.
+let retiring_with_laptop = employees
+  .filter(e -> e.age >= 65)
+  .filter(e -> e.assignedLaptop().returnDate == null);
+
+retiring_with_laptop.count();                                  // 89
+retiring_with_laptop.map(e -> e.assignedLaptop().value).sum(); // ¥750 K
+
+==============================================================
+GROUND TRUTH (asserted by RetirementLaptopTraceTest):
+    count                = 89
+    exposure_at_risk     = 750000          (yuan; rendered "¥750 K" in §2)
+
+FIXTURE COMPOSITION (asserted by SeedLoader.java):
+    bucket A (in-scope)            89 employees   value_sum 750000
+    bucket B (retiring, returned)   8 employees   value_sum  66346
+    bucket C (retiring, no laptop)  7 employees   value_sum      0
+    bucket D (non-retiring)        30 employees   value_sum ~360000
+    ───────────────────────────────────────────────────────────────
+    employees_total                134
+    laptops_total                  127
+
+CONVERGENCE METADATA (consumed by §6 RQ4 reporting):
+    rounds_used                       3
+    GCPErrCode sequence    [FIELD_NOT_FOUND, FIELD_NOT_FOUND, <accept>]
+                           (paper-level taxonomy: [FIELD_NOT_FOUND,
+                            RELATION_NOT_FOUND, <accept>])
+    repaired_token_offsets [22, 47]            (character offsets into chain)
+    final_chain_length     5 operators (2 filter + 1 map + 1 navigate + 1 sum)
+==============================================================

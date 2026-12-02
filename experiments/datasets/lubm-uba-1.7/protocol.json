@@ -1,0 +1,32 @@
+{
+  "protocol_id": "lubm-uba-1.7-v1",
+  "role": "auxiliary scale benchmark (not Brick primary world)",
+  "generator": "UBA 1.7",
+  "patch": "GeneratorLinuxFix.zip (path separators)",
+  "ontology_url": "https://swat.cse.lehigh.edu/onto/univ-bench.owl",
+  "ontology_local": "datasets/lubm-uba-1.7/raw/univ-bench.owl",
+  "queries": "datasets/lubm-uba-1.7/raw/queries-sparql.txt",
+  "query_count": 14,
+  "oracle_lubm10": "datasets/lubm-uba-1.7/raw/answers.zip",
+  "generate_args": {
+    "univ": [
+      1,
+      5,
+      10,
+      50,
+      100
+    ],
+    "index": 0,
+    "seed": 0,
+    "format": "OWL"
+  },
+  "d03_verified": {
+    "univ": 1,
+    "index": 0,
+    "seed": 0,
+    "repeat_owl_match": true
+  },
+  "do_not_commit_generated_owl": true,
+  "license": "NOASSERTION; cite Guo, Pan, Heflin 2005; official site does not state SPDX",
+  "swap_policy": "Forbidden to replace UBA 1.7 / seed 0 / index 0 after numbers are taken"
+}

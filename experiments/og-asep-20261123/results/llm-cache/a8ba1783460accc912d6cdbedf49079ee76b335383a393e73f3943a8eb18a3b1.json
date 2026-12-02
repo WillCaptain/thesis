@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "a8ba1783460accc912d6cdbedf49079ee76b335383a393e73f3943a8eb18a3b1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 11254,
+  "input_tokens" : 1200,
+  "output_tokens" : 461,
+  "timestamp_utc" : "2026-11-24T08:37:45.399914Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[],\"answer\":\"Toronto Coach Terminal (Toronto). Unverified: no supporting chunks were retrieved. Inferred from Spirit If... (Kevin Drew, Broken Social Scene) and the seed document for Toronto Coach Terminal.\"}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "83852632567e0a2c52a845b12ad29ecb38a5bf599e04f8b32253b4fc00235f45",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7831,
+  "input_tokens" : 488,
+  "output_tokens" : 349,
+  "timestamp_utc" : "2026-11-24T08:26:47.595165Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:06459\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Alan Blumenfeld\\\") && c.content.contains(\\\"spouse\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:06462\\\").take(3).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

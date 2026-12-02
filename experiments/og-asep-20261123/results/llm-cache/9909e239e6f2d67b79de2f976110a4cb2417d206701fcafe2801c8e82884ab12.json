@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "9909e239e6f2d67b79de2f976110a4cb2417d206701fcafe2801c8e82884ab12",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5038,
+  "input_tokens" : 101,
+  "output_tokens" : 116,
+  "timestamp_utc" : "2026-11-24T10:50:38.504176Z",
+  "text" : "SELECT DISTINCT w.workshop_code FROM bakingfillingrecord b JOIN equipment e ON e.id = b.bake_equipment_id JOIN productionline p ON p.id = e.production_line_id JOIN workshop w ON w.id = p.workshop_id WHERE b.bake_temp_c > 90.0"
+}

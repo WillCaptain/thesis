@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b7ead64e50a2507c663e6edb5320abd683b1c0b916cae8d347cae6153707a7e3",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8580,
+  "input_tokens" : 1834,
+  "output_tokens" : 465,
+  "timestamp_utc" : "2026-11-24T08:27:57.976140Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:03768\",\"p:07669\",\"p:07672\",\"p:07678\"],\"answer\":\"Not found in the retrieved passages. The organization is the United States Census Bureau, but no retrieved chunk gives its total area in square miles. The returned chunks describe the areas of Richmond, Ann Arbor, and Columbia, not the Bureau.\"}"
+}

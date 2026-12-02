@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "120c5ad7f58168daee70c6afc43a9c0b26185e0b3e0f21fc161c5b70fd9d3740",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 5591,
+  "input_tokens" : 13328,
+  "output_tokens" : 269,
+  "timestamp_utc" : "2026-11-24T08:18:59.395233Z",
+  "text" : "packUsageProfiles.order_desc_by(u -> u.peak_delta_mv).take(1).map(u -> u.pack().pack_sn).to_list()"
+}

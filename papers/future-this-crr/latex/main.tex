@@ -1,0 +1,70 @@
+% Future-This / CRR — working draft (SCI/EI practice · COLA-class)
+% Build: tectonic main.tex
+%    or: pdflatex main && bibtex main && pdflatex main && pdflatex main
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{listings}
+\usepackage{caption}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=blue!50!black
+}
+
+\lstset{
+  basicstyle=\footnotesize\ttfamily,
+  breaklines=true,
+  columns=fullflexible,
+  keepspaces=true,
+  showstringspaces=false,
+  frame=single,
+  aboveskip=0.6em,
+  belowskip=0.6em
+}
+
+\title{Future-This: Constructing Concrete Stream Families\\
+       for Extensible Reactive Programming}
+\author{%
+  Qunhui Zhang\\
+  \texttt{will\_zhang@sjtu.edu.cn}\\
+  School of Software, Shanghai Jiao Tong University,\\
+  Shanghai 200240, China
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\input{sections/abstract}
+\input{sections/intro}
+\input{sections/related}
+\input{sections/background}
+\input{sections/mechanism}
+\input{sections/flowable}
+\input{sections/aiflow}
+\input{sections/eval}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\appendix
+\input{sections/appendix}
+
+\bibliographystyle{plain}
+\bibliography{refs}
+
+\end{document}

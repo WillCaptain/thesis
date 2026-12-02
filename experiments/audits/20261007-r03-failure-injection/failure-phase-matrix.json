@@ -1,0 +1,154 @@
+{
+  "captured_at_utc": "2026-10-07T00:12:31Z",
+  "issue": "ISSUE-005",
+  "closed": false,
+  "entitir_commit": "a49b6feb4c0afa838e16253a4e16b1519e799163",
+  "sut": "DefaultWorldReleasePublicationService",
+  "phases": [
+    {
+      "id": 1,
+      "phase": "PARSE",
+      "injector": "ControllableBridge.failParse \u2192 resolveDomains",
+      "notes": "pre-release domain gate; not OutlineParser node inject",
+      "oracles": [
+        "pointer_v1",
+        "schema",
+        "data_row",
+        "decision_count",
+        "went_live"
+      ],
+      "status": "pass"
+    },
+    {
+      "id": 2,
+      "phase": "INFER",
+      "injector": "ControllableBridge.failInfer \u2192 resolveDomains",
+      "notes": "pre-release domain gate stand-in for staged infer abort",
+      "oracles": [
+        "pointer_v1",
+        "schema",
+        "data_row",
+        "decision_count",
+        "went_live"
+      ],
+      "status": "pass"
+    },
+    {
+      "id": 3,
+      "phase": "PUBLISHED_BUILD",
+      "injector": "failResolveDomains",
+      "notes": "existing Brick RQ4 gate",
+      "oracles": [
+        "pointer_v1",
+        "schema",
+        "data_row",
+        "decision_count",
+        "went_live"
+      ],
+      "status": "pass"
+    },
+    {
+      "id": 4,
+      "phase": "DDL",
+      "injector": "InjectingRepo.createTable on staging:vN",
+      "notes": "real DDL path during buildRuntimeClone",
+      "oracles": [
+        "pointer_v1",
+        "schema",
+        "data_row",
+        "decision_count",
+        "went_live"
+      ],
+      "status": "pass"
+    },
+    {
+      "id": 5,
+      "phase": "POLICY",
+      "injector": "failPolicy on staging repository acquisition",
+      "notes": "harness stand-in; no PermissionStore bind SPI yet",
+      "oracles": [
+        "pointer_v1",
+        "schema",
+        "data_row",
+        "decision_count",
+        "went_live"
+      ],
+      "status": "pass"
+    },
+    {
+      "id": 6,
+      "phase": "STAGING_TEST",
+      "injector": "failStaging repository",
+      "notes": "staging materialise before activate",
+      "oracles": [
+        "pointer_v1",
+        "schema",
+        "data_row",
+        "decision_count",
+        "went_live"
+      ],
+      "status": "pass"
+    },
+    {
+      "id": 7,
+      "phase": "PROMOTION",
+      "injector": "failProduction repository",
+      "notes": "auto-promote / promoteRuntime",
+      "oracles": [
+        "pointer_v1",
+        "schema",
+        "data_row",
+        "decision_count",
+        "went_live"
+      ],
+      "status": "pass"
+    },
+    {
+      "id": 8,
+      "phase": "EVENT",
+      "injector": "failWire on wirePublishedRuntime",
+      "notes": "event/activation wiring",
+      "oracles": [
+        "pointer_v1",
+        "schema",
+        "data_row",
+        "decision_count",
+        "went_live"
+      ],
+      "status": "pass"
+    },
+    {
+      "id": 9,
+      "phase": "ROLLBACK",
+      "injector": "clearSnapshots + promote",
+      "notes": "staging_release_not_found; prior production retained",
+      "oracles": [
+        "pointer_v1",
+        "schema",
+        "data_row",
+        "decision_count",
+        "went_live"
+      ],
+      "status": "pass"
+    }
+  ],
+  "extra": [
+    {
+      "id": "revoke_cache",
+      "status": "pass",
+      "test": "revokeOnProduction_isNotBypassedByWarmQueryPath"
+    },
+    {
+      "id": "long_request_promote_interleave",
+      "status": "pass",
+      "test": "pinnedProductionKeepsV1WhilePromoteAdvancesSessionPointer",
+      "notes": "process-local pin; not distributed atomic switch"
+    }
+  ],
+  "still_open": [
+    "default promote shares repository (R01)",
+    "POLICY lacks production PermissionStore bind inject SPI",
+    "PARSE/INFER mapped to domain resolve gates in harness",
+    "formal RQ4 pilot remains R04 (needs R02 labels)"
+  ]
+}

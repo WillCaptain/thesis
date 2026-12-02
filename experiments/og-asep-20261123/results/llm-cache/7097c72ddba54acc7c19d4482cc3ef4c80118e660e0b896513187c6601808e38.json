@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "7097c72ddba54acc7c19d4482cc3ef4c80118e660e0b896513187c6601808e38",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9542,
+  "input_tokens" : 279,
+  "output_tokens" : 413,
+  "timestamp_utc" : "2026-11-24T08:24:29.401203Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Danish Football Union\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Danish Football Union\\\")).outgoing_doc_links().order_desc_by(l -> l.weight).take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Danish Football Union\\\") && c.content.contains(\\\"part of\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

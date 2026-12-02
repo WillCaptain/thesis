@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b662b1ad2c5b5837952c9ae8f63f1e2778abb4b9b2fb3bf9c2b03e907375c8f9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7537,
+  "input_tokens" : 466,
+  "output_tokens" : 445,
+  "timestamp_utc" : "2026-11-24T08:27:19.581639Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Baby boomer\\\") && c.content.contains(\\\"Indianapolis\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Indianapolis News\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.document().title == \\\"Indianapolis News\\\" || c.document().title == \\\"Baby boomers\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\"]}\n```"
+}

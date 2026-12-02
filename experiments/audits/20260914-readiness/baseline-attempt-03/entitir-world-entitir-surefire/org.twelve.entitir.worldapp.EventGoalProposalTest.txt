@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.twelve.entitir.worldapp.EventGoalProposalTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.435 s -- in org.twelve.entitir.worldapp.EventGoalProposalTest

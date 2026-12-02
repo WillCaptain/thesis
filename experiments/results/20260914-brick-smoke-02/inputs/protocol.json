@@ -1,0 +1,13 @@
+{
+  "protocol_id": "brick-sql-stream-smoke-v1",
+  "stage": "smoke",
+  "seed": 42,
+  "models": ["bldg1", "bldg2", "bldg3"],
+  "max_points_per_model": 32,
+  "query_ids": ["equipment-count", "point-count", "point-kind-filter", "point-projection", "forward-navigation", "reverse-navigation-count", "ordered-window", "empty-filter"],
+  "selection": "Unique-owner explicit hasPoint/isPointOf pairs whose endpoint types reach Equipment/Point via named rdfs:subClassOf only; rank by SHA256(seed|model|equipmentIRI|pointIRI), take first 32; assign integer IDs by IRI order.",
+  "comparison": "Scalar equality; projection/navigation results as bags; ordered-window as ordered sequence; normal pushdown and forced in-memory compared separately to hand-written SQL and Python reference operations.",
+  "timeout_seconds_per_path": 45,
+  "allowed_outcomes": ["pass", "reject", "fail", "timeout", "unsupported"],
+  "limitations": ["Author-defined Entitir mapping", "No complete OWL/SHACL entailment", "No policy/action overlay", "No LLM", "No live deployment", "No resource-bound claim", "No formal claim", "Instance licensing requires confirmation before public redistribution"]
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c4fd5dea0133e495cf1ee02e1f91d0be273b2b8674ed03a8fce9b4596028def9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 15456,
+  "input_tokens" : 288,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:34:40.513945Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Phoe Pyonn Cho\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"new coinage\\\") || c.content.contains(\\\"coinage\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:07953\\\" || d.doc_key == \\\"doc:05659\\\").outgoing_doc_links().order_desc_by(l -> l.weight)."
+}

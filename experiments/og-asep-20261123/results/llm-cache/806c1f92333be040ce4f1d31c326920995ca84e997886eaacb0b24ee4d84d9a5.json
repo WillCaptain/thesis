@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "806c1f92333be040ce4f1d31c326920995ca84e997886eaacb0b24ee4d84d9a5",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 8789,
+  "input_tokens" : 104,
+  "output_tokens" : 327,
+  "timestamp_utc" : "2026-11-24T11:19:51.719402Z",
+  "text" : "SELECT AVG(w.first_pass_yield_pct) FROM workorder w WHERE EXISTS (SELECT 1 FROM materialconsumption m WHERE m.work_order_id = w.id AND m.consumption_stage = 'FILLING') AND EXISTS (SELECT 1 FROM slurrymixingrecord s WHERE s.work_order_id = w.id);"
+}

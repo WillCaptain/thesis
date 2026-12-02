@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "9d4da3dee8437511ba50d373ba636c97eb934870c72b8619566a334319e7ff67",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 600,
+  "latency_ms" : 3001,
+  "input_tokens" : 15457,
+  "output_tokens" : 42,
+  "timestamp_utc" : "2026-11-24T10:56:21.970361Z",
+  "text" : "materialConsumptions.filter(mc -> mc.material_lot().material_spec().criticality_level == \"critical\").count()"
+}

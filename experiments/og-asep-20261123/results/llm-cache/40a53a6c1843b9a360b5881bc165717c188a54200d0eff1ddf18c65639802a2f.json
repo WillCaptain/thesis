@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "40a53a6c1843b9a360b5881bc165717c188a54200d0eff1ddf18c65639802a2f",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9332,
+  "input_tokens" : 890,
+  "output_tokens" : 450,
+  "timestamp_utc" : "2026-11-24T08:44:29.765529Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Belgrade\\\") || d.title.contains(\\\"Beograd\\\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Belgrade\\\") && c.content.contains(\\\"film\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

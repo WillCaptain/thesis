@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "ad14e67bd8dab0d5f8f4f64e1bbf8a2a3889d86f302d759cc80c94db7b763295",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7540,
+  "input_tokens" : 846,
+  "output_tokens" : 358,
+  "timestamp_utc" : "2026-11-24T08:29:07.396984Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"NRHEG\\\") && c.content.contains(\\\"New Richland\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Waseca\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

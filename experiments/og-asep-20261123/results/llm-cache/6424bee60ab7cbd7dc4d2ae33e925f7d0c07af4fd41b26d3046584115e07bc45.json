@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "6424bee60ab7cbd7dc4d2ae33e925f7d0c07af4fd41b26d3046584115e07bc45",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6073,
+  "input_tokens" : 112,
+  "output_tokens" : 212,
+  "timestamp_utc" : "2026-11-24T10:52:32.980460Z",
+  "text" : "productionLines.filter(p -> p.equipments().any(e -> e.health_status == \"RELEASED\") && p.workOrders().any(w -> w.planned_qty >= 100)).count()"
+}

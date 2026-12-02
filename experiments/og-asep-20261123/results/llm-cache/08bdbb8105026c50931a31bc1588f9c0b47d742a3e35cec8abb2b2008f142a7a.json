@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "08bdbb8105026c50931a31bc1588f9c0b47d742a3e35cec8abb2b2008f142a7a",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 80,
+  "latency_ms" : 5202,
+  "input_tokens" : 1251,
+  "output_tokens" : 6,
+  "timestamp_utc" : "2026-11-24T08:24:15.018146Z",
+  "text" : "National Football League"
+}

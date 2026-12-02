@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="'Source Han Serif SC','Noto Serif CJK SC','SimSun',serif" font-size="14">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333"/>
+    </marker>
+    <marker id="arrow-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888"/>
+    </marker>
+  </defs>
+
+  <text x="380" y="28" text-anchor="middle" font-size="17" font-weight="bold">图 4-1　GCP 四维约束模型</text>
+  <text x="380" y="48" text-anchor="middle" font-size="12" fill="#555">定义期分离证据来源，调用期在新鲜会话中组合并验证</text>
+
+  <!-- Central parameter node -->
+  <ellipse cx="380" cy="240" rx="92" ry="46" fill="#FFF7E6" stroke="#B7791F" stroke-width="2"/>
+  <text x="380" y="234" text-anchor="middle" font-weight="bold" font-size="15">τ′x = norm(τe ⊔ τv)</text>
+  <text x="380" y="254" text-anchor="middle" font-size="12" fill="#555">本次调用的最小覆盖类型</text>
+  <text x="380" y="272" text-anchor="middle" font-size="11" fill="#888">新鲜调用会话，不写回定义模板</text>
+
+  <!-- Four dimension boxes -->
+  <!-- extendToBe (top-left) -->
+  <rect x="40" y="100" width="170" height="80" rx="8" fill="#E6F4FF" stroke="#1E63B8" stroke-width="2"/>
+  <text x="125" y="124" text-anchor="middle" font-weight="bold" fill="#1E63B8">extendToBe (τ_e)</text>
+  <text x="125" y="144" text-anchor="middle" font-size="11" fill="#333">定义期值覆盖</text>
+  <text x="125" y="160" text-anchor="middle" font-size="11" fill="#666">NOTHING 起，经 join 上升</text>
+  <text x="125" y="174" text-anchor="middle" font-size="10" fill="#888">与实际参数 τv 合并</text>
+
+  <!-- declaredToBe (top-right) -->
+  <rect x="550" y="100" width="170" height="80" rx="8" fill="#FFE6E6" stroke="#B81E1E" stroke-width="2"/>
+  <text x="635" y="124" text-anchor="middle" font-weight="bold" fill="#B81E1E">declaredToBe (τ_d)</text>
+  <text x="635" y="144" text-anchor="middle" font-size="11" fill="#333">来自显式标注</text>
+  <text x="635" y="160" text-anchor="middle" font-size="11" fill="#666">可选声明围栏</text>
+  <text x="635" y="174" text-anchor="middle" font-size="10" fill="#888">e.g. (p: Person) -&gt; …</text>
+
+  <!-- hasToBe (bottom-left) -->
+  <rect x="40" y="320" width="170" height="80" rx="8" fill="#E6FFEC" stroke="#1E8A2E" stroke-width="2"/>
+  <text x="125" y="344" text-anchor="middle" font-weight="bold" fill="#1E8A2E">hasToBe (τ_h)</text>
+  <text x="125" y="364" text-anchor="middle" font-size="11" fill="#333">来自上下文期待类型</text>
+  <text x="125" y="380" text-anchor="middle" font-size="11" fill="#666">ANY 起，经 meet 收窄</text>
+  <text x="125" y="394" text-anchor="middle" font-size="10" fill="#888">e.g. 赋值或参数位置</text>
+
+  <!-- definedToBe (bottom-right) -->
+  <rect x="550" y="320" width="170" height="80" rx="8" fill="#F3E6FF" stroke="#6B1EBA" stroke-width="2"/>
+  <text x="635" y="344" text-anchor="middle" font-weight="bold" fill="#6B1EBA">definedToBe (τ_f)</text>
+  <text x="635" y="364" text-anchor="middle" font-size="11" fill="#333">来自字段与操作需求</text>
+  <text x="635" y="380" text-anchor="middle" font-size="11" fill="#666">ANY 起，经 meet 收窄</text>
+  <text x="635" y="394" text-anchor="middle" font-size="10" fill="#888">e.g. 函数体内的访问</text>
+
+  <!-- Arrows -->
+  <!-- τ_e → τ_arg (lower bound) -->
+  <path d="M 210 165 Q 280 200 295 220" fill="none" stroke="#1E63B8" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="232" y="195" font-size="11" fill="#1E63B8" font-weight="bold">⊑</text>
+
+  <!-- τ_arg → τ_d (upper bound) -->
+  <path d="M 470 218 Q 530 195 555 170" fill="none" stroke="#B81E1E" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="510" y="190" font-size="11" fill="#B81E1E" font-weight="bold">⊑</text>
+
+  <!-- τ_arg → τ_h (required-shape upper bound) -->
+  <path d="M 305 270 Q 290 300 210 350" fill="none" stroke="#1E8A2E" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="240" y="320" font-size="11" fill="#1E8A2E" font-weight="bold">⊑</text>
+
+  <!-- τ_arg → τ_f (required-shape upper bound) -->
+  <path d="M 460 275 Q 480 305 550 350" fill="none" stroke="#6B1EBA" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="510" y="320" font-size="11" fill="#6B1EBA" font-weight="bold">⊑</text>
+
+  <!-- Constraint chain text at bottom -->
+  <rect x="120" y="420" width="520" height="32" rx="6" fill="#F5F5F5" stroke="#999" stroke-dasharray="3,3"/>
+  <text x="380" y="441" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">
+    有声明：τe ⪯ τ′x ⪯ τd ⪯ (τh ⊓ τf)　　无声明：τe ⪯ τ′x ⪯ (τh ⊓ τf)
+  </text>
+
+  <!-- Small annotations -->
+  <text x="380" y="100" text-anchor="middle" font-size="11" fill="#888" font-style="italic">值覆盖与声明保持不同来源</text>
+  <text x="380" y="406" text-anchor="middle" font-size="11" fill="#888" font-style="italic">requiredShape = τh ⊓ τf</text>
+</svg>

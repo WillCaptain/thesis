@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "eea654f922022e63a903090453d8822097ce8359c09e3487fd1b54049cb6508c",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7929,
+  "input_tokens" : 1118,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:28:03.531343Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Forest Warrior\\\") && c.content.contains(\\\"produc\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:06399\\\" && c.content.contains(\\\"produc\\\")).take(12)."
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "55c34e3697db6f408342cd8185affa0765412dc1b1a6a7d16050acc21ca684f8",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 300,
+  "latency_ms" : 3154,
+  "input_tokens" : 14149,
+  "output_tokens" : 131,
+  "timestamp_utc" : "2026-11-24T07:30:10.661271Z",
+  "text" : "batteryCells.filter(c -> c.slot_ordinal <= 10).count()"
+}

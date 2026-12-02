@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e5ef8433db29289c08e96883cee98865668eef0e1d7a111bae6bf31825bfd2e9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 2433,
+  "input_tokens" : 14793,
+  "output_tokens" : 196,
+  "timestamp_utc" : "2026-11-24T11:30:00.915799Z",
+  "text" : "workOrders.filter(wo -> wo.production_line().workshop().room_humidity_mode == HumidityMode.DRY_ROOM).count()"
+}

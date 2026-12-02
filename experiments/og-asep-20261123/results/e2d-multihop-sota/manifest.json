@@ -1,0 +1,12 @@
+{
+  "frozen_source_sha256" : {
+    "multihop_2255_full_12thai_results.json" : "b3bbcfcdba56021df5d6cefbcecebce833186e4d5f5a278cf509d9580a559727",
+    "musique_1000_full_12thai_results.json" : "cb27a42f4b8e8acabbebcdccbb038e834913486dbca7dede1ce6513006fd74e8",
+    "static_ontorag_v2_2255q.json" : "8d4ee05329de24dc909d6e7d267aba44c15d3ef153ec96e64c19a58611c10664",
+    "musique_static_v2_1000q.json" : "159471d1396736d6aa765a3f70552366e948afc6c3c45f76cc9c5e587b8cfbbc",
+    "multihop_rag_benchmark_results.json" : "51ad98c844c4514ef610d8b979d63e1b496a510f225d0f7d2d2f40e909ed8b16"
+  },
+  "track" : "E2-D",
+  "artifacts" : [ "summary.json", "frozen-sources/" ],
+  "audited_utc" : "2026-11-23T22:55:41.268106Z"
+}

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: BrickRq2StructuralIllegalPilotTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.390 s -- in BrickRq2StructuralIllegalPilotTest

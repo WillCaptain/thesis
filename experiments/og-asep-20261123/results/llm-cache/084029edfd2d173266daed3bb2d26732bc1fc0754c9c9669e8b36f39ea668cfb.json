@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "084029edfd2d173266daed3bb2d26732bc1fc0754c9c9669e8b36f39ea668cfb",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 7011,
+  "input_tokens" : 109,
+  "output_tokens" : 279,
+  "timestamp_utc" : "2026-11-24T10:50:26.583475Z",
+  "text" : "SELECT DISTINCT w.work_order_no FROM stackingprocessrecord s JOIN slittingnotchingrecord sn ON s.cathode_notched_id = sn.id JOIN calenderingrecord c ON sn.calendered_roll_id = c.id JOIN coatingrecord co ON c.coating_roll_id = co.id JOIN workorder w ON co.work_order_id = w.id WHERE w.work_order_no IS NOT NULL"
+}

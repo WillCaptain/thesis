@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e9f10316474aa5a7b2ed122d9716eb90918f2dcd1017432e2bf238999c46bce4",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 2988,
+  "input_tokens" : 72,
+  "output_tokens" : 28,
+  "timestamp_utc" : "2026-11-24T07:20:31.510283Z",
+  "text" : "SELECT AVG(rated_energy_kwh) FROM batterypack;"
+}

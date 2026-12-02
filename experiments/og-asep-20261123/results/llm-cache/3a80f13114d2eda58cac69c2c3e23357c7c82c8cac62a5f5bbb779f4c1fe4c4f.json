@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3a80f13114d2eda58cac69c2c3e23357c7c82c8cac62a5f5bbb779f4c1fe4c4f",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 5530,
+  "input_tokens" : 77,
+  "output_tokens" : 40,
+  "timestamp_utc" : "2026-11-24T11:17:46.564975Z",
+  "text" : "SELECT COUNT(*) FROM productionline WHERE assembly_route IS NOT 'STACKING'"
+}

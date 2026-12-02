@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://dsg.uwaterloo.ca/watdiv/watdiv_v06.tar",
+    "resolved_url": "https://dsg.uwaterloo.ca/watdiv/watdiv_v06.tar",
+    "status": 200,
+    "etag": "\"4b000-5249ad5fcc58b\"",
+    "last_modified": "Sun, 15 Nov 2015 21:18:37 GMT",
+    "content_type": "application/x-tar",
+    "content_length_header": "307200",
+    "sha256": "fb8d930b74b3fbc8f948101bfaf658a90d2f74002f1fefda465c45ffd33a71d2",
+    "md5": "9eac247dfdec044d7fa0141ea3ad361f",
+    "bytes": 307200,
+    "retrieved_at_utc": "2026-10-06T06:01:44.798321+00:00",
+    "path": "datasets/watdiv-0.6/raw/watdiv_v06.tar",
+    "role": "generator",
+    "note": "WatDiv v0.6 source tarball",
+    "license": "NOASSERTION: citation required; software as-is; SPDX not stated",
+    "advertised_md5": "9eac247dfdec044d7fa0141ea3ad361f"
+  }
+]

@@ -1,0 +1,159 @@
+{
+  "20260914-brick-smoke-01": {
+    "status": "invalidated",
+    "observed_result": "24/24 denotation agreement; original sealed artifacts retained",
+    "reason": "While this run was executing from the temporary Maven cache, the downstream baseline build replaced ontology and aip SNAPSHOT jars. Artifact identity was not held constant across all sample processes. Do not use this run as evidence even though denotations agree.",
+    "remediation": "Runner now executes checksum-verified copies in a content-addressed runtime directory, verifies them again on completion, and reruns with new run IDs."
+  },
+  "20260914-brick-smoke-02": {
+    "status": "aborted_before_samples",
+    "reason": "Before any sample ran, an empty trailing classpath entry became the current directory and caused recursive copying of the cache, failing with File name too long. Empty entries are now omitted and relative classpath entries rejected. Only the temporary copies were removed; protected source checksums were unchanged."
+  },
+  "20260914-brick-smoke-03": {
+    "status": "accepted_smoke",
+    "result": "24/24 four-way denotation agreement",
+    "formal_eligible": false,
+    "audit": "../audits/20260914-readiness/smoke-verification.json",
+    "scope": "Three mapped Brick fragments; no full OWL, authorization, resource bound, deployment or unknown-event claim"
+  },
+  "20260914-brick-smoke-04": {
+    "status": "accepted_smoke",
+    "result": "24/24 four-way denotation agreement",
+    "formal_eligible": false,
+    "audit": "../audits/20260914-readiness/smoke-verification.json",
+    "scope": "Three mapped Brick fragments; no full OWL, authorization, resource bound, deployment or unknown-event claim"
+  },
+  "20261003-brick-live-world-pilot": {
+    "status": "pilot",
+    "result": "live counts agree with fixture totals; structural illegal rejects OK; Stream parity closed in separate sealed smoke",
+    "formal_eligible": false,
+    "analysis": "20261003-brick-live-world-pilot/analysis.md",
+    "ones_turn": "20261003-brick-live-world-pilot/ones-turn-fb5dfd90.md",
+    "table": "../tables/brick-live-world-pilot-20261003.md",
+    "scope": "Ones/Entitir live world load + basic denotation + structural rejects; not RQ2 formal"
+  },
+  "20261003-brick-smoke-stream-parity": {
+    "status": "accepted_smoke",
+    "result": "24/24 four-way denotation agreement (normal + forced Stream + SQL + Python oracles)",
+    "formal_eligible": false,
+    "verify": "verified true via verify_results.py",
+    "table": "../tables/brick-smoke-20261003-stream-parity.md",
+    "audit_dir": "../audits/20260914-readiness",
+    "scope": "Rebuilt disposable workspace from 20260914 source-snapshot; mapped Brick fragments only; closes Ones UI Stream gap for smoke, not RQ2 formal"
+  },
+  "20261003-rq3a-entity-auth-pilot": {
+    "status": "pilot",
+    "result": "entity READ allow/deny on Point/Equipment; field/edge/operator auth not available",
+    "formal_eligible": false,
+    "analysis": "20261003-rq3a-entity-auth-pilot/analysis.md",
+    "test": "entitir ontology BrickAuthEntityLevelPilotTest",
+    "scope": "§9.6 entity-level only; live world unavailable after server redeploy"
+  },
+  "20261003-rq2-structural-illegal-pilot": {
+    "status": "pilot",
+    "result": "legal globals OK; 5 structural illegal rejects; no auth claims",
+    "formal_eligible": false,
+    "analysis": "20261003-rq2-structural-illegal-pilot/analysis.md",
+    "test": "entitir ontology BrickRq2StructuralIllegalPilotTest",
+    "scope": "§9.5 structural reject expansion; permission parked"
+  },
+  "20261003-rq2-resource-bound-pilot": {
+    "status": "pilot",
+    "result": "STREAMING_OVERFLOW at limit 10 over 63 points; full set at 63; take(3) OK",
+    "formal_eligible": false,
+    "analysis": "20261003-rq2-resource-bound-pilot/analysis.md",
+    "test": "entitir ontology BrickRq2ResourceBoundPilotTest",
+    "scope": "§9.5 ISSUE-002 slice; one materialisation entry; not full budget matrix"
+  },
+  "20261003-rq4-release-safety-pilot": {
+    "status": "pilot",
+    "result": "5 fail-injection cases: no-build / wrong+stale version / missing snapshot / production-repo fail; ActiveAfter stays prior Brick release or none",
+    "formal_eligible": false,
+    "analysis": "20261003-rq4-release-safety-pilot/analysis.md",
+    "test": "entitir application BrickRq4ReleaseSafetyPilotTest",
+    "scope": "§9.8 promote-gate fail injection; not full nine-stage matrix or compatibility oracle"
+  },
+  "20261005-rq4-isolation-observation-pilot": {
+    "status": "pilot",
+    "result": "draft Location stays off production/staging runtimes; pinned productionWorld keeps v1 schema while session pointer can advance to v2",
+    "formal_eligible": false,
+    "analysis": "20261005-rq4-isolation-observation-pilot/analysis.md",
+    "test": "entitir application BrickRq4IsolationObservationPilotTest",
+    "scope": "§9.8 isolation + pinned-runtime observation; not atomic Host request binding or compatibility F1"
+  },
+  "20261005-brick-live-world-reread": {
+    "status": "pilot",
+    "result": "Ones read-only: world 769db209 production v10; 24/63/1/63; 13 graph types, only Equipment/Point have rows",
+    "formal_eligible": false,
+    "analysis": "20261005-brick-live-world-reread/analysis.md",
+    "scope": "read-only denotation recheck; no world metadata writes"
+  },
+  "20261005-rq4-compatibility-label-pilot": {
+    "status": "pilot",
+    "result": "independent JSON diff: additive empty Location/Meter vs breaking remove-type/field/type-narrow",
+    "formal_eligible": false,
+    "analysis": "20261005-rq4-compatibility-label-pilot/analysis.md",
+    "test": "entitir application BrickRq4CompatibilityLabelPilotTest",
+    "scope": "§9.8.1/R02 labels not from WorldCompileService; not Brick history F1"
+  },
+  "20261005-rq4-use-site-impact-pilot": {
+    "status": "pilot",
+    "result": "additive Location/Meter keep 24/63/1/63; drop Point.kind or Equipment.iri rejects those use-sites and keeps counts",
+    "formal_eligible": false,
+    "analysis": "20261005-rq4-use-site-impact-pilot/analysis.md",
+    "test": "entitir ontology BrickRq4UseSiteImpactPilotTest",
+    "scope": "§9.8.1 query use-sites only; no live world writes"
+  },
+  "20261006-rq4-published-build-gate-pilot": {
+    "status": "pilot",
+    "result": "4 publishBuiltDraft injections leave production on Brick v1; staging may advance before LIVE auto-promote fails",
+    "formal_eligible": false,
+    "analysis": "20261006-rq4-published-build-gate-pilot/analysis.md",
+    "test": "entitir application BrickRq4PublishedBuildGatePilotTest",
+    "scope": "§9.8.2 published-build gate; engine regression only until repeated live via Ones"
+  },
+  "20261006-brick-live-world-baseline": {
+    "status": "pilot",
+    "result": "Ones read-only: 769db209 production+staging v10; definition_count 13; 24/63/1/63.0; v11 not current",
+    "formal_eligible": false,
+    "analysis": "20261006-brick-live-world-baseline/analysis.md",
+    "scope": "live paper baseline; no world delete/write"
+  },
+  "20261006-rq4-live-promote-gate": {
+    "status": "pilot",
+    "result": "canvas_resource_conflict on mismatched session_id; production stayed v10 with 24/63; version=99 not expressible on world_promote",
+    "formal_eligible": false,
+    "analysis": "20261006-rq4-live-promote-gate/analysis.md",
+    "scope": "live Host promote rejection only; superseded for version gate by 20261006-rq4-live-staging-version-conflict"
+  },
+  "20261006-rq4-live-staging-version-conflict": {
+    "status": "pilot",
+    "result": "world_promote expected_staging_version=99 → staging_version_conflict; production stayed v10; counts 24/63; no rebuild",
+    "formal_eligible": false,
+    "analysis": "20261006-rq4-live-staging-version-conflict/analysis.md",
+    "scope": "live Host version gate after cf95f8a; draft_dirty left untouched"
+  },
+  "20261006-rq2-live-structural-illegal": {
+    "status": "pilot",
+    "result": "live production: 24/63; unknown field/nav named rejects; unknown collection rejects via null count (no name in message)",
+    "formal_eligible": false,
+    "analysis": "20261006-rq2-live-structural-illegal/analysis.md",
+    "scope": "live read-only structural rejects; draft_dirty untouched; not protocol-scale illegal set"
+  },
+  "20261006-rq2-live-denotation-eight": {
+    "status": "pilot",
+    "result": "live production global eight match fixture: 24/63/1/63/63/63.0/3/0; Point.equipment FK non-null for all 63",
+    "formal_eligible": false,
+    "analysis": "20261006-rq2-live-denotation-eight/analysis.md",
+    "scope": "Ch.9 live denotation pack; not 24-sample smoke or forced-Stream formal"
+  },
+  "20261006-rq2-pilot-q03": {
+    "status": "pilot",
+    "result": "24/24 four-way on current entitir 41c8f47 after Q02; 0 normal fallback; illegal 5 and budget overflow in sibling audit",
+    "formal_eligible": false,
+    "analysis": "20261006-rq2-pilot-q03/analysis.md",
+    "audit": "../audits/20261006-q03-rq2-pilot/analysis.md",
+    "verify": "verified true via verify_results.py",
+    "scope": "D04 legal 24 only; not live Ones; not F09 sealed jars; not formal denominator"
+  }
+}

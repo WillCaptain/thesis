@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "29640c5efd5abab44f55840d111d2026a9b06c1aa7b94c008e14cb243559d502",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9650,
+  "input_tokens" : 847,
+  "output_tokens" : 448,
+  "timestamp_utc" : "2026-11-24T08:42:44.518131Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Vilaiyaadu Mankatha\\\") && c.content.contains(\\\"Sony Music\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Sony Music\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Sony Music Entertainment\\\") && c.content.contains(\\\"largest\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

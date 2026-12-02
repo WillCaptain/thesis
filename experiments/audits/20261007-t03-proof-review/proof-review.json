@@ -1,0 +1,112 @@
+{
+  "captured_at_utc": "2026-10-07T00:18:53Z",
+  "task": "T03",
+  "queue_from_t02": [
+    "C0 type/state preservation on Sigma_W",
+    "C2 lowering on Brick supported fragment only",
+    "C3 operator calculus not identified with registry READ",
+    "C4 version ownership vs repository reuse"
+  ],
+  "reviews": [
+    {
+      "id": "C0",
+      "claim": "Sigma_W unifies world objects",
+      "verdict": "inventory_only",
+      "proven_or_citable": [
+        "GCP v4 OEM/projection skeleton A.1–A.7",
+        "future this A.11/A.12 for VirtualSet receivers"
+      ],
+      "not_proven": [
+        "cross-layer schema/runtime/SQL/Host identity preservation",
+        "action name = effect type",
+        "event = full audit"
+      ],
+      "appendix": [
+        "A.14",
+        "A.15"
+      ],
+      "open_obligations": [
+        "H01–H04 drift measurement before any C0-as-proven wording",
+        "T05 sync ch.3 wording to ledger"
+      ]
+    },
+    {
+      "id": "C2",
+      "claim": "GCPToSQL lowering soundness",
+      "verdict": "restricted_ok",
+      "proven_or_citable": [
+        "Prop A.13 skeleton under rule premises",
+        "A.8.1 Brick support domain",
+        "Q03 24/24 empirical four-way (not completeness)"
+      ],
+      "not_proven": [
+        "all GCPToSQL paths",
+        "Stream-only UDFs",
+        "group_by unbounded path",
+        "LUBM/WatDiv as VS"
+      ],
+      "appendix": [
+        "A.13",
+        "A.8.1"
+      ],
+      "open_obligations": [
+        "G02 formal must stay inside A.8.1 denominator",
+        "sound-or-bail for excluded combinations"
+      ]
+    },
+    {
+      "id": "C3",
+      "claim": "operator-level authorization",
+      "verdict": "not_identified_with_registry",
+      "proven_or_citable": [
+        "A01 obligation matrix as contract",
+        "A02 plan consumer engineering slice",
+        "A03 resume Principal recheck slice"
+      ],
+      "not_proven": [
+        "full allow(op,r,f,e,s) calculus",
+        "default-allow checkers closed",
+        "production Host resume binding"
+      ],
+      "appendix": [
+        "A.16",
+        "A.17"
+      ],
+      "open_obligations": [
+        "ISSUE-001/003 remain open",
+        "do not write registry READ as FILTER/PROJECT proof"
+      ]
+    },
+    {
+      "id": "C4",
+      "claim": "release isolation",
+      "verdict": "ownership_not_storage_isolation",
+      "proven_or_citable": [
+        "R01 ownership table",
+        "R03 failure non-activation oracles (engineering)",
+        "object-level promote pointer swap"
+      ],
+      "not_proven": [
+        "DB isolation under shared repository",
+        "cross-request atomic switch",
+        "S4 formal from F09"
+      ],
+      "appendix": [
+        "A.18",
+        "A.19"
+      ],
+      "open_obligations": [
+        "ISSUE-005 open",
+        "R02 human labels before R04",
+        "T05 sync ch.8 isolation wording"
+      ]
+    }
+  ],
+  "chapter_edits": "none in T03; T05 owns ch.3–8 ledger sync",
+  "papers_edits": "none",
+  "appendix_a_edits": [
+    "intro T03 summary",
+    "A.8.1 Brick domain",
+    "A.14–A.16 boundary propositions"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "gcp": {
+    "found": true,
+    "path": "org/twelve/gcp/1.0-SNAPSHOT/gcp-1.0-SNAPSHOT.jar",
+    "sha256": "6285e9e88d5e5c8e2bb3e739a3d9e2b886239630ec99ca5072337c5ada924965",
+    "size": 1286954,
+    "mtime": 1791247359
+  },
+  "msll": {
+    "found": true,
+    "path": "org/twelve/msll/1.0-SNAPSHOT/msll-1.0-SNAPSHOT.jar",
+    "sha256": "456317e0087938fff78e8b9bec719380c81fe54fdc22bbc8a34c48c9d71c1f1c",
+    "size": 140572,
+    "mtime": 1791247364
+  },
+  "outline": {
+    "found": true,
+    "path": "org/example/outline/1.0-SNAPSHOT/outline-1.0-SNAPSHOT.jar",
+    "sha256": "01ae7c2b4fe72c2b71b38c9c2911b15dcc6efec5afd6356ec7919e854eaa7bd4",
+    "size": 323887,
+    "mtime": 1791247368
+  },
+  "outline-runtime": {
+    "found": true,
+    "path": "org/twelve/outline-runtime/1.0-SNAPSHOT/outline-runtime-1.0-SNAPSHOT.jar",
+    "sha256": "1552cc57ba300a3a38dc456fa56de50e0a7f35f88301c8626effc7bf20e98cbf",
+    "size": 63675,
+    "mtime": 1791247371
+  },
+  "llm-shared": {
+    "found": true,
+    "path": "org/example/llm-shared/1.0-SNAPSHOT/llm-shared-1.0-SNAPSHOT.jar",
+    "sha256": "171aaf8782a40eefab15df0beacdbd8bb0046a13ebd10790ca912abd7ef451d6",
+    "size": 53943,
+    "mtime": 1791247373
+  },
+  "db-ops": {
+    "found": true,
+    "path": "org/example/db-ops/1.0-SNAPSHOT/db-ops-1.0-SNAPSHOT.jar",
+    "sha256": "1c2c5cbf5f41b4766bac769aa94cf9af71392c4df75ebf92ed19f396062c6507",
+    "size": 9283,
+    "mtime": 1791247374
+  },
+  "aipp-protocol": {
+    "found": true,
+    "path": "org/example/aipp-protocol/1.0-SNAPSHOT/aipp-protocol-1.0-SNAPSHOT.jar",
+    "sha256": "72021d62ad73957c55e4c9b66432ab291c4c69c7a2de16832519db755976a195",
+    "size": 287106,
+    "mtime": 1791247377
+  },
+  "aipp-invocation-java": {
+    "found": true,
+    "path": "org/example/aipp-invocation-java/1.0-SNAPSHOT/aipp-invocation-java-1.0-SNAPSHOT.jar",
+    "sha256": "b17e642fa8bc8fe9bb5d44b478cbec500e10d10f15e286ec5eea90a86d4a2c3e",
+    "size": 34654,
+    "mtime": 1791247378
+  },
+  "aipp-protocol-spring": {
+    "found": true,
+    "path": "org/example/aipp-protocol-spring/1.0-SNAPSHOT/aipp-protocol-spring-1.0-SNAPSHOT.jar",
+    "sha256": "bad8c70d1d994c7c50825841c51cfc4f7544077373073e1bae067e0581f9d43c",
+    "size": 14098,
+    "mtime": 1791247381
+  },
+  "outline-editor": {
+    "found": true,
+    "path": "org/example/outline-editor/1.0-SNAPSHOT/outline-editor-1.0-SNAPSHOT.jar",
+    "sha256": "5d59809a0311078d66282f59b91e9d72275567c462cac7d54a486b9405dbbb5f",
+    "size": 28937,
+    "mtime": 1791247382
+  },
+  "ontology": {
+    "found": true,
+    "path": "org/example/ontology/1.0-SNAPSHOT/ontology-1.0-SNAPSHOT.jar",
+    "sha256": "af3a4a9e4e74da58a18a9f97d48ee8e2c5ae838a4f9cc041486f0033e6905c66",
+    "size": 874073,
+    "mtime": 1791247386
+  },
+  "aip": {
+    "found": true,
+    "path": "org/example/aip/1.0-SNAPSHOT/aip-1.0-SNAPSHOT.jar",
+    "sha256": "db32936f765ed3096399479b4963c49d0a4d97286c2e22c520ca118b86213d32",
+    "size": 552825,
+    "mtime": 1791247389
+  },
+  "application": {
+    "found": true,
+    "path": "org/example/application/1.0-SNAPSHOT/application-1.0-SNAPSHOT.jar",
+    "sha256": "2dd9f2e4e0c22f5aced1e0f0ea0ec19269fdd194f0b3b5ca2821f0c0e0e5a1c0",
+    "size": 301006,
+    "mtime": 1791247392
+  },
+  "entitir-persistence": {
+    "found": true,
+    "path": "org/example/entitir-persistence/1.0-SNAPSHOT/entitir-persistence-1.0-SNAPSHOT.jar",
+    "sha256": "cc14ce566cf319cb8389ffed3d0d3c2d4279cdb89cfb51478b5954a70abef44d",
+    "size": 67422,
+    "mtime": 1791247394
+  },
+  "entitir-client": {
+    "found": true,
+    "path": "org/example/entitir-client/1.0-SNAPSHOT/entitir-client-1.0-SNAPSHOT.jar",
+    "sha256": "182e861ac3d33ef6e33b9c311db6702c4fdb70ca516a7cc4ff104ea6aad66cb6",
+    "size": 15821,
+    "mtime": 1791247396
+  },
+  "world-entitir": {
+    "found": true,
+    "path": "org/example/world-entitir/1.0-SNAPSHOT/world-entitir-1.0-SNAPSHOT.jar",
+    "sha256": "c00dc02f334e3c50f8f213bbdfb175a1b6a60c4a6092dfc4daa34f35987e66c8",
+    "size": 57137435,
+    "mtime": 1791247400
+  }
+}

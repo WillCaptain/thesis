@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e0da2739ba1db2e7fc7cd44fa7bc4da127a82d981c7dfee72c025f8f5d23b5ff",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 300,
+  "latency_ms" : 6528,
+  "input_tokens" : 13167,
+  "output_tokens" : 300,
+  "timestamp_utc" : "2026-11-24T07:29:24.806738Z",
+  "text" : "packRecallCases.map(r -> r.failure_symptom_code).distinct()."
+}

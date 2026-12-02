@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "b8d8956f16abc640b28511255ed1ddd6e4a624110983dfc2ffed3bd758d7a234",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4271,
+  "input_tokens" : 139,
+  "output_tokens" : 79,
+  "timestamp_utc" : "2026-11-24T11:16:49.638094Z",
+  "text" : "workOrders.filter(w -> w.materialConsumptions().any(m -> m.consumption_stage == \"FILLING\") && w.slurryMixingRecords().exists()).avg(w -> w.first_pass_yield_pct)"
+}

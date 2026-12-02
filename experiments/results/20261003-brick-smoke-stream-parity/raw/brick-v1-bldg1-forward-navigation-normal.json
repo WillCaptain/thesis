@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg1-forward-navigation",
+  "mode" : "normal",
+  "result" : [ "http://buildsys.org/ontologies/bldg1#AHU01", "http://buildsys.org/ontologies/bldg1#AHU02", "http://buildsys.org/ontologies/bldg1#AHU02", "http://buildsys.org/ontologies/bldg1#AHU02", "http://buildsys.org/ontologies/bldg1#chiller", "http://buildsys.org/ontologies/bldg1#chiller", "http://buildsys.org/ontologies/bldg1#VAVRM107A", "http://buildsys.org/ontologies/bldg1#VAVRM107A", "http://buildsys.org/ontologies/bldg1#damperVAVRM107B", "http://buildsys.org/ontologies/bldg1#VAVRM107B", "http://buildsys.org/ontologies/bldg1#VAVRM107B", "http://buildsys.org/ontologies/bldg1#VAVRM115", "http://buildsys.org/ontologies/bldg1#VAVRM115", "http://buildsys.org/ontologies/bldg1#damperVAVRM120", "http://buildsys.org/ontologies/bldg1#VAVRM120", "http://buildsys.org/ontologies/bldg1#VAVRM100", "http://buildsys.org/ontologies/bldg1#damperVAVRM103", "http://buildsys.org/ontologies/bldg1#VAVRM103", "http://buildsys.org/ontologies/bldg1#VAVRM103", "http://buildsys.org/ontologies/bldg1#VAVRM103", "http://buildsys.org/ontologies/bldg1#VAVRM103", "http://buildsys.org/ontologies/bldg1#VAVRM110", "http://buildsys.org/ontologies/bldg1#damperVAVRM110", "http://buildsys.org/ontologies/bldg1#VAVRM110", "http://buildsys.org/ontologies/bldg1#VAVRM110", "http://buildsys.org/ontologies/bldg1#VAVRM110", "http://buildsys.org/ontologies/bldg1#VAVRM110", "http://buildsys.org/ontologies/bldg1#VAVRM110", "http://buildsys.org/ontologies/bldg1#VAVRM112", "http://buildsys.org/ontologies/bldg1#VAVRM112", "http://buildsys.org/ontologies/bldg1#VAVRM112", "http://buildsys.org/ontologies/bldg1#VAVRM112" ],
+  "state" : "ok",
+  "eval_ns" : 1805705792,
+  "lowering_capture" : [ "SELECT (SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id) FROM point WHERE ((SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id)) IS NOT NULL" ],
+  "completed_repository_reads" : [ {
+    "method" : "selectProjectedScalars",
+    "table" : "point",
+    "rows_returned" : 32,
+    "where" : " WHERE ((SELECT __fk0.iri FROM equipment __fk0 WHERE __fk0.id = point.equipment_id)) IS NOT NULL",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

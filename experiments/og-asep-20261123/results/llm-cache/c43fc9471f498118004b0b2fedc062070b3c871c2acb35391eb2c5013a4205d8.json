@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c43fc9471f498118004b0b2fedc062070b3c871c2acb35391eb2c5013a4205d8",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7347,
+  "input_tokens" : 1077,
+  "output_tokens" : 484,
+  "timestamp_utc" : "2026-11-24T08:29:17.819982Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Polish-Lithuanian\\\") || d.title.contains(\\\"Poland\\\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Medical University of\\\") || d.title.contains(\\\"Jagiellonian\\\") || d.title.contains(\\\"Medical College\\\")).take(10).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Commonwealth\\\") && c.content.contains(\\\"medical school\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "9ae9c5cede9b0580a14f330f3bdbcb3923c169da8d5fb9a4688e6e51f6440847",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 350,
+  "latency_ms" : 2342,
+  "input_tokens" : 131,
+  "output_tokens" : 61,
+  "timestamp_utc" : "2026-11-24T07:20:28.122695Z",
+  "text" : "tabAndCaseWeldRecords.filter(r -> r.mylar_wrap_intact_flag == 1).avg(r -> r.oct_weld_depth_mm)"
+}

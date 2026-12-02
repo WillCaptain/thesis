@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "eeb7de256c381aa2cfb439e482d6479fbb937108b92a60c1e282eade07023605",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 12498,
+  "input_tokens" : 448,
+  "output_tokens" : 544,
+  "timestamp_utc" : "2026-11-24T08:34:32.972543Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Somethin' Bad\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Somethin\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"documents.filter(d -> d.doc_key == \\\"doc:04671\\\").outgoing_doc_links().take(15).map(l -> [l.weight, l.target_doc().doc_key, l.target_doc().title]).to_list()\"]}\n```"
+}

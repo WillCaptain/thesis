@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "625350ab641842b45788c5546d4a912ddc89a3288585e7d6a88a8b8141dfa855",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4851,
+  "input_tokens" : 120,
+  "output_tokens" : 41,
+  "timestamp_utc" : "2026-11-24T11:18:02.741909Z",
+  "text" : "productionLines.order_by(l -> l.assembly_route).take(2).map(l -> l.line_code).to_list()"
+}

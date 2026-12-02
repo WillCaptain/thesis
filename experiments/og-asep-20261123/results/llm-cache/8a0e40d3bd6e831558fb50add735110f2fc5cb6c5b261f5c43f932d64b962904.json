@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "8a0e40d3bd6e831558fb50add735110f2fc5cb6c5b261f5c43f932d64b962904",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6221,
+  "input_tokens" : 124,
+  "output_tokens" : 308,
+  "timestamp_utc" : "2026-11-24T10:53:16.024906Z",
+  "text" : "SELECT AVG(sm.solid_content_pct) FROM stackingprocessrecord sp JOIN slittingnotchingrecord sn ON sn.id = sp.cathode_notched_id JOIN calenderingrecord cal ON cal.id = sn.calendered_roll_id JOIN coatingrecord cr ON cr.id = cal.coating_roll_id JOIN slurrymixingrecord sm ON sm.id = cr.slurry_batch_id;"
+}

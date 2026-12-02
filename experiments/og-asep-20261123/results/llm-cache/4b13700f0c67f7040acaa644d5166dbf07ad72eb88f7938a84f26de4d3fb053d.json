@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "4b13700f0c67f7040acaa644d5166dbf07ad72eb88f7938a84f26de4d3fb053d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9579,
+  "input_tokens" : 617,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:41:17.018728Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Shamal\\\") || c.content.contains(\\\"Near East\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c"
+}

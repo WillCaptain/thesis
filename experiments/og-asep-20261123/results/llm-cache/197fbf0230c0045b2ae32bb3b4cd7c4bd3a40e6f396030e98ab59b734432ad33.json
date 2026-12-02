@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "197fbf0230c0045b2ae32bb3b4cd7c4bd3a40e6f396030e98ab59b734432ad33",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 40877,
+  "input_tokens" : 1690,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:31:37.360856Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Majuro\\\") && c.content.contains(\\\"first mosque\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Amata Kabua\\\") || c.content.contains(\\\"Marshall Islands International Air"
+}

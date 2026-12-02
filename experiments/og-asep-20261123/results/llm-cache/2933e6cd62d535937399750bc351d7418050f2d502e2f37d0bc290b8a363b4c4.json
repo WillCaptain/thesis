@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "2933e6cd62d535937399750bc351d7418050f2d502e2f37d0bc290b8a363b4c4",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5715,
+  "input_tokens" : 74,
+  "output_tokens" : 29,
+  "timestamp_utc" : "2026-11-24T07:19:14.668440Z",
+  "text" : "SELECT MAX(unsealed_exposure_hours) FROM materiallot"
+}

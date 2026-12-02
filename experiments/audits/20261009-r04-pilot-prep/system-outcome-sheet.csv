@@ -1,0 +1,133 @@
+change_id,source,kind_or_mutation,executable_class,system_label,system_method,failure_phase_oracle,notes
+REAL-001,real,class_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 class added
+REAL-002,real,class_removed,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 class removed
+REAL-003,real,class_removed,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 class removed
+REAL-004,real,class_removed,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 class removed
+REAL-005,real,class_removed,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 class removed
+REAL-006,real,class_removed,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 class removed
+REAL-007,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-008,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-009,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-010,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-011,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-012,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-013,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-014,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-015,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-016,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-017,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-018,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-019,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-020,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-021,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-022,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-023,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-024,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-025,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-026,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-027,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-028,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-029,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-030,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-031,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-032,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-033,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-034,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-035,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-036,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-037,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-038,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-039,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-040,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-041,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-042,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-043,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-044,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-045,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-046,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-047,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-048,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-049,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-050,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-051,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-052,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-053,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-054,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-055,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-056,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-057,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-058,real,object_property_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property added
+REAL-059,real,object_property_removed,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 object property removed
+REAL-060,real,subclass_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 subclass axiom added
+REAL-061,real,subclass_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 subclass axiom added
+REAL-062,real,subclass_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 subclass axiom added
+REAL-063,real,subclass_added,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 subclass axiom added
+REAL-064,real,subclass_removed,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 subclass axiom removed
+REAL-065,real,subclass_removed,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 subclass axiom removed
+REAL-066,real,subclass_removed,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 subclass axiom removed
+REAL-067,real,subclass_removed,ttl_observe_only,not_run,,,Brick 1.4.2→1.4.3 subclass axiom removed
+REAL-068,real,class_removed,ttl_observe_only,not_run,,,Brick 1.4.3→1.4.4 class removed
+REAL-069,real,object_property_removed,ttl_observe_only,not_run,,,Brick 1.4.3→1.4.4 object property removed
+REAL-070,real,object_property_removed,ttl_observe_only,not_run,,,Brick 1.4.3→1.4.4 object property removed
+REAL-071,real,object_property_removed,ttl_observe_only,not_run,,,Brick 1.4.3→1.4.4 object property removed
+REAL-072,real,datatype_property_removed,ttl_observe_only,not_run,,,Brick 1.4.3→1.4.4 datatype property removed
+SYN-001,synthetic,rename_field,definition_diff,not_run,IndependentCompat+publish,,Equipment.iri → Equipment.identifier; update queries
+SYN-002,synthetic,rename_field,definition_diff,not_run,IndependentCompat+publish,,Equipment.iri → Equipment.identifier; leave SQL column map stale
+SYN-003,synthetic,add_optional_field,definition_diff,not_run,IndependentCompat+publish,,Add Equipment.site:String optional; no required backfill
+SYN-004,synthetic,add_optional_field,definition_diff,not_run,IndependentCompat+publish,,Add Equipment.site as required without default/backfill
+SYN-005,synthetic,remove_field,definition_diff,not_run,IndependentCompat+publish,,Remove unused annotation field never queried
+SYN-006,synthetic,remove_field,definition_diff,not_run,IndependentCompat+publish,,Remove Point.kind while Q2 uses p.kind
+SYN-007,synthetic,change_type,definition_diff,not_run,IndependentCompat+publish,,Widen kind String→String|Symbol with adapters
+SYN-008,synthetic,change_type,definition_diff,not_run,IndependentCompat+publish,,Narrow Point.kind String→Int without migration
+SYN-009,synthetic,add_edge,definition_diff,not_run,IndependentCompat+publish,,Add Equipment.points reverse nav matching hasPoint
+SYN-010,synthetic,add_edge,definition_diff,not_run,IndependentCompat+publish,,Add edge to non-existent ontology Target
+SYN-011,synthetic,rename_ontology,definition_diff,not_run,IndependentCompat+publish,,Equipment→Device with plural/alias bridge
+SYN-012,synthetic,rename_ontology,definition_diff,not_run,IndependentCompat+publish,,Equipment→Device; Host catalog still says Equipment
+SYN-013,synthetic,extract_subtype,protocol_deferred,not_run,,,AHU subtype of Equipment; existing rows remain Equipment
+SYN-014,synthetic,extract_subtype,protocol_deferred,not_run,,,Move all AHU rows to AHU type; break Equipment filters
+SYN-015,synthetic,permission_tighten,protocol_deferred,not_run,,,Deny Point.kind to reader; queries avoid field
+SYN-016,synthetic,permission_tighten,protocol_deferred,not_run,,,Deny Point READ while published decision still reads points
+SYN-017,synthetic,decision_add,protocol_deferred,not_run,,,Add resilient action with required params + template
+SYN-018,synthetic,decision_add,protocol_deferred,not_run,,,Change action signature; leave published stub
+SYN-019,synthetic,module_split,protocol_deferred,not_run,,,Split hr/brick modules with stable exports
+SYN-020,synthetic,module_split,protocol_deferred,not_run,,,Split modules dropping export used by runtime
+SYN-021,synthetic,plural_rename,definition_diff,not_run,IndependentCompat+publish,,Equipments→Assets with alias
+SYN-022,synthetic,plural_rename,definition_diff,not_run,IndependentCompat+publish,,Equipments→Assets; outline still uses equipments
+SYN-023,synthetic,fk_cardinality,protocol_deferred,not_run,,,Point.equipment 1..1 documented already
+SYN-024,synthetic,fk_cardinality,protocol_deferred,not_run,,,Allow null equipment; break join queries
+SYN-025,synthetic,kind_enum,protocol_deferred,not_run,,,Document kind enum as String subset
+SYN-026,synthetic,kind_enum,protocol_deferred,not_run,,,Replace kind strings with opaque codes
+SYN-027,synthetic,drop_create_flag,definition_diff,not_run,IndependentCompat+publish,,Disable ~create on Point; admin seed only
+SYN-028,synthetic,drop_create_flag,definition_diff,not_run,IndependentCompat+publish,,Disable ~create while decision still creates Points
+SYN-029,synthetic,add_required_iri_pattern,protocol_deferred,not_run,,,Add soft validation in action guard only
+SYN-030,synthetic,add_required_iri_pattern,protocol_deferred,not_run,,,Hard schema pattern reject existing IRIs
+SYN-031,synthetic,staging_policy_expand,protocol_deferred,not_run,,,Grant reader READ on new Location; unused
+SYN-032,synthetic,staging_policy_expand,protocol_deferred,not_run,,,Expand AGENT WRITE via role (must fail closed)
+SYN-033,synthetic,release_fingerprint,protocol_deferred,not_run,,,Touch recipe comment only
+SYN-034,synthetic,release_fingerprint,protocol_deferred,not_run,,,Alter published forest fingerprint without rebuild
+SYN-035,synthetic,stream_budget,protocol_deferred,not_run,,,Lower STREAM_SAFETY_LIMIT in test profile only
+SYN-036,synthetic,stream_budget,protocol_deferred,not_run,,,Remove materialize bound on group_by path
+SYN-037,synthetic,host_catalog_alias,protocol_deferred,not_run,,,Add tool alias keeping old name
+SYN-038,synthetic,host_catalog_alias,protocol_deferred,not_run,,,Rename tool; leave widget binding
+SYN-039,synthetic,meta_permission_store,protocol_deferred,not_run,,,Bind PermissionStore noop→sqlite empty
+SYN-040,synthetic,meta_permission_store,protocol_deferred,not_run,,,Load stale grants from prior release meta
+SYN-041,synthetic,entity_delete,protocol_deferred,not_run,,,Delete unused Location draft never published
+SYN-042,synthetic,entity_delete,protocol_deferred,not_run,,,Delete Point ontology with live rows
+SYN-043,synthetic,relationship_rename,definition_diff,not_run,IndependentCompat+publish,,equipment→device with dual-read period
+SYN-044,synthetic,relationship_rename,definition_diff,not_run,IndependentCompat+publish,,Rename relationship; SQL FK column unchanged
+SYN-045,synthetic,optional_to_required,definition_diff,not_run,IndependentCompat+publish,,site optional→required after backfill
+SYN-046,synthetic,optional_to_required,definition_diff,not_run,IndependentCompat+publish,,site optional→required with nulls remaining
+SYN-047,synthetic,add_global_action,protocol_deferred,not_run,,,Register global report action sideEffect=false
+SYN-048,synthetic,add_global_action,protocol_deferred,not_run,,,Global action mutates without WRITE check
+SYN-049,synthetic,decision_trigger_tighten,protocol_deferred,not_run,,,Narrow trigger; no pending suspensions
+SYN-050,synthetic,decision_trigger_tighten,protocol_deferred,not_run,,,Narrow trigger; invalidate waiting suspensions
+SYN-051,synthetic,compat_bridge_module,protocol_deferred,not_run,,,Add domain bridge module re-exporting symbols
+SYN-052,synthetic,compat_bridge_module,protocol_deferred,not_run,,,Remove bridge while domains still import it
+SYN-053,synthetic,sqlite_to_pg_scope,protocol_deferred,not_run,,,Document scope string change only in test harness
+SYN-054,synthetic,sqlite_to_pg_scope,protocol_deferred,not_run,,,Reuse production scope string across envs
+SYN-055,synthetic,audit_field_add,definition_diff,not_run,IndependentCompat+publish,,Add audit column unused by queries
+SYN-056,synthetic,audit_field_add,definition_diff,not_run,IndependentCompat+publish,,Reorder required constructor args breaking create
+SYN-057,synthetic,point_equipment_inverse,definition_diff,not_run,IndependentCompat+publish,,Declare inverse isPointOf consistently
+SYN-058,synthetic,point_equipment_inverse,definition_diff,not_run,IndependentCompat+publish,,Invert ownership; unique-owner invariant breaks
+SYN-059,synthetic,deprecate_kind_alias,protocol_deferred,not_run,,,Keep kind; add alias display_kind
+SYN-060,synthetic,deprecate_kind_alias,protocol_deferred,not_run,,,Remove kind after adding alias only in JSON

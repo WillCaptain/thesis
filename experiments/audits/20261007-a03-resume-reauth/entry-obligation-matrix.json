@@ -1,0 +1,68 @@
+{
+  "captured_at_utc": "2026-10-06T23:56:13Z",
+  "issue": "ISSUE-003",
+  "closed": false,
+  "entitir_commit": "0edef499792ca29d4833d5c723b808d2bd7fc60d",
+  "parent_matrix": "experiments/audits/20261007-a02-auth-monitor/entry-obligation-matrix.json",
+  "entries": [
+    {
+      "entry_id": "resume_in_memory",
+      "layer": "ontology",
+      "call_chain": "resumeAction(id,params,Principal) \u2192 WRITE + AuthContext \u2192 ParameterInputEvent \u2192 ResumptionEngine.resume; label path denied when resumeRequiresPrincipal",
+      "principal_binding": "explicit Principal when flag/env; label suppliedBy refused under withResumeRequiresPrincipal / ENTITIR_RESUME_REQUIRE_PRINCIPAL",
+      "obligations_required": [
+        "scope",
+        "effect",
+        "operator"
+      ],
+      "today": {
+        "enforced": [
+          "current_principal_WRITE",
+          "label_only_deny_when_flag",
+          "suspension_claim",
+          "param_contract",
+          "beforeResume_hook",
+          "expiry",
+          "AuthContext_on_resume"
+        ],
+        "missing": [
+          "default_flag_on",
+          "host_binding_A04",
+          "release_bind"
+        ],
+        "notes": "ResumeReauthContractTest; ISSUE-003 remains open for Host/default"
+      },
+      "sql_stream_same_plan": "n/a",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "ENV default false keeps label resume; Host may still call label API"
+    },
+    {
+      "entry_id": "resume_recovered_approval",
+      "layer": "ontology/host",
+      "call_chain": "approveRecovered(ADMIN, definition rebuild, zero exec) \u2192 later resumeAction(Principal) rechecks WRITE",
+      "principal_binding": "Host Authorization header \u2192 Principal; engine re-reads definition",
+      "obligations_required": [
+        "scope",
+        "effect",
+        "operator"
+      ],
+      "today": {
+        "enforced": [
+          "ADMIN_on_star_at_approve",
+          "definition_rebuild",
+          "approve_zero_side_effects",
+          "resume_recheck_WRITE",
+          "audit"
+        ],
+        "missing": [
+          "cross_host_binding",
+          "nonce_replay_A04"
+        ],
+        "notes": "ResumeReauthContractTest.recovered + RecoveredActionApprovalTest + RecoveryAuditTest"
+      },
+      "sql_stream_same_plan": "n/a",
+      "consumes_plan_before_io": false,
+      "bypass_risk": "unsigned Host userId / replay (A04)"
+    }
+  ]
+}

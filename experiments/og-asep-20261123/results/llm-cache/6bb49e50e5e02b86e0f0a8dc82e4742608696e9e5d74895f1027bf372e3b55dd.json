@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "6bb49e50e5e02b86e0f0a8dc82e4742608696e9e5d74895f1027bf372e3b55dd",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 300,
+  "latency_ms" : 3324,
+  "input_tokens" : 746,
+  "output_tokens" : 64,
+  "timestamp_utc" : "2026-11-24T08:20:31.384576Z",
+  "text" : "[\"batteryPacks.count()\", \"packCellBindings.count()\", \"packEndOfLineRecords.filter(r => r.maxCellVoltageSpread > 0.05).count()\"]"
+}

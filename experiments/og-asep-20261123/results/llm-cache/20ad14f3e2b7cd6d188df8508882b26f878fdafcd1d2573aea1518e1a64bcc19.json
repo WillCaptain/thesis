@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "20ad14f3e2b7cd6d188df8508882b26f878fdafcd1d2573aea1518e1a64bcc19",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8503,
+  "input_tokens" : 518,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:38:41.393060Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Houston Astros\\\") || d.title.contains(\\\"2017 World Series\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Dodgers\\\") && c.content.contains(\\\"Astros\\\") && c.content.contains(\\\"World Series\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Dodgers\\\") && c.content.contains(\\\"World Series\\\") && c.content.contains(\\\"last\\\")).take(10).map(c -> [c.chunk_key, c"
+}

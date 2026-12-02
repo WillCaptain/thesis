@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3be7d470c3793b580544f88f4da07f69686f23e1e966ffc2c73be2a2809c7a11",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9068,
+  "input_tokens" : 288,
+  "output_tokens" : 477,
+  "timestamp_utc" : "2026-11-24T08:47:23.457738Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().doc_key == \\\"doc:09685\\\" || c.document().doc_key == \\\"doc:02573\\\" || c.document().doc_key == \\\"doc:02758\\\" || c.document().doc_key == \\\"doc:03604\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Publishers Clearing House\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Publishers Clearing House\\\") && c.content.contains(\\\"halftime\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

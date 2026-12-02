@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0fd56b1f66a2a08d9ddd7cc177f7d843670b0f1583ffe0947cdc608f1ff664a3",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 9981,
+  "input_tokens" : 1341,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:39:21.898587Z",
+  "text" : "<invoke:eval>\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Speckler\\\") || d.summary.contains(\\\"Speckler\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.fil"
+}

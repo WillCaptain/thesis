@@ -1,0 +1,13 @@
+{
+  "captured_at_utc": "2026-10-07T00:12:31Z",
+  "entitir_commit": "a49b6feb4c0afa838e16253a4e16b1519e799163",
+  "suites": [
+    {
+      "name": "ReleaseFailureInjectionTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ]
+}

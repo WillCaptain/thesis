@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "45b69b1898464af5c8e6e3e34b6455d92b037307004848a70bdd6841a4543807",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8481,
+  "input_tokens" : 1512,
+  "output_tokens" : 528,
+  "timestamp_utc" : "2026-11-24T08:26:19.474646Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"Eldol\\\") || d.summary.contains(\\\"Eldol\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Eldol\\\") && (c.content.contains(\\\"volcano\\\") || c.content.contains(\\\"Volcano\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Mount Eldol\\\") || d.title.contains(\\\"Eldol Volcano\\\") || d.summary.contains(\\\"named after Eldol\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

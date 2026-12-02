@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0d1b05ff69f4208d5d2e9b6d7fb3742dea021aaf22ea82a0b2fb594686de57c4",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 4392,
+  "input_tokens" : 472,
+  "output_tokens" : 476,
+  "timestamp_utc" : "2026-11-24T08:29:27.435764Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"AAM-N-4\\\") && c.content.contains(\\\"Oriole\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:07338\\\" && c.content.contains(\\\"Grumman\\\")).take(10).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Northrop Grumman\\\") || d.title.contains(\\\"Grumman\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}\n```"
+}

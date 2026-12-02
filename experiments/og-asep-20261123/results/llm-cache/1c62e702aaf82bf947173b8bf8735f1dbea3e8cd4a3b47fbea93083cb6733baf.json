@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "1c62e702aaf82bf947173b8bf8735f1dbea3e8cd4a3b47fbea93083cb6733baf",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 6833,
+  "input_tokens" : 277,
+  "output_tokens" : 400,
+  "timestamp_utc" : "2026-11-24T10:53:50.425541Z",
+  "text" : "SELECT COUNT(*) FROM materialconsumption mc JOIN materiallot ml ON mc.material_lot_id = ml.id JOIN materialspec ms ON ml.material_spec_id = ms.id JOIN workorder wo ON mc.work_order_id = wo.id JOIN productionline pl ON wo.production_line_id = pl.id WHERE ms"
+}

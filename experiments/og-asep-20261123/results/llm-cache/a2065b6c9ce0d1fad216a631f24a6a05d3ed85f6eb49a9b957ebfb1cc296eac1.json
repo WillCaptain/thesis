@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "a2065b6c9ce0d1fad216a631f24a6a05d3ed85f6eb49a9b957ebfb1cc296eac1",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6680,
+  "input_tokens" : 745,
+  "output_tokens" : 536,
+  "timestamp_utc" : "2026-11-24T08:36:58.588515Z",
+  "text" : "<invoke:eval\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.doc_key == \\\"doc:07341\\\" || d.doc_key == \\\"doc:00131\\\" || d.doc_key == \\\"doc:00293\\\").take(3).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:07341\\\" || c.document().doc_key == \\\"doc:00131\\\" || c.document().doc_key == \\\"doc:00293\\\").take(12).map(c -> [c.chunk_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Greyhound\\\") && c.content.contains(\\\"depart\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

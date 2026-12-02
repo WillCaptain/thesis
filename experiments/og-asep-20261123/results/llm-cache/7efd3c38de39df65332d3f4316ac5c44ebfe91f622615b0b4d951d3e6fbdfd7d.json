@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "7efd3c38de39df65332d3f4316ac5c44ebfe91f622615b0b4d951d3e6fbdfd7d",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8507,
+  "input_tokens" : 619,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:48:29.548508Z",
+  "text" : "```json\n{\"action\":\"eval\",\"expressions\":[\"documents.filter(d -> d.title.contains(\\\"That Dam\\\")).take(8).map(d -> [d.doc_key, d.title, d."
+}

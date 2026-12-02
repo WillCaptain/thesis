@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "0863d8cea026d8ad06bdeef256ba4deb8bc082bd7c82058d11f82632f6c7abd6",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 300,
+  "latency_ms" : 3867,
+  "input_tokens" : 739,
+  "output_tokens" : 56,
+  "timestamp_utc" : "2026-11-24T08:20:38.540691Z",
+  "text" : "[\"materialLots.count()\", \"materialConsumptions.count()\", \"materialLots.filter(lot => lot.iqcVerdict == \\\"Released\\\").count()\"]"
+}

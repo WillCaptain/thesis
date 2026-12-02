@@ -1,0 +1,19 @@
+{
+  "sample_id" : "brick-v1-bldg2-point-projection",
+  "mode" : "normal",
+  "result" : [ "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC02.Outside_Air_Temp", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC02.Return_Air_Temp", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC03.Outside_Air_Temp", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC04.Outside_Air_Temp", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC2.CCV", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC2.Heating_Valve_Output", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC2.Supply_Air_Temp", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC2.Supply_Air_Temp_Setpoint", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC3.CCV", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC3.Heating_Valve_Output", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC3.Supply_Air_Temp", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC3.Supply_Air_Temp_Setpoint", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC4.CCV", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC4.Heating_Valve_Output", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC4.Supply_Air_Temp", "http://buildsys.org/ontologies/bldg2#bldg2.AHU.AC4.Supply_Air_Temp_Setpoint", "http://buildsys.org/ontologies/bldg2#bldg2.CHW.Building_Chilled_Water_Return_Temp", "http://buildsys.org/ontologies/bldg2#bldg2.CHW.Building_Chilled_Water_Supply_Temp", "http://buildsys.org/ontologies/bldg2#bldg2.CHW.ECONOMIZER", "http://buildsys.org/ontologies/bldg2#bldg2.CHW.ENABLE", "http://buildsys.org/ontologies/bldg2#bldg2.CHW.Loop_Chilled_Water_Flow", "http://buildsys.org/ontologies/bldg2#bldg2.CHW.Loop_Chilled_Water_Return_Temp", "http://buildsys.org/ontologies/bldg2#bldg2.CHW.Loop_Chilled_Water_Supply_Temp" ],
+  "state" : "ok",
+  "eval_ns" : 1177402416,
+  "lowering_capture" : [ "SELECT iri FROM point" ],
+  "completed_repository_reads" : [ {
+    "method" : "selectProjectedScalars",
+    "table" : "point",
+    "rows_returned" : 23,
+    "where" : "",
+    "order" : "",
+    "limit" : null,
+    "offset" : null
+  } ],
+  "force_flag_restored" : true,
+  "sqlite_version" : null
+}

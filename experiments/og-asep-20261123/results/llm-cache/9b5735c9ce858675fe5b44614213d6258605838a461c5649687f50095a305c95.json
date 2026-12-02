@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "9b5735c9ce858675fe5b44614213d6258605838a461c5649687f50095a305c95",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6924,
+  "input_tokens" : 906,
+  "output_tokens" : 400,
+  "timestamp_utc" : "2026-11-24T08:23:28.695019Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Adelphia\\\") && (c.content.contains(\\\"succeeded\\\") || c.content.contains(\\\"acquired\\\") || c.content.contains(\\\"Time Warner\\\") || c.content.contains(\\\"Comcast\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Adelphia\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

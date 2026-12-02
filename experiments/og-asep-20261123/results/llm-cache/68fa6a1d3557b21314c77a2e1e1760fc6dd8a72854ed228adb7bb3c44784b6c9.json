@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "68fa6a1d3557b21314c77a2e1e1760fc6dd8a72854ed228adb7bb3c44784b6c9",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 8910,
+  "input_tokens" : 1729,
+  "output_tokens" : 216,
+  "timestamp_utc" : "2026-11-24T08:26:51.608958Z",
+  "text" : "{\"action\":\"answer\",\"top_chunks\":[\"p:06258\",\"p:06250\",\"p:06249\"],\"answer\":\"National Institute of Dramatic Art (NIDA)\"}"
+}

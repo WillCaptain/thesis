@@ -1,0 +1,38 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< org.example:entitir-persistence >-------------------
+[INFO] Building Entitir Persistence Adapters 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ entitir-persistence ---
+[INFO] Deleting /private/tmp/thesis-f01-workspace-20261006/entitir/entitir-persistence/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ entitir-persistence ---
+[INFO] skip non existing resourceDirectory /private/tmp/thesis-f01-workspace-20261006/entitir/entitir-persistence/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ entitir-persistence ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 13 source files with javac [debug target 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ entitir-persistence ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ entitir-persistence ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ entitir-persistence ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ entitir-persistence ---
+[INFO] Building jar: /private/tmp/thesis-f01-workspace-20261006/entitir/entitir-persistence/target/entitir-persistence-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ entitir-persistence ---
+[INFO] Installing /private/tmp/thesis-f01-workspace-20261006/entitir/entitir-persistence/pom.xml to /tmp/thesis-f01-workspace-20261006/m2/org/example/entitir-persistence/1.0-SNAPSHOT/entitir-persistence-1.0-SNAPSHOT.pom
+[INFO] Installing /private/tmp/thesis-f01-workspace-20261006/entitir/entitir-persistence/target/entitir-persistence-1.0-SNAPSHOT.jar to /tmp/thesis-f01-workspace-20261006/m2/org/example/entitir-persistence/1.0-SNAPSHOT/entitir-persistence-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.154 s
+[INFO] Finished at: 2026-10-06T11:13:07+08:00
+[INFO] ------------------------------------------------------------------------

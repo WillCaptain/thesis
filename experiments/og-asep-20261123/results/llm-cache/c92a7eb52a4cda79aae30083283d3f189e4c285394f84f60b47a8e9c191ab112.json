@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "c92a7eb52a4cda79aae30083283d3f189e4c285394f84f60b47a8e9c191ab112",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 7005,
+  "input_tokens" : 766,
+  "output_tokens" : 427,
+  "timestamp_utc" : "2026-11-24T08:28:14.879955Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Lord of the Rings\\\") && c.content.contains(\\\"New Zealand\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"New Zealand\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"New Zealand\\\") && c.content.contains(\\\"self-government\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

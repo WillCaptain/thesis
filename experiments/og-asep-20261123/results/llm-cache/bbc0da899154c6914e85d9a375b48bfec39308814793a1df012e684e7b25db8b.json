@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "bbc0da899154c6914e85d9a375b48bfec39308814793a1df012e684e7b25db8b",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5265,
+  "input_tokens" : 134,
+  "output_tokens" : 69,
+  "timestamp_utc" : "2026-11-24T10:50:05.776979Z",
+  "text" : "bakingFillingRecords.filter(r -> r.bake_equipment().production_line().line_stage == \"OVEN\" && r.fill_equipment().production_line().line_stage == \"FILLER\").count()"
+}

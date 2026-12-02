@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "78d384f1195bc55944b8675dd8fb451de8f4bb0d30f5ff646f0b67776cbaad13",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6048,
+  "input_tokens" : 1061,
+  "output_tokens" : 456,
+  "timestamp_utc" : "2026-11-24T08:29:31.908719Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"NRHEG High School\\\") && c.content.contains(\\\"New Richland\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Waseca County\\\")).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\"]}"
+}

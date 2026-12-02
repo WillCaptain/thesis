@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "e688d7da9267a067be42c9e9a785caf04a6e726f9513f5cb7deeda357c7098a2",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 400,
+  "latency_ms" : 5521,
+  "input_tokens" : 259,
+  "output_tokens" : 331,
+  "timestamp_utc" : "2026-11-24T10:53:56.916598Z",
+  "text" : "SELECT DISTINCT wo.work_order_no FROM stackingprocessrecord sp JOIN slittingnotchingrecord sn ON sn.id = sp.cathode_notched_id JOIN calenderingrecord cr ON cr.id = sn.calendered_roll_id JOIN coatingrecord co ON co.id = cr.coating_roll_id JOIN workorder wo ON wo.id = co.work_order_id"
+}

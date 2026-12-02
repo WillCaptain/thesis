@@ -1,0 +1,99 @@
+\section{Evaluation}
+\label{sec:eval}
+
+We evaluate three questions aligned with the thesis.
+\begin{description}
+\item[RQ1] Can an application add a domain operator without rewriting the core operator surface?
+\item[RQ2] Does that operator remain available after inherited allocating operators (CRR)?
+\item[RQ3] Is the chain checked, in contrast to unchecked dynamic fluency?
+\end{description}
+
+\subsection{Functional evidence}
+\label{sec:eval-func}
+
+Table~\ref{tab:tests} summarizes the regression suite used as executable evidence.
+All listed tests pass in the Outline engine build used for this draft.
+
+\begin{table}[t]
+\centering
+\caption{Executable evidence for RQ1--RQ3.}
+\label{tab:tests}
+\begin{tabular}{@{}llp{5.8cm}@{}}
+\toprule
+Test & RQ & Shows \\
+\midrule
+\texttt{FlowableExtendTest}
+  & 1,2
+  & Listing~\ref{lst:outline-tag}: \texttt{tag} before/after \texttt{filter}/\texttt{take} \\
+\texttt{FlowableExtendNegativeTest}
+  & 3
+  & \texttt{.no\_such} after \texttt{filter} rejected at inference \\
+\texttt{AiFlowExtendTest}
+  & 1,2
+  & \texttt{tag} before/after \texttt{generate} (and mid \texttt{rephrase}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+RQ1 holds because application code only extends a factory result; stdlib \texttt{map}/\texttt{filter}/\texttt{take} are unchanged.
+RQ2 holds by the observed call sites after inherited operators.
+RQ3 holds by the negative test.
+Evaluating
+\begin{verbatim}
+my_flow([1]).filter(x -> true).no_such(1)
+\end{verbatim}
+with the same \texttt{my\_flow} family as Listing~\ref{lst:outline-tag} fails at inference before execution.
+The engine surfaces diagnostics of the form:
+\begin{verbatim}
+program has inference errors:
+field not found in type
+expression is not callable
+\end{verbatim}
+The same ill-typed member in our JS/Python snippets is a runtime \texttt{TypeError}/\texttt{AttributeError} only if executed.
+
+\subsection{Ceremony comparison}
+\label{sec:eval-loc}
+
+Table~\ref{tab:loc} reports non-blank, non-comment lines for artifacts that approximate the motivating scenario.
+Counts follow a fixed protocol (full artifact including helpers); sources appear in Appendix~\ref{sec:appendix}.
+
+\begin{table}[t]
+\centering
+\caption{Ceremony (LOC) for the motivating \texttt{tag} scenario.}
+\label{tab:loc}
+\begin{tabular}{@{}lrp{6.2cm}@{}}
+\toprule
+Stack & LOC & Notes \\
+\midrule
+Outline (Listing~\ref{lst:outline-tag})
+  & 11
+  & family def + call; 9 without module/import \\
+Reactor Path~A (Listing~\ref{lst:patha})
+  & 10
+  & \textbf{no} retained \texttt{.tag} after filter \\
+Path~B wrap fa\c{c}ade (Listing~\ref{lst:pathb})
+  & 22
+  & four ops only; scales as $\Theta(N)$ \\
+JavaScript unchecked (Listing~\ref{lst:js})
+  & 36
+  & user-space re-wrap; no static check \\
+Python unchecked
+  & 23
+  & same pattern as JS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Interpretation matters more than raw minima.
+Path~A can look cheap because it \emph{abandons} family methods---it is not the same deliverable as Listing~\ref{lst:outline-tag}.
+Path~B's fa\c{c}ade grows with every core operator that must return \texttt{MyFlow}: four operators cost 22~LOC in Listing~\ref{lst:pathb}; a twenty-operator surface is on the order of $5\times$ that wrap boilerplate, independent of how many domain methods the application adds.
+JS LOC is high for the same reason---the snippet re-wraps operators in user space to keep \texttt{tag}, paying Path~B's structure without RQ3.
+Outline's incremental cost is concentrated on the domain operator; CRR comes from stdlib construction, not from application wrap-all.
+
+\subsection{Threats to validity}
+\label{sec:eval-threats}
+
+LOC sketches for Reactor/Path~B are illustrative, not production ports of full operator matrices; Appendix~\ref{sec:appendix} makes the counted text explicit.
+We do not claim performance superiority over Reactor (Section~\ref{sec:disc-perf}).
+Negative checking is demonstrated for unknown members on the Flowable family; a broader corpus of ill-typed chains is future measurement.
+GCP is a cited substrate~\cite{gcp2026}; this evaluation treats detailed projection metatheory as out of scope and validates the surface with tests.

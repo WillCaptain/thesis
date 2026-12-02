@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "99da21b1663e5584096a6ba375a5b3925e09665ba8fea5bb0432c31a6fe9cd05",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6251,
+  "input_tokens" : 1051,
+  "output_tokens" : 343,
+  "timestamp_utc" : "2026-11-24T08:26:45.063618Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.content.contains(\\\"Ajay Devgan\\\") && (c.content.contains(\\\"film\\\") || c.content.contains(\\\"starring\\\") || c.content.contains(\\\"stars\\\"))).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"documents.filter(d -> d.title.contains(\\\"Ajay Devgan\\\")).take(8).map(d -> [d.doc_key, d.title, d.summary]).to_list()\"]}"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "207885efbd345ff8d16cfc51a8fed55a8dd9587fb57b8b9e4a0d13be08dea649",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 800,
+  "latency_ms" : 2977,
+  "input_tokens" : 13300,
+  "output_tokens" : 115,
+  "timestamp_utc" : "2026-11-24T08:18:19.640330Z",
+  "text" : "batteryPacks.avg(p -> p.nominal_energy_kwh)"
+}

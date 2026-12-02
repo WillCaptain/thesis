@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "18f82e16a4217c3bbdf04def90db972c64e958b88c0d8856ad8adbab64b971d1",
+  "requested_model" : "claude-sonnet-5-5",
+  "model" : "claude-sonnet-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 1024,
+  "latency_ms" : 4498,
+  "input_tokens" : 88,
+  "output_tokens" : 60,
+  "timestamp_utc" : "2026-11-24T11:18:02.414753Z",
+  "text" : "SELECT COUNT(*) FROM workorder WHERE planned_qty = 200 AND (shift_group IS NULL OR shift_group <> 'NIGHT')"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt_sha256" : "3e734c7ae99eac8c3e55da9320e72fb2b421807cf2ea29c8ff2ba2bbc06eb927",
+  "requested_model" : "claude-haiku-5-5",
+  "model" : "claude-haiku-5-5",
+  "temperature" : 0.0,
+  "max_tokens" : 550,
+  "latency_ms" : 6851,
+  "input_tokens" : 1288,
+  "output_tokens" : 550,
+  "timestamp_utc" : "2026-11-24T08:23:25.526086Z",
+  "text" : "{\"action\":\"eval\",\"expressions\":[\"chunks.filter(c -> c.document().title == \\\"Jefferson Davis\\\" && c.content.contains(\\\"Mexican\\\")).take(12).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.content.contains(\\\"Davis\\\") && (c.content.contains(\\\"Buena Vista\\\") || c.content.contains(\\\"Mississippi Rifles\\\") || c.content.contains(\\\"Guadalupe Hidalgo\\\"))).take(10).map(c -> [c.chunk_key, c.document().doc_key, c.document().title, c.content]).to_list()\",\"chunks.filter(c -> c.document().doc_key == \\\"doc:00749\\\" && (c.content.contains(\\\"1848\\\") || c.content.contains(\\\"Guadalup"
+}

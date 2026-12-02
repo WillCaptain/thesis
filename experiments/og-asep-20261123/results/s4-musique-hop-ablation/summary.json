@@ -1,0 +1,153 @@
+{
+  "suite" : "S4 (Track E2-D Ablation — Official MuSiQue With-Hop-Tag vs. No-Hop-Hint)",
+  "closes_boundary" : "M-NOTE-3 (Quantifies prompt hop_type tag effect under identical OntologyWorld & LLM)",
+  "run_utc" : "2026-11-24T08:49:26.821782Z",
+  "dataset" : "HippoRAG Official MuSiQue (11,656 Wikipedia passages, 9,838 Documents, 0 indexing LLM calls)",
+  "stratified_sample_n" : 120,
+  "hop_splits" : {
+    "3hop" : 40,
+    "4hop" : 40,
+    "2hop" : 40
+  },
+  "seed" : 20261124,
+  "embedder" : "BAAI/bge-base-en-v1.5 (109M, 768d)",
+  "llm_model" : "claude-haiku-5-5 (temperature=0.0)",
+  "live_virtualset_eval_calls" : {
+    "compile_pass_pct" : 99.71,
+    "compile_wilson95" : [ 0.9926, 0.9989 ],
+    "total" : 1377,
+    "compiled_and_executed_ok" : 1373
+  },
+  "arm_m1_flat_bge_base" : {
+    "overall" : {
+      "n" : 120,
+      "R@2" : 36.67,
+      "R@5" : 50.56,
+      "AllGold@5" : 15.0,
+      "AllGold@5_wilson95" : [ 0.097, 0.2247 ],
+      "EM" : 7.5,
+      "EM_wilson95" : [ 0.04, 0.1364 ],
+      "F1" : 9.31
+    },
+    "2hop" : {
+      "n" : 40,
+      "R@2" : 50.0,
+      "R@5" : 65.0,
+      "AllGold@5" : 37.5,
+      "AllGold@5_wilson95" : [ 0.2422, 0.5297 ],
+      "EM" : 17.5,
+      "EM_wilson95" : [ 0.0875, 0.3195 ],
+      "F1" : 22.92
+    },
+    "3hop" : {
+      "n" : 40,
+      "R@2" : 32.5,
+      "R@5" : 49.17,
+      "AllGold@5" : 7.5,
+      "AllGold@5_wilson95" : [ 0.0258, 0.1986 ],
+      "EM" : 2.5,
+      "EM_wilson95" : [ 0.0044, 0.1288 ],
+      "F1" : 2.5
+    },
+    "4hop" : {
+      "n" : 40,
+      "R@2" : 27.5,
+      "R@5" : 37.5,
+      "AllGold@5" : 0.0,
+      "AllGold@5_wilson95" : [ 0.0, 0.0876 ],
+      "EM" : 2.5,
+      "EM_wilson95" : [ 0.0044, 0.1288 ],
+      "F1" : 2.5
+    }
+  },
+  "arm_heavy_with_hop_tag" : {
+    "overall" : {
+      "n" : 120,
+      "R@2" : 42.78,
+      "R@5" : 58.89,
+      "AllGold@5" : 24.17,
+      "AllGold@5_wilson95" : [ 0.1739, 0.3255 ],
+      "EM" : 26.67,
+      "EM_wilson95" : [ 0.1957, 0.3521 ],
+      "F1" : 32.09
+    },
+    "2hop" : {
+      "n" : 40,
+      "R@2" : 62.5,
+      "R@5" : 76.25,
+      "AllGold@5" : 55.0,
+      "AllGold@5_wilson95" : [ 0.3983, 0.6929 ],
+      "EM" : 45.0,
+      "EM_wilson95" : [ 0.3071, 0.6017 ],
+      "F1" : 50.63
+    },
+    "3hop" : {
+      "n" : 40,
+      "R@2" : 35.83,
+      "R@5" : 56.67,
+      "AllGold@5" : 15.0,
+      "AllGold@5_wilson95" : [ 0.0706, 0.2907 ],
+      "EM" : 20.0,
+      "EM_wilson95" : [ 0.105, 0.3476 ],
+      "F1" : 27.1
+    },
+    "4hop" : {
+      "n" : 40,
+      "R@2" : 30.0,
+      "R@5" : 43.75,
+      "AllGold@5" : 2.5,
+      "AllGold@5_wilson95" : [ 0.0044, 0.1288 ],
+      "EM" : 15.0,
+      "EM_wilson95" : [ 0.0706, 0.2907 ],
+      "F1" : 18.54
+    }
+  },
+  "arm_heavy_no_hop_hint" : {
+    "overall" : {
+      "n" : 120,
+      "R@2" : 40.21,
+      "R@5" : 55.14,
+      "AllGold@5" : 22.5,
+      "AllGold@5_wilson95" : [ 0.1595, 0.3076 ],
+      "EM" : 19.17,
+      "EM_wilson95" : [ 0.1313, 0.2712 ],
+      "F1" : 26.49
+    },
+    "2hop" : {
+      "n" : 40,
+      "R@2" : 60.0,
+      "R@5" : 71.25,
+      "AllGold@5" : 52.5,
+      "AllGold@5_wilson95" : [ 0.375, 0.6706 ],
+      "EM" : 42.5,
+      "EM_wilson95" : [ 0.2851, 0.578 ],
+      "F1" : 49.84
+    },
+    "3hop" : {
+      "n" : 40,
+      "R@2" : 30.0,
+      "R@5" : 49.17,
+      "AllGold@5" : 12.5,
+      "AllGold@5_wilson95" : [ 0.0546, 0.2611 ],
+      "EM" : 7.5,
+      "EM_wilson95" : [ 0.0258, 0.1986 ],
+      "F1" : 18.8
+    },
+    "4hop" : {
+      "n" : 40,
+      "R@2" : 30.63,
+      "R@5" : 45.0,
+      "AllGold@5" : 2.5,
+      "AllGold@5_wilson95" : [ 0.0044, 0.1288 ],
+      "EM" : 7.5,
+      "EM_wilson95" : [ 0.0258, 0.1986 ],
+      "F1" : 10.84
+    }
+  },
+  "key_ablation_deltas" : {
+    "no_hop_hint_minus_with_hop_tag_R@5_pp" : -3.75,
+    "no_hop_hint_gain_over_m1_flat_R@5_pp" : 4.58,
+    "no_hop_hint_minus_with_hop_tag_F1_pp" : -5.6,
+    "no_hop_hint_gain_over_m1_flat_F1_pp" : 17.18
+  }
+}
