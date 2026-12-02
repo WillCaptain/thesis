@@ -1,13 +1,13 @@
 {
-  "version": "2026-12-02.v10-ccfa",
+  "version": "2026-12-02.v11-ccfa",
   "files": {
     "ONTOLOGY_RAG_TECHNICAL_REPORT.md": {
-      "size_bytes": 1348,
-      "sha256": "3c19f00384ccbcd5640e8dc9556e365b628ff9da37798ce875e651fe7489af4f"
+      "size_bytes": 1413,
+      "sha256": "f2c02ac145b0183943afd1b946485afb87961822bf800b38d7dffadaa2e077e6"
     },
     "README.md": {
-      "size_bytes": 1348,
-      "sha256": "3c19f00384ccbcd5640e8dc9556e365b628ff9da37798ce875e651fe7489af4f"
+      "size_bytes": 1413,
+      "sha256": "f2c02ac145b0183943afd1b946485afb87961822bf800b38d7dffadaa2e077e6"
     },
     "SUBJECT_HEAVY_DESIGN.md": {
       "size_bytes": 5147,
@@ -58,16 +58,16 @@
       "sha256": "874640145b2d4c4d95c10a83ea409f976af95714f610b951107f0b89aac0e966"
     },
     "results/live_ccfa_e2_multihop_2255.json": {
-      "size_bytes": 11348,
-      "sha256": "36fd5a2547a56dd547eeec9b5f2a30dc8b225ab06656c930169ef760cbe081a9"
+      "size_bytes": 9720,
+      "sha256": "289645ab39f8c0b094015e2210cea406b6d7ed1f088bb1f9c746bc52665141aa"
     },
     "results/live_ccfa_e2_multihop_heavy_300.json": {
       "size_bytes": 3218,
       "sha256": "81352c06380d4955db7d9a69fbfedf4e5894b1bb082f32dbe43fb7900d2939e8"
     },
     "results/live_ccfa_e3_same_llm_flat_agent_300.json": {
-      "size_bytes": 165063,
-      "sha256": "56368c9bf78a64d39d6659cb5ea03120400d24fa7870d318cfe73f5ecd4281c1"
+      "size_bytes": 204799,
+      "sha256": "22688f6d3138ddc1abb23e4f2932bf5a6bb6977657cbb5ef6047a361e9582f50"
     },
     "results/live_ccfa_e4_pgvector_scale_100k.json": {
       "size_bytes": 1574,
@@ -82,8 +82,8 @@
       "sha256": "dd7c823dbb306b60cc1790ac5a6fe97883ef4d1b48d8347b7adba80b20c2f79e"
     },
     "results/live_ccfa_gcp_type_repair_audit.json": {
-      "size_bytes": 351,
-      "sha256": "17ab37eef6e8dc54606a5ab2b2e2c81895e558c3ca0662bf99272c52c1b572a8"
+      "size_bytes": 501,
+      "sha256": "16e054659ca8bf024946e52b0a484868f6fd72bbc1bcf9638336d886e871a98c"
     },
     "results/live_ccfa_step3_hop1_qchunk_3000.json": {
       "size_bytes": 905687,
@@ -102,8 +102,8 @@
       "sha256": "558a326b44c268e1fe202af3c39303fc6ce181608054e0d29397318139091008"
     },
     "results/live_ccfa_upgrade_master.json": {
-      "size_bytes": 26147,
-      "sha256": "02f21e331fed0e45ed03872a6dee16985e644cf427d7d454e7ae8c2f448fc712"
+      "size_bytes": 244162,
+      "sha256": "0618c970bddda47049cb7ca90f5b094e67c25a9be3bcd937a238f7db0f9314cc"
     },
     "results/live_opt_a_2wiki_1000.json": {
       "size_bytes": 368564,
@@ -198,8 +198,8 @@
       "sha256": "5f98c77f06944696edf885ef951ef33f2adca9f49f192b02c11444f3c228b1d8"
     },
     "scripts/render_metrics_tex.py": {
-      "size_bytes": 47244,
-      "sha256": "2d59cbb894ee49f16f0f38c6c2067390c9e9476ceb931e344591ef0593a210d7"
+      "size_bytes": 48967,
+      "sha256": "fe244d4c1984cd048f798de5fcacef3d7aedebcad2b48b9d6b326986426fc40f"
     },
     "scripts/reproduce_zero_llm_graphs.py": {
       "size_bytes": 6912,
@@ -210,8 +210,8 @@
       "sha256": "0974de58ad1cf39595ae1eb29cb1d1df97c30c618447725dd25845d728625b58"
     },
     "scripts/run_ccfa_upgrade_suite.py": {
-      "size_bytes": 87225,
-      "sha256": "4c3d2a5e5b5e382d3e1072eec94332e4d4fb9e7b08a49c4fab1a1d2436d40e19"
+      "size_bytes": 87715,
+      "sha256": "4b9c4f8c5881eef46706c93730d9a80193943d1cc92f15f5a06795cb108e123f"
     },
     "scripts/run_pure_entitir_post_eval.py": {
       "size_bytes": 47939,
@@ -222,8 +222,8 @@
       "sha256": "2a859388ee8c9c13022e5f2123a14e1328aa06ba997bfe7f263baaed70021ef5"
     },
     "scripts/verify_paper_tables.py": {
-      "size_bytes": 12885,
-      "sha256": "ee0d82b7d3182aea4fae6fb246732b155f13a1ed5f377ad241d5edd7e1d6834d"
+      "size_bytes": 14167,
+      "sha256": "30f6f689faf5049cbe845f6fb43eb3685468c7e704681babe307fe23f9d1e54e"
     },
     "worlds/2wikimultihopqa_world_graph.tar.gz": {
       "size_bytes": 1247490,

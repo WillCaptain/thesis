@@ -211,7 +211,7 @@ def main() -> int:
     assert_close(float(macros["MHFullLightHitsFour"]), mh_2255["variants"]["light_mode"]["hits_4"], "Macro MHFullLightHitsFour")
     assert_close(float(macros["MHFullLightSFfour"]), mh_2255["variants"]["light_mode"]["strict_fact_4"], "Macro MHFullLightSFfour")
     assert_close(float(macros["SameLLMFlatMacroRFive"]), e3["macro"]["recall_5"], "Macro SameLLMFlatMacroRFive")
-    assert_close(float(macros["SameLLMFlatMacroFOne"]), e3["macro"]["f1"], "Macro SameLLMFlatMacroFOne")
+    assert_close(float(macros["SameLLMFlatMacroFOne"]), e3["macro"]["reader_f1"], "Macro SameLLMFlatMacroFOne")
     assert_close(float(macros["RoutHundTok"].rstrip("K")), float(macros["HeavyMacroTok"].rstrip("K")), "Router 100% vs Heavy token parity")
     assert_close(float(macros["PgHundKMedMs"]), e4["pgvector_vs_sqlite_scale"]["100000"]["pg_hnsw_nearest_p50_ms"], "Macro PgHundKMedMs", tol=0.2)
     print(f"[6/7] LaTeX Metric Macros ({len(macros)} macros in sections/00-metrics.tex): VERIFIED")

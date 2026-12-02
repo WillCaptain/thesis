@@ -426,8 +426,8 @@ def render_all(m: dict, ccfa: dict, derived: dict) -> None:
         "ProvMacroAGFive": fmt2(p2_3k.get("provenance_paired_macro", li_m)["all_gold_5"]),
         "ProvDeltaRFive": fmt2(p2_3k.get("provenance_paired_macro", li_m)["recall_5"] - p2_3k["unconditioned_macro"]["recall_5"]),
         "ProvDeltaAGFive": fmt2(p2_3k.get("provenance_paired_macro", li_m)["all_gold_5"] - p2_3k["unconditioned_macro"]["all_gold_5"]),
-        "PvalPropTwoRFive": fmt_pval(p2_3k["p_values"].get("macro_300", p2_3k["p_values"]["macro_3000"])["r5_p"]),
-        "PvalPropTwoAGFive": fmt_pval(p2_3k["p_values"].get("macro_300", p2_3k["p_values"]["macro_3000"])["ag5_p"]),
+        "PvalPropTwoRFive": fmt_pval((p2_3k["p_values"].get("macro_300") or p2_3k["p_values"]["macro_3000"])["r5_p"]),
+        "PvalPropTwoAGFive": fmt_pval((p2_3k["p_values"].get("macro_300") or p2_3k["p_values"]["macro_3000"])["ag5_p"]),
         "UncondMuBar": fmt1(p2_3k["unconditioned_per_ds"]["musique"]["recall_5"]),
         "UncondTwBar": fmt1(p2_3k["unconditioned_per_ds"]["2wiki"]["recall_5"]),
         "UncondHpBar": fmt1(p2_3k["unconditioned_per_ds"]["hotpot"]["recall_5"]),
@@ -469,26 +469,24 @@ def render_all(m: dict, ccfa: dict, derived: dict) -> None:
         "PvalMuFOne": fmt_pval(ana["pvalues"]["musique"]["light_vs_flat_f1_p"]),
         "PvalTwFOne": fmt_pval(ana["pvalues"]["2wiki"]["light_vs_flat_f1_p"]),
         "PvalHpFOne": fmt_pval(ana["pvalues"]["hotpot"]["light_vs_flat_f1_p"]),
-        # Controlled Same-LLM Iterative Hybrid+Rerank Baseline (`n=300` paired, full untruncated passages)
+        # Controlled Same-LLM Iterative Hybrid+Rerank Baseline (`n=300` paired, full untruncated passages + Controlled Top-5 Reader QA)
         "SameLLMFlatMuRFive": fmt2(sllm["summaries"]["musique"]["recall_5"]),
-        "SameLLMFlatMuFOne": fmt2(sllm["summaries"]["musique"]["f1"]),
+        "SameLLMFlatMuFOne": fmt2(sllm["summaries"]["musique"].get("reader_f1", sllm["summaries"]["musique"]["f1"])),
         "SameLLMFlatTwRFive": fmt2(sllm["summaries"]["2wiki"]["recall_5"]),
-        "SameLLMFlatTwFOne": fmt2(sllm["summaries"]["2wiki"]["f1"]),
+        "SameLLMFlatTwFOne": fmt2(sllm["summaries"]["2wiki"].get("reader_f1", sllm["summaries"]["2wiki"]["f1"])),
         "SameLLMFlatHpRFive": fmt2(sllm["summaries"]["hotpot"]["recall_5"]),
-        "SameLLMFlatHpFOne": fmt2(sllm["summaries"]["hotpot"]["f1"]),
+        "SameLLMFlatHpFOne": fmt2(sllm["summaries"]["hotpot"].get("reader_f1", sllm["summaries"]["hotpot"]["f1"])),
         "SameLLMFlatMacroRFive": fmt2(sllm["macro"]["recall_5"]),
-        "SameLLMFlatMacroFOne": fmt2(sllm["macro"]["f1"]),
-        "SameLLMFlatMacroEM": fmt2(sllm["macro"]["em"]),
-        "SameLLMFlatReaderMacroFOne": fmt2(sllm["macro"]["reader_f1"]),
-        "SameLLMFlatReaderMacroEM": fmt2(sllm["macro"]["reader_em"]),
+        "SameLLMFlatMacroFOne": fmt2(sllm["macro"].get("reader_f1", sllm["macro"]["f1"])),
+        "SameLLMFlatMacroEM": fmt2(sllm["macro"].get("reader_em", sllm["macro"]["em"])),
+        "SameLLMFlatRawAgentFOne": fmt2(sllm["macro"]["f1"]),
         "SameLLMFlatMacroTok": fmt_tok_k(sllm["macro"]["avg_tokens"]),
         "HeavyPairedThreeHMacroRFive": fmt2(hv300["macro_r5"]),
         "HeavyPairedThreeHMacroFOne": fmt2(hv300["macro_f1"]),
         "GainHeavyOverSameLLMRFive": fmt2(hv300["macro_r5"] - sllm["macro"]["recall_5"]),
-        "GainHeavyOverSameLLMFOne": fmt2(hv300["macro_f1"] - sllm["macro"]["f1"]),
-        "GainHeavyOverSameLLMReaderFOne": fmt2(hv300["macro_f1"] - sllm["macro"]["reader_f1"]),
+        "GainHeavyOverSameLLMFOne": fmt2(hv300["macro_f1"] - sllm["macro"].get("reader_f1", sllm["macro"]["f1"])),
         "PvalHeavyVsSameLLMRFive": fmt_pval(sllm.get("p_value_heavy_vs_flat_agent_r5", 0.0001)),
-        "PvalHeavyVsSameLLMFOne": fmt_pval(sllm.get("p_value_heavy_vs_flat_agent_f1", 0.0001)),
+        "PvalHeavyVsSameLLMFOne": fmt_pval(sllm.get("p_value_heavy_vs_flat_agent_reader_f1", sllm.get("p_value_heavy_vs_flat_agent_f1", 0.0001))),
         # Heavy Mode 1,000 + Wall-Clock
         "HeavyMuRTwo": fmt2(hv_s["musique"]["recall_2"]),
         "HeavyMuRFive": fmt2(hv_s["musique"]["recall_5"]),
@@ -710,11 +708,11 @@ Please find enclosed our original Regular Paper manuscript entitled **"Ontology-
    - Raw corpora compile with **zero offline LLM calls** into a 12-definition Entitir `OntologyWorld` (`793,490` tuples), lifting gold-chain connectivity to **`88.1%`** (MuSiQue), **`69.1%`** (2WikiMultiHopQA), and **`88.9%`** (HotpotQA).
 
 2. **Receiver-Typed `Outline` `VirtualSet` Algebra, GCP Self-Type Repair & `pgvector` HNSW Scale-Up**:
-   - Executes 100% inside Entitir's `OntologyWorld` + `Outline` `VirtualSet` runtime (`LazySetValue` SQL pushdown + `StreamSetValue` provenance streams). Across Heavy Mode synthesis, `{mc['GcpFirstPassPct']}%` of expressions pass GCP static type-checking on the first attempt and receiver-typed `repairNotes` lift next-round repair recovery from `{mc['GcpRepairWithoutPct']}%` to **`{mc['GcpRepairWithPct']}%`**. Live `PostgreSQLRepository + pgvector` HNSW sustains **`{mc['PgHundKMedMs']} ms`** `p50` vector pushdown at `100,000` chunks (vs. `{mc['SqHundKMedMs']} ms` uncached SQLite scan).
+   - Executes 100% inside Entitir's `OntologyWorld` + `Outline` `VirtualSet` runtime (`LazySetValue` SQL pushdown + `StreamSetValue` provenance streams). On an `n = 150` zero-example stress audit (`{mc['GcpTotalExprs']}` expressions; `{mc['GcpPairedTrials']}` natural error states), `{mc['GcpFirstPassPct']}%` of expressions pass GCP static type-checking on the first attempt and receiver-typed `repairNotes` lift next-round repair recovery from `{mc['GcpRepairWithoutPct']}%` to **`{mc['GcpRepairWithPct']}%`** ($p = {mc['GcpRepairPval']}$). Live `PostgreSQLRepository + pgvector` HNSW sustains **`{mc['PgHundKMedMs']} ms`** `p50` vector pushdown at `100,000` chunks (vs. `{mc['SqHundKMedMs']} ms` uncached SQLite scan).
 
-3. **Generic Light Mode & Heavy Mode Across 4,800+ Light Queries, 2,255 MultiHop-RAG Baselines, and 1,300 Heavy Queries**:
-   - **Light Mode (`0` indexing LLM, `0` query LLM)**: Reaches **`{mc['LightMacroRFive']}%` macro Recall@5** (`{mc['HeldLightMacroRFive']}%` on the disjoint `2,850` held-out test split; `+{mc['GainLightOverFlatRrRFive']} pp` over `Flat Dense + Rerank`), lifts controlled single-turn QA by **`+{mc['GainLightEM']} pp` EM / `+{mc['GainLightFOne']}` F1**, and reaches **`{mc['MHFullLightHitsFour']}%` `Hits@4`** (`{mc['MHFullLightSFfour']}%` verbatim `StrictFact@4` across `n = 1,800` MultiHop-RAG queries, alongside all `N = 2,255` non-reranked upstream baselines).
-   - **Heavy Mode (`0` indexing LLM, `<= 5` rounds)**: Reaches **`{mc['HeavyMacroRFive']}%` macro Recall@5** and **`{mc['HeavyMacroFOne']}` F1** across `1,000` queries (`+{mc['GainHeavyOverSameLLMRFive']} pp` R@5 over a controlled same-LLM multi-round `Hybrid + Rerank` baseline), while a single corpus-agnostic router threshold ($\\tau = {mc['RoutTauForty']}$, `40%` overall budget) reaches **`{mc['RoutFortyMacroRFive']}%` macro Recall@5**.
+3. **Generic Light Mode & Heavy Mode Across 5,255 Light Queries and 1,300 Heavy Queries**:
+   - **Light Mode (`0` indexing LLM, `0` query LLM)**: Reaches **`{mc['LightMacroRFive']}%` macro Recall@5** (`{mc['HeldLightMacroRFive']}%` on the disjoint `2,850` held-out test split; `+{mc['GainLightOverFlatRrRFive']} pp` over `Flat Dense + Rerank`), lifts controlled single-turn QA by **`+{mc['GainLightEM']} pp` EM / `+{mc['GainLightFOne']}` F1**, and reaches **`{mc['MHFullLightHitsFour']}%` `Hits@4`** (`{mc['MHFullLightSFfour']}%` verbatim `StrictFact@4` across all `N = 2,255` MultiHop-RAG queries).
+   - **Heavy Mode (`0` indexing LLM, `<= 5` rounds)**: Reaches **`{mc['HeavyMacroRFive']}%` macro Recall@5** and **`{mc['HeavyMacroFOne']}` F1** across `1,000` queries (`+{mc['GainHeavyOverSameLLMRFive']} pp` R@5 and `+{mc['GainHeavyOverSameLLMFOne']}` F1 over an untruncated same-LLM multi-round `Hybrid + Rerank` baseline), while a single corpus-agnostic router threshold ($\\tau = {mc['RoutTauForty']}$, `40%` overall budget) reaches **`{mc['RoutFortyMacroRFive']}%` macro Recall@5**.
 
 Sincerely,
 
@@ -743,7 +741,7 @@ School of Software, Shanghai Jiao Tong University (`will_zhang@sjtu.edu.cn`)
     wc = len(abstract_plain.split())
     assert wc < 200, f"Abstract word count {wc} >= 200!"
 
-    subm = f"""{banner}# Ontology-RAG — IEEE TKDE & arXiv Submission Package (`2026-12-02.v10-ccfa`)
+    subm = f"""{banner}# Ontology-RAG — IEEE TKDE & arXiv Submission Package (`2026-12-02.v11-ccfa`)
 
 - **Target Primary Venue**: **IEEE Transactions on Knowledge and Data Engineering (IEEE TKDE)** (CCF-A)
 - **IEEE TKDE Main Manuscript PDF**: `main.pdf` (**strict 14 pages** in `\\documentclass[10pt,journal,compsoc]{{IEEEtran}}` including references & biography)
@@ -760,15 +758,15 @@ School of Software, Shanghai Jiao Tong University (`will_zhang@sjtu.edu.cn`)
 """
     (PAPER_ROOT / "SUBMISSION.md").write_text(subm, encoding="utf-8")
 
-    art_readme = f"""{banner}# Ontology-RAG Pure-Entitir Reproducibility Artifact (`2026-12-02.v10-ccfa`)
+    art_readme = f"""{banner}# Ontology-RAG Pure-Entitir Reproducibility Artifact (`2026-12-02.v11-ccfa`)
 
 Self-contained benchmark reproducibility archive accompanying *Ontology-RAG: Zero-LLM-Index Subject--Document Ontologies and Receiver-Typed `VirtualSet` Traversal for Multi-Hop Reasoning* (`../main.pdf`).
 
 ## Key Pure-Entitir Results (`artifact/results/`)
 
 - `live_pure_light_3000.json` — `3,000`-query Wikipedia Light Mode (**`{mc['LightMacroRFive']}%` Macro R@5**; **`{mc['HeldLightMacroRFive']}%`** on the disjoint `2,850` held-out test split).
-- `live_ccfa_e2_multihop_2255.json` & `live_ccfa_e2_multihop_heavy_300.json` — MultiHop-RAG evaluation across all `N = 2,255` non-reranked pipelines + `n = 1,800` Light Mode (**`{mc['MHFullLightHitsFour']}%` `Hits@4`**, **`{mc['MHFullLightSFfour']}%` `StrictFact@4`**) + `n = 300` Heavy + Dual-RRF (**`{mc['MHHeavyHitsFour']}%` `Hits@4`**) + Proposition 1 `Parent-Boosted Tree` validation.
-- `live_ccfa_upgrade_master.json` — Consolidated 8-stage `VirtualSet` ablations (`N = 3,000`), `Flat Dense + Rerank` (`{mc['FlatRrMacroRFive']}%` R@5), paired `n = 300` Proposition 2 (`{mc['UncondMacroRFive']}% -> {mc['ProvMacroRFive']}%` R@5, $p = {mc['PvalPropTwoRFive']}$), controlled Same-LLM `Iterative Hybrid + Rerank` agent (`{mc['SameLLMFlatMacroRFive']}%` vs. `{mc['HeavyPairedThreeHMacroRFive']}%` paired Heavy R@5), GCP `repairNotes` audit (`{mc['GcpRepairWithoutPct']}% -> {mc['GcpRepairWithPct']}%`), and `100K`-chunk `PostgreSQL + pgvector` HNSW scale benchmark (`{mc['PgHundKMedMs']} ms` vs. `{mc['SqHundKMedMs']} ms`).
+- `live_ccfa_e2_multihop_2255.json` & `live_ccfa_e2_multihop_heavy_300.json` — MultiHop-RAG evaluation across all `N = 2,255` answerable queries including Light Mode (**`{mc['MHFullLightHitsFour']}%` `Hits@4`**, **`{mc['MHFullLightSFfour']}%` `StrictFact@4`**) + `n = 300` Heavy + Dual-RRF (**`{mc['MHHeavyHitsFour']}%` `Hits@4`**) + Proposition 1 `Parent-Boosted Tree` validation.
+- `live_ccfa_upgrade_master.json` — Consolidated 8-stage `VirtualSet` ablations (`N = 3,000`), `Flat Dense + Rerank` (`{mc['FlatRrMacroRFive']}%` R@5), paired `n = 300` Proposition 2 (`{mc['UncondMacroRFive']}% -> {mc['ProvMacroRFive']}%` R@5, $p = {mc['PvalPropTwoRFive']}$), untruncated Same-LLM `Iterative Hybrid + Rerank` agent (`{mc['SameLLMFlatMacroRFive']}%` R@5 / `{mc['SameLLMFlatMacroFOne']}` F1 vs. `{mc['HeavyPairedThreeHMacroRFive']}%` R@5 / `{mc['HeavyPairedThreeHMacroFOne']}` F1 paired Heavy), GCP `repairNotes` audit (`{mc['GcpPairedTrials']}` natural error states: `{mc['GcpRepairWithoutPct']}% -> {mc['GcpRepairWithPct']}%`, $p = {mc['GcpRepairPval']}$), and `100K`-chunk `PostgreSQL + pgvector` HNSW scale benchmark (`{mc['PgHundKMedMs']} ms` vs. `{mc['SqHundKMedMs']} ms`).
 
 ## One-Command Verification
 

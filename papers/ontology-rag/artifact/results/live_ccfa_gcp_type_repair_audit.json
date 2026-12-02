@@ -1,12 +1,15 @@
 {
+  "audit_scope": "n=150 zero-example stress audit (50x3 Wikipedia queries)",
+  "all_natural_errors_evaluated": true,
   "n_wiki_queries": 150,
-  "total_synthesized_expressions": 606,
-  "first_attempt_compile_ok": 475,
-  "first_attempt_compile_pass_pct": 78.38,
-  "natural_gcp_errors_caught": 131,
-  "paired_repair_trials": 40,
-  "with_gcp_repair_notes_ok": 38,
-  "with_gcp_repair_notes_pct": 95.0,
-  "without_repair_notes_ok": 33,
-  "without_repair_notes_pct": 82.5
+  "total_synthesized_expressions": 548,
+  "first_attempt_compile_ok": 365,
+  "first_attempt_compile_pass_pct": 66.61,
+  "natural_gcp_errors_caught": 183,
+  "paired_repair_trials": 183,
+  "with_gcp_repair_notes_ok": 169,
+  "with_gcp_repair_notes_pct": 92.35,
+  "without_repair_notes_ok": 164,
+  "without_repair_notes_pct": 89.62,
+  "repair_p_value": 0.2215
 }
