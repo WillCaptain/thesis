@@ -61,8 +61,8 @@ def main() -> int:
     print(f"Artifact root: {ART_DIR}")
     print("=" * 80)
 
-    # 1. Verify zero occurrences of deprecated bespoke mode names in .tex / .md files
-    banned = re.compile(r"ontology-ce|onto-ce|onto_ce", re.IGNORECASE)
+    # 1. Verify zero occurrences of deprecated bespoke mode names or stale v10/1,800 references in .tex / .md files
+    banned = re.compile(r"ontology-ce|onto-ce|onto_ce|v10-ccfa|n\{?=\}?1\{?,\}?800", re.IGNORECASE)
     checked_docs = (
         list(PAPER_DIR.glob("*.tex"))
         + list((PAPER_DIR / "sections").glob("*.tex"))
