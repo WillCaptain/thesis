@@ -22,35 +22,27 @@
 \BIBdecl
 
 \bibitem{lewis2020rag}
-P.~Lewis, E.~Perez, A.~Piktus, F.~Petroni, V.~Karpukhin, N.~Goyal,
-  H.~K{\"u}ttler, M.~Lewis, W.-t. Yih, T.~Rockt{\"a}schel, S.~Riedel, and
-  D.~Kiela, ``Retrieval-augmented generation for knowledge-intensive {NLP}
-  tasks,'' in \emph{Advances in Neural Information Processing Systems
-  (NeurIPS)}, vol.~33, 2020, pp. 9459--9474.
+P.~Lewis \emph{et~al.}, ``Retrieval-augmented generation for
+  knowledge-intensive {NLP} tasks,'' in \emph{Proc. NeurIPS}, vol.~33, 2020,
+  pp. 9459--9474.
 
 \bibitem{karpukhin2020dpr}
-V.~Karpukhin, B.~Oguz, S.~Min, P.~Lewis, L.~Wu, S.~Edunov, D.~Chen, and W.-t.
-  Yih, ``Dense passage retrieval for open-domain question answering,'' in
-  \emph{Proceedings of the 2020 Conference on Empirical Methods in Natural
-  Language Processing (EMNLP)}, 2020, pp. 6769--6781.
+V.~Karpukhin \emph{et~al.}, ``Dense passage retrieval for open-domain question
+  answering,'' in \emph{Proc. EMNLP}, 2020, pp. 6769--6781.
 
 \bibitem{gao2023hyde}
-L.~Gao, X.~Ma, J.~Lin, and J.~Callan, ``Precise zero-shot dense retrieval
-  without relevance labels,'' in \emph{Proceedings of the 61st Annual Meeting
-  of the Association for Computational Linguistics (ACL)}, 2023, pp.
-  1762--1777.
+L.~Gao \emph{et~al.}, ``Precise zero-shot dense retrieval without relevance
+  labels,'' in \emph{Proc. ACL}, 2023, pp. 1762--1777.
 
 \bibitem{trivedi2022musique}
-H.~Trivedi, N.~Balasubramanian, T.~Khot, and A.~Sabharwal, ``{MuSiQue}:
-  Multihop questions via single-hop question composition,'' \emph{Transactions
-  of the Association for Computational Linguistics (TACL)}, vol.~10, pp.
-  539--554, 2022.
+H.~Trivedi \emph{et~al.}, ``{MuSiQue}: Multihop questions via single-hop
+  question composition,'' \emph{Transactions of the Association for
+  Computational Linguistics (TACL)}, vol.~10, pp. 539--554, 2022.
 
 \bibitem{ho2020twowiki}
-X.~Ho, A.-K. Duong~Nguyen, S.~Sugawara, and A.~Aizawa, ``Constructing a
-  multi-hop {QA} dataset for comprehensive evaluation of reasoning steps,'' in
-  \emph{Proceedings of the 28th International Conference on Computational
-  Linguistics (COLING)}, 2020, pp. 6609--6625.
+X.~Ho \emph{et~al.}, ``Constructing a multi-hop {QA} dataset for comprehensive
+  evaluation of reasoning steps,'' in \emph{Proc. COLING}, 2020, pp.
+  6609--6625.
 
 \bibitem{tang2024multihoprag}
 Y.~Tang and Y.~Yang, ``{MultiHop-RAG}: Benchmarking retrieval-augmented
@@ -58,66 +50,54 @@ Y.~Tang and Y.~Yang, ``{MultiHop-RAG}: Benchmarking retrieval-augmented
   Modeling (COLM)}, 2024.
 
 \bibitem{pan2024unifying}
-S.~Pan, L.~Luo, Y.~Wang, C.~Chen, J.~Wang, and X.~Wu, ``Unifying large language
-  models and knowledge graphs: A roadmap,'' \emph{IEEE Transactions on
-  Knowledge and Data Engineering}, vol.~36, no.~7, pp. 3580--3599, 2024.
+S.~Pan \emph{et~al.}, ``Unifying large language models and knowledge graphs: A
+  roadmap,'' \emph{IEEE Trans. Knowl. Data Eng.}, vol.~36, no.~7, pp.
+  3580--3599, 2024.
 
 \bibitem{xiao2023bge}
-S.~Xiao, Z.~Liu, P.~Zhang, N.~Muennighoff, D.~Lian, and J.-Y. Nie, ``{C-Pack}:
-  Packed resources for general {Chinese} embeddings,'' in \emph{Proceedings of
-  the 47th International ACM SIGIR Conference on Research and Development in
-  Information Retrieval}, 2024, pp. 641--649.
+S.~Xiao \emph{et~al.}, ``{C-Pack}: Packed resources for general {Chinese}
+  embeddings,'' in \emph{Proc. ACM SIGIR}, 2024, pp. 641--649.
 
 \bibitem{chen2024bgem3}
-J.~Chen, S.~Xiao, P.~Zhang, K.~Luo, D.~Lian, and Z.~Liu, ``{BGE M3-Embedding}:
-  Multi-lingual, multi-functionality, multi-granularity text embeddings through
-  self-knowledge distillation,'' in \emph{Findings of the Association for
-  Computational Linguistics: ACL 2024}, 2024, pp. 2318--2335.
+J.~Chen \emph{et~al.}, ``{BGE M3-Embedding}: Multi-lingual,
+  multi-functionality, multi-granularity text embeddings through self-knowledge
+  distillation,'' in \emph{Findings of the Association for Computational
+  Linguistics: ACL 2024}, 2024, pp. 2318--2335.
 
 \bibitem{edge2024graphrag}
-D.~Edge, H.~Trinh, N.~Cheng, J.~Bradley, A.~Chao, A.~Mody, S.~Truitt, and
-  J.~Larson, ``From local to global: A graph {RAG} approach to query-focused
-  summarization,'' \emph{arXiv preprint arXiv:2404.16130}, 2024.
+D.~Edge \emph{et~al.}, ``From local to global: A graph {RAG} approach to
+  query-focused summarization,'' \emph{arXiv preprint arXiv:2404.16130}, 2024.
 
 \bibitem{guo2024lightrag}
-Z.~Guo, L.~Xia, Y.~Yu, T.~Ao, and C.~Huang, ``{LightRAG}: Simple and fast
-  retrieval-augmented generation,'' \emph{arXiv preprint arXiv:2410.05779},
-  2024.
+Z.~Guo \emph{et~al.}, ``{LightRAG}: Simple and fast retrieval-augmented
+  generation,'' \emph{arXiv preprint arXiv:2410.05779}, 2024.
 
 \bibitem{gutierrez2024hipporag}
-B.~J. Guti{\'e}rrez, Y.~Shu, Y.~Gu, M.~Yasunaga, and Y.~Su, ``{HippoRAG}:
-  Neurobiologically inspired long-term memory for large language models,'' in
-  \emph{Advances in Neural Information Processing Systems (NeurIPS)}, vol.~37,
-  2024.
+B.~J. Guti{\'e}rrez \emph{et~al.}, ``{HippoRAG}: Neurobiologically inspired
+  long-term memory for large language models,'' in \emph{Proc. NeurIPS},
+  vol.~37, 2024.
 
 \bibitem{gutierrez2025hipporag2}
-B.~J. Guti{\'e}rrez, Y.~Shu, W.~Qi, S.~Zhou, and Y.~Su, ``From {RAG} to memory:
-  Non-parametric continual learning for large language models,'' in
-  \emph{Proceedings of the 42nd International Conference on Machine Learning
-  (ICML)}, 2025.
+------, ``From {RAG} to memory: Non-parametric continual learning for large
+  language models,'' in \emph{Proc. ICML}, 2025.
 
 \bibitem{li2025subgraphrag}
 M.~Li, S.~Miao, and P.~Li, ``Simple is effective: The roles of graphs and large
   language models in knowledge-graph-based retrieval-augmented generation,'' in
-  \emph{International Conference on Learning Representations (ICLR)}, 2025.
+  \emph{Proc. ICLR}, 2025.
 
 \bibitem{liu2025hoprag}
-H.~Liu, Z.~Wang, X.~Chen, Z.~Li, F.~Xiong, Q.~Yu, and W.~Zhang, ``{HopRAG}:
-  Multi-hop reasoning for logic-aware retrieval-augmented generation,'' in
-  \emph{Findings of the Association for Computational Linguistics: ACL 2025},
-  2025.
+H.~Liu \emph{et~al.}, ``{HopRAG}: Multi-hop reasoning for logic-aware
+  retrieval-augmented generation,'' in \emph{Findings of the Association for
+  Computational Linguistics: ACL 2025}, 2025.
 
 \bibitem{lee2025nvembed}
-C.~Lee, R.~Roy, M.~Xu, J.~Raiman, M.~Shoeybi, B.~Catanzaro, and W.~Ping,
-  ``{NV-Embed}: Improved techniques for training {LLMs} as generalist embedding
-  models,'' in \emph{International Conference on Learning Representations
-  (ICLR)}, 2025.
+C.~Lee \emph{et~al.}, ``{NV-Embed}: Improved techniques for training {LLMs} as
+  generalist embedding models,'' in \emph{Proc. ICLR}, 2025.
 
 \bibitem{zhuang2025linearrag}
-L.~Zhuang, S.~Chen, Y.~Xiao, H.~Zhou, Y.~Zhang, H.~Chen, Q.~Zhang, and
-  X.~Huang, ``{LinearRAG}: Linear graph retrieval augmented generation on
-  large-scale corpora,'' in \emph{International Conference on Learning
-  Representations (ICLR)}, 2026.
+L.~Zhuang \emph{et~al.}, ``{LinearRAG}: Linear graph retrieval augmented
+  generation on large-scale corpora,'' in \emph{Proc. ICLR}, 2026.
 
 \bibitem{nogueira2019passage}
 R.~Nogueira and K.~Cho, ``Passage re-ranking with {BERT},'' \emph{arXiv
@@ -133,26 +113,23 @@ Q.~Zhang, J.~Yao, and Y.~Zhang, ``{VirtualSet}: Receiver-indexed authority
   \emph{arXiv preprint arXiv:2607.18821}, 2026.
 
 \bibitem{izacard2022contriever}
-G.~Izacard, M.~Caron, L.~Hosseini, S.~Riedel, P.~Bojanowski, A.~Joulin, and
-  E.~Grave, ``Unsupervised dense information retrieval with contrastive
-  learning,'' \emph{Transactions on Machine Learning Research}, 2022.
+G.~Izacard \emph{et~al.}, ``Unsupervised dense information retrieval with
+  contrastive learning,'' \emph{Transactions on Machine Learning Research},
+  2022.
 
 \bibitem{santhanam2022colbertv2}
-K.~Santhanam, O.~Khattab, J.~Saad-Falcon, C.~Potts, and M.~Zaharia,
-  ``{ColBERTv2}: Effective and efficient retrieval via lightweight late
-  interaction,'' in \emph{Proceedings of the 2022 Conference of the North
-  American Chapter of the Association for Computational Linguistics (NAACL)},
-  2022, pp. 3715--3734.
+K.~Santhanam \emph{et~al.}, ``{ColBERTv2}: Effective and efficient retrieval
+  via lightweight late interaction,'' in \emph{Proc. NAACL}, 2022, pp.
+  3715--3734.
 
 \bibitem{sun2023rankgpt}
-W.~Sun, L.~Yan, X.~Ma, S.~Wang, P.~Ren, Z.~Chen, D.~Yin, and Z.~Ren, ``Is
-  {ChatGPT} good at search? {I}nvestigating large language models as re-ranking
-  agents,'' in \emph{Proceedings of the 2023 Conference on Empirical Methods in
-  Natural Language Processing (EMNLP)}, 2023, pp. 14\,918--14\,937.
+W.~Sun \emph{et~al.}, ``Is {ChatGPT} good at search? {I}nvestigating large
+  language models as re-ranking agents,'' in \emph{Proc. EMNLP}, 2023, pp.
+  14\,918--14\,937.
 
 \bibitem{yan2024crag}
-S.-Q. Yan, J.-C. Gu, Y.~Zhu, and Z.-H. Ling, ``Corrective retrieval augmented
-  generation,'' \emph{arXiv preprint arXiv:2401.15884}, 2024.
+S.-Q. Yan \emph{et~al.}, ``Corrective retrieval augmented generation,''
+  \emph{arXiv preprint arXiv:2401.15884}, 2024.
 
 \bibitem{poliakov2024multimetarag}
 M.~Poliakov and N.~Shvai, ``{Multi-Meta-RAG}: Improving {RAG} for multi-hop
@@ -161,102 +138,85 @@ M.~Poliakov and N.~Shvai, ``{Multi-Meta-RAG}: Improving {RAG} for multi-hop
 
 \bibitem{ammann2025qdrr}
 L.~Ammann, J.~Golde, and A.~Akbik, ``Question decomposition and reranking for
-  multi-hop retrieval-augmented generation,'' in \emph{Proceedings of the 63rd
-  Annual Meeting of the Association for Computational Linguistics (ACL)}, 2025.
+  multi-hop retrieval-augmented generation,'' in \emph{Proc. ACL}, 2025.
 
 \bibitem{trivedi2023ircot}
-H.~Trivedi, N.~Balasubramanian, T.~Khot, and A.~Sabharwal, ``Interleaving
-  retrieval with chain-of-thought reasoning for knowledge-intensive multi-step
-  questions,'' in \emph{Proceedings of the 61st Annual Meeting of the
-  Association for Computational Linguistics (ACL)}, 2023, pp. 10\,014--10\,037.
+H.~Trivedi \emph{et~al.}, ``Interleaving retrieval with chain-of-thought
+  reasoning for knowledge-intensive multi-step questions,'' in \emph{Proc.
+  ACL}, 2023, pp. 10\,014--10\,037.
 
 \bibitem{yao2023react}
-S.~Yao, J.~Zhao, D.~Yu, N.~Du, I.~Shafran, K.~Narasimhan, and Y.~Cao,
-  ``{ReAct}: Synergizing reasoning and acting in language models,'' in
-  \emph{International Conference on Learning Representations (ICLR)}, 2023.
+S.~Yao \emph{et~al.}, ``{ReAct}: Synergizing reasoning and acting in language
+  models,'' in \emph{Proc. ICLR}, 2023.
 
 \bibitem{asai2024selfrag}
-A.~Asai, Z.~Wu, Y.~Wang, A.~Sil, and H.~Hajishirzi, ``{Self-RAG}: Learning to
-  retrieve, generate, and critique through self-reflection,'' in
-  \emph{International Conference on Learning Representations (ICLR)}, 2024.
+A.~Asai \emph{et~al.}, ``{Self-RAG}: Learning to retrieve, generate, and
+  critique through self-reflection,'' in \emph{Proc. ICLR}, 2024.
 
 \bibitem{li2025searcho1}
-X.~Li, G.~Dong, J.~Jin, Y.~Zhang, Y.~Zhou, Y.~Zhu, P.~Zhang, and Z.~Dou,
-  ``{Search-o1}: Agentic search-enhanced large reasoning models,'' \emph{arXiv
-  preprint arXiv:2501.05366}, 2025.
+X.~Li \emph{et~al.}, ``{Search-o1}: Agentic search-enhanced large reasoning
+  models,'' \emph{arXiv preprint arXiv:2501.05366}, 2025.
 
 \bibitem{jin2025searchr1}
-B.~Jin, H.~Zeng, Z.~Yue, D.~Wang, H.~Zamani, and J.~Han, ``{Search-R1}:
-  Training {LLMs} to reason and leverage search engines with reinforcement
-  learning,'' \emph{arXiv preprint arXiv:2503.09516}, 2025.
+B.~Jin \emph{et~al.}, ``{Search-R1}: Training {LLMs} to reason and leverage
+  search engines with reinforcement learning,'' \emph{arXiv preprint
+  arXiv:2503.09516}, 2025.
 
 \bibitem{yang2018hotpotqa}
-Z.~Yang, P.~Qi, S.~Zhang, Y.~Bengio, W.~W. Cohen, R.~Salakhutdinov, and C.~D.
-  Manning, ``{HotpotQA}: A dataset for diverse, explainable multi-hop question
-  answering,'' in \emph{Proceedings of the 2018 Conference on Empirical Methods
-  in Natural Language Processing (EMNLP)}, 2018, pp. 2369--2380.
+Z.~Yang \emph{et~al.}, ``{HotpotQA}: A dataset for diverse, explainable
+  multi-hop question answering,'' in \emph{Proc. EMNLP}, 2018, pp. 2369--2380.
 
 \bibitem{sarthi2024raptor}
-P.~Sarthi, S.~Abdullah, A.~Tuli, S.~Khanna, A.~Goldie, and C.~D. Manning,
-  ``{RAPTOR}: Recursive abstractive processing for tree-organized retrieval,''
-  in \emph{International Conference on Learning Representations (ICLR)}, 2024.
+P.~Sarthi \emph{et~al.}, ``{RAPTOR}: Recursive abstractive processing for
+  tree-organized retrieval,'' in \emph{Proc. ICLR}, 2024.
 
 \bibitem{li2025structrag}
-Z.~Li, X.~Chen, H.~Yu, H.~Lin, Y.~Lu, Q.~Tang, F.~Huang, X.~Han, L.~Sun, and
-  Y.~Li, ``{StructRAG}: Boosting knowledge intensive reasoning of {LLMs} via
-  inference-time hybrid information structurization,'' in \emph{International
-  Conference on Learning Representations (ICLR)}, 2025.
+Z.~Li \emph{et~al.}, ``{StructRAG}: Boosting knowledge intensive reasoning of
+  {LLMs} via inference-time hybrid information structurization,'' in
+  \emph{Proc. ICLR}, 2025.
 
 \bibitem{shen2015entitylinking}
 W.~Shen, J.~Wang, and J.~Han, ``Entity linking with a knowledge base: Issues,
-  techniques, and solutions,'' \emph{IEEE Transactions on Knowledge and Data
-  Engineering}, vol.~27, no.~2, pp. 443--460, 2015.
+  techniques, and solutions,'' \emph{IEEE Trans. Knowl. Data Eng.}, vol.~27,
+  no.~2, pp. 443--460, 2015.
 
 \bibitem{wang2017kgembedding}
-Q.~Wang, Z.~Mao, B.~Wang, and L.~Guo, ``Knowledge graph embedding: A survey of
-  approaches and applications,'' \emph{IEEE Transactions on Knowledge and Data
-  Engineering}, vol.~29, no.~12, pp. 2724--2743, 2017.
+Q.~Wang \emph{et~al.}, ``Knowledge graph embedding: A survey of approaches and
+  applications,'' \emph{IEEE Trans. Knowl. Data Eng.}, vol.~29, no.~12, pp.
+  2724--2743, 2017.
 
 \bibitem{hu2018subgraphqa}
-S.~Hu, L.~Zou, J.~X. Yu, H.~Wang, and D.~Zhao, ``Answering natural language
-  questions by subgraph matching over knowledge graphs,'' \emph{IEEE
-  Transactions on Knowledge and Data Engineering}, vol.~30, no.~5, pp.
-  824--837, 2018.
+S.~Hu \emph{et~al.}, ``Answering natural language questions by subgraph
+  matching over knowledge graphs,'' \emph{IEEE Trans. Knowl. Data Eng.},
+  vol.~30, no.~5, pp. 824--837, 2018.
 
 \bibitem{zheng2025topologykg}
-S.~Zheng, H.~Yin, T.~Chen, Q.~V.~H. Nguyen, W.~Chen, and L.~Zhao, ``Do as {I}
-  can, not as {I} get: Topology-aware multi-hop reasoning on multi-modal
-  knowledge graphs,'' \emph{IEEE Transactions on Knowledge and Data
-  Engineering}, 2025, early Access.
+S.~Zheng \emph{et~al.}, ``Do as {I} can, not as {I} get: Topology-aware
+  multi-hop reasoning on multi-modal knowledge graphs,'' \emph{IEEE Trans.
+  Knowl. Data Eng.}, 2025, early Access.
 
 \bibitem{sun2024tog}
-J.~Sun, C.~Xu, L.~Tang, S.~Wang, C.~Lin, Y.~Gong, L.~M. Ni, H.-Y. Shum, and
-  J.~Guo, ``Think-on-graph: Deep and responsible reasoning of large language
-  model on knowledge graph,'' in \emph{International Conference on Learning
-  Representations (ICLR)}, 2024.
+J.~Sun \emph{et~al.}, ``Think-on-graph: Deep and responsible reasoning of large
+  language model on knowledge graph,'' in \emph{Proc. ICLR}, 2024.
 
 \bibitem{he2024gretriever}
-X.~He, Y.~Tian, Y.~Sun, N.~V. Chawla, T.~Laurent, Y.~LeCun, X.~Bresson, and
-  B.~Hooi, ``{G-Retriever}: Retrieval-augmented generation for textual graph
-  understanding and question answering,'' in \emph{Advances in Neural
-  Information Processing Systems (NeurIPS)}, vol.~37, 2024.
+X.~He \emph{et~al.}, ``{G-Retriever}: Retrieval-augmented generation for
+  textual graph understanding and question answering,'' in \emph{Proc.
+  NeurIPS}, vol.~37, 2024.
 
 \bibitem{luo2025gcr}
-L.~Luo, Z.~Zhao, C.~Gong, G.~Haffari, and S.~Pan, ``Graph-constrained
-  reasoning: Faithful reasoning on knowledge graphs with large language
-  models,'' in \emph{Proceedings of the 42nd International Conference on
-  Machine Learning (ICML)}, 2025.
+L.~Luo \emph{et~al.}, ``Graph-constrained reasoning: Faithful reasoning on
+  knowledge graphs with large language models,'' in \emph{Proc. ICML}, 2025.
 
 \bibitem{li2026kelgop}
-Y.~Li, D.~Song, Y.~Tian, H.~Wang, C.~Zhou, and S.~Zhang, ``A framework of
-  knowledge graph-enhanced large language model based on global planning,''
-  \emph{IEEE Transactions on Knowledge and Data Engineering}, vol.~38, no.~2,
-  pp. 736--748, 2026.
+Y.~Li \emph{et~al.}, ``A framework of knowledge graph-enhanced large language
+  model based on global planning,'' \emph{IEEE Trans. Knowl. Data Eng.},
+  vol.~38, no.~2, pp. 736--748, 2026.
 
 \bibitem{cui2026kgfr}
-Y.~Cui, Z.~Sun, W.~Hu, and Z.~Fu, ``{KGFR}: A foundation retriever for
-  generalized knowledge graph question answering,'' \emph{IEEE Transactions on
-  Knowledge and Data Engineering}, 2026, early Access.
+Y.~Cui \emph{et~al.}, ``{KGFR}: A foundation retriever for generalized
+  knowledge graph question answering,'' \emph{IEEE Trans. Knowl. Data Eng.},
+  2026, early Access.
 
 \bibitem{edge2024lazygraphrag}
 D.~Edge, H.~Trinh, and J.~Larson, ``{LazyGraphRAG}: Setting a new standard for
@@ -268,9 +228,8 @@ Y.~Huang, S.~Zhang, and X.~Xiao, ``{KET-RAG}: A cost-efficient multi-granular
   2025.
 
 \bibitem{xu2025noderag}
-T.~Xu, H.~Zheng, C.~Li, H.~Chen, Y.~Liu, R.~Chen, and L.~Sun, ``{NodeRAG}:
-  Structuring graph-based {RAG} with heterogeneous nodes,'' \emph{arXiv
-  preprint arXiv:2504.11544}, 2025.
+T.~Xu \emph{et~al.}, ``{NodeRAG}: Structuring graph-based {RAG} with
+  heterogeneous nodes,'' \emph{arXiv preprint arXiv:2504.11544}, 2025.
 
 \bibitem{wu2026sag2}
 Y.~Wu, X.~Liang, and G.~Li, ``{SAG2}: Embedding-free multi-hop retrieval with
@@ -284,93 +243,75 @@ J.~Johnson, M.~Douze, and H.~J{\'e}gou, ``Billion-scale similarity search with
 \bibitem{malkov2020hnsw}
 Y.~A. Malkov and D.~A. Yashunin, ``Efficient and robust approximate nearest
   neighbor search using hierarchical navigable small world graphs,'' \emph{IEEE
-  Transactions on Pattern Analysis and Machine Intelligence}, vol.~42, no.~4,
-  pp. 824--836, 2020.
+  Trans. Pattern Anal. Mach. Intell.}, vol.~42, no.~4, pp. 824--836, 2020.
 
 \bibitem{li2020annsearch}
-W.~Li, Y.~Zhang, Y.~Sun, W.~Wang, M.~Li, W.~Zhang, and X.~Lin, ``Approximate
-  nearest neighbor search on high dimensional data --- experiments, analyses,
-  and improvement,'' \emph{IEEE Transactions on Knowledge and Data
-  Engineering}, vol.~32, no.~8, pp. 1475--1488, 2020.
+W.~Li \emph{et~al.}, ``Approximate nearest neighbor search on high dimensional
+  data --- experiments, analyses, and improvement,'' \emph{IEEE Trans. Knowl.
+  Data Eng.}, vol.~32, no.~8, pp. 1475--1488, 2020.
 
 \bibitem{pan2024vectordbms}
 J.~J. Pan, J.~Wang, and G.~Li, ``Survey of vector database management
   systems,'' \emph{The VLDB Journal}, vol.~33, no.~5, pp. 1591--1615, 2024.
 
 \bibitem{wei2020analyticdbv}
-C.~Wei, B.~Wu, S.~Wang, R.~Lou, C.~Zhan, F.~Li, and Y.~Cai, ``{AnalyticDB-V}: A
-  hybrid analytical engine towards query fusion for structured and unstructured
-  data,'' \emph{Proceedings of the VLDB Endowment}, vol.~13, no.~12, pp.
-  3152--3165, 2020.
+C.~Wei \emph{et~al.}, ``{AnalyticDB-V}: A hybrid analytical engine towards
+  query fusion for structured and unstructured data,'' \emph{Proc. VLDB
+  Endow.}, vol.~13, no.~12, pp. 3152--3165, 2020.
 
 \bibitem{yang2020pase}
-W.~Yang, T.~Li, G.~Fang, and H.~Wei, ``{PASE}: {PostgreSQL}
-  ultra-high-dimensional approximate nearest neighbor search extension,'' in
-  \emph{Proceedings of the 2020 ACM SIGMOD International Conference on
-  Management of Data}, 2020, pp. 2241--2253.
+W.~Yang \emph{et~al.}, ``{PASE}: {PostgreSQL} ultra-high-dimensional
+  approximate nearest neighbor search extension,'' in \emph{Proc. ACM SIGMOD},
+  2020, pp. 2241--2253.
 
 \bibitem{wang2021milvus}
-J.~Wang, X.~Yi, R.~Guo, H.~Jin, P.~Xu, S.~Li, X.~Wang, X.~Guo, C.~Li, X.~Xu
-  \emph{et~al.}, ``Milvus: A purpose-built vector data management system,'' in
-  \emph{Proceedings of the 2021 International Conference on Management of Data
-  (SIGMOD)}, 2021, pp. 2614--2627.
+J.~Wang \emph{et~al.}, ``Milvus: A purpose-built vector data management
+  system,'' in \emph{Proc. ACM SIGMOD}, 2021, pp. 2614--2627.
 
 \bibitem{gollapudi2023filtereddiskann}
-S.~Gollapudi, N.~Karia, V.~Sivashankar, R.~Krishnaswamy, N.~Begwani, S.~Raz,
-  Y.~Lin, Y.~Zhang, N.~Mahapatra, P.~Srinivasan \emph{et~al.},
-  ``{Filtered-DiskANN}: Graph algorithms for approximate nearest neighbor
-  search with filters,'' in \emph{Proceedings of the ACM Web Conference 2023
-  (WWW)}, 2023, pp. 3406--3416.
+S.~Gollapudi \emph{et~al.}, ``{Filtered-DiskANN}: Graph algorithms for
+  approximate nearest neighbor search with filters,'' in \emph{Proc. ACM Web
+  Conf. (WWW)}, 2023, pp. 3406--3416.
 
 \bibitem{zhang2023vbase}
-Q.~Zhang, S.~Xu, Q.~Chen, G.~Sui, J.~Xie, Z.~Cai, Y.~Chen, Y.~He, Y.~Yang,
-  F.~Yang \emph{et~al.}, ``{VBASE}: Unifying online vector similarity search
-  and relational queries via relaxed monotonicity,'' in \emph{17th USENIX
-  Symposium on Operating Systems Design and Implementation (OSDI)}, 2023, pp.
-  377--395.
+Q.~Zhang \emph{et~al.}, ``{VBASE}: Unifying online vector similarity search and
+  relational queries via relaxed monotonicity,'' in \emph{Proc. USENIX OSDI},
+  2023, pp. 377--395.
 
 \bibitem{patel2024acorn}
-L.~Patel, P.~Kraft, C.~Guestrin, and M.~Zaharia, ``{ACORN}: Performant and
-  predicate-agnostic search over vector embeddings and structured data,''
-  \emph{Proceedings of the ACM on Management of Data (PACMMOD)}, vol.~2, no.~3,
-  pp. 1--27, 2024.
+L.~Patel \emph{et~al.}, ``{ACORN}: Performant and predicate-agnostic search
+  over vector embeddings and structured data,'' \emph{Proceedings of the ACM on
+  Management of Data (PACMMOD)}, vol.~2, no.~3, pp. 1--27, 2024.
 
 \bibitem{chronis2025filteredvector}
-Y.~Chronis, H.~Caminal, Y.~Papakonstantinou, F.~{\"O}zcan, and A.~Ailamaki,
-  ``Filtered vector search: State-of-the-art and research opportunities,''
-  \emph{Proceedings of the VLDB Endowment}, vol.~18, no.~12, pp. 5488--5492,
-  2025.
+Y.~Chronis \emph{et~al.}, ``Filtered vector search: State-of-the-art and
+  research opportunities,'' \emph{Proc. VLDB Endow.}, vol.~18, no.~12, pp.
+  5488--5492, 2025.
 
 \bibitem{gruber1993ontology}
 T.~R. Gruber, ``A translation approach to portable ontology specifications,''
   \emph{Knowledge Acquisition}, vol.~5, no.~2, pp. 199--220, 1993.
 
 \bibitem{poggi2008linking}
-A.~Poggi, D.~Lembo, D.~Calvanese, G.~De~Giacomo, M.~Lenzerini, and R.~Rosati,
-  ``Linking data to ontologies,'' \emph{Journal on Data Semantics}, vol.~10,
-  pp. 133--173, 2008.
+A.~Poggi \emph{et~al.}, ``Linking data to ontologies,'' \emph{Journal on Data
+  Semantics}, vol.~10, pp. 133--173, 2008.
 
 \bibitem{calvanese2017ontop}
-D.~Calvanese, B.~Cogrel, S.~Komla-Ebri, R.~Kontchakov, D.~Lanti, M.~Rezk,
-  M.~Rodriguez-Muro, and G.~Xiao, ``Ontop: Answering {SPARQL} queries over
-  relational databases,'' \emph{Semantic Web}, vol.~8, no.~3, pp. 471--487,
-  2017.
+D.~Calvanese \emph{et~al.}, ``Ontop: Answering {SPARQL} queries over relational
+  databases,'' \emph{Semantic Web}, vol.~8, no.~3, pp. 471--487, 2017.
 
 \bibitem{meijer2006linq}
 E.~Meijer, B.~Beckman, and G.~M. Bierman, ``{LINQ}: Reconciling object,
-  relations and {XML} in the {.NET} framework,'' in \emph{Proceedings of the
-  2006 ACM SIGMOD International Conference on Management of Data}, 2006, p.
-  706.
+  relations and {XML} in the {.NET} framework,'' in \emph{Proc. ACM SIGMOD},
+  2006, p. 706.
 
 \bibitem{saito2009selftype}
-C.~Saito and A.~Igarashi, ``Self type constructors,'' in \emph{Proceedings of
-  the 24th ACM SIGPLAN Conference on Object-Oriented Programming Systems,
-  Languages, and Applications (OOPSLA)}, 2009, pp. 263--282.
+C.~Saito and A.~Igarashi, ``Self type constructors,'' in \emph{Proc. ACM
+  SIGPLAN OOPSLA}, 2009, pp. 263--282.
 
 \bibitem{poesia2022synchromesh}
-G.~Poesia, O.~Polozov, V.~Le, A.~Tiwari, G.~Soares, C.~Meek, and S.~Gulwani,
-  ``Synchromesh: Reliable code generation from pre-trained language models,''
-  in \emph{International Conference on Learning Representations (ICLR)}, 2022.
+G.~Poesia \emph{et~al.}, ``Synchromesh: Reliable code generation from
+  pre-trained language models,'' in \emph{Proc. ICLR}, 2022.
 
 \bibitem{robertson2009bm25}
 S.~Robertson and H.~Zaragoza, ``The probabilistic relevance framework: {BM25}
@@ -379,14 +320,12 @@ S.~Robertson and H.~Zaragoza, ``The probabilistic relevance framework: {BM25}
 
 \bibitem{carbonell1998mmr}
 J.~Carbonell and J.~Goldstein, ``The use of {MMR}, diversity-based reranking
-  for reordering documents and producing summaries,'' in \emph{Proceedings of
-  the 21st Annual International ACM SIGIR Conference on Research and
-  Development in Information Retrieval}, 1998, pp. 335--336.
+  for reordering documents and producing summaries,'' in \emph{Proc. ACM
+  SIGIR}, 1998, pp. 335--336.
 
 \bibitem{cormack2009rrf}
 G.~V. Cormack, C.~L.~A. Clarke, and S.~Buettcher, ``Reciprocal rank fusion
-  outperforms condorcet and individual rank learning methods,'' in
-  \emph{Proceedings of the 32nd International ACM SIGIR Conference on Research
-  and Development in Information Retrieval}, 2009, pp. 758--759.
+  outperforms condorcet and individual rank learning methods,'' in \emph{Proc.
+  ACM SIGIR}, 2009, pp. 758--759.
 
 \end{thebibliography}
