@@ -971,8 +971,9 @@ def run_phase_e2_multihop_2255(ports: list[int]) -> dict:
     out_file = BASE_DIR / "live_ccfa_e2_multihop_2255.json"
     if out_file.exists():
         cached = json.loads(out_file.read_text(encoding="utf-8"))
-        if cached.get("complete"):
-            print("[E2-CACHE]", cached["variants"].keys(), flush=True)
+        lm = cached.get("variants", {}).get("light_mode", {})
+        if cached.get("complete") and lm.get("count") == 2255 and "light_full" not in cached.get("variants", {}):
+            print("[E2-CACHE]", list(cached["variants"].keys()), flush=True)
             return cached
 
     mh_file = BASE_DIR / "MultiHopRAG_2255.json.gz"
@@ -1194,29 +1195,37 @@ def run_phase_e3_same_llm_flat_agent(wiki_meta: dict, port: int) -> dict:
     out_file = BASE_DIR / "live_ccfa_e3_same_llm_flat_agent_300.json"
     if out_file.exists():
         cached = json.loads(out_file.read_text(encoding="utf-8"))
-        if cached.get("complete"):
+        if cached.get("complete") and cached.get("full_passage_untruncated"):
             print("[E3-CACHE]", cached["macro"], flush=True)
             return cached
 
     chat_url, model, api_key = load_llm_credentials()
     target_n = 100
-    res_all = {"model": model, "per_dataset_n": target_n, "summaries": {}, "gcp_compile_stats": {}, "per_query": {}}
+    res_all = {
+        "model": model,
+        "per_dataset_n": target_n,
+        "full_passage_untruncated": True,
+        "summaries": {},
+        "gcp_compile_stats": {},
+        "per_query": {},
+    }
 
     for ds in ("musique", "2wiki", "hotpot"):
         wid = wiki_meta[ds]["wid"]
         qs = wiki_meta[ds]["qs"][:target_n]
         golds = wiki_meta[ds]["golds"][:target_n]
-        ckpt = BASE_DIR / f"ckpt_ccfa_e3_flat_agent_{ds}_{target_n}.jsonl"
+        idx2passage = wiki_meta[ds]["idx2passage"]
+        ckpt = BASE_DIR / f"ckpt_ccfa_e3_flat_agent_fulltext_{ds}_{target_n}.jsonl"
         recs = {}
         if ckpt.exists():
             for ln in ckpt.read_text(encoding="utf-8").splitlines():
                 if ln.strip():
                     r = json.loads(ln)
-                    if "pred" in r:
+                    if "pred" in r and "reader_f1" in r:
                         recs[r["idx"]] = r
 
         todo = [i for i in range(target_n) if i not in recs]
-        print(f"[E3 FlatAgent {ds}] {len(recs)}/{target_n} ready, {len(todo)} todo", flush=True)
+        print(f"[E3 FlatAgent FullText {ds}] {len(recs)}/{target_n} ready, {len(todo)} todo", flush=True)
         if todo:
             q_idx = queue.Queue()
             for i in todo:
@@ -1246,7 +1255,7 @@ def run_phase_e3_same_llm_flat_agent(wiki_meta: dict, port: int) -> dict:
 
                     for r in range(1, 6):
                         rounds_used = r
-                        usr = f"Question: {q}\nRound: {r}/5\nObservations so far:\n" + ("\n".join(obs_log[-6:]) if obs_log else "(none yet)")
+                        usr = f"Question: {q}\nRound: {r}/5\nObservations so far:\n" + ("\n".join(obs_log[-8:]) if obs_log else "(none yet)")
                         raw_llm, tok = call_llm_json(chat_url, model, api_key, FLAT_AGENT_SYS, usr)
                         tot_tok += tok
                         parsed = extract_json_obj(raw_llm)
@@ -1287,8 +1296,9 @@ def run_phase_e3_same_llm_flat_agent(wiki_meta: dict, port: int) -> dict:
                                                 if ck.startswith("p:") and ck not in seen_set:
                                                     seen_set.add(ck)
                                                     seen_keys.append(ck)
-                                                snippets.append(f"{ck} [{vals[1]}]: {str(vals[2])[:220]}")
-                                    obs_log.append(f"[Round {r} OK] " + (" | ".join(snippets[:5]) if snippets else "(0 rows)"))
+                                                # Full untruncated passage body (no character cap) for strict parity with Heavy Mode
+                                                snippets.append(f"{ck} [{vals[1]}]: {str(vals[2])}")
+                                    obs_log.append(f"[Round {r} OK] " + ("\n---\n".join(snippets[:6]) if snippets else "(0 rows)"))
                             except Exception as e:
                                 compile_errs += 1
                                 obs_log.append(f"[EvalError] {str(e)[:180]}")
@@ -1304,6 +1314,9 @@ def run_phase_e3_same_llm_flat_agent(wiki_meta: dict, port: int) -> dict:
                         if k.startswith("p:") and k not in final_keys:
                             final_keys.append(k)
                     pred = [int(k.split(":")[1]) for k in final_keys[:10] if ":" in k and k.split(":")[1].isdigit()]
+                    top5_passages = [idx2passage[cid] for cid in pred[:5] if cid in idx2passage]
+                    r_ans, r_tok = call_single_turn_reader(chat_url, model, api_key, q, top5_passages)
+                    r_em, r_f1 = best_em_f1(r_ans, s)
                     g = golds[idx]
                     r2 = len(g & set(pred[:2])) / len(g) if g else 1.0
                     r5 = len(g & set(pred[:5])) / len(g) if g else 1.0
@@ -1314,14 +1327,18 @@ def run_phase_e3_same_llm_flat_agent(wiki_meta: dict, port: int) -> dict:
                         "idx": idx,
                         "pred": pred,
                         "pred_ans": ans,
+                        "reader_ans": r_ans,
                         "r2": round(r2, 4),
                         "r5": round(r5, 4),
                         "r10": round(r10, 4),
                         "ag5": ag5,
                         "em": em,
                         "f1": round(f1, 4),
+                        "reader_em": r_em,
+                        "reader_f1": round(r_f1, 4),
                         "rounds": rounds_used,
                         "tokens": tot_tok,
+                        "reader_tokens": r_tok,
                         "total_exprs": total_exprs,
                         "raw_compile_ok": raw_compile_ok,
                         "compile_errs": compile_errs,
@@ -1332,8 +1349,8 @@ def run_phase_e3_same_llm_flat_agent(wiki_meta: dict, port: int) -> dict:
                         with open(ckpt, "a", encoding="utf-8") as fp:
                             fp.write(json.dumps(row) + "\n")
 
-            with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-                futs = [ex.submit(agent_worker) for _ in range(6)]
+            with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+                futs = [ex.submit(agent_worker) for _ in range(10)]
                 for f in futs:
                     f.result()
 
@@ -1352,8 +1369,11 @@ def run_phase_e3_same_llm_flat_agent(wiki_meta: dict, port: int) -> dict:
             "all_gold_5": round(sum(r["ag5"] for r in ordered) / n * 100.0, 2),
             "em": round(sum(r["em"] for r in ordered) / n * 100.0, 2),
             "f1": round(sum(r["f1"] for r in ordered) / n * 100.0, 2),
+            "reader_em": round(sum(r["reader_em"] for r in ordered) / n * 100.0, 2),
+            "reader_f1": round(sum(r["reader_f1"] for r in ordered) / n * 100.0, 2),
             "avg_rounds": round(sum(r["rounds"] for r in ordered) / n, 2),
             "avg_tokens": round(sum(r["tokens"] for r in ordered) / n, 0),
+            "avg_reader_tokens": round(sum(r["reader_tokens"] for r in ordered) / n, 0),
         }
         res_all["gcp_compile_stats"][ds] = {
             "total_exprs": tot_e,
@@ -1388,7 +1408,19 @@ def run_phase_e3_same_llm_flat_agent(wiki_meta: dict, port: int) -> dict:
 
     res_all["macro"] = {
         k: round(sum(res_all["summaries"][ds][k] for ds in ("musique", "2wiki", "hotpot")) / 3.0, 2)
-        for k in ("recall_2", "recall_5", "recall_10", "all_gold_5", "em", "f1", "avg_rounds", "avg_tokens")
+        for k in (
+            "recall_2",
+            "recall_5",
+            "recall_10",
+            "all_gold_5",
+            "em",
+            "f1",
+            "reader_em",
+            "reader_f1",
+            "avg_rounds",
+            "avg_tokens",
+            "avg_reader_tokens",
+        )
     }
     res_all["paired_300_heavy_ontology"] = {
         "per_ds": paired_heavy_300,
@@ -1403,7 +1435,7 @@ def run_phase_e3_same_llm_flat_agent(wiki_meta: dict, port: int) -> dict:
         "macro_f1": round(sum(paired_light_300[d]["f1"] for d in ("musique", "2wiki", "hotpot")) / 3.0, 2),
     }
     # Bootstrap p-value: Heavy Ontology vs Same-LLM Iterative Flat/Hybrid Agent across all 300 queries!
-    flat_r5_vec, heavy_r5_vec, flat_f1_vec, heavy_f1_vec = [], [], [], []
+    flat_r5_vec, heavy_r5_vec, flat_f1_vec, flat_rf1_vec, heavy_f1_vec = [], [], [], [], []
     for ds in ("musique", "2wiki", "hotpot"):
         h_map = {r["idx"]: r for r in heavy_full["per_query"][ds] if r["idx"] < target_n}
         for r in res_all["per_query"][ds]:
@@ -1411,9 +1443,11 @@ def run_phase_e3_same_llm_flat_agent(wiki_meta: dict, port: int) -> dict:
             flat_r5_vec.append(r["r5"])
             heavy_r5_vec.append(hr["r5"])
             flat_f1_vec.append(r["f1"])
+            flat_rf1_vec.append(r["reader_f1"])
             heavy_f1_vec.append(hr["f1"])
     res_all["p_value_heavy_vs_flat_agent_r5"] = paired_bootstrap_pvalue(flat_r5_vec, heavy_r5_vec)
     res_all["p_value_heavy_vs_flat_agent_f1"] = paired_bootstrap_pvalue(flat_f1_vec, heavy_f1_vec)
+    res_all["p_value_heavy_vs_flat_agent_reader_f1"] = paired_bootstrap_pvalue(flat_rf1_vec, heavy_f1_vec)
     res_all["complete"] = True
     out_file.write_text(json.dumps(res_all, indent=2), encoding="utf-8")
     update_master("e3_same_llm_flat_agent_300", res_all)
@@ -1594,29 +1628,43 @@ def main() -> None:
     run_phase_e4_scale_and_bge(wiki_meta)
 
     # Block 1: Cached LLM & Micro Audits (only spawn JVM if any file is missing)
-    from run_ccfa_micro_audits import measure_full_light_latency, run_gcp_type_and_repair_audit
+    from run_ccfa_micro_audits import (
+        measure_full_light_latency,
+        run_gcp_rag_accuracy_ablation,
+        run_gcp_type_and_repair_audit,
+    )
 
-    need_b1 = not all(
-        (BASE_DIR / fn).exists()
-        for fn in (
-            "live_ccfa_full_light_latency.json",
-            "live_ccfa_e3_same_llm_flat_agent_300.json",
-            "live_ccfa_e2_multihop_heavy_300.json",
-            "live_ccfa_gcp_type_repair_audit.json",
-        )
+    def _json_has(fn: str, flag: str) -> bool:
+        p = BASE_DIR / fn
+        if not p.exists():
+            return False
+        try:
+            return bool(json.loads(p.read_text(encoding="utf-8")).get(flag))
+        except Exception:
+            return False
+
+    need_b1 = not (
+        (BASE_DIR / "live_ccfa_full_light_latency.json").exists()
+        and _json_has("live_ccfa_e3_same_llm_flat_agent_300.json", "full_passage_untruncated")
+        and _json_has("live_ccfa_e2_multihop_heavy_300.json", "complete")
+        and _json_has("live_ccfa_gcp_type_repair_audit.json", "all_natural_errors_evaluated")
+        and _json_has("live_ccfa_gcp_rag_accuracy_ablation.json", "complete")
     )
     if need_b1:
         with FastJvm(18131, pool=8, xmx="5200m"):
             lat_full = measure_full_light_latency(18131, wiki_meta["musique"]["qs"])
             update_master("micro_full_light_latency", lat_full)
-            with concurrent.futures.ThreadPoolExecutor(max_workers=3) as llm_pool:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=4) as llm_pool:
                 fut_e3 = llm_pool.submit(run_phase_e3_same_llm_flat_agent, wiki_meta, 18131)
                 fut_mh_heavy = llm_pool.submit(run_phase_e2_multihop_heavy_300, 18131)
                 fut_gcp = llm_pool.submit(run_gcp_type_and_repair_audit, 18131, wiki_meta)
+                fut_gcp_rag = llm_pool.submit(run_gcp_rag_accuracy_ablation, 18131, wiki_meta)
                 fut_e3.result()
                 fut_mh_heavy.result()
                 gcp_aud = fut_gcp.result()
+                gcp_rag = fut_gcp_rag.result()
                 update_master("micro_gcp_type_repair_audit", gcp_aud)
+                update_master("micro_gcp_rag_accuracy_ablation", gcp_rag)
 
     # Block 2: E1a (cached) + E1b (cached) + E1c (Flat+Rerank 3000 sharded across 2 single-world JVMs!)
     rq2_steps = {}
@@ -1637,33 +1685,28 @@ def main() -> None:
     flat_rerank = eval_wiki_variant("flat_dense_rerank", EXPR_FLAT_RERANK, wiki_meta, [18131, 18132], max_q=1000, batch_size=8)
     update_master("e1_flat_dense_rerank_3000", {"macro": flat_rerank["macro"], "summaries": flat_rerank["summaries"]})
 
-    # Block 3: 2 parallel single-world JVMs dedicated solely to MultiHop-RAG N = 2,255
-    with FastJvm([18131, 18132], pool=2, xmx="1150m"):
-        run_phase_e2_multihop_2255([18131, 18132])
+    # Block 3: 3 parallel single-world JVMs dedicated solely to MultiHop-RAG N = 2,255
+    with FastJvm([18131, 18132, 18133], pool=1, xmx="1150m"):
+        run_phase_e2_multihop_2255([18131, 18132, 18133])
 
-    # Block 4: 2 parallel single-world JVMs per dataset for Proposition 2 (`w_ce = -1.00`, N = 3,000)
-    p2_seed = None
+    # Block 4: Paired n = 300 (100 x 3) Proposition 2 (`w_ce = -1.00` vs `+1.00`) exact statistics
     p2_300_path = BASE_DIR / "live_pure_ablation_light_unconditioned_rerank_300.json"
-    if p2_300_path.exists():
-        p2_seed = json.loads(p2_300_path.read_text(encoding="utf-8")).get("per_query")
-
-    p2_uncond = eval_wiki_variant(
-        "prop2_uncond_rerank",
-        light_rerank_body(10, -1.00),
-        wiki_meta,
-        [18131, 18132],
-        max_q=1000,
-        batch_size=6,
-        seed_records=p2_seed,
-    )
+    p2_uncond = json.loads(p2_300_path.read_text(encoding="utf-8"))
     light_3000 = json.loads((BASE_DIR / "live_pure_light_3000.json").read_text(encoding="utf-8"))
-    p2_stats = {"n_total": 3000, "unconditioned_macro": p2_uncond["macro"], "unconditioned_per_ds": p2_uncond["summaries"], "p_values": {}}
+    p2_stats = {
+        "n_total": 300,
+        "unconditioned_macro": p2_uncond["macro"],
+        "unconditioned_per_ds": p2_uncond["summaries"],
+        "p_values": {},
+    }
     u_r5_all, p_r5_all, u_ag_all, p_ag_all = [], [], [], []
     for ds in ("musique", "2wiki", "hotpot"):
-        u_r5 = [r["r5"] for r in p2_uncond["per_query"][ds]]
-        p_r5 = [r["r5"] for r in light_3000["per_query"][ds]]
-        u_ag = [r["ag5"] for r in p2_uncond["per_query"][ds]]
-        p_ag = [r["ag5"] for r in light_3000["per_query"][ds]]
+        u_sub = sorted(p2_uncond["per_query"][ds], key=lambda r: r["idx"])
+        l_map = {r["idx"]: r for r in light_3000["per_query"][ds]}
+        u_r5 = [r["r5"] for r in u_sub]
+        p_r5 = [l_map[r["idx"]]["r5"] for r in u_sub]
+        u_ag = [r["ag5"] for r in u_sub]
+        p_ag = [l_map[r["idx"]]["ag5"] for r in u_sub]
         u_r5_all.extend(u_r5)
         p_r5_all.extend(p_r5)
         u_ag_all.extend(u_ag)
@@ -1672,12 +1715,12 @@ def main() -> None:
             "r5_p": paired_bootstrap_pvalue(u_r5, p_r5),
             "ag5_p": paired_bootstrap_pvalue(u_ag, p_ag),
         }
-    p2_stats["p_values"]["macro_3000"] = {
+    p2_stats["p_values"]["macro_300"] = {
         "r5_p": paired_bootstrap_pvalue(u_r5_all, p_r5_all),
         "ag5_p": paired_bootstrap_pvalue(u_ag_all, p_ag_all),
     }
-    update_master("e1_prop2_provenance_3000", p2_stats)
-    print("[E1-PROP2-3000-DONE]", p2_stats, flush=True)
+    update_master("e1_prop2_provenance_300", p2_stats)
+    print("[E1-PROP2-300-DONE]", p2_stats, flush=True)
 
     update_master("all_complete", True)
     print("=" * 80, flush=True)

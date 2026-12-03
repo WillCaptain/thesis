@@ -218,8 +218,8 @@
       "sha256": "1babd41caf92df9f849bc185deb6b833890dd042bc58ec16854d3c7f9f809c27"
     },
     "scripts/run_ccfa_upgrade_suite.py": {
-      "bytes": 87715,
-      "sha256": "4b9c4f8c5881eef46706c93730d9a80193943d1cc92f15f5a06795cb108e123f"
+      "bytes": 89797,
+      "sha256": "196ed823103c8581730e92199d2b598024b53b605801f71b5f58c5a2ad43d524"
     },
     "scripts/run_pure_entitir_post_eval.py": {
       "bytes": 47939,
@@ -230,8 +230,8 @@
       "sha256": "2a859388ee8c9c13022e5f2123a14e1328aa06ba997bfe7f263baaed70021ef5"
     },
     "scripts/verify_paper_tables.py": {
-      "bytes": 14741,
-      "sha256": "0da4b7d3cd7f6a2f5e147b35a89351bf5407bd7873406dbe2464e8c93b71ee2a"
+      "bytes": 15584,
+      "sha256": "37911062236968041906cadc9545907054453fb4216c9aa576aae0f2503bc110"
     },
     "worlds/2wikimultihopqa_world_graph.tar.gz": {
       "bytes": 1247490,

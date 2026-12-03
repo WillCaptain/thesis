@@ -80,7 +80,15 @@ def main() -> int:
     for ghost_tok in ("doc\\_freq", "POLICY\\_CLAUSE", "PRODUCT\\_SYSTEM"):
         if ghost_tok in ont_tex:
             raise AssertionError(f"Schema drift token `{ghost_tok}` still present in sections/03-ontology-model.tex")
-    print(f"[1/7] Pure-Entitir Terminology & Spine Schema Parity: VERIFIED ({len(checked_docs)} .tex/.md files)")
+    upg_py = (ART_DIR / "scripts" / "run_ccfa_upgrade_suite.py").read_text(encoding="utf-8")
+    mic_py = (ART_DIR / "scripts" / "run_ccfa_micro_audits.py").read_text(encoding="utf-8")
+    assert "str(vals[2])[:220]" not in upg_py, "Stale [:220] passage truncation found in run_ccfa_upgrade_suite.py"
+    assert "e1_prop2_provenance_3000" not in upg_py, "Stale e1_prop2_provenance_3000 key found in run_ccfa_upgrade_suite.py"
+    assert "eval_states[:40]" not in mic_py, "Stale eval_states[:40] slice found in run_ccfa_micro_audits.py"
+    app_tex = (PAPER_DIR / "sections" / "07-appendix.tex").read_text(encoding="utf-8")
+    for lst_m in re.finditer(r"\\begin\{lstlisting\}.*?\\end\{lstlisting\}", app_tex, re.DOTALL):
+        assert "`" not in lst_m.group(0), "Markdown backtick found inside lstlisting in sections/07-appendix.tex"
+    print(f"[1/7] Pure-Entitir Terminology, Script Parity & Spine Schema: VERIFIED ({len(checked_docs)} .tex/.md files)")
 
     # 2. Verify SHA-256 Checksums in MANIFEST.json
     manifest_path = ART_DIR / "MANIFEST.json"
