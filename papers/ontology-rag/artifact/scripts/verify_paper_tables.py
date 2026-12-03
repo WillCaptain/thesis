@@ -88,7 +88,17 @@ def main() -> int:
     app_tex = (PAPER_DIR / "sections" / "07-appendix.tex").read_text(encoding="utf-8")
     for lst_m in re.finditer(r"\\begin\{lstlisting\}.*?\\end\{lstlisting\}", app_tex, re.DOTALL):
         assert "`" not in lst_m.group(0), "Markdown backtick found inside lstlisting in sections/07-appendix.tex"
-    print(f"[1/7] Pure-Entitir Terminology, Script Parity & Spine Schema: VERIFIED ({len(checked_docs)} .tex/.md files)")
+    all_tex_files = list(PAPER_DIR.glob("*.tex")) + list((PAPER_DIR / "sections").glob("*.tex"))
+    defined_labels: set[str] = set()
+    for tf in all_tex_files:
+        defined_labels.update(re.findall(r"(?:\\label|label=)\{([^}]+)\}", tf.read_text(encoding="utf-8")))
+    missing_refs: list[str] = []
+    for tf in sorted(all_tex_files):
+        for r_tok in re.findall(r"\\(?:eq)?ref\{([^}]+)\}", tf.read_text(encoding="utf-8")):
+            if r_tok not in defined_labels:
+                missing_refs.append(f"{tf.name}:{r_tok}")
+    assert not missing_refs, f"Undefined LaTeX \\ref/\\eqref labels: {missing_refs}"
+    print(f"[1/7] Pure-Entitir Terminology, Cross-Refs, Script Parity & Spine Schema: VERIFIED ({len(checked_docs)} .tex/.md files)")
 
     # 2. Verify SHA-256 Checksums in MANIFEST.json
     manifest_path = ART_DIR / "MANIFEST.json"
@@ -243,7 +253,19 @@ def main() -> int:
             pass
     page_objs = len(re.findall(rb"/Type\s*/Page\b", b"\n".join(pdf_blobs)))
     assert 10 <= page_objs <= 14, f"IEEE TKDE page-limit violation: main.pdf has {page_objs} pages (must be <= 14)"
-    print(f"[7/7] IEEE TKDE Page-Limit Gate: VERIFIED (main.pdf = {page_objs} pages <= 14-page ceiling)")
+    supp_pdf = PAPER_DIR / "supplement.pdf"
+    if not supp_pdf.exists():
+        raise FileNotFoundError(f"Missing compiled supplement: {supp_pdf}")
+    s_bytes = supp_pdf.read_bytes()
+    s_blobs = [s_bytes]
+    for sm in re.finditer(rb"stream\r?\n(.*?)\r?\nendstream", s_bytes, re.DOTALL):
+        try:
+            s_blobs.append(zlib.decompress(sm.group(1)))
+        except Exception:
+            pass
+    supp_pages = len(re.findall(rb"/Type\s*/Page\b", b"\n".join(s_blobs)))
+    assert supp_pages == 2, f"Supplement page-limit violation: supplement.pdf has {supp_pages} pages (expected 2)"
+    print(f"[7/7] IEEE TKDE Page-Limit Gate: VERIFIED (main.pdf = {page_objs} pages <= 14; supplement.pdf = {supp_pages} pages)")
     print("=" * 80)
     print("ALL 7/7 PURE-ENTITIR CCF-A VERIFICATION CHECKS PASSED WITH ZERO DISCREPANCIES.")
     return 0

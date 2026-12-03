@@ -206,8 +206,8 @@
       "sha256": "5f98c77f06944696edf885ef951ef33f2adca9f49f192b02c11444f3c228b1d8"
     },
     "scripts/render_metrics_tex.py": {
-      "bytes": 58447,
-      "sha256": "6d9cde17c0a7aeeed87d5c7008330152f977345b1e1304d488a93359560b9a40"
+      "bytes": 60961,
+      "sha256": "6f44ac62f38ae220e43d3d8ed4de4c5e35ffef721433cb7f26df3dc39c67149c"
     },
     "scripts/reproduce_zero_llm_graphs.py": {
       "bytes": 6912,
@@ -230,8 +230,8 @@
       "sha256": "2a859388ee8c9c13022e5f2123a14e1328aa06ba997bfe7f263baaed70021ef5"
     },
     "scripts/verify_paper_tables.py": {
-      "bytes": 15584,
-      "sha256": "37911062236968041906cadc9545907054453fb4216c9aa576aae0f2503bc110"
+      "bytes": 16837,
+      "sha256": "5a21223999afb73f3c255cc05bbb949a5225d8c7e428bd577a0d0fd22e7522b1"
     },
     "worlds/2wikimultihopqa_world_graph.tar.gz": {
       "bytes": 1247490,
