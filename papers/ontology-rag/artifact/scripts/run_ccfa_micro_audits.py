@@ -25,6 +25,7 @@ import statistics
 import threading
 import time
 import urllib.error
+import urllib.request
 from pathlib import Path
 
 from eval_live_option_a import load_json_any
@@ -76,10 +77,16 @@ Return ONLY valid JSON with ONE repaired expression:
 """
 
 
-def safe_eval_port(port: int, wid: str, expr: str, timeout: float = 120.0) -> dict:
+def safe_eval_port(port: int, wid: str, expr: str, timeout: float = 120.0, strict_gcp: bool = False) -> dict:
     """Calls Entitir `/eval`, capturing HTTP 400 GCP `ExpressionDiagnosis` JSON bodies cleanly."""
     try:
-        return call_eval_port(port, wid, expr, timeout=timeout)
+        if not strict_gcp:
+            return call_eval_port(port, wid, expr, timeout=timeout)
+        url = f"http://127.0.0.1:{port}/api/worlds/{wid}/eval"
+        data = json.dumps({"expression": expr, "strict_gcp": True}).encode("utf-8")
+        req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read().decode("utf-8"))
     except urllib.error.HTTPError as he:
         raw_body = ""
         try:
@@ -119,10 +126,10 @@ def is_transport_failure(resp: dict) -> bool:
     )
 
 
-def eval_with_retry(port: int, wid: str, expr: str, timeout: float = 120.0, retries: int = 3) -> dict:
+def eval_with_retry(port: int, wid: str, expr: str, timeout: float = 120.0, retries: int = 3, strict_gcp: bool = False) -> dict:
     last = {}
     for attempt in range(retries):
-        resp = safe_eval_port(port, wid, expr, timeout=timeout)
+        resp = safe_eval_port(port, wid, expr, timeout=timeout, strict_gcp=strict_gcp)
         if not is_transport_failure(resp):
             return resp
         last = resp
@@ -542,8 +549,14 @@ For the given multi-hop question, propose 3 complementary read-only Outline Virt
   (1) Seed hybrid/dense/lexical retrieval over `chunks` for the primary anchor entities/facts,
   (2) A 2-hop entity-bridge traversal starting from seed `chunks` or `subjects` through `subjectMentions`/`subjects` to reach 2nd-hop bridge `chunks`,
   (3) A cross-document link traversal starting from seed `chunks` / `documents` through `documentLinks` to reach linked target `chunks`.
-Return ONLY valid JSON:
-{"expressions": ["<chain_1>", "<chain_2>", "<chain_3>"]}
+Return ONLY valid multi-line JSON (one expression per line, escaping inner double quotes as `\"`):
+{
+  "expressions": [
+    "<chain_1>",
+    "<chain_2>",
+    "<chain_3>"
+  ]
+}
 """
 
 RAG_REPAIR_WITH_GCP_SYS = """You are repairing a read-only multi-hop Outline VirtualSet retrieval query over a live Entitir OntologyWorld using static GCP `ExpressionDiagnosis`.
@@ -565,6 +578,7 @@ MULTIHOP_TOKENS = (
     "subjectMentions",
     "documents",
     "documentLinks",
+    ".subject_mentions(",
     ".mentions(",
     ".subject(",
     ".outgoing_doc_links(",
@@ -604,6 +618,38 @@ def keys_to_indices(keys: list[str]) -> list[int]:
             if idx not in seen:
                 seen.add(idx)
                 out.append(idx)
+    return out
+
+
+def extract_expressions_robust(txt: str) -> list[str]:
+    if not txt:
+        return []
+    dec = json.JSONDecoder()
+    for m in re.finditer(r"\{", txt):
+        try:
+            obj, _ = dec.raw_decode(txt[m.start() :])
+            if isinstance(obj, dict) and isinstance(obj.get("expressions"), list):
+                res = [str(x).strip() for x in obj["expressions"] if str(x).strip()]
+                if res:
+                    return res
+        except Exception:
+            continue
+    obj = extract_json_obj(txt)
+    if isinstance(obj.get("expressions"), list):
+        res = [str(x).strip() for x in obj["expressions"] if str(x).strip()]
+        if res:
+            return res
+    # Fallback line/code extraction for expressions ending in .to_list()
+    out: list[str] = []
+    for ln in txt.splitlines():
+        s = ln.strip().strip("`").strip(",").strip()
+        if s.startswith('"') and s.endswith('"') and ".to_list()" in s:
+            try:
+                s = json.loads(s)
+            except Exception:
+                s = s[1:-1].replace('\\"', '"')
+        if ".to_list()" in s and any(c in s for c in ("chunks", "documents", "subjects", "subjectMentions", "documentLinks")):
+            out.append(s)
     return out
 
 
@@ -692,15 +738,25 @@ def run_gcp_rag_accuracy_ablation(port: int, wiki_meta: dict, max_repair_rounds:
                 return
 
             usr = f"Question: {q}\nSynthesize the 3 complementary multi-hop Outline VirtualSet retrieval chains."
-            raw, _ = call_llm_json(chat_url, model, api_key, RAG_ZERO_SCHEMA_SYS, usr)
-            parsed = extract_json_obj(raw)
-            init_exprs = [str(x).strip() for x in (parsed.get("expressions") or []) if str(x).strip()][:3]
+            init_exprs: list[str] = []
+            for synth_try in range(3):
+                raw, _ = call_llm_json(
+                    chat_url,
+                    model,
+                    api_key,
+                    RAG_ZERO_SCHEMA_SYS,
+                    usr if synth_try == 0 else usr + "\nIMPORTANT: Escape inner quotes as \\\" inside JSON strings so your output parses as strict JSON!",
+                )
+                init_exprs = extract_expressions_robust(raw)[:3]
+                if init_exprs:
+                    break
 
             cands_k0: list[str] = []
             cands_wo: list[str] = []
             cands_w: list[str] = []
 
             ok_k0 = 0
+            silent_empty_dyn = 0
             ok_wo = 0
             ok_w = 0
             mh_wo = 0
@@ -710,10 +766,16 @@ def run_gcp_rag_accuracy_ablation(port: int, wiki_meta: dict, max_repair_rounds:
 
             for slot_idx, init_ex in enumerate(init_exprs):
                 intended_mh = slot_idx in (1, 2) or is_multihop_or_schema_rich_expr(init_ex)
-                init_resp = eval_with_retry(port, wid, init_ex, timeout=90.0)
+                # Check dynamic interpreter (no pre-execution GCP gate) vs. static pre-execution GCP gate (`strict_gcp=True`)
+                dyn_resp = eval_with_retry(port, wid, init_ex, timeout=90.0, strict_gcp=False)
+                init_resp = eval_with_retry(port, wid, init_ex, timeout=90.0, strict_gcp=True)
+                if not is_eval_error(dyn_resp):
+                    dyn_cks = extract_pred_keys_from_resp(dyn_resp)
+                    cands_k0.extend(dyn_cks)
+                    if is_eval_error(init_resp) and not dyn_cks:
+                        silent_empty_dyn += 1
                 if not is_eval_error(init_resp):
                     cks0 = extract_pred_keys_from_resp(init_resp)
-                    cands_k0.extend(cks0)
                     cands_wo.extend(cks0)
                     cands_w.extend(cks0)
                     ok_k0 += 1
@@ -727,7 +789,7 @@ def run_gcp_rag_accuracy_ablation(port: int, wiki_meta: dict, max_repair_rounds:
                         retreat_1hop_w += 1
                     continue
 
-                # Repair Arm B: WITHOUT GCP ExpressionDiagnosis (generic untyped error string)
+                # Repair Arm B: Static GCP gate WITHOUT ExpressionDiagnosis (generic untyped error string)
                 hist_wo = [f"Attempt 0: `{init_ex}` -> Error: Query execution failed (invalid expression)."]
                 for k in range(1, max_repair_rounds + 1):
                     p_wo = (
@@ -736,11 +798,11 @@ def run_gcp_rag_accuracy_ablation(port: int, wiki_meta: dict, max_repair_rounds:
                         + "\nError: Query execution failed (invalid expression). Do NOT repeat any failed expression; output ONE valid read-only Outline VirtualSet expression ending with `.take(10).map(c -> c.chunk_key).to_list()`."
                     )
                     r_wo, _ = call_llm_json(chat_url, model, api_key, RAG_REPAIR_WITHOUT_GCP_SYS, p_wo)
-                    ex_wo = str((extract_json_obj(r_wo).get("expressions") or [""])[0]).strip()
+                    ex_wo = (extract_expressions_robust(r_wo) or [""])[0].strip()
                     if not ex_wo:
                         hist_wo.append(f"Attempt {k}: <empty> -> Error: Query execution failed (invalid expression).")
                         continue
-                    res_wo = eval_with_retry(port, wid, ex_wo, timeout=90.0)
+                    res_wo = eval_with_retry(port, wid, ex_wo, timeout=90.0, strict_gcp=True)
                     if not is_eval_error(res_wo):
                         ok_wo += 1
                         cands_wo.extend(extract_pred_keys_from_resp(res_wo))
@@ -751,7 +813,7 @@ def run_gcp_rag_accuracy_ablation(port: int, wiki_meta: dict, max_repair_rounds:
                         break
                     hist_wo.append(f"Attempt {k}: `{ex_wo}` -> Error: Query execution failed (invalid expression).")
 
-                # Repair Arm A: WITH Entitir GCP ExpressionDiagnosis (`REPAIR_KEYS`)
+                # Repair Arm A: Static GCP gate WITH Entitir GCP ExpressionDiagnosis (`REPAIR_KEYS`)
                 slot_goal = (
                     "seed hybrid dense+lexical search on `chunks`"
                     if slot_idx == 0
@@ -771,11 +833,11 @@ def run_gcp_rag_accuracy_ablation(port: int, wiki_meta: dict, max_repair_rounds:
                         + "\n\nRepair this chain using ONLY valid collections, fields, edges, and signatures listed in the GCP diagnostic above, preserving the multi-hop traversal goal and ending with `.take(10).map(c -> c.chunk_key).to_list()`."
                     )
                     r_w, _ = call_llm_json(chat_url, model, api_key, RAG_REPAIR_WITH_GCP_SYS, p_w)
-                    ex_w = str((extract_json_obj(r_w).get("expressions") or [""])[0]).strip()
+                    ex_w = (extract_expressions_robust(r_w) or [""])[0].strip()
                     if not ex_w:
                         hist_w.append(f"Attempt {k}: <empty> -> Error: Output a non-empty Outline expression.")
                         continue
-                    res_w = eval_with_retry(port, wid, ex_w, timeout=90.0)
+                    res_w = eval_with_retry(port, wid, ex_w, timeout=90.0, strict_gcp=True)
                     if not is_eval_error(res_w):
                         ok_w += 1
                         cands_w.extend(extract_pred_keys_from_resp(res_w))
@@ -801,6 +863,7 @@ def run_gcp_rag_accuracy_ablation(port: int, wiki_meta: dict, max_repair_rounds:
                 "idx": idx,
                 "n_init": len(init_exprs),
                 "ok_k0": ok_k0,
+                "silent_empty_dyn": silent_empty_dyn,
                 "ok_wo": ok_wo,
                 "ok_w": ok_w,
                 "mh_wo": mh_wo,
@@ -826,8 +889,8 @@ def run_gcp_rag_accuracy_ablation(port: int, wiki_meta: dict, max_repair_rounds:
                     )
 
     if tasks:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-            futs = [ex.submit(query_worker) for _ in range(6)]
+        with concurrent.futures.ThreadPoolExecutor(max_workers=14) as ex:
+            futs = [ex.submit(query_worker) for _ in range(14)]
             for f in futs:
                 f.result()
 
@@ -854,6 +917,7 @@ def run_gcp_rag_accuracy_ablation(port: int, wiki_meta: dict, max_repair_rounds:
 
     tot_init = sum(r["n_init"] for r in ordered_all)
     tot_ok_k0 = sum(r["ok_k0"] for r in ordered_all)
+    tot_silent_dyn = sum(r.get("silent_empty_dyn", 0) for r in ordered_all)
     tot_ok_wo = sum(r["ok_wo"] for r in ordered_all)
     tot_ok_w = sum(r["ok_w"] for r in ordered_all)
     tot_mh_wo = sum(r["mh_wo"] for r in ordered_all)
@@ -880,6 +944,8 @@ def run_gcp_rag_accuracy_ablation(port: int, wiki_meta: dict, max_repair_rounds:
         "n_queries": 150,
         "max_repair_rounds": max_repair_rounds,
         "total_chains_planned": tot_init,
+        "silent_empty_type_errors_without_static_gcp": tot_silent_dyn,
+        "silent_empty_type_errors_pct": round(tot_silent_dyn / max(1, tot_init - tot_ok_k0) * 100.0, 2),
         "compiled_chains_k0": tot_ok_k0,
         "compiled_chains_k0_pct": round(tot_ok_k0 / max(1, tot_init) * 100.0, 2),
         "compiled_chains_without_gcp": tot_ok_wo,
@@ -915,7 +981,7 @@ def run_gcp_rag_accuracy_ablation(port: int, wiki_meta: dict, max_repair_rounds:
 
 def main() -> None:
     wiki_meta = load_wiki_meta()
-    pool_sz = 6
+    pool_sz = 8
     with FastJvm(18133, pool=pool_sz, xmx="6144m"):
         prewarm_all_slots(
             18133,

@@ -118,7 +118,7 @@ When deeper reasoning or $4$-hop entity resolution warrants an online LLM budget
 \label{alg:heavy}
 \scriptsize
 \begin{algorithmic}[1]
-\Require Query $q$, Entitir \texttt{OntologyWorld} $O$, round cap $R_{\max}$ (default $5$), budget $K$
+\Require Query $q$, Entitir \texttt{OntologyWorld} $O$, outer cap $R_{\max}{=}5$, static GCP cap $K_{\mathrm{gcp}}{=}5$, top-$K$
 \State $\Sigma \gets \textsc{IntrospectSchema}(O)$; $\;e_{\mathrm{ref}} \gets \textsc{BuildPureLightExpr}(q, K)$
 \State Initialize observation log $\mathcal{H} \gets \emptyset$, discovered chunks $\mathcal{B} \gets []$, $\hat{a} \gets \text{\texttt{""}}$
 \For{$r = 1 \dots R_{\max}$}
@@ -126,23 +126,20 @@ When deeper reasoning or $4$-hop entity resolution warrants an online LLM budget
   \If{$P_r \neq \emptyset$} $P^* \gets P_r$ \EndIf; \quad \If{$\hat{a}_r \neq \text{\texttt{""}}$} $\hat{a} \gets \hat{a}_r$ \EndIf
   \If{$E_r = \emptyset$} \textbf{break} \EndIf
   \ForAll{$e \in E_r$}
-    \State $\mathrm{resp} \gets O.\textsc{EvalOutline}(e)$ \Comment{GCP type-check + \texttt{VirtualSet} execution}
-    \If{$\mathrm{resp}.\mathrm{ok}$}
-      \State Append returned chunk/document tuples to $\mathcal{B}$ and summary to $\mathcal{H}$
-    \Else
-      \State Append GCP receiver-type error + valid member list (\texttt{repairNotes}) to $\mathcal{H}$
-    \EndIf
+    \For{$k = 1 \dots K_{\mathrm{gcp}}$} \Comment{Pre-DB static GCP \texttt{\textasciitilde this} check ($<10$~ms, 0 SQL)}
+      \State $\mathrm{diag} \gets O.\textsc{StaticGcpDiagnose}(e)$; $\;$\textbf{if} $\mathrm{diag}.\mathrm{typeClean}$ \textbf{then break}
+      \State $e \gets \textsc{RepairLLM}(q, e, \mathrm{diag}.\mathrm{members}, \mathrm{diag}.\mathrm{collections})$
+    \EndFor
+    \State \textbf{if} $\mathrm{diag}.\mathrm{typeClean}$ \textbf{then} append $O.\textsc{EvalClean}(e)$ to $\mathcal{B}$ and summary to $\mathcal{H}$
   \EndFor
   \If{$\mathrm{done} \land \mathcal{B} \neq \emptyset$} \textbf{break} \EndIf
 \EndFor
-\If{not stopped cleanly $\land\; \mathcal{B} \neq \emptyset$}
-  \State $(P^*, \hat{a}) \gets \textsc{SynthesizeFinalFromObservations}(q, \Sigma, \mathcal{H})$
-\EndIf
+\State \textbf{if} not stopped cleanly $\land\; \mathcal{B} \neq \emptyset$ \textbf{then} $(P^*, \hat{a}) \gets \textsc{SynthesizeFinal}(q, \Sigma, \mathcal{H})$
 \State \Return $\textsc{AssembleTopK}(\mathcal{B}, P^*, K)$ and grounded short answer $\hat{a}$
 \end{algorithmic}
 \end{algorithm}
 
-Across rounds $r = 1 \dots R_{\max}$, the planner freely composes \texttt{Outline} \texttt{VirtualSet} expressions---jumping from discovered entity names via \texttt{subjects.fts(...)} or \texttt{chunks.filter(...).subject\_mentions()} to canonical \texttt{salience >= 1.9} passages, filtering \texttt{documents} by publisher or date, or invoking \texttt{nearest\_residual}/\texttt{rerank}. Whenever an expression violates schema typing (e.g., calling an undeclared member on a projected tuple), GCP's type checker returns the receiver's exact valid members and collection names (\texttt{repairNotes}), allowing zero-shot self-repair in the next round.
+Across outer rounds $r = 1 \dots R_{\max}$, the planner freely composes \texttt{VirtualSet} expressions---jumping via \texttt{subjects.fts(...)} or \texttt{subject\_mentions()} to \texttt{salience >= 1.9} passages, filtering \texttt{documents} by publisher/date, or invoking \texttt{nearest\_residual}/\texttt{rerank}. Before any SQL or vector scan runs, an inner static GCP loop ($k \le K_{\mathrm{gcp}}{=}5$, $<10$~ms/check, zero DB I/O) validates concrete \texttt{\textasciitilde this} receivers and lambda projections, feeding \texttt{ExpressionDiagnosis} (\texttt{members}, \texttt{signature}, \texttt{collections}) back to repair malformed chains without wasting outer rounds or returning silent \texttt{[]} results.
 
 \subsection{Zero-Oracle Confidence Routing (\texttt{auto}) and Dual RRF (\texttt{dual})}
 \label{sec:fusion}

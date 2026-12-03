@@ -191,6 +191,9 @@ def main() -> int:
     assert gcp_aud.get("compiler_loop_max_rounds") == 5
     assert gcp_aud["first_attempt_compile_ok"] + gcp_aud["paired_repair_trials"] == gcp_aud["total_synthesized_expressions"]
     assert gcp_aud["with_gcp_repair_notes_pct"] >= 99.0 and gcp_aud["repair_p_value"] <= 0.001
+    gcp_rag = ccfa["micro_gcp_rag_accuracy_ablation"]
+    assert gcp_rag["complete"] is True and gcp_rag["n_queries"] == 150
+    assert gcp_rag["macro_summary"]["with_gcp"]["recall_5"] > gcp_rag["macro_summary"]["without_gcp"]["recall_5"]
     e4 = ccfa["e4_scale_and_pgvector"]
     assert "100000" in e4["pgvector_vs_sqlite_scale"]
     print(

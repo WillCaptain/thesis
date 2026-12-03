@@ -19,7 +19,7 @@ Very recently, cost-efficient Graph-RAG architectures have sought to curb OpenIE
 \setlength{\tabcolsep}{2.6pt}
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xccccccc@{}}
 \toprule
-Architecture family & \shortstack{Index\\LLM} & \shortstack{Query\\LLM} & \shortstack{Reranker} & \shortstack{Lateral\\links} & \shortstack{Typed query\\algebra} & \shortstack{Hidden\\bridges} & \shortstack{Diversity\\control} \\
+Architecture family & \shortstack{Index\\LLM} & \shortstack{Query\\LLM} & \shortstack{Reranker} & \shortstack{Lateral\\links} & \shortstack{Static type\\inference} & \shortstack{Hidden\\bridges} & \shortstack{Diversity\\control} \\
 \midrule
 Flat Dense + Standard CE~\cite{xiao2023bge,nogueira2019passage} & \textbf{0} & \textbf{0} & $(q, c)$ & No & No & Blind & No \\
 Parent-Boosted Containment Tree & \textbf{0} & \textbf{0} & No & No & No & No & Monop. \\
@@ -30,8 +30,8 @@ Cost-Reduced Graph-RAG (KET-RAG~\cite{huang2025ketrag}, NodeRAG~\cite{xu2025node
 Relation-Free Graph-RAG (LinearRAG~\cite{zhuang2025linearrag}) & \textbf{0} & \textbf{0} & No & Bipartite & No & 2-hop & Indirect \\
 IRCoT + KG~\cite{trivedi2023ircot,gutierrez2024hipporag} & $O(|P|)$ & $3$--$8$ & No & OpenIE & No & Multi & No \\
 \midrule
-\textbf{Ontology-RAG Light Mode (Generic \texttt{VirtualSet} Expression)} & \textbf{0} & \textbf{0} & \textbf{Provenance \texttt{rerank}} & \textbf{Typed} & \textbf{\texttt{VirtualSet}} & \textbf{2--3 hop} & \textbf{\texttt{mmr}+\texttt{diversify}} \\
-\textbf{Ontology-RAG Heavy Mode (Generic Agentic \texttt{VirtualSet} Walk)} & \textbf{0} & \textbf{$\le 5$ rds} & \textbf{Optional \texttt{rerank}} & \textbf{Typed} & \textbf{\texttt{VirtualSet}} & \textbf{2--4+ hop} & \textbf{\texttt{mmr}/\texttt{diversify}} \\
+\textbf{Ontology-RAG Light Mode (Generic \texttt{VirtualSet} Expression)} & \textbf{0} & \textbf{0} & \textbf{Provenance \texttt{rerank}} & \textbf{Typed} & \textbf{GCP \texttt{\textasciitilde this}} & \textbf{2--3 hop} & \textbf{\texttt{mmr}+\texttt{diversify}} \\
+\textbf{Ontology-RAG Heavy Mode (Generic Agentic \texttt{VirtualSet} Walk)} & \textbf{0} & \textbf{$\le 5$ rds} & \textbf{Optional \texttt{rerank}} & \textbf{Typed} & \textbf{GCP \texttt{\textasciitilde this} ($\le 5$ diag)} & \textbf{2--4+ hop} & \textbf{\texttt{mmr}/\texttt{diversify}} \\
 \bottomrule
 \end{tabularx}
 \end{table*}
