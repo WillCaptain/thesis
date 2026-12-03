@@ -7,6 +7,9 @@
 - **Overleaf / IEEE Author Portal Source Zip**: `ontology-rag-overleaf.zip`
 - **Pure-LaTeX arXiv Upload Bundle**: `ontology-rag-arxiv.tar.gz` (includes compiled `main.bbl` for arXiv AutoTeX)
 - **Standalone Zenodo / GitHub Release Artifact Archive**: `ontology-rag-artifact-v11-ccfa.tar.gz` (`artifact/` directory with `61/61` SHA-256 checksums in `artifact/MANIFEST.json`)
+- **Published Zenodo DOI**: [`10.5281/zenodo.24768577`](https://doi.org/10.5281/zenodo.24768577) (Concept DOI: [`10.5281/zenodo.24768576`](https://doi.org/10.5281/zenodo.24768576); Record: [`https://zenodo.org/records/24768577`](https://zenodo.org/records/24768577))
+- **GitHub Release**: [`https://github.com/WillCaptain/thesis/releases/tag/ontology-rag-v11-ccfa`](https://github.com/WillCaptain/thesis/releases/tag/ontology-rag-v11-ccfa)
+- **arXiv Preprint Submission**: `submit/8419177` (`cs.IR`, status: `submitted`)
 
 ## Abstract (`184` words, `< 200`-word IEEE TKDE limit)
 
