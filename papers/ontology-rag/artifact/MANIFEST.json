@@ -7,11 +7,11 @@
   "files": {
     "ONTOLOGY_RAG_TECHNICAL_REPORT.md": {
       "bytes": 1413,
-      "sha256": "f2c02ac145b0183943afd1b946485afb87961822bf800b38d7dffadaa2e077e6"
+      "sha256": "8b7623e09d907f2b15a80f412bddbdabdc59dbc4a5ad0fde564e19d30ec02654"
     },
     "README.md": {
       "bytes": 1413,
-      "sha256": "f2c02ac145b0183943afd1b946485afb87961822bf800b38d7dffadaa2e077e6"
+      "sha256": "8b7623e09d907f2b15a80f412bddbdabdc59dbc4a5ad0fde564e19d30ec02654"
     },
     "SUBJECT_HEAVY_DESIGN.md": {
       "bytes": 5147,
@@ -86,8 +86,8 @@
       "sha256": "dd7c823dbb306b60cc1790ac5a6fe97883ef4d1b48d8347b7adba80b20c2f79e"
     },
     "results/live_ccfa_gcp_type_repair_audit.json": {
-      "bytes": 501,
-      "sha256": "16e054659ca8bf024946e52b0a484868f6fd72bbc1bcf9638336d886e871a98c"
+      "bytes": 1396,
+      "sha256": "2bf9e6a8cf8413b26b53a9dd2ce377161dd99bc99095176efb3755dcd8130093"
     },
     "results/live_ccfa_step3_hop1_qchunk_3000.json": {
       "bytes": 905687,
@@ -106,8 +106,8 @@
       "sha256": "558a326b44c268e1fe202af3c39303fc6ce181608054e0d29397318139091008"
     },
     "results/live_ccfa_upgrade_master.json": {
-      "bytes": 244162,
-      "sha256": "0618c970bddda47049cb7ca90f5b094e67c25a9be3bcd937a238f7db0f9314cc"
+      "bytes": 245158,
+      "sha256": "624a959b1d0cde38f92148e27ec7232b5d0925a4530ea61ab2ea6c6456d57d07"
     },
     "results/live_opt_a_2wiki_1000.json": {
       "bytes": 368564,
@@ -202,16 +202,16 @@
       "sha256": "5f98c77f06944696edf885ef951ef33f2adca9f49f192b02c11444f3c228b1d8"
     },
     "scripts/render_metrics_tex.py": {
-      "bytes": 54047,
-      "sha256": "c52c4d4355a5b1f0141f863c5feabc144de604b08c4c8aca5dae56d26c006f8d"
+      "bytes": 54845,
+      "sha256": "5ec5922185f294f6d72565bfabda0dcd028d5874477b41f0c0f11a460fd87970"
     },
     "scripts/reproduce_zero_llm_graphs.py": {
       "bytes": 6912,
       "sha256": "2f7ba94a418df174ea45d439a4eb647ec9c32f31ceeeeb821d4d488ca2c632d5"
     },
     "scripts/run_ccfa_micro_audits.py": {
-      "bytes": 16328,
-      "sha256": "0974de58ad1cf39595ae1eb29cb1d1df97c30c618447725dd25845d728625b58"
+      "bytes": 25096,
+      "sha256": "5c9649baa6c73dd75ed0510488d140a5096eaea2130762ad6fba5c673dd8bfbe"
     },
     "scripts/run_ccfa_upgrade_suite.py": {
       "bytes": 87715,
@@ -226,8 +226,8 @@
       "sha256": "2a859388ee8c9c13022e5f2123a14e1328aa06ba997bfe7f263baaed70021ef5"
     },
     "scripts/verify_paper_tables.py": {
-      "bytes": 14226,
-      "sha256": "a1ac79e2b639e7867a827ac65c03589596fb52f2d6413549c3922d4977de2dfa"
+      "bytes": 14502,
+      "sha256": "d9239452f09771da1dea53df7c4559d3f2f26da61328f6a6a560c3d7e92ddf05"
     },
     "worlds/2wikimultihopqa_world_graph.tar.gz": {
       "bytes": 1247490,

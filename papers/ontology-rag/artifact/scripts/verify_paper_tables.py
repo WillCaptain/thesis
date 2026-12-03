@@ -187,7 +187,10 @@ def main() -> int:
     p2_300 = ccfa["e1_prop2_provenance_300"]
     assert p2_300["n_total"] == 300
     gcp_aud = ccfa["micro_gcp_type_repair_audit"]
-    assert gcp_aud.get("all_natural_errors_evaluated") is True and gcp_aud["paired_repair_trials"] >= 100
+    assert gcp_aud.get("all_natural_errors_evaluated") is True and gcp_aud["paired_repair_trials"] >= 150
+    assert gcp_aud.get("compiler_loop_max_rounds") == 5
+    assert gcp_aud["first_attempt_compile_ok"] + gcp_aud["paired_repair_trials"] == gcp_aud["total_synthesized_expressions"]
+    assert gcp_aud["with_gcp_repair_notes_pct"] >= 99.0 and gcp_aud["repair_p_value"] <= 0.001
     e4 = ccfa["e4_scale_and_pgvector"]
     assert "100000" in e4["pgvector_vs_sqlite_scale"]
     print(
