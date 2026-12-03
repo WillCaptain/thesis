@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Automated Zenodo REST API uploader for Ontology-RAG (v1.0.0).
+"""Automated Zenodo REST API uploader for Ontology-RAG (v1.1.0).
 
 Usage:
   ZENODO_ACCESS_TOKEN="<token>" python3 upload_zenodo.py [--publish] [--orcid 0000-...]
@@ -18,7 +18,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-ARCHIVE = ROOT / "ontology-rag-artifact-v1.0.0.tar.gz"
+ARCHIVE = ROOT / "ontology-rag-artifact-v1.1.0.tar.gz"
 ZENODO_META = ROOT / ".zenodo.json"
 
 
@@ -72,7 +72,7 @@ def upload_bucket_file(bucket_url: str, file_path: Path, token: str) -> dict:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Upload Ontology-RAG v1.0.0 artifact to Zenodo.")
+    parser = argparse.ArgumentParser(description="Upload Ontology-RAG v1.1.0 artifact to Zenodo.")
     parser.add_argument("--token", default=os.environ.get("ZENODO_ACCESS_TOKEN", ""), help="Zenodo Personal Access Token")
     parser.add_argument("--sandbox", action="store_true", help="Use sandbox.zenodo.org instead of zenodo.org")
     parser.add_argument("--orcid", default="", help="Optional ORCID for Qunhui Zhang (e.g. 0000-0002-...)")

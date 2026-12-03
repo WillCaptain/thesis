@@ -1,4 +1,4 @@
-# Ontology-RAG — IEEE TKDE, arXiv & Zenodo Release Package (`v1.0.0`)
+# Ontology-RAG — IEEE TKDE, arXiv & Zenodo Release Package (`v1.1.0`)
 
 - **Target Primary Venue**: **IEEE Transactions on Knowledge and Data Engineering (IEEE TKDE)**
 - **IEEE TKDE Main Manuscript PDF**: `main.pdf` (**strict 14 pages** in `\documentclass[10pt,journal,compsoc]{IEEEtran}` including references & biography, `0` Overfull boxes, `0` undefined refs)
@@ -6,8 +6,8 @@
 - **Cover Letter**: `COVER_LETTER_TKDE.md` (`cover_letter_tkde.pdf`)
 - **Overleaf / IEEE Author Portal Source Zip**: `ontology-rag-overleaf.zip`
 - **Pure-LaTeX arXiv Upload Bundle**: `ontology-rag-arxiv.tar.gz` (`submit/8419177`, includes compiled `main.bbl` for arXiv AutoTeX)
-- **Public Flagship Code & Artifact Repository**: [`https://github.com/WillCaptain/Ontology-RAG`](https://github.com/WillCaptain/Ontology-RAG) (Release [`v1.0.0`](https://github.com/WillCaptain/Ontology-RAG/releases/tag/v1.0.0))
-- **Published Zenodo Permanent DOI**: [`10.5281/zenodo.24768577`](https://doi.org/10.5281/zenodo.24768577) (Concept DOI: [`10.5281/zenodo.24768576`](https://doi.org/10.5281/zenodo.24768576))
+- **Public Flagship Code & Artifact Repository**: [`https://github.com/WillCaptain/Ontology-RAG`](https://github.com/WillCaptain/Ontology-RAG) (Release [`v1.1.0`](https://github.com/WillCaptain/Ontology-RAG/releases/tag/v1.1.0))
+- **Published Zenodo Permanent DOI**: [`10.5281/zenodo.24773623`](https://doi.org/10.5281/zenodo.24773623) (Concept DOI: [`10.5281/zenodo.24768576`](https://doi.org/10.5281/zenodo.24768576))
 
 ## Abstract (`184` words, `< 200`-word IEEE TKDE limit)
 
@@ -19,21 +19,21 @@ Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma
 
 ## Step-by-Step Upload & Publication Checklist
 
-### Step 1 — Pre-Upload Integrity Gate (Local 2-Second Check)
+### Step 1 — Pre-Upload Integrity Gate (Local 7.5-Second Check)
 ```bash
 cd papers/ontology-rag
-python3 artifact/scripts/verify_paper_tables.py
+./reproduce.sh
 ```
-Expected: `ALL 7/7 PURE-ENTITIR CCF-A VERIFICATION CHECKS PASSED WITH ZERO DISCREPANCIES.`
+Expected: `ALL 7/7 PURE-ENTITIR CCF-A VERIFICATION CHECKS PASSED WITH ZERO DISCREPANCIES.` + `ALL 6/6 RAW-TRAJECTORY & ZERO-LLM EXTRACTION REPRODUCTION GATES PASSED.`
 
-### Step 2 — Archival Artifact DOI (Zenodo `10.5281/zenodo.24768577` / GitHub `v1.0.0`)
-1. Published on **Zenodo** (`v1.0.0`): [`https://zenodo.org/records/24768577`](https://zenodo.org/records/24768577) (`10.5281/zenodo.24768577`).
-2. Published on **GitHub**: [`https://github.com/WillCaptain/Ontology-RAG/releases/tag/v1.0.0`](https://github.com/WillCaptain/Ontology-RAG/releases/tag/v1.0.0).
+### Step 2 — Archival Artifact DOI (Zenodo `10.5281/zenodo.24773623` / GitHub `v1.1.0`)
+1. Published on **Zenodo** (`v1.1.0`): [`https://zenodo.org/records/24773623`](https://zenodo.org/records/24773623) (`10.5281/zenodo.24773623`).
+2. Published on **GitHub**: [`https://github.com/WillCaptain/Ontology-RAG/releases/tag/v1.1.0`](https://github.com/WillCaptain/Ontology-RAG/releases/tag/v1.1.0).
 3. Cited in `sections/06-conclusion.tex` (`Data and Code Availability`) and `COVER_LETTER_TKDE.md`.
 
 ### Step 3 — Post Preprint on arXiv (`cs.IR` primary; cross-list `cs.DB`, `cs.CL`, `cs.PL`)
-1. Start a new submission at `https://arxiv.org/submit` under **Computer Science -> Information Retrieval (`cs.IR`)**, cross-listed to **`cs.DB`** and **`cs.CL`**.
-2. Upload **`ontology-rag-arxiv.tar.gz`** (contains `main.tex`, `main.bbl`, `refs.bib`, `sections/00-metrics.tex`..`06-conclusion.tex`; you may also attach `supplement.pdf` as an Ancillary File or toggle `\includeappendixtrue` if single-PDF appendix is preferred).
+1. Submission `submit/8419177` at `https://arxiv.org/user/` under **Computer Science -> Information Retrieval (`cs.IR`)**, cross-listed to **`cs.DB`**, **`cs.CL`**, and **`cs.PL`**.
+2. Upload **`ontology-rag-arxiv.tar.gz`** (contains `main.tex`, `main.bbl`, `refs.bib`, `sections/00-metrics.tex`..`06-conclusion.tex`; `supplement.pdf` attached or referenced via GitHub/Zenodo).
 3. Paste the `184`-word plain-text Abstract above and verify AutoTeX PDF preview (`14` pages, `0` `??` references).
 
 ### Step 4 — Submit Regular Paper to IEEE TKDE (ScholarOne / IEEE Author Portal)
@@ -42,5 +42,5 @@ Expected: `ALL 7/7 PURE-ENTITIR CCF-A VERIFICATION CHECKS PASSED WITH ZERO DISCR
    - **Main Manuscript PDF**: `main.pdf` (`14` pages exact, `IEEEtran` `10pt,journal,compsoc`)
    - **Electronic Supplemental Material**: `supplement.pdf` (`2` pages exact)
    - **LaTeX Source Archive (if requested at initial or revision stage)**: `ontology-rag-overleaf.zip`
-   - **Cover Letter**: paste or PDF-export `COVER_LETTER_TKDE.md`
+   - **Cover Letter**: paste or PDF-export `COVER_LETTER_TKDE.md` (`cover_letter_tkde.pdf`)
 3. Paste the `184`-word plain-text Abstract above and keywords: `Retrieval-augmented generation, multi-hop question answering, executable ontology, type-safe query algebra, provenance reranking, hybrid vector-relational databases.`
