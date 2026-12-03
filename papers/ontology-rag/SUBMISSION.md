@@ -33,7 +33,7 @@ Expected: `ALL 7/7 PURE-ENTITIR CCF-A VERIFICATION CHECKS PASSED WITH ZERO DISCR
 
 ### Step 3 — Post Preprint on arXiv (`cs.IR` primary; cross-list `cs.DB`, `cs.CL`, `cs.PL`)
 1. Submission `submit/8419177` at `https://arxiv.org/user/` under **Computer Science -> Information Retrieval (`cs.IR`)**, cross-listed to **`cs.DB`**, **`cs.CL`**, and **`cs.PL`**.
-2. Upload **`ontology-rag-arxiv.tar.gz`** (contains `main.tex`, `main.bbl`, `refs.bib`, `sections/00-metrics.tex`..`06-conclusion.tex`; `supplement.pdf` attached or referenced via GitHub/Zenodo).
+2. Upload **`ontology-rag-arxiv.tar.gz`** (contains `main.tex`, `main.bbl`, `refs.bib`, `sections/00-metrics.tex`..`07-appendix.tex`, and `anc/supplement.pdf`).
 3. Paste the `184`-word plain-text Abstract above and verify AutoTeX PDF preview (`14` pages, `0` `??` references).
 
 ### Step 4 — Submit Regular Paper to IEEE TKDE (ScholarOne / IEEE Author Portal)

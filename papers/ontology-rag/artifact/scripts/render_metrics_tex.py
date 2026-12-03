@@ -361,6 +361,8 @@ def render_all(m: dict, ccfa: dict, derived: dict) -> None:
     rq2 = ccfa["e1_rq2_operator_steps_3000"]
     tw_pool = ccfa["e1_2wiki_mmr_pool_audit"]
     p2_3k = ccfa.get("e1_prop2_provenance_300") or ccfa["e1_prop2_provenance_3000"]
+    p2_prov_per_ds = p2_3k.get("provenance_paired_per_ds") or m["prop2_300_ablation"]["provenance_rerank"]
+    p2_prov_macro = p2_3k.get("provenance_paired_macro") or m["prop2_300_ablation"]["provenance_rerank"]["macro"]
     mh_2255 = ccfa["e2_multihop_2255"]["variants"]
     mh_hv_raw = ccfa["e2_multihop_heavy_300"]
     mh_hv = mh_hv_raw.get("summary", mh_hv_raw)
@@ -483,15 +485,15 @@ def render_all(m: dict, ccfa: dict, derived: dict) -> None:
         "UncondMacroRFive": fmt2(p2_3k["unconditioned_macro"]["recall_5"]),
         "UncondMacroRTen": fmt2(p2_3k["unconditioned_macro"]["recall_10"]),
         "UncondMacroAGFive": fmt2(p2_3k["unconditioned_macro"]["all_gold_5"]),
-        "ProvMuRFive": fmt2(p2_3k.get("provenance_paired_per_ds", li_s)["musique"]["recall_5"]),
-        "ProvTwRFive": fmt2(p2_3k.get("provenance_paired_per_ds", li_s)["2wiki"]["recall_5"]),
-        "ProvHpRFive": fmt2(p2_3k.get("provenance_paired_per_ds", li_s)["hotpot"]["recall_5"]),
-        "ProvMacroRTwo": fmt2(p2_3k.get("provenance_paired_macro", li_m)["recall_2"]),
-        "ProvMacroRFive": fmt2(p2_3k.get("provenance_paired_macro", li_m)["recall_5"]),
-        "ProvMacroRTen": fmt2(p2_3k.get("provenance_paired_macro", li_m)["recall_10"]),
-        "ProvMacroAGFive": fmt2(p2_3k.get("provenance_paired_macro", li_m)["all_gold_5"]),
-        "ProvDeltaRFive": fmt2(p2_3k.get("provenance_paired_macro", li_m)["recall_5"] - p2_3k["unconditioned_macro"]["recall_5"]),
-        "ProvDeltaAGFive": fmt2(p2_3k.get("provenance_paired_macro", li_m)["all_gold_5"] - p2_3k["unconditioned_macro"]["all_gold_5"]),
+        "ProvMuRFive": fmt2(p2_prov_per_ds["musique"]["recall_5"]),
+        "ProvTwRFive": fmt2(p2_prov_per_ds["2wiki"]["recall_5"]),
+        "ProvHpRFive": fmt2(p2_prov_per_ds["hotpot"]["recall_5"]),
+        "ProvMacroRTwo": fmt2(p2_prov_macro["recall_2"]),
+        "ProvMacroRFive": fmt2(p2_prov_macro["recall_5"]),
+        "ProvMacroRTen": fmt2(p2_prov_macro["recall_10"]),
+        "ProvMacroAGFive": fmt2(p2_prov_macro["all_gold_5"]),
+        "ProvDeltaRFive": fmt2(p2_prov_macro["recall_5"] - p2_3k["unconditioned_macro"]["recall_5"]),
+        "ProvDeltaAGFive": fmt2(p2_prov_macro["all_gold_5"] - p2_3k["unconditioned_macro"]["all_gold_5"]),
         "PvalPropTwoRFive": fmt_pval((p2_3k["p_values"].get("macro_300") or p2_3k["p_values"]["macro_3000"])["r5_p"]),
         "PvalPropTwoAGFive": fmt_pval((p2_3k["p_values"].get("macro_300") or p2_3k["p_values"]["macro_3000"])["ag5_p"]),
         "UncondMuBar": fmt1(p2_3k["unconditioned_per_ds"]["musique"]["recall_5"]),
@@ -499,11 +501,11 @@ def render_all(m: dict, ccfa: dict, derived: dict) -> None:
         "UncondHpBar": fmt1(p2_3k["unconditioned_per_ds"]["hotpot"]["recall_5"]),
         "UncondMacBar": fmt1(p2_3k["unconditioned_macro"]["recall_5"]),
         "UncondAGBar": fmt1(p2_3k["unconditioned_macro"]["all_gold_5"]),
-        "ProvMuBar": fmt1(p2_3k.get("provenance_paired_per_ds", li_s)["musique"]["recall_5"]),
-        "ProvTwBar": fmt1(p2_3k.get("provenance_paired_per_ds", li_s)["2wiki"]["recall_5"]),
-        "ProvHpBar": fmt1(p2_3k.get("provenance_paired_per_ds", li_s)["hotpot"]["recall_5"]),
-        "ProvMacBar": fmt1(p2_3k.get("provenance_paired_macro", li_m)["recall_5"]),
-        "ProvAGBar": fmt1(p2_3k.get("provenance_paired_macro", li_m)["all_gold_5"]),
+        "ProvMuBar": fmt1(p2_prov_per_ds["musique"]["recall_5"]),
+        "ProvTwBar": fmt1(p2_prov_per_ds["2wiki"]["recall_5"]),
+        "ProvHpBar": fmt1(p2_prov_per_ds["hotpot"]["recall_5"]),
+        "ProvMacBar": fmt1(p2_prov_macro["recall_5"]),
+        "ProvAGBar": fmt1(p2_prov_macro["all_gold_5"]),
         # Single-Turn Reader QA 3,000
         "FlatMuEM": fmt2(qa_fl["summaries"]["musique"]["em"]),
         "FlatMuFOne": fmt2(qa_fl["summaries"]["musique"]["f1"]),
@@ -567,6 +569,11 @@ def render_all(m: dict, ccfa: dict, derived: dict) -> None:
         "SameLLMThinkMuTok": fmt_tok_k(sllm_th["summaries"]["musique"]["avg_tokens"]),
         "HeavyPairedThreeHMuRFive": fmt2(hv300["per_ds"]["musique"]["r5"]),
         "HeavyPairedThreeHMuAGFive": fmt2(hv300["per_ds"]["musique"]["ag5"]),
+        "HeavyPairedThreeHMuFOne": fmt2(hv300["per_ds"]["musique"]["f1"]),
+        "HeavyPairedThreeHTwRFive": fmt2(hv300["per_ds"]["2wiki"]["r5"]),
+        "HeavyPairedThreeHTwFOne": fmt2(hv300["per_ds"]["2wiki"]["f1"]),
+        "HeavyPairedThreeHHpRFive": fmt2(hv300["per_ds"]["hotpot"]["r5"]),
+        "HeavyPairedThreeHHpFOne": fmt2(hv300["per_ds"]["hotpot"]["f1"]),
         "HeavyPairedThreeHMacroRFive": fmt2(hv300["macro_r5"]),
         "HeavyPairedThreeHMacroAGFive": fmt2(hv300["macro_ag5"]),
         "HeavyPairedThreeHMacroFOne": fmt2(hv300["macro_f1"]),
@@ -814,7 +821,7 @@ def render_markdown_docs(mc: dict, provisional: bool) -> None:
     banner = "*(Provisional pre-flight build)*\n\n" if provisional else ""
     cover = f"""{banner}# Cover Letter — IEEE Transactions on Knowledge and Data Engineering (IEEE TKDE)
 
-**Date:** December 2, 2026  
+**Date:** December 3, 2026  
 **To:** Editor-in-Chief, *IEEE Transactions on Knowledge and Data Engineering (TKDE)*  
 **Manuscript Type:** Regular Paper (`main.pdf`, strict 14-page `IEEEtran` `10pt,journal,compsoc` format + Electronic Supplemental Material `supplement.pdf`)  
 **Title:** *Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning*  
@@ -829,15 +836,17 @@ Please find enclosed our original Regular Paper manuscript entitled **"Ontology-
 ### Core Technical Contributions
 
 1. **Zero-LLM 12-Definition `OntologyWorld` & Structural Analysis of Multi-Hop Pathologies**:
-   - **Proposition 1 (Parent-Boost Tree-Monopolization Condition)** and **Proposition 2 (Cross-Encoder Hidden-Bridge Inversion)** are validated both analytically and empirically across all `2,255` MultiHop-RAG queries and `n = 300` paired Wikipedia queries ($p = {mc['PvalPropTwoRFive']}$).
+   - **Proposition 1 (Parent-Boost Tree-Monopolization Condition)** and **Proposition 2 (Cross-Encoder Hidden-Bridge Inversion)** are validated both analytically and empirically across all `2,255` MultiHop-RAG queries and `n = 300` paired Wikipedia queries (`{mc['UncondMacroRFive']}% -> {mc['ProvMacroRFive']}%` R@5, `+{mc['ProvDeltaRFive']} pp`, $p = {mc['PvalPropTwoRFive']}$; `AllGold@5`: `{mc['UncondMacroAGFive']}% -> {mc['ProvMacroAGFive']}%`, `+{mc['ProvDeltaAGFive']} pp`, $p = {mc['PvalPropTwoAGFive']}$).
    - Raw corpora compile with **zero offline LLM calls** into a 12-definition Entitir `OntologyWorld` (`793,490` tuples), lifting gold-chain connectivity to **`88.1%`** (MuSiQue), **`69.1%`** (2WikiMultiHopQA), and **`88.9%`** (HotpotQA).
 
-2. **Receiver-Typed `Outline` `VirtualSet` Algebra, GCP Compiler-in-the-Loop Repair & `pgvector` HNSW Scale-Up**:
-   - Executes 100% inside Entitir's `OntologyWorld` + `Outline` `VirtualSet` runtime (`LazySetValue` SQL pushdown + `StreamSetValue` provenance streams). On an `n = 150` zero-schema-example stress audit (`{mc['GcpTotalExprs']}` fresh expressions; `{mc['GcpPairedTrials']}` natural error states, `100%` intercepted pre-DB), Entitir's receiver-typed `ExpressionDiagnosis` (`diagnostics` + receiver `members` + `can_chain`) across `<= 5` static-check rounds converges to **`{mc['GcpRepairWithPct']}%` (`{mc['GcpCurveFiveOk']}/{mc['GcpPairedTrials']}`, mean `{mc['GcpAvgConvRds']}` rounds)** vs. `{mc['GcpRepairWithoutPct']}%` under generic untyped errors ($p = {mc['GcpRepairPval']}$), preventing silent empty results and 1-hop retreat to lift downstream multi-hop Recall@5 from `{mc['GcpRagKZeroRFive']}%` ($k=0$) / `{mc['GcpRagWithoutRFive']}%` (untyped loop) to **`{mc['GcpRagWithRFive']}%` (`+{mc['GcpRagDeltaRFive']} pp`, $p = {mc['GcpRagPvalRFive']}$)**. Live `PostgreSQLRepository + pgvector` HNSW sustains **`{mc['PgHundKMedMs']} ms`** `p50` vector pushdown at `100,000` chunks (vs. `{mc['SqHundKMedMs']} ms` uncached SQLite scan).
+2. **Receiver-Typed `Outline` `VirtualSet` Algebra, Cold-Start GCP Audits & `pgvector` Scale-Up**:
+   - Building upon the underlying GCP `~this` type system and `VirtualSet` authority-compilation substrate (cited as companion preprints [19], [20]), *this paper* contributes the zero-LLM 12-definition subject-document RAG ontology spine, residual-gated bipartite and lazy edge-sentence provenance `VirtualSet` operators (`nearest_residual`, `fts_residual`, `gate`, `mmr`, `rerank`, `diversify`), and the generic Light/Heavy/Router multi-hop retrieval architecture.
+   - On two decoupled `n = 150` cold-start zero-field/edge stress audits: (i) syntax repair (`{mc['GcpTotalExprs']}` expressions; `{mc['GcpPairedTrials']}` natural error states) with Entitir's receiver-typed `ExpressionDiagnosis` across `<= 5` rounds converges to **`{mc['GcpRepairWithPct']}%` (`{mc['GcpCurveFiveOk']}/{mc['GcpPairedTrials']}`, mean `{mc['GcpAvgConvRds']}` rounds)** vs. `{mc['GcpRepairWithoutPct']}%` under generic untyped errors ($p = {mc['GcpRepairPval']}$); and (ii) under strict pre-DB static gating (`450` planned chains), `ExpressionDiagnosis` lifts compiled multi-hop chains from `5.6%` to `52.4%` and downstream Recall@5 from `{mc['GcpRagKZeroRFive']}%` ($k=0$) / `{mc['GcpRagWithoutRFive']}%` (untyped loop) to **`{mc['GcpRagWithRFive']}%`** ($p = {mc['GcpRagPvalRFive']}$). Live `PostgreSQLRepository + pgvector` HNSW sustains **`{mc['PgHundKMedMs']} ms`** `p50` `nearest` pushdown on a `100,000`-chunk synthetic perturbed haystack (vs. `{mc['SqHundKMedMs']} ms` uncached SQLite scan).
 
 3. **Generic Light Mode & Heavy Mode Across 5,255 Light Queries and 1,300 Heavy Queries**:
    - **Light Mode (`0` indexing LLM, `0` query LLM)**: Reaches **`{mc['LightMacroRFive']}%` macro Recall@5** (`{mc['HeldLightMacroRFive']}%` on the disjoint `2,850` held-out test split; `+{mc['GainLightOverFlatRrRFive']} pp` over `Flat Dense + Rerank`), lifts controlled single-turn QA by **`+{mc['GainLightEM']} pp` EM / `+{mc['GainLightFOne']}` F1**, and reaches **`{mc['MHFullLightHitsFour']}%` `Hits@4`** (`{mc['MHFullLightSFfour']}%` verbatim `StrictFact@4`; **`{mc['MHFullLightInfSFfour']}%` on *Inference*** vs. `{mc['MHFullHrdHitsFour']}%` overall `Hits@4` / `{mc['MHFullHrdADten']}%` `AllDocs@10` for ontology-free `Entitir Hybrid + Rerank + Diversify` across all `N = 2,255` MultiHop-RAG queries).
-   - **Heavy Mode (`0` indexing LLM, `<= 5` rounds)**: Reaches **`{mc['HeavyMacroRFive']}%` macro Recall@5** and **`{mc['HeavyMacroFOne']}` F1** across `1,000` queries (`+{mc['GainHeavyOverSameLLMRFive']} pp` R@5 over non-thinking and **`+{mc['GainHeavyOverSameLLMThinkRFive']} pp` R@5** [$p = {mc['PvalHeavyVsSameLLMThinkRFive']}$] / **`+{mc['GainHeavyOverSameLLMThinkAGFive']} pp` `AllGold@5`** [$p = {mc['PvalHeavyVsSameLLMThinkAGFive']}$; `+{mc['GainHeavyOverSameLLMThinkMuAGFive']} pp` `AllGold@5` on hidden-bridge MuSiQue, $p = {mc['PvalHeavyVsSameLLMThinkMuAGFive']}$] over a thinking-enabled same-LLM multi-round `Hybrid + Rerank` agent), while a single corpus-agnostic router threshold ($\\tau = {mc['RoutTauForty']}$, `40%` overall budget) reaches **`{mc['RoutFortyMacroRFive']}%` macro Recall@5**.
+   - **Heavy Mode (`0` indexing LLM, `<= 5` rounds)**: Reaches **`{mc['HeavyMacroRFive']}%` macro Recall@5** and **`{mc['HeavyMacroFOne']}` F1** across `1,000` queries (and on paired `n = 300`: `{mc['HeavyPairedThreeHMacroRFive']}%` R@5 / `{mc['HeavyPairedThreeHMacroFOne']}` F1, gaining `+{mc['GainHeavyOverSameLLMRFive']} pp` R@5 over non-thinking and **`+{mc['GainHeavyOverSameLLMThinkRFive']} pp` R@5** [$p = {mc['PvalHeavyVsSameLLMThinkRFive']}$] / **`+{mc['GainHeavyOverSameLLMThinkAGFive']} pp` `AllGold@5`** [$p = {mc['PvalHeavyVsSameLLMThinkAGFive']}$; `+{mc['GainHeavyOverSameLLMThinkMuAGFive']} pp` `AllGold@5` on hidden-bridge MuSiQue, $p = {mc['PvalHeavyVsSameLLMThinkMuAGFive']}$] over a thinking-enabled same-LLM multi-round `Hybrid + Rerank` agent), while a single corpus-agnostic router threshold ($\\tau = {mc['RoutTauForty']}$, `40%` overall budget) reaches **`{mc['RoutFortyMacroRFive']}%` macro Recall@5**.
+   - **Open Reproducibility**: Release `{RELEASE_TAG}` (code, zero-LLM world snapshots, raw trajectory logs, and standalone SHA-256 verifiers) is archived at GitHub (`https://github.com/WillCaptain/Ontology-RAG`) and Zenodo DOI `10.5281/zenodo.{ZENODO_RECORD_ID}` (Concept DOI `10.5281/zenodo.{ZENODO_CONCEPT_ID}`).
 
 Sincerely,
 
@@ -902,7 +911,7 @@ Expected: `ALL 7/7 PURE-ENTITIR CCF-A VERIFICATION CHECKS PASSED WITH ZERO DISCR
 
 ### Step 3 — Post Preprint on arXiv (`cs.IR` primary; cross-list `cs.DB`, `cs.CL`, `cs.PL`)
 1. Submission `submit/8419177` at `https://arxiv.org/user/` under **Computer Science -> Information Retrieval (`cs.IR`)**, cross-listed to **`cs.DB`**, **`cs.CL`**, and **`cs.PL`**.
-2. Upload **`ontology-rag-arxiv.tar.gz`** (contains `main.tex`, `main.bbl`, `refs.bib`, `sections/00-metrics.tex`..`06-conclusion.tex`; `supplement.pdf` attached or referenced via GitHub/Zenodo).
+2. Upload **`ontology-rag-arxiv.tar.gz`** (contains `main.tex`, `main.bbl`, `refs.bib`, `sections/00-metrics.tex`..`07-appendix.tex`, and `anc/supplement.pdf`).
 3. Paste the `{wc}`-word plain-text Abstract above and verify AutoTeX PDF preview (`14` pages, `0` `??` references).
 
 ### Step 4 — Submit Regular Paper to IEEE TKDE (ScholarOne / IEEE Author Portal)

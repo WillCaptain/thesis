@@ -7,11 +7,11 @@
   "files": {
     "ONTOLOGY_RAG_TECHNICAL_REPORT.md": {
       "bytes": 2093,
-      "sha256": "0481f1da1eda1ca18d00a98707011f578fdc9eccc6de290a66f46c1106c25971"
+      "sha256": "4b105d37cec78691ee017314ac186128f2067e605212cdc0f33c775e15f5ff5e"
     },
     "README.md": {
       "bytes": 2093,
-      "sha256": "0481f1da1eda1ca18d00a98707011f578fdc9eccc6de290a66f46c1106c25971"
+      "sha256": "4b105d37cec78691ee017314ac186128f2067e605212cdc0f33c775e15f5ff5e"
     },
     "SUBJECT_HEAVY_DESIGN.md": {
       "bytes": 5147,
@@ -210,8 +210,8 @@
       "sha256": "5f98c77f06944696edf885ef951ef33f2adca9f49f192b02c11444f3c228b1d8"
     },
     "scripts/render_metrics_tex.py": {
-      "bytes": 66437,
-      "sha256": "bd36cf7147887c495d2481a163fbdd75cb412e6610e607189a351209debe57a0"
+      "bytes": 67576,
+      "sha256": "0a1daf14d179f835bf111d1a4df3caa4df2a4d9379f740bbc5ccd042ce8a93b8"
     },
     "scripts/reproduce_from_raw_trajectories.py": {
       "bytes": 16186,
@@ -242,8 +242,8 @@
       "sha256": "4cfa274636c88f2f7f1d83052d2f267dcacd2849a357af0864bbd579eb78aac0"
     },
     "scripts/verify_paper_tables.py": {
-      "bytes": 18118,
-      "sha256": "6dc8e13e4091ae252933982dc5795c09b12893e86f4988f4342ae554b6482504"
+      "bytes": 18742,
+      "sha256": "aa4dae960b09250c3f080d612f4db3a67b544f3de7f8db78c202a80692c80346"
     },
     "worlds/2wikimultihopqa_world_graph.tar.gz": {
       "bytes": 1247490,

@@ -224,7 +224,7 @@ def main() -> int:
     print(
         f"[5/7] CCF-A Upgrade Suite & Reader QA: VERIFIED "
         f"(MH N=2,255 Light Hits@4={mh_2255['variants']['light_mode']['hits_4']:.2f}%, SF@4={mh_2255['variants']['light_mode']['strict_fact_4']:.2f}%; "
-        f"Prop2 n={p2_300['n_total']} {p2_300['unconditioned_macro']['recall_5']:.2f}%->{p2_300.get('provenance_paired_macro', master['light_3000_macro'])['recall_5']:.2f}%; "
+        f"Prop2 n={p2_300['n_total']} {p2_300['unconditioned_macro']['recall_5']:.2f}%->{p2_300.get('provenance_paired_macro', master['prop2_300_ablation']['provenance_rerank']['macro'])['recall_5']:.2f}%; "
         f"Same-LLM FullText Agent={e3['macro']['recall_5']:.2f}%/{e3['macro']['f1']:.2f} F1 vs Heavy={e3['paired_300_heavy_ontology']['macro_recall_5']:.2f}%/{e3['paired_300_heavy_ontology']['macro_f1']:.2f} F1; "
         f"GCP Repair n={gcp_aud['paired_repair_trials']} {gcp_aud['without_repair_notes_pct']:.1f}%->{gcp_aud['with_gcp_repair_notes_pct']:.1f}%; "
         f"100K pgvector p50={e4['pgvector_vs_sqlite_scale']['100000']['pg_hnsw_nearest_p50_ms']:.2f}ms)"
@@ -248,6 +248,11 @@ def main() -> int:
     assert_close(float(macros["SameLLMThinkMacroRFive"]), e3_th["macro"]["recall_5"], "Macro SameLLMThinkMacroRFive")
     assert_close(float(macros["SameLLMThinkMacroAGFive"]), e3_th["macro"]["all_gold_5"], "Macro SameLLMThinkMacroAGFive")
     assert_close(float(macros["SameLLMThinkMacroFOne"]), e3_th["macro"]["reader_f1"], "Macro SameLLMThinkMacroFOne")
+    p2_prov_m = master["prop2_300_ablation"]["provenance_rerank"]
+    assert_close(float(macros["ProvMacroRFive"]), p2_prov_m["macro"]["recall_5"], "Macro ProvMacroRFive (paired n=300)")
+    assert_close(float(macros["ProvMacroAGFive"]), p2_prov_m["macro"]["all_gold_5"], "Macro ProvMacroAGFive (paired n=300)")
+    assert_close(float(macros["ProvTwRFive"]), p2_prov_m["2wiki"]["recall_5"], "Macro ProvTwRFive (paired n=300)")
+    assert_close(float(macros["ProvDeltaRFive"]), p2_prov_m["macro"]["recall_5"] - p2_300["unconditioned_macro"]["recall_5"], "Macro ProvDeltaRFive (paired n=300)")
     assert_close(float(macros["RoutHundTok"].rstrip("K")), float(macros["HeavyMacroTok"].rstrip("K")), "Router 100% vs Heavy token parity")
     assert_close(float(macros["PgHundKMedMs"]), e4["pgvector_vs_sqlite_scale"]["100000"]["pg_hnsw_nearest_p50_ms"], "Macro PgHundKMedMs", tol=0.2)
     print(f"[6/7] LaTeX Metric Macros ({len(macros)} macros in sections/00-metrics.tex): VERIFIED")
