@@ -1,6 +1,6 @@
 # Cover Letter — IEEE Transactions on Knowledge and Data Engineering (IEEE TKDE)
 
-**Date:** December 2, 2026  
+**Date:** December 3, 2026  
 **To:** Editor-in-Chief, *IEEE Transactions on Knowledge and Data Engineering (TKDE)*  
 **Manuscript Type:** Regular Paper (`main.pdf`, strict 14-page `IEEEtran` `10pt,journal,compsoc` format + Electronic Supplemental Material `supplement.pdf`)  
 **Title:** *Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning*  
@@ -19,7 +19,7 @@ Please find enclosed our original Regular Paper manuscript entitled **"Ontology-
    - Raw corpora compile with **zero offline LLM calls** into a 12-definition Entitir `OntologyWorld` (`793,490` tuples), lifting gold-chain connectivity to **`88.1%`** (MuSiQue), **`69.1%`** (2WikiMultiHopQA), and **`88.9%`** (HotpotQA).
 
 2. **Receiver-Typed `Outline` `VirtualSet` Algebra, GCP Compiler-in-the-Loop Repair & `pgvector` HNSW Scale-Up**:
-   - Executes 100% inside Entitir's `OntologyWorld` + `Outline` `VirtualSet` runtime (`LazySetValue` SQL pushdown + `StreamSetValue` provenance streams). On an `n = 150` zero-schema-example stress audit (`300` fresh expressions; `202` natural error states, `100%` intercepted pre-DB), Entitir's receiver-typed `ExpressionDiagnosis` (`diagnostics` + receiver `members` + `can_chain`) across `<= 5` static-check rounds converges to **`99.5%` (`201/202`, mean `1.59` rounds)** vs. `87.6%` under generic untyped errors ($p = 0.0001$), preventing silent empty results and 1-hop retreat to lift downstream multi-hop Recall@5 from `0.0%` ($k=0$) / `0.0%` (untyped loop) to **`61.7%` (`+61.7 pp`, $p = 0.0001$)**. Live `PostgreSQLRepository + pgvector` HNSW sustains **`209.8 ms`** `p50` vector pushdown at `100,000` chunks (vs. `8179.6 ms` uncached SQLite scan).
+   - Executes 100% inside Entitir's `OntologyWorld` + `Outline` `VirtualSet` runtime (`LazySetValue` SQL pushdown + `StreamSetValue` provenance streams). On an `n = 150` cold-start zero-field/edge stress audit (`300` fresh expressions; `202` natural error states, `100%` intercepted pre-DB), Entitir's receiver-typed `ExpressionDiagnosis` (`diagnostics` + receiver `members` + `can_chain`) across `<= 5` static-check rounds converges to **`99.5%` (`201/202`, mean `1.59` rounds)** vs. `87.6%` under generic untyped errors ($p = 0.0001$), preventing silent empty results and 1-hop retreat to lift downstream multi-hop Recall@5 from `0.0%` ($k=0$) / `0.0%` (untyped loop) to **`61.7%` (`+61.7 pp`, $p = 0.0001$)**. Live `PostgreSQLRepository + pgvector` HNSW sustains **`209.8 ms`** `p50` vector pushdown at `100,000` chunks (vs. `8179.6 ms` uncached SQLite scan).
 
 3. **Generic Light Mode & Heavy Mode Across 5,255 Light Queries and 1,300 Heavy Queries**:
    - **Light Mode (`0` indexing LLM, `0` query LLM)**: Reaches **`86.48%` macro Recall@5** (`86.39%` on the disjoint `2,850` held-out test split; `+13.06 pp` over `Flat Dense + Rerank`), lifts controlled single-turn QA by **`+12.64 pp` EM / `+13.98` F1**, and reaches **`78.45%` `Hits@4`** (`78.23%` verbatim `StrictFact@4` across all `N = 2,255` MultiHop-RAG queries).
