@@ -35,11 +35,11 @@ Expected: `ALL 7/7 PURE-ENTITIR CCF-A VERIFICATION CHECKS PASSED WITH ZERO DISCR
 2. Upload **`ontology-rag-arxiv.tar.gz`** (contains `main.tex`, `main.bbl`, `refs.bib`, `sections/00-metrics.tex`..`06-conclusion.tex`; you may also attach `supplement.pdf` as an Ancillary File or toggle `\includeappendixtrue` if single-PDF appendix is preferred).
 3. Paste the `184`-word plain-text Abstract above and verify AutoTeX PDF preview (`14` pages, `0` `??` references).
 
-### Step 4 — Submit Regular Paper to IEEE TKDE (ScholarOne / IEEE Author Portal)
-1. Select **Regular Paper** in the IEEE TKDE submission portal.
+### Step 4 — Submit Regular Paper to IEEE TKDE (`https://ieee.atyponrex.com/journal/tkde-cs`)
+1. Open the IEEE TKDE Author Portal at `https://ieee.atyponrex.com/journal/tkde-cs` (IEEE Research Exchange `siteName=tkde-cs`) and select **Regular Paper**.
 2. Upload:
    - **Main Manuscript PDF**: `main.pdf` (`14` pages exact, `IEEEtran` `10pt,journal,compsoc`)
    - **Electronic Supplemental Material**: `supplement.pdf` (`2` pages exact)
    - **LaTeX Source Archive (if requested at initial or revision stage)**: `ontology-rag-overleaf.zip`
-   - **Cover Letter**: paste or PDF-export `COVER_LETTER_TKDE.md`
+   - **Cover Letter**: upload `cover_letter_tkde.pdf` (or paste `COVER_LETTER_TKDE.md`)
 3. Paste the `184`-word plain-text Abstract above and keywords: `Retrieval-augmented generation, multi-hop question answering, executable ontology, type-safe query algebra, provenance reranking, hybrid vector-relational databases.`
