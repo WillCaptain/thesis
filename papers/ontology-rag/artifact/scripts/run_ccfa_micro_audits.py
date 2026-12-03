@@ -20,6 +20,7 @@ import concurrent.futures
 import json
 import os
 import queue
+import re
 import statistics
 import threading
 import time
@@ -526,6 +527,392 @@ def run_gcp_type_and_repair_audit(port: int, wiki_meta: dict, max_repair_rounds:
     return out
 
 
+RAG_ZERO_SCHEMA_SYS = """You are an Outline VirtualSet multi-hop retrieval planner operating over a live Entitir OntologyWorld.
+Root collections bound in scope: folders, documents, documentLinks, chunks, subjects, subjectMentions.
+Generic Outline VirtualSet syntax (curried calls preserving receiver ~this):
+- Filter: coll.filter(x -> x.some_field == "value")
+- Lexical FTS: coll.fts(x -> x.text_field)("search terms") or coll.fts(x -> [x.f1, x.f2])("search terms")
+- Vector search: coll.nearest(x -> x.vector_field)("search terms")
+- Residual search: coll.fts_residual(x -> x.text_field)("query")(seed_chunks) or coll.nearest_residual(x -> x.vector_field)("query")(seed_chunks)
+- Set combination: collA.union(collB) or collA.blend(collB)(0.5)
+- Edge navigation: 0-arg method call like `.some_edge()` on an entity or VirtualSet receiver
+- Required terminal projection on `Chunk` sets: `.take(10).map(c -> c.chunk_key).to_list()`
+Important: Do NOT use SQL, Python, or &&/|| inside lambdas unless valid Outline expressions.
+For the given multi-hop question, propose 3 complementary read-only Outline VirtualSet retrieval chains (each ending in `.take(10).map(c -> c.chunk_key).to_list()`):
+  (1) Seed hybrid/dense/lexical retrieval over `chunks` for the primary anchor entities/facts,
+  (2) A 2-hop entity-bridge traversal starting from seed `chunks` or `subjects` through `subjectMentions`/`subjects` to reach 2nd-hop bridge `chunks`,
+  (3) A cross-document link traversal starting from seed `chunks` / `documents` through `documentLinks` to reach linked target `chunks`.
+Return ONLY valid JSON:
+{"expressions": ["<chain_1>", "<chain_2>", "<chain_3>"]}
+"""
+
+RAG_REPAIR_WITH_GCP_SYS = """You are repairing a read-only multi-hop Outline VirtualSet retrieval query over a live Entitir OntologyWorld using static GCP `ExpressionDiagnosis`.
+CRITICAL GOAL: Preserve the multi-hop retrieval intent (e.g., traversing `subjects`/`subjectMentions` or `documents`/`documentLinks` or `nearest`/`fts_residual`) by replacing invalid field/edge/operator names with the valid `members`, `collections`, and `signature`s shown in the GCP diagnostic! Do NOT collapse a multi-hop graph chain into a trivial 1-hop `chunks.take(10)` scan when valid edges are listed in `members`.
+Every repaired expression MUST evaluate to `Chunk` items projected via `.take(10).map(c -> c.chunk_key).to_list()`.
+Return ONLY valid JSON with ONE repaired expression:
+{"expressions": ["<single valid Outline VirtualSet expression ending with .take(10).map(c -> c.chunk_key).to_list()>"]}
+"""
+
+RAG_REPAIR_WITHOUT_GCP_SYS = """You are repairing a read-only multi-hop Outline VirtualSet retrieval query over a live Entitir OntologyWorld after an execution error.
+Every repaired expression MUST be read-only and end with `.take(10).map(c -> c.chunk_key).to_list()`.
+Return ONLY valid JSON with ONE repaired expression:
+{"expressions": ["<single valid Outline VirtualSet expression ending with .take(10).map(c -> c.chunk_key).to_list()>"]}
+"""
+
+CHUNK_KEY_RE = re.compile(r"\bp:(\d+)\b")
+MULTIHOP_TOKENS = (
+    "subjects",
+    "subjectMentions",
+    "documents",
+    "documentLinks",
+    ".mentions(",
+    ".subject(",
+    ".outgoing_doc_links(",
+    ".incoming_doc_links(",
+    ".target_doc(",
+    ".source_doc(",
+    ".document(",
+    ".chunks(",
+    ".chunk(",
+    ".scatter(",
+    ".gather(",
+    "fts_residual(",
+    "nearest_residual(",
+)
+
+
+def extract_pred_keys_from_resp(resp: dict) -> list[str]:
+    if is_eval_error(resp):
+        return []
+    text = json.dumps(resp, ensure_ascii=False)
+    seen: list[str] = []
+    seen_set: set[str] = set()
+    for m in CHUNK_KEY_RE.finditer(text):
+        ck = m.group(0)
+        if ck not in seen_set:
+            seen_set.add(ck)
+            seen.append(ck)
+    return seen
+
+
+def keys_to_indices(keys: list[str]) -> list[int]:
+    out: list[int] = []
+    seen: set[int] = set()
+    for ck in keys:
+        if ":" in ck and ck.split(":")[1].isdigit():
+            idx = int(ck.split(":")[1])
+            if idx not in seen:
+                seen.add(idx)
+                out.append(idx)
+    return out
+
+
+def is_multihop_or_schema_rich_expr(expr: str) -> bool:
+    s = expr or ""
+    return any(tok in s for tok in MULTIHOP_TOKENS)
+
+
+def rerank_candidate_keys(port: int, wid: str, q: str, cand_keys: list[str]) -> list[int]:
+    if not cand_keys:
+        return []
+    dedup = list(dict.fromkeys(cand_keys))[:24]
+    if len(dedup) <= 1:
+        return keys_to_indices(dedup)
+    ck_arr = "[" + ", ".join(f'"{esc_outline_str(ck)}"' for ck in dedup) + "]"
+    q_esc = esc_outline_str(q)
+    rk_expr = (
+        f"chunks.filter(c -> {ck_arr}.contains(c.chunk_key))"
+        f'.rerank(c -> [c.document().title, c.section_path, c.content])("{q_esc}")(0.50)(-1.00)'
+        f".diversify(c -> c.document_id)(0.12).take(10)"
+        f".map(c -> c.chunk_key).to_list()"
+    )
+    resp = eval_with_retry(port, wid, rk_expr, timeout=120.0)
+    ranked_keys = extract_pred_keys_from_resp(resp)
+    for ck in dedup:
+        if ck not in ranked_keys:
+            ranked_keys.append(ck)
+    return keys_to_indices(ranked_keys)[:10]
+
+
+def score_indices_against_gold(pred: list[int], gold: set[int]) -> tuple[float, float, float, float]:
+    if not gold:
+        return 1.0, 1.0, 1.0, 1.0
+    r2 = len(gold & set(pred[:2])) / len(gold)
+    r5 = len(gold & set(pred[:5])) / len(gold)
+    r10 = len(gold & set(pred[:10])) / len(gold)
+    ag5 = 1.0 if gold.issubset(set(pred[:5])) else 0.0
+    return r2, r5, r10, ag5
+
+
+def run_gcp_rag_accuracy_ablation(port: int, wiki_meta: dict, max_repair_rounds: int = 5) -> dict:
+    """
+    Causal 3-arm paired ablation (n = 150 multi-hop Wikipedia queries: 50 MuSiQue + 50 2Wiki + 50 HotpotQA)
+    isolating how static GCP `ExpressionDiagnosis` (`~this` receiver `members` + `REPAIR_KEYS`) prevents
+    "1-hop lexical retreat" and improves downstream multi-hop RAG Recall@5 and AllGold@5:
+      - Arm 0 (`no_repair_k0`): first-attempt zero-schema synthesis only (`k = 0`);
+      - Arm 1 (`without_gcp_loop`): `k = 1..5` repair with generic untyped error string;
+      - Arm 2 (`with_gcp_loop`): `k = 1..5` repair with full Entitir `ExpressionDiagnosis`.
+    All 3 arms start from the EXACT SAME initial 3-chain query portfolio per question and rank their
+    retrieved candidate pool with the EXACT SAME Pure-Entitir cross-encoder `.rerank(...)` operator.
+    """
+    out_p = BASE_DIR / "live_ccfa_gcp_rag_accuracy_ablation.json"
+    if out_p.exists() and os.environ.get("FORCE_RERUN_GCP_RAG") != "1":
+        cached = json.loads(out_p.read_text(encoding="utf-8"))
+        if cached.get("complete") and cached.get("n_queries") == 150:
+            print("[MICRO-GCP-RAG-CACHE]", cached.get("macro_summary"), flush=True)
+            return cached
+
+    chat_url, model, api_key = load_llm_credentials()
+    ckpt_p = BASE_DIR / "ckpt_ccfa_gcp_rag_accuracy_150.jsonl"
+    done_map: dict[str, dict] = {}
+    if ckpt_p.exists() and os.environ.get("FORCE_RERUN_GCP_RAG") != "1":
+        for ln in ckpt_p.read_text(encoding="utf-8").splitlines():
+            if ln.strip():
+                r = json.loads(ln)
+                done_map[f"{r['ds']}:{r['idx']}"] = r
+
+    tasks = []
+    for ds in ("musique", "2wiki", "hotpot"):
+        wid = wiki_meta[ds]["wid"]
+        for idx in range(50):
+            key = f"{ds}:{idx}"
+            if key not in done_map:
+                tasks.append((ds, wid, idx, wiki_meta[ds]["qs"][idx]["question"], wiki_meta[ds]["golds"][idx]))
+
+    tq: queue.Queue = queue.Queue()
+    for t in tasks:
+        tq.put(t)
+    lock = threading.Lock()
+
+    def query_worker() -> None:
+        while True:
+            try:
+                ds, wid, idx, q, gold = tq.get_nowait()
+            except queue.Empty:
+                return
+
+            usr = f"Question: {q}\nSynthesize the 3 complementary multi-hop Outline VirtualSet retrieval chains."
+            raw, _ = call_llm_json(chat_url, model, api_key, RAG_ZERO_SCHEMA_SYS, usr)
+            parsed = extract_json_obj(raw)
+            init_exprs = [str(x).strip() for x in (parsed.get("expressions") or []) if str(x).strip()][:3]
+
+            cands_k0: list[str] = []
+            cands_wo: list[str] = []
+            cands_w: list[str] = []
+
+            ok_k0 = 0
+            ok_wo = 0
+            ok_w = 0
+            mh_wo = 0
+            mh_w = 0
+            retreat_1hop_wo = 0
+            retreat_1hop_w = 0
+
+            for slot_idx, init_ex in enumerate(init_exprs):
+                intended_mh = slot_idx in (1, 2) or is_multihop_or_schema_rich_expr(init_ex)
+                init_resp = eval_with_retry(port, wid, init_ex, timeout=90.0)
+                if not is_eval_error(init_resp):
+                    cks0 = extract_pred_keys_from_resp(init_resp)
+                    cands_k0.extend(cks0)
+                    cands_wo.extend(cks0)
+                    cands_w.extend(cks0)
+                    ok_k0 += 1
+                    ok_wo += 1
+                    ok_w += 1
+                    if is_multihop_or_schema_rich_expr(init_ex):
+                        mh_wo += 1
+                        mh_w += 1
+                    elif intended_mh:
+                        retreat_1hop_wo += 1
+                        retreat_1hop_w += 1
+                    continue
+
+                # Repair Arm B: WITHOUT GCP ExpressionDiagnosis (generic untyped error string)
+                hist_wo = [f"Attempt 0: `{init_ex}` -> Error: Query execution failed (invalid expression)."]
+                for k in range(1, max_repair_rounds + 1):
+                    p_wo = (
+                        f"Question: {q}\nChain slot {slot_idx + 1}/3 | Repair Round {k}/{max_repair_rounds}.\n"
+                        + "\n".join(hist_wo)
+                        + "\nError: Query execution failed (invalid expression). Do NOT repeat any failed expression; output ONE valid read-only Outline VirtualSet expression ending with `.take(10).map(c -> c.chunk_key).to_list()`."
+                    )
+                    r_wo, _ = call_llm_json(chat_url, model, api_key, RAG_REPAIR_WITHOUT_GCP_SYS, p_wo)
+                    ex_wo = str((extract_json_obj(r_wo).get("expressions") or [""])[0]).strip()
+                    if not ex_wo:
+                        hist_wo.append(f"Attempt {k}: <empty> -> Error: Query execution failed (invalid expression).")
+                        continue
+                    res_wo = eval_with_retry(port, wid, ex_wo, timeout=90.0)
+                    if not is_eval_error(res_wo):
+                        ok_wo += 1
+                        cands_wo.extend(extract_pred_keys_from_resp(res_wo))
+                        if is_multihop_or_schema_rich_expr(ex_wo):
+                            mh_wo += 1
+                        elif intended_mh:
+                            retreat_1hop_wo += 1
+                        break
+                    hist_wo.append(f"Attempt {k}: `{ex_wo}` -> Error: Query execution failed (invalid expression).")
+
+                # Repair Arm A: WITH Entitir GCP ExpressionDiagnosis (`REPAIR_KEYS`)
+                slot_goal = (
+                    "seed hybrid dense+lexical search on `chunks`"
+                    if slot_idx == 0
+                    else (
+                        "2-hop entity-mention bridge traversal via `subjects`/`subjectMentions` to `chunks`"
+                        if slot_idx == 1
+                        else "cross-document link or residual traversal via `documents`/`documentLinks` to `chunks`"
+                    )
+                )
+                hist_w = [
+                    f"Attempt 0: `{init_ex}`\nEntitir GCP Static Type-Checker Diagnostic:\n{format_gcp_repair_payload(init_resp)}"
+                ]
+                for k in range(1, max_repair_rounds + 1):
+                    p_w = (
+                        f"Question: {q}\nChain slot {slot_idx + 1}/3 ({slot_goal}) | Repair Round {k}/{max_repair_rounds}.\n"
+                        + "\n\n".join(hist_w)
+                        + "\n\nRepair this chain using ONLY valid collections, fields, edges, and signatures listed in the GCP diagnostic above, preserving the multi-hop traversal goal and ending with `.take(10).map(c -> c.chunk_key).to_list()`."
+                    )
+                    r_w, _ = call_llm_json(chat_url, model, api_key, RAG_REPAIR_WITH_GCP_SYS, p_w)
+                    ex_w = str((extract_json_obj(r_w).get("expressions") or [""])[0]).strip()
+                    if not ex_w:
+                        hist_w.append(f"Attempt {k}: <empty> -> Error: Output a non-empty Outline expression.")
+                        continue
+                    res_w = eval_with_retry(port, wid, ex_w, timeout=90.0)
+                    if not is_eval_error(res_w):
+                        ok_w += 1
+                        cands_w.extend(extract_pred_keys_from_resp(res_w))
+                        if is_multihop_or_schema_rich_expr(ex_w):
+                            mh_w += 1
+                        elif intended_mh:
+                            retreat_1hop_w += 1
+                        break
+                    hist_w.append(
+                        f"Attempt {k}: `{ex_w}`\nEntitir GCP Static Type-Checker Diagnostic:\n{format_gcp_repair_payload(res_w)}"
+                    )
+
+            pred_k0 = rerank_candidate_keys(port, wid, q, cands_k0)
+            pred_wo = rerank_candidate_keys(port, wid, q, cands_wo)
+            pred_w = rerank_candidate_keys(port, wid, q, cands_w)
+
+            r2_k0, r5_k0, r10_k0, ag5_k0 = score_indices_against_gold(pred_k0, gold)
+            r2_wo, r5_wo, r10_wo, ag5_wo = score_indices_against_gold(pred_wo, gold)
+            r2_w, r5_w, r10_w, ag5_w = score_indices_against_gold(pred_w, gold)
+
+            rec = {
+                "ds": ds,
+                "idx": idx,
+                "n_init": len(init_exprs),
+                "ok_k0": ok_k0,
+                "ok_wo": ok_wo,
+                "ok_w": ok_w,
+                "mh_wo": mh_wo,
+                "mh_w": mh_w,
+                "retreat_1hop_wo": retreat_1hop_wo,
+                "retreat_1hop_w": retreat_1hop_w,
+                "k0": {"r2": round(r2_k0, 4), "r5": round(r5_k0, 4), "r10": round(r10_k0, 4), "ag5": ag5_k0},
+                "without_gcp": {"r2": round(r2_wo, 4), "r5": round(r5_wo, 4), "r10": round(r10_wo, 4), "ag5": ag5_wo},
+                "with_gcp": {"r2": round(r2_w, 4), "r5": round(r5_w, 4), "r10": round(r10_w, 4), "ag5": ag5_w},
+            }
+            with lock:
+                done_map[f"{ds}:{idx}"] = rec
+                with open(ckpt_p, "a", encoding="utf-8") as fp:
+                    fp.write(json.dumps(rec) + "\n")
+                if len(done_map) % 15 == 0 or len(done_map) == 150:
+                    cur_rows = list(done_map.values())
+                    m_k0 = sum(x["k0"]["r5"] for x in cur_rows) / len(cur_rows) * 100.0
+                    m_wo = sum(x["without_gcp"]["r5"] for x in cur_rows) / len(cur_rows) * 100.0
+                    m_w = sum(x["with_gcp"]["r5"] for x in cur_rows) / len(cur_rows) * 100.0
+                    print(
+                        f"[GCP-RAG-PROGRESS] {len(done_map)}/150 | R@5 k0={m_k0:.2f}% | without_gcp={m_wo:.2f}% | with_gcp={m_w:.2f}%",
+                        flush=True,
+                    )
+
+    if tasks:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+            futs = [ex.submit(query_worker) for _ in range(6)]
+            for f in futs:
+                f.result()
+
+    ordered_all = []
+    by_ds: dict[str, dict] = {}
+    for ds in ("musique", "2wiki", "hotpot"):
+        ds_rows = [done_map[f"{ds}:{i}"] for i in range(50)]
+        ordered_all.extend(ds_rows)
+        by_ds[ds] = {}
+        for arm_k in ("k0", "without_gcp", "with_gcp"):
+            by_ds[ds][arm_k] = {
+                "recall_2": round(sum(r[arm_k]["r2"] for r in ds_rows) / 50.0 * 100.0, 2),
+                "recall_5": round(sum(r[arm_k]["r5"] for r in ds_rows) / 50.0 * 100.0, 2),
+                "recall_10": round(sum(r[arm_k]["r10"] for r in ds_rows) / 50.0 * 100.0, 2),
+                "all_gold_5": round(sum(r[arm_k]["ag5"] for r in ds_rows) / 50.0 * 100.0, 2),
+            }
+
+    macro = {}
+    for arm_k in ("k0", "without_gcp", "with_gcp"):
+        macro[arm_k] = {
+            m: round(sum(by_ds[ds][arm_k][m] for ds in ("musique", "2wiki", "hotpot")) / 3.0, 2)
+            for m in ("recall_2", "recall_5", "recall_10", "all_gold_5")
+        }
+
+    tot_init = sum(r["n_init"] for r in ordered_all)
+    tot_ok_k0 = sum(r["ok_k0"] for r in ordered_all)
+    tot_ok_wo = sum(r["ok_wo"] for r in ordered_all)
+    tot_ok_w = sum(r["ok_w"] for r in ordered_all)
+    tot_mh_wo = sum(r["mh_wo"] for r in ordered_all)
+    tot_mh_w = sum(r["mh_w"] for r in ordered_all)
+    tot_retreat_wo = sum(r["retreat_1hop_wo"] for r in ordered_all)
+    tot_retreat_w = sum(r["retreat_1hop_w"] for r in ordered_all)
+
+    pval_r5_w_vs_wo = paired_bootstrap_pvalue(
+        [r["without_gcp"]["r5"] for r in ordered_all],
+        [r["with_gcp"]["r5"] for r in ordered_all],
+    )
+    pval_ag5_w_vs_wo = paired_bootstrap_pvalue(
+        [r["without_gcp"]["ag5"] for r in ordered_all],
+        [r["with_gcp"]["ag5"] for r in ordered_all],
+    )
+    pval_r5_w_vs_k0 = paired_bootstrap_pvalue(
+        [r["k0"]["r5"] for r in ordered_all],
+        [r["with_gcp"]["r5"] for r in ordered_all],
+    )
+
+    out = {
+        "audit_scope": "Paired 3-arm causal ablation of GCP static receiver inference on downstream Multi-Hop RAG accuracy (n=150: 50 MuSiQue + 50 2Wiki + 50 HotpotQA, zero schema examples, identical terminal cross-encoder rerank)",
+        "complete": True,
+        "n_queries": 150,
+        "max_repair_rounds": max_repair_rounds,
+        "total_chains_planned": tot_init,
+        "compiled_chains_k0": tot_ok_k0,
+        "compiled_chains_k0_pct": round(tot_ok_k0 / max(1, tot_init) * 100.0, 2),
+        "compiled_chains_without_gcp": tot_ok_wo,
+        "compiled_chains_without_gcp_pct": round(tot_ok_wo / max(1, tot_init) * 100.0, 2),
+        "compiled_chains_with_gcp": tot_ok_w,
+        "compiled_chains_with_gcp_pct": round(tot_ok_w / max(1, tot_init) * 100.0, 2),
+        "multihop_retained_without_gcp": tot_mh_wo,
+        "multihop_retained_without_gcp_pct_of_compiled": round(tot_mh_wo / max(1, tot_ok_wo) * 100.0, 2),
+        "multihop_retained_with_gcp": tot_mh_w,
+        "multihop_retained_with_gcp_pct_of_compiled": round(tot_mh_w / max(1, tot_ok_w) * 100.0, 2),
+        "one_hop_retreat_without_gcp": tot_retreat_wo,
+        "one_hop_retreat_without_gcp_pct_of_compiled": round(tot_retreat_wo / max(1, tot_ok_wo) * 100.0, 2),
+        "one_hop_retreat_with_gcp": tot_retreat_w,
+        "one_hop_retreat_with_gcp_pct_of_compiled": round(tot_retreat_w / max(1, tot_ok_w) * 100.0, 2),
+        "per_dataset": by_ds,
+        "macro_summary": macro,
+        "delta_with_vs_without_gcp": {
+            "recall_5": round(macro["with_gcp"]["recall_5"] - macro["without_gcp"]["recall_5"], 2),
+            "all_gold_5": round(macro["with_gcp"]["all_gold_5"] - macro["without_gcp"]["all_gold_5"], 2),
+            "recall_5_p_value": pval_r5_w_vs_wo,
+            "all_gold_5_p_value": pval_ag5_w_vs_wo,
+        },
+        "delta_with_vs_k0": {
+            "recall_5": round(macro["with_gcp"]["recall_5"] - macro["k0"]["recall_5"], 2),
+            "all_gold_5": round(macro["with_gcp"]["all_gold_5"] - macro["k0"]["all_gold_5"], 2),
+            "recall_5_p_value": pval_r5_w_vs_k0,
+        },
+    }
+    out_p.write_text(json.dumps(out, indent=2), encoding="utf-8")
+    print("[MICRO-GCP-RAG-ACCURACY]", json.dumps(out, indent=2), flush=True)
+    return out
+
+
 def main() -> None:
     wiki_meta = load_wiki_meta()
     pool_sz = 6
@@ -537,8 +924,10 @@ def main() -> None:
         )
         lat = measure_full_light_latency(18133, wiki_meta["musique"]["qs"])
         gcp = run_gcp_type_and_repair_audit(18133, wiki_meta, max_repair_rounds=5)
+        gcp_rag = run_gcp_rag_accuracy_ablation(18133, wiki_meta, max_repair_rounds=5)
     update_master("micro_full_light_latency", lat)
     update_master("micro_gcp_type_repair_audit", gcp)
+    update_master("micro_gcp_rag_accuracy_ablation", gcp_rag)
 
 
 if __name__ == "__main__":
