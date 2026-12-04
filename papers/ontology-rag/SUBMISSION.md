@@ -6,7 +6,7 @@
 - **IEEE TKDE Electronic Supplemental Material PDF**: `supplement.pdf` (**3.0 pages**, includes Appendix A tables + unabridged Light Mode `VirtualSet` expression + prompts, `100%` embedded fonts, `0` Overfull boxes)
 - **Cover Letter PDF (1.0 Page)**: `cover_letter_tkde.pdf` (`COVER_LETTER_TKDE.md`)
 - **LaTeX Source Archive (Overleaf / IEEE Portal)**: `ontology-rag-overleaf.zip` (`12` source files including `main.bbl`)
-- **Submitted arXiv Preprint (`v1`)**: `submit/8419177` (`ontology-rag-arxiv.tar.gz`, `cs.IR` primary + `cs.AI`, `cs.CL`)
+- **Published arXiv Preprint (`v1`)**: [`arXiv:2612.05414`](https://arxiv.org/abs/2612.05414) · [HTML (`arxiv.org/html/2612.05414`)](https://arxiv.org/html/2612.05414) (`submit/8419177`, `cs.IR` primary + `cs.AI`, `cs.CL`)
 - **Public Flagship Code & Artifact Repository**: [`https://github.com/WillCaptain/Ontology-RAG`](https://github.com/WillCaptain/Ontology-RAG) (Release [`v1.1.0`](https://github.com/WillCaptain/Ontology-RAG/releases/tag/v1.1.0))
 - **Published Zenodo Permanent DOI**: [`10.5281/zenodo.24773623`](https://doi.org/10.5281/zenodo.24773623) (Concept DOI: [`10.5281/zenodo.24768576`](https://doi.org/10.5281/zenodo.24768576))
 
